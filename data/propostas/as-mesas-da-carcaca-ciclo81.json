@@ -1,0 +1,2318 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo81:mesas-da-carcaca",
+  "titulo": "Ciclo LXXXI — As mesas da Carcaça",
+  "data_registro": "2026-12-03",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "A culinária é prática material e cultural; hospitalidade pode existir sem ingestão compartilhada. Preparação candidata não confirma recurso, dieta ou segurança.",
+  "fontes": [
+    "data/propostas/abastecimento-sob-a-montanha-ciclo63.json",
+    "data/propostas/vida-domestica-cavernas-thargrid-ciclo64.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+    "data/propostas/a-palavra-em-transito-ciclo76.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 17,
+    "assentamentos_novos": 0,
+    "propostas_culinarias": 51,
+    "personagens_ineditos": 17,
+    "personagens_retornados": 21,
+    "cenas_nao_ocorridas": 51,
+    "categorias": 7,
+    "principios": 12,
+    "perguntas_operacionais": 8,
+    "receitas_homologadas": 0,
+    "ingredientes_homologados": 0,
+    "metabolismos_homologados": 0
+  },
+  "categorias": [
+    {
+      "id": "prato",
+      "descricao": "Preparação ficcional condicional, não receita executável."
+    },
+    {
+      "id": "bebida",
+      "descricao": "Bebida não alcoólica candidata."
+    },
+    {
+      "id": "partilha",
+      "descricao": "Distribuição ou convivência com alimento verificado."
+    },
+    {
+      "id": "conservacao",
+      "descricao": "Organização de informação sobre guarda; não método validado."
+    },
+    {
+      "id": "costume",
+      "descricao": "Prática social candidata."
+    },
+    {
+      "id": "acolhimento_nao_alimentar",
+      "descricao": "Hospitalidade sem consumo ou metabolismo presumido."
+    },
+    {
+      "id": "tabu",
+      "descricao": "Limite ou consulta proposta, não interdição vigente."
+    }
+  ],
+  "contagem_por_categoria": {
+    "prato": 28,
+    "bebida": 4,
+    "partilha": 4,
+    "conservacao": 2,
+    "costume": 2,
+    "acolhimento_nao_alimentar": 6,
+    "tabu": 5
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxxi:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/abastecimento-sob-a-montanha-ciclo63.json",
+      "continuidade": "povoamento:xlvi:thargrid-montanhas:04",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "base_anterior": "Svirfneblin, morcegos cavernícolas e fungos sensíveis são habitantes e organismos propostos. Lapidar gemas não produz alimento. Cultivar fungos exige substrato orgânico renovável, água adequada, trabalho e espécies comprovadamente comestíveis; nada disso foi medido.",
+      "eixo": "Sabores terrosos e a reserva que não se come",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:gemas:1",
+          "nome": "Brena Crosta-de-Panela",
+          "identidade": "Svirfneblin candidata, cozinheira",
+          "maneirismo": "Descreve o aroma antes do prato.",
+          "objetivo": "Criar um cardápio festivo sem consumir a reserva de cultivo.",
+          "contradicao": "Ofende-se com pedidos sem tempero.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:gemas:1",
+          "nome": "Olin Faceta-de-Bolso",
+          "referencia": "comunidade:lxxx:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:gemas:1",
+          "nome": "Caldo da Faceta Fosca",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Fungos não sapientes identificados como comestíveis, água adequada, sal se disponível.",
+          "descricao": "Caldo escuro e aveludado com pedaços irregulares.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Identificar fungos, água, calor e ventilação; não usar inóculo.",
+          "costume_candidato": "Formas imperfeitas são apreciadas.",
+          "pessoa_referencia": "pessoa:lxxxi:gemas:1",
+          "gancho": {
+            "id": "cena:lxxxi:gemas:1",
+            "situacao": "Miri pede separar ingrediente de reserva reprodutiva.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:gemas:2",
+          "nome": "Crosta de Três Texturas",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha, gordura apropriada e fungo comestível opcional.",
+          "descricao": "Massa achatada imaginada, borda crocante e interior macio.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Farinha, gordura e calor ainda não confirmados.",
+          "costume_candidato": "Cada pessoa escolhe uma textura.",
+          "pessoa_referencia": "pessoa:lxxxi:gemas:1",
+          "gancho": {
+            "id": "cena:lxxxi:gemas:2",
+            "situacao": "Um aprendiz pede a versão sem fungos.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:gemas:3",
+          "nome": "Infusão da Gema Imaginária",
+          "categoria": "bebida",
+          "ingredientes_ou_materiais_candidatos": "Água potável e erva identificada como própria para consumo.",
+          "descricao": "Bebida herbal clara; não contém pedras.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Origem, água e preparo adequados; sem efeito medicinal.",
+          "costume_candidato": "Servida durante conversa se houver condições.",
+          "pessoa_referencia": "pessoa:lxxxi:gemas:1",
+          "gancho": {
+            "id": "cena:lxxxi:gemas:3",
+            "situacao": "Visitante pergunta se gema é ingrediente.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:salao",
+      "nome": "Salão do Juramento de Cinza",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/abastecimento-sob-a-montanha-ciclo63.json",
+      "continuidade": "povoamento:xlvi:thargrid-montanhas:01",
+      "povos_propostos": "Clãs anões, draconatos mediadores e aprendizes gigantes propostos",
+      "base_anterior": "O Salão tem clãs anões, aprendizes gigantes e mediadores draconatos propostos. Depósitos e provisões são possíveis, porém faltam inventários, métodos de conservação, água e procedência. Promessa jurada não é alimento recebido.",
+      "eixo": "O juramento não enche o prato",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:salao:1",
+          "nome": "Dagna Colher-sem-Selo",
+          "identidade": "Anã candidata, organizadora de refeições",
+          "maneirismo": "Conta pessoas antes de vasilhas.",
+          "objetivo": "Servir sem exigir parentesco.",
+          "contradicao": "Oferece mais do que pode providenciar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:salao:1",
+          "nome": "Ensopado do Saco Aberto",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Leguminosas, raízes comestíveis e água adequada.",
+          "descricao": "Ensopado espesso de sabor suave.",
+          "publico_condicional": "Anões e outros comensais compatíveis.",
+          "dependencias": "Verificar estoque e dieta; recibo não é alimento.",
+          "costume_candidato": "Porção não depende de juramento.",
+          "pessoa_referencia": "pessoa:lxxxi:salao:1",
+          "gancho": {
+            "id": "cena:lxxxi:salao:1",
+            "situacao": "Densa precisa corrigir promessa de fornecimento.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:salao:2",
+          "nome": "Pão da Testemunha",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha, água potável e fermentação apropriada se disponível.",
+          "descricao": "Pão rústico de miolo denso para dividir.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Ingredientes, calor, higiene e fermentação adequados.",
+          "costume_candidato": "Pão não exige compromisso.",
+          "pessoa_referencia": "pessoa:lxxxi:salao:1",
+          "gancho": {
+            "id": "cena:lxxxi:salao:2",
+            "situacao": "Ivara prefere receber sem identificar companheiros.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:salao:3",
+          "nome": "Mesa do Selo Virado",
+          "categoria": "partilha",
+          "ingredientes_ou_materiais_candidatos": "Recipientes e alimentos previamente verificados.",
+          "descricao": "Refeição com escolha de porções e direito de recusa.",
+          "publico_condicional": "Moradores e visitantes interessados.",
+          "dependencias": "Disponibilidade e privacidade; nenhuma instituição confirmada.",
+          "costume_candidato": "Selo é metáfora, não requisito.",
+          "pessoa_referencia": "pessoa:lxxxi:salao:1",
+          "gancho": {
+            "id": "cena:lxxxi:salao:3",
+            "situacao": "Chefe tenta reservar melhores porções a parentes.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:chama",
+      "nome": "O Refúgio da Chama Apagada",
+      "setor": "Garganta",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "continuidade": "ciclo52:comunidade:g-refugio",
+      "povos_propostos": "Humanos que abandonaram o culto de Yolskaariin, meio-demônios e famílias goblins propostos",
+      "base_anterior": "Abrigos de pedra afastados do templo corrompido, provisões e reparos domésticos; o cultivo permanece hipótese condicionada à água.",
+      "eixo": "Cozinhar sem obrigação de culto",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:chama:1",
+          "nome": "Vika Pavio-de-Sopa",
+          "identidade": "Goblin candidata, cozinheira",
+          "maneirismo": "Renomeia cada prato repetido.",
+          "objetivo": "Celebrar sabor, não devoção obrigatória.",
+          "contradicao": "Suas piadas incomodam antigos devotos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:chama:1",
+          "nome": "Niva Fogo-sem-Nome",
+          "referencia": "comunidade:lxxvi:chama",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:chama:2",
+          "nome": "Drok Três-Rimas",
+          "referencia": "comunidade:lxxvi:chama",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:chama:1",
+          "nome": "Panela sem Oração",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Raízes, grãos comestíveis, água e tempero identificados.",
+          "descricao": "Sopa encorpada de sabor tostado.",
+          "publico_condicional": "Comensais compatíveis, sem inferir dieta de meio-demônios.",
+          "dependencias": "Água, calor, ventilação e ingredientes a verificar.",
+          "costume_candidato": "Oração não condiciona porção.",
+          "pessoa_referencia": "pessoa:lxxxi:chama:1",
+          "gancho": {
+            "id": "cena:lxxxi:chama:1",
+            "situacao": "Antigo devoto deseja abençoar apenas seu prato.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:chama:2",
+          "nome": "Pão do Pavio Frio",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha, água adequada e gordura alimentar.",
+          "descricao": "Massa assada de borda escura, sem cinza como ingrediente.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Não usar cinza de culto ou matéria desconhecida.",
+          "costume_candidato": "Nome jocoso, não rito.",
+          "pessoa_referencia": "pessoa:lxxxi:chama:1",
+          "gancho": {
+            "id": "cena:lxxxi:chama:2",
+            "situacao": "Brek propõe verso para acompanhar o prato.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:chama:3",
+          "nome": "Caneca do Novo Nome",
+          "categoria": "bebida",
+          "ingredientes_ou_materiais_candidatos": "Água potável e fruta comestível identificada.",
+          "descricao": "Bebida frutada não alcoólica.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem presumir cultivo, água ou magia.",
+          "costume_candidato": "Nome escolhido sem revelar passado.",
+          "pessoa_referencia": "pessoa:lxxxi:chama:1",
+          "gancho": {
+            "id": "cena:lxxxi:chama:3",
+            "situacao": "Ilyan prefere caneca sem nome.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "continuidade": "ciclo52:comunidade:r-toldas",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "base_anterior": "Hortas de margem sujeitas a inundação, secagem e armazenagem de alimentos; nenhuma produção constante nem potabilidade foi confirmada.",
+      "eixo": "Cozinhar o que existe, não o que se prometeu",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:toldas:1",
+          "nome": "Teca Colher-de-Retalho",
+          "identidade": "Goblin candidata, cozinheira sazonal",
+          "maneirismo": "Renomeia sopa quando muda ingrediente.",
+          "objetivo": "Permitir substituições sem vergonha.",
+          "contradicao": "Chama de improviso uma falta que deveria registrar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:toldas:1",
+          "nome": "Nelo Botão-de-Semente",
+          "referencia": "comunidade:lxxx:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:toldas:1",
+          "nome": "Sopa dos Retalhos da Horta",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Hortaliças verificadas, grãos opcionais, água adequada.",
+          "descricao": "Sopa colorida de pedaços variados.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Não confirma safra; separar alimento de semente reservada.",
+          "costume_candidato": "Variação não é falha.",
+          "pessoa_referencia": "pessoa:lxxxi:toldas:1",
+          "gancho": {
+            "id": "cena:lxxxi:toldas:1",
+            "situacao": "Fiscal tenta deduzir safra do cardápio.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:toldas:2",
+          "nome": "Bolinho da Semente Imaginária",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha ou massa vegetal comestível identificada.",
+          "descricao": "Bolinhos de formas inventadas.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Não usar sementes desconhecidas; calor e higiene adequados.",
+          "costume_candidato": "Formas representam plantas fictícias.",
+          "pessoa_referencia": "pessoa:lxxxi:toldas:1",
+          "gancho": {
+            "id": "cena:lxxxi:toldas:2",
+            "situacao": "Nelo inventa nome absurdo.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:toldas:3",
+          "nome": "Caderno do Próximo Prato",
+          "categoria": "conservacao",
+          "ingredientes_ou_materiais_candidatos": "Suporte de registro e recipientes adequados.",
+          "descricao": "Distinguir ingrediente disponível, condição e uso futuro.",
+          "publico_condicional": "Responsáveis por preparo e guarda.",
+          "dependencias": "Sem método, prazo ou estoque comprovado.",
+          "costume_candidato": "Registrar perda não implica culpa.",
+          "pessoa_referencia": "pessoa:lxxxi:toldas:1",
+          "gancho": {
+            "id": "cena:lxxxi:toldas:3",
+            "situacao": "Teca decide se registra falta ou a oculta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:cumbucas",
+      "nome": "Conselho das Sete Cumbucas",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade": "povoamento:liv:01",
+      "povos_propostos": "Orcs de clãs distintos, goblins oleiros e famílias humanas exiladas",
+      "base_anterior": "Cerâmica, conservação de alimentos e coleta sazonal hipotética; não há nascente identificada",
+      "eixo": "A primeira porção não tem clã",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:cumbucas:1",
+          "nome": "Gorla Pimenta-de-Causo",
+          "identidade": "Orc candidata, cozinheira",
+          "maneirismo": "Conta um causo para cada tempero.",
+          "objetivo": "Cozinhar para clãs rivais sem exigir trégua.",
+          "contradicao": "Esquece preferências alheias por gostar de sabores fortes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:cumbucas:1",
+          "nome": "Grava Dente-de-Barro",
+          "referencia": "comunidade:lxxvi:cumbucas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:cumbucas:2",
+          "nome": "Zeki Caco-Falante",
+          "referencia": "comunidade:lxxvi:cumbucas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:cumbucas:1",
+          "nome": "Primeira Cumbuca",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Grãos, leguminosas, temperos comestíveis e água adequada.",
+          "descricao": "Preparação espessa, quente, de tempero opcional.",
+          "publico_condicional": "Orcs, goblins e humanos compatíveis individualmente.",
+          "dependencias": "Sem nascente ou estoque confirmado.",
+          "costume_candidato": "Prioridade pode seguir necessidade, não clã.",
+          "pessoa_referencia": "pessoa:lxxxi:cumbucas:1",
+          "gancho": {
+            "id": "cena:lxxxi:cumbucas:1",
+            "situacao": "Dorga discorda de servir primeiro visitante rival.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:cumbucas:2",
+          "nome": "Migalhas do Barro Vermelho",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha e gordura alimentar; barro só no nome ou recipiente adequado.",
+          "descricao": "Migalhas tostadas e crocantes.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Não adicionar barro, cinza ou pigmento.",
+          "costume_candidato": "Intensidade escolhida individualmente.",
+          "pessoa_referencia": "pessoa:lxxxi:cumbucas:1",
+          "gancho": {
+            "id": "cena:lxxxi:cumbucas:2",
+            "situacao": "Oleiro quer usar recipiente não avaliado.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:cumbucas:3",
+          "nome": "Cumbucas de Temperos Separados",
+          "categoria": "costume",
+          "ingredientes_ou_materiais_candidatos": "Temperos próprios para consumo e recipientes adequados.",
+          "descricao": "Acompanhamentos separados, sabores escolhidos.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem cultivo ou tolerância comum presumidos.",
+          "costume_candidato": "Recusar tempero não é insulto.",
+          "pessoa_referencia": "pessoa:lxxxi:cumbucas:1",
+          "gancho": {
+            "id": "cena:lxxxi:cumbucas:3",
+            "situacao": "Gorla precisa aceitar pedido de prato simples.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:terracos",
+      "nome": "Os Terraços do Sal Cego",
+      "setor": "Costa Sul",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade": "povoamento:liv:05",
+      "povos_propostos": "famílias humanas agricultoras e poucos parentes orcs",
+      "base_anterior": "plantio em solo pedregoso e reparo de muros agrícolas; origem da água e influência da bênção de Deméter não demonstradas",
+      "eixo": "A cozinha que guarda o amanhã",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:terracos:1",
+          "nome": "Lena Muro-de-Migalha",
+          "identidade": "Humana candidata, cozinheira sazonal",
+          "maneirismo": "Desenha o prato antes de conferir provisões.",
+          "objetivo": "Servir sem consumir semente reservada.",
+          "contradicao": "Reluta em desistir da receita imaginada.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:terracos:1",
+          "nome": "Tigela dos Terraços",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Leguminosas, raízes identificadas e água adequada.",
+          "descricao": "Camadas macias e inteiras de sabor terroso.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Cultivo, água e quantidades em aberto.",
+          "costume_candidato": "Composição muda com disponibilidade.",
+          "pessoa_referencia": "pessoa:lxxxi:terracos:1",
+          "gancho": {
+            "id": "cena:lxxxi:terracos:1",
+            "situacao": "Lena busca substituto em vez de consumir reserva.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:terracos:2",
+          "nome": "Bolacha do Muro Torto",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha, gordura apropriada e água se necessária.",
+          "descricao": "Biscoito rústico irregular.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem forno, durabilidade ou sal confirmados.",
+          "costume_candidato": "Forma é ornamento, não mapa.",
+          "pessoa_referencia": "pessoa:lxxxi:terracos:1",
+          "gancho": {
+            "id": "cena:lxxxi:terracos:2",
+            "situacao": "Comprador exige garantia de conservação.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:terracos:3",
+          "nome": "Mesa da Semente Reservada",
+          "categoria": "partilha",
+          "ingredientes_ou_materiais_candidatos": "Alimentos verificados e registro de sementes de replantio.",
+          "descricao": "Refeição com conversa sobre recurso disponível.",
+          "publico_condicional": "Famílias e convidados compatíveis.",
+          "dependencias": "Não confundir consumo com reserva.",
+          "costume_candidato": "Festa não exige esgotar provisões.",
+          "pessoa_referencia": "pessoa:lxxxi:terracos:1",
+          "gancho": {
+            "id": "cena:lxxxi:terracos:3",
+            "situacao": "Cobrador trata semente como excedente.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:despensas",
+      "nome": "Vila das Despensas Miúdas",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "continuidade": "povoamento:lv:03",
+      "povos_propostos": "Hobbits agricultores, guardiões de estoques e reparadores",
+      "base_anterior": "A variedade de cultivos não impede que famílias com reservas tenham mais poder que vizinhos sem sementes.",
+      "eixo": "Pequenos luxos de despensa",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:despensas:1",
+          "nome": "Milo Pote-de-Riso",
+          "identidade": "Hobbit candidato, padeiro amador",
+          "maneirismo": "Conversa com a massa imaginada.",
+          "objetivo": "Criar doce sem grande reserva.",
+          "contradicao": "Promete degustação antes de conferir ingredientes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:despensas:1",
+          "nome": "Torta das Três Sobras",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Recheios comestíveis verificados e massa de farinha adequada.",
+          "descricao": "Torta com três compartimentos de sabor.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sobras só de origem, condição e conservação verificadas.",
+          "costume_candidato": "Cada recheio recebe nome inventado.",
+          "pessoa_referencia": "pessoa:lxxxi:despensas:1",
+          "gancho": {
+            "id": "cena:lxxxi:despensas:1",
+            "situacao": "Família oferece recheio de condição desconhecida.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:despensas:2",
+          "nome": "Biscoito do Pote Pequeno",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha, gordura e adoçante alimentar verificados.",
+          "descricao": "Biscoito doce de borda irregular.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem açúcar, forno ou estoque confirmado.",
+          "costume_candidato": "Porção pode ser presente, não dívida.",
+          "pessoa_referencia": "pessoa:lxxxi:despensas:1",
+          "gancho": {
+            "id": "cena:lxxxi:despensas:2",
+            "situacao": "Milo revê promessa de biscoitos.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:despensas:3",
+          "nome": "Despensa de Etiquetas Honestas",
+          "categoria": "conservacao",
+          "ingredientes_ou_materiais_candidatos": "Recipientes apropriados e meio de registro.",
+          "descricao": "Distinguir origem, condição e uso pretendido.",
+          "publico_condicional": "Responsáveis por guarda.",
+          "dependencias": "Sem capacidade, estoque ou prazo comprovados.",
+          "costume_candidato": "Etiqueta desconhecida não autoriza consumo.",
+          "pessoa_referencia": "pessoa:lxxxi:despensas:1",
+          "gancho": {
+            "id": "cena:lxxxi:despensas:3",
+            "situacao": "Herdeiro quer contar alimento duvidoso como reserva.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "continuidade": "povoamento:lv:05",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "base_anterior": "A obrigação social de hospedar pode recair sobre quem não controla a comida ou as camas.",
+      "eixo": "Hospedar sem tornar comida dívida",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:panela:1",
+          "nome": "Dora Tampa-de-Causo",
+          "identidade": "Hobbit candidata, cozinheira anfitriã",
+          "maneirismo": "Pergunta se há fome ou desejo de conversa.",
+          "objetivo": "Criar prato simples para visitas.",
+          "contradicao": "Assume tarefas demais para agradar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:panela:1",
+          "nome": "Meri Colher-de-Causo",
+          "referencia": "comunidade:lxxvi:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:panela:2",
+          "nome": "Poldo Carta-sem-Lacre",
+          "referencia": "comunidade:lxxvi:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:panela:1",
+          "nome": "Caldo da Panela Retornada",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Hortaliças, grãos identificados e água adequada.",
+          "descricao": "Caldo suave com variações.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem provisão, utensílio ou calor confirmados.",
+          "costume_candidato": "Aceitar porção não exige causo.",
+          "pessoa_referencia": "pessoa:lxxxi:panela:1",
+          "gancho": {
+            "id": "cena:lxxxi:panela:1",
+            "situacao": "Nara precisa recusar pedido além da capacidade.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:panela:2",
+          "nome": "Pão de Causo Curto",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha, água e fermentação apropriadas.",
+          "descricao": "Pão pequeno para acompanhar conversa.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem forno ou receita habitual presumidos.",
+          "costume_candidato": "Quem prefere silêncio também é acolhido.",
+          "pessoa_referencia": "pessoa:lxxxi:panela:1",
+          "gancho": {
+            "id": "cena:lxxxi:panela:2",
+            "situacao": "Filo oferece troca de receita por história, com recusa livre.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:panela:3",
+          "nome": "Caneca de Companhia",
+          "categoria": "bebida",
+          "ingredientes_ou_materiais_candidatos": "Água potável e aroma alimentar opcional.",
+          "descricao": "Bebida não alcoólica simples ou aromatizada.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Água e ingrediente adequados.",
+          "costume_candidato": "Companhia não exige bebida.",
+          "pessoa_referencia": "pessoa:lxxxi:panela:1",
+          "gancho": {
+            "id": "cena:lxxxi:panela:3",
+            "situacao": "Dora oferece repouso em silêncio.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "Costa Sul",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade": "povoamento:liv:06",
+      "povos_propostos": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+      "base_anterior": "horticultura e criação pequena condicionadas a água, terra e forragem ainda desconhecidas",
+      "eixo": "Duas bordas, muitas preferências",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:sobrenomes:1",
+          "nome": "Rosa Duas-Colheres",
+          "identidade": "Humana candidata, apreciadora de receitas",
+          "maneirismo": "Prova antes de perguntar autoria.",
+          "objetivo": "Criar prato sem dono familiar exclusivo.",
+          "contradicao": "Tenta conciliar até gostos incompatíveis.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:sobrenomes:1",
+          "nome": "Nara Dois-Retalhos",
+          "referencia": "comunidade:lxxx:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:sobrenomes:1",
+          "nome": "Travessa das Duas Bordas",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Dois acompanhamentos de vegetais ou grãos identificados.",
+          "descricao": "Sabores contrastantes, porções independentes.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem criação, safra ou dieta por ascendência.",
+          "costume_candidato": "Acompanhamento não indica lealdade.",
+          "pessoa_referencia": "pessoa:lxxxi:sobrenomes:1",
+          "gancho": {
+            "id": "cena:lxxxi:sobrenomes:1",
+            "situacao": "Gara quer misturar as versões.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:sobrenomes:2",
+          "nome": "Bolinho sem Sobrenome",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha ou vegetal comestível e gordura adequada.",
+          "descricao": "Bolinho salgado de formato livre.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Ingredientes e preparo a verificar.",
+          "costume_candidato": "Nome escolhido pelo cozinheiro.",
+          "pessoa_referencia": "pessoa:lxxxi:sobrenomes:1",
+          "gancho": {
+            "id": "cena:lxxxi:sobrenomes:2",
+            "situacao": "Elio prefere nome sem emblema familiar.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:sobrenomes:3",
+          "nome": "Mesa de Receitas Discordantes",
+          "categoria": "partilha",
+          "ingredientes_ou_materiais_candidatos": "Preparações verificadas e recipientes próprios.",
+          "descricao": "Degustação opcional de versões distintas.",
+          "publico_condicional": "Famílias e convidados compatíveis.",
+          "dependencias": "Sem genealogia, propriedade ou guerra confirmada.",
+          "costume_candidato": "Gosto não é voto político.",
+          "pessoa_referencia": "pessoa:lxxxi:sobrenomes:1",
+          "gancho": {
+            "id": "cena:lxxxi:sobrenomes:3",
+            "situacao": "Nara pede autorização para guardar descrição.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade": "povoamento:liv:09",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "base_anterior": "Reparos de velas, auxílio a naufrágios e trocas não quantificadas",
+      "eixo": "Comer antes de perguntar a bandeira",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:porto:1",
+          "nome": "Tora Sal-de-Colher",
+          "identidade": "Tortle candidata, anfitriã",
+          "maneirismo": "Pergunta preferência antes da origem do prato.",
+          "objetivo": "Acolher sem absolver crimes.",
+          "contradicao": "Desconfia de quem recusa a primeira oferta.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:porto:1",
+          "nome": "Ossa Casco-de-Causo",
+          "referencia": "comunidade:lxxvi:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:porto:2",
+          "nome": "Ravi Bigode-de-Tinta",
+          "referencia": "comunidade:lxxvi:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:porto:1",
+          "nome": "Ensopado da Trégua",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Grãos e pescado não sapiente identificado opcional, água adequada.",
+          "descricao": "Ensopado com versão sem pescado.",
+          "publico_condicional": "Comensais de dieta e ambiente compatíveis.",
+          "dependencias": "Sem pesca, água doce, barco ou estoque confirmados.",
+          "costume_candidato": "Socorro não encerra investigação.",
+          "pessoa_referencia": "pessoa:lxxxi:porto:1",
+          "gancho": {
+            "id": "cena:lxxxi:porto:1",
+            "situacao": "Família tenta exigir declaração de lealdade.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:porto:2",
+          "nome": "Porção do Retorno",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Alimento comestível e acompanhamento verificados.",
+          "descricao": "Prato simples para repouso, sem efeito terapêutico.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem presumir resgate ou necessidade clínica.",
+          "costume_candidato": "Descanso não exige relato.",
+          "pessoa_referencia": "pessoa:lxxxi:porto:1",
+          "gancho": {
+            "id": "cena:lxxxi:porto:2",
+            "situacao": "Visitante quer comer sem contar sua viagem.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:porto:3",
+          "nome": "Copo sem Bandeira",
+          "categoria": "bebida",
+          "ingredientes_ou_materiais_candidatos": "Água potável e aroma alimentar seguro opcional.",
+          "descricao": "Bebida não alcoólica.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem fonte de água doce ou dessalinização presumida.",
+          "costume_candidato": "Bebida não indica facção.",
+          "pessoa_referencia": "pessoa:lxxxi:porto:1",
+          "gancho": {
+            "id": "cena:lxxxi:porto:3",
+            "situacao": "Tora reconhece que oferta depende de provisão.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "continuidade": "povoamento:lv:02",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "base_anterior": "A elegância da Corte depende de artesãos que não podem usufruir dos próprios produtos.",
+      "eixo": "O banquete e a cozinha que o sustenta",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:mascaras:1",
+          "nome": "Iria Colher-de-Veludo",
+          "identidade": "Humana candidata, auxiliar de cozinha subjugada",
+          "maneirismo": "Imagina apresentação antes de saber se terá tempo de comer.",
+          "objetivo": "Experimentar receita para si.",
+          "contradicao": "Esconde cansaço para não sobrecarregar colegas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:mascaras:1",
+          "nome": "Vela Agulha-de-Sombra",
+          "referencia": "comunidade:lxxx:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:mascaras:1",
+          "nome": "Neril Véu-de-Tinta",
+          "referencia": "comunidade:lxxvi:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:mascaras:2",
+          "nome": "Liora Ponto-de-Voz",
+          "referencia": "comunidade:lxxvi:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:mascaras:1",
+          "nome": "Tartelete das Duas Faces",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha, recheio comestível e acabamento alimentar adequado.",
+          "descricao": "Torta pequena de face polida e borda aparente.",
+          "publico_condicional": "Comensais compatíveis.",
+          "dependencias": "Sem cozinha, luxo, forno ou glamour confirmados.",
+          "costume_candidato": "Borda pode lembrar trabalho.",
+          "pessoa_referencia": "pessoa:lxxxi:mascaras:1",
+          "gancho": {
+            "id": "cena:lxxxi:mascaras:1",
+            "situacao": "Patrono exige apagar marca manual.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:mascaras:2",
+          "nome": "Caldo da Bainha",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Grãos, raízes e água adequada.",
+          "descricao": "Caldo simples sem cerimônia.",
+          "publico_condicional": "Trabalhadores e outros compatíveis.",
+          "dependencias": "Sem ração, ingrediente ou acesso comprovado.",
+          "costume_candidato": "Tempo de comer não é prêmio.",
+          "pessoa_referencia": "pessoa:lxxxi:mascaras:1",
+          "gancho": {
+            "id": "cena:lxxxi:mascaras:2",
+            "situacao": "Mara quer comer sem preparar figurinos.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:mascaras:3",
+          "nome": "Mesa sem Audiência",
+          "categoria": "partilha",
+          "ingredientes_ou_materiais_candidatos": "Alimento verificado e espaço consentido se possível.",
+          "descricao": "Refeição informal sem espetáculo.",
+          "publico_condicional": "Participantes voluntários, recusa real a avaliar.",
+          "dependencias": "Sem garantir segurança sob coerção.",
+          "costume_candidato": "Convite não gera favor.",
+          "pessoa_referencia": "pessoa:lxxxi:mascaras:1",
+          "gancho": {
+            "id": "cena:lxxxi:mascaras:3",
+            "situacao": "Vela propõe refeição; Iria teme preparar tudo.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:horta",
+      "nome": "Horta dos Anéis de Cinza",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+      "continuidade": "povoamento:liii:10",
+      "povos_propostos": "Miconídeos propostos e viajantes que não compartilham sua linguagem química",
+      "base_anterior": "Decomposição de madeira e cultivo fúngico; água e nutrição ainda não dimensionadas.",
+      "eixo": "Fungo não significa alimento",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:horta:1",
+          "nome": "Lumo Hifa-de-Pausa",
+          "identidade": "Miconídeo candidato, interlocutor de hospitalidade",
+          "maneirismo": "Pede descrição da necessidade em meio acordado.",
+          "objetivo": "Receber sem ser tratado como recurso culinário.",
+          "contradicao": "Encerra conversas cedo demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:horta:1",
+          "nome": "Esha Véu-de-Raiz",
+          "referencia": "comunidade:lxxvi:horta",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:horta:2",
+          "nome": "Miro Casca-Escrita",
+          "referencia": "comunidade:lxxvi:horta",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:horta:1",
+          "nome": "Caldo de Visitante",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Raízes e fungos não sapientes identificados como comestíveis, água adequada.",
+          "descricao": "Caldo proposto para visitantes compatíveis.",
+          "publico_condicional": "Visitantes; não dieta miconídea.",
+          "dependencias": "Sem colheita, substrato ou metabolismo confirmado.",
+          "costume_candidato": "Não colher habitantes ou memorial.",
+          "pessoa_referencia": "pessoa:lxxxi:horta:1",
+          "gancho": {
+            "id": "cena:lxxxi:horta:1",
+            "situacao": "Taren pede substituto conhecido.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:horta:2",
+          "nome": "Mesa do Substrato Intacto",
+          "categoria": "acolhimento_nao_alimentar",
+          "ingredientes_ou_materiais_candidatos": "Espaço, representações ou relatos consentidos.",
+          "descricao": "Companhia sem consumo compartilhado.",
+          "publico_condicional": "Miconídeos e visitantes interessados.",
+          "dependencias": "Meio e ambiente a verificar.",
+          "costume_candidato": "Visita não autoriza retirada.",
+          "pessoa_referencia": "pessoa:lxxxi:horta:1",
+          "gancho": {
+            "id": "cena:lxxxi:horta:2",
+            "situacao": "Isha deseja preservar um memorial.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:horta:3",
+          "nome": "Lista do Que Não É Ingrediente",
+          "categoria": "tabu",
+          "ingredientes_ou_materiais_candidatos": "Distinção entre corpo, memorial, substrato desconhecido e alimento identificado.",
+          "descricao": "Consulta antes de oferta ou coleta.",
+          "publico_condicional": "Moradores e visitantes.",
+          "dependencias": "Consentimento não substitui segurança.",
+          "costume_candidato": "Perguntar antes de coletar.",
+          "pessoa_referencia": "pessoa:lxxxi:horta:1",
+          "gancho": {
+            "id": "cena:lxxxi:horta:3",
+            "situacao": "Viajante confunde horta com licença para colher.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+      "continuidade": "povoamento:liii:11",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "base_anterior": "Mortos conscientes hipotéticos conservam objetos; suas necessidades vitais são desconhecidas.",
+      "eixo": "Sentar à mesa sem precisar comer",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:velorio:1",
+          "nome": "Darel Guardanapo-de-Outono",
+          "identidade": "Morto-vivo consciente candidato, apreciador de reuniões",
+          "maneirismo": "Escolhe lugar pela companhia.",
+          "objetivo": "Ser convidado sem interrogatório fisiológico.",
+          "contradicao": "Evita explicar preferências mesmo a perguntas cuidadosas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:velorio:1",
+          "nome": "Edras Botão-de-Inverno",
+          "referencia": "comunidade:lxxx:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:velorio:1",
+          "nome": "Prato dos Convidados Vivos",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha, vegetais comestíveis e água adequada.",
+          "descricao": "Preparação simples para convidados compatíveis.",
+          "publico_condicional": "Não estabelece dieta dos mortos-vivos.",
+          "dependencias": "Sem ingredientes ou digestão dos mortos confirmados.",
+          "costume_candidato": "Participar não exige comer.",
+          "pessoa_referencia": "pessoa:lxxxi:velorio:1",
+          "gancho": {
+            "id": "cena:lxxxi:velorio:1",
+            "situacao": "Visitante oferece porção a Varn; consultar preferência.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:velorio:2",
+          "nome": "Lugar do Dia Seguinte",
+          "categoria": "acolhimento_nao_alimentar",
+          "ingredientes_ou_materiais_candidatos": "Espaço apropriado e companhia voluntária.",
+          "descricao": "Convívio com ou sem consumo, não rito funerário.",
+          "publico_condicional": "Participantes interessados.",
+          "dependencias": "Não atribuir paladar, fome ou digestão.",
+          "costume_candidato": "Não comer não exclui da conversa.",
+          "pessoa_referencia": "pessoa:lxxxi:velorio:1",
+          "gancho": {
+            "id": "cena:lxxxi:velorio:2",
+            "situacao": "Darel quer participar sem explicar seu corpo.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:velorio:3",
+          "nome": "Receita que Não É Relíquia",
+          "categoria": "costume",
+          "ingredientes_ou_materiais_candidatos": "Relato autorizado de receita imaginada ou lembrada.",
+          "descricao": "Troca de ideias culinárias.",
+          "publico_condicional": "Narradores e ouvintes voluntários.",
+          "dependencias": "Sem memória ou passado confirmado.",
+          "costume_candidato": "Receita pode expressar gosto atual.",
+          "pessoa_referencia": "pessoa:lxxxi:velorio:1",
+          "gancho": {
+            "id": "cena:lxxxi:velorio:3",
+            "situacao": "Selma prefere inventar receita nova.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:sombras",
+      "nome": "A Horta das Sombras Curtas",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade": "povoamento:liv:03",
+      "povos_propostos": "Cactáceas sencientes propostas e cuidadores goblins temporários",
+      "base_anterior": "Fotossíntese e dispersão de sementes hipotéticas; nenhuma produção de água milagrosa",
+      "eixo": "Hospitalidade sem colher pessoas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:sombras:1",
+          "nome": "Beto Sombra-de-Tigela",
+          "identidade": "Goblin candidato, cozinheiro de visitantes",
+          "maneirismo": "Consulta origem antes de nomear ingrediente.",
+          "objetivo": "Fazer lanche sem partes dos moradores vegetais.",
+          "contradicao": "Exagera zelo quando alguém menciona flores.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:sombras:1",
+          "nome": "Tiko Contorno-de-Sol",
+          "referencia": "comunidade:lxxx:sombras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:sombras:1",
+          "nome": "Bolinho de Sombra Inventada",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Farinha, gordura alimentar e tempero verificado opcional.",
+          "descricao": "Bolinho de contorno vegetal imaginado.",
+          "publico_condicional": "Cuidadores e visitantes compatíveis.",
+          "dependencias": "Sem cultivo, água ou comestibilidade de cactos confirmados.",
+          "costume_candidato": "Forma não prova ingrediente.",
+          "pessoa_referencia": "pessoa:lxxxi:sombras:1",
+          "gancho": {
+            "id": "cena:lxxxi:sombras:1",
+            "situacao": "Tiko propõe silhueta sem tocar Tara.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:sombras:2",
+          "nome": "Companhia do Contorno Vazio",
+          "categoria": "acolhimento_nao_alimentar",
+          "ingredientes_ou_materiais_candidatos": "Meio expressivo escolhido e espaço consentido.",
+          "descricao": "Convívio sem nutrição compartilhada presumida.",
+          "publico_condicional": "Cactáceas sapientes e visitantes interessados.",
+          "dependencias": "Sem fotossíntese, sentidos ou metabolismo inferidos.",
+          "costume_candidato": "Presença independe de comer.",
+          "pessoa_referencia": "pessoa:lxxxi:sombras:1",
+          "gancho": {
+            "id": "cena:lxxxi:sombras:2",
+            "situacao": "Tara prefere não ser observada.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:sombras:3",
+          "nome": "O Broto Não É Porção",
+          "categoria": "tabu",
+          "ingredientes_ou_materiais_candidatos": "Distinguir habitantes, possíveis descendentes e alimentos identificados.",
+          "descricao": "Consulta contra apropriação de pessoas, sem classificar toda planta como sapiente.",
+          "publico_condicional": "Visitantes e preparadores.",
+          "dependencias": "Biologia, parentesco e identificação em aberto.",
+          "costume_candidato": "Compra alegada não autoriza coleta de pessoa.",
+          "pessoa_referencia": "pessoa:lxxxi:sombras:1",
+          "gancho": {
+            "id": "cena:lxxxi:sombras:3",
+            "situacao": "Coletor oferece matéria de origem indefinida.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:areia",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade": "povoamento:liv:04",
+      "povos_propostos": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+      "base_anterior": "Coleta de matéria orgânica e aproveitamento de insetos, biologia totalmente proposta",
+      "eixo": "A refeição que ainda não compreendemos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:areia:1",
+          "nome": "Zekk Grão-de-Espera",
+          "identidade": "Insetoide sapiente candidato, mediador",
+          "maneirismo": "Confirma intenção de cada oferta.",
+          "objetivo": "Participar sem dieta definida por aparência.",
+          "contradicao": "Desconfia até de perguntas respeitosas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:areia:1",
+          "nome": "Krik Pausa-de-Grão",
+          "referencia": "comunidade:lxxx:areia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:areia:1",
+          "nome": "Tigela de Fora",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Grãos e vegetais identificados, água adequada.",
+          "descricao": "Prato visitante de porções variadas.",
+          "publico_condicional": "Visitantes compatíveis; não dieta insetoide.",
+          "dependencias": "Sem subsistência ou utensílio local confirmado.",
+          "costume_candidato": "Escolha individual de aceitar.",
+          "pessoa_referencia": "pessoa:lxxxi:areia:1",
+          "gancho": {
+            "id": "cena:lxxxi:areia:1",
+            "situacao": "Krik pede que não interpretem ausência de consumo.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:areia:2",
+          "nome": "Intervalo de Companhia",
+          "categoria": "acolhimento_nao_alimentar",
+          "ingredientes_ou_materiais_candidatos": "Meio de comunicação acordado.",
+          "descricao": "Convívio sem alimento presumido.",
+          "publico_condicional": "Moradores e visitantes voluntários.",
+          "dependencias": "Sem vibração, dieta, casta ou ecologia inferidas.",
+          "costume_candidato": "Pausa não equivale a consentimento.",
+          "pessoa_referencia": "pessoa:lxxxi:areia:1",
+          "gancho": {
+            "id": "cena:lxxxi:areia:2",
+            "situacao": "Zekk pede tempo para esclarecer convite.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:areia:3",
+          "nome": "Matéria Não Classificada",
+          "categoria": "tabu",
+          "ingredientes_ou_materiais_candidatos": "Distinguir alimento identificado, matéria desconhecida e ser sapiente.",
+          "descricao": "Não oferecer matéria por aparência da espécie.",
+          "publico_condicional": "Participantes de encontros.",
+          "dependencias": "Sem inseto comestível ou metabolismo confirmado.",
+          "costume_candidato": "Perguntar sem exigir demonstração.",
+          "pessoa_referencia": "pessoa:lxxxi:areia:1",
+          "gancho": {
+            "id": "cena:lxxxi:areia:3",
+            "situacao": "Mercador anuncia alimento universal para insetoides.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade": "povoamento:liv:11",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "base_anterior": "Abastecimento vindo da profundidade indeterminado; não pressupor tributo pago",
+      "eixo": "A mesa não obriga o retorno",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:limo:1",
+          "nome": "Vorr Espiral-de-Recusa",
+          "identidade": "Abissal marinho candidato, anfitrião",
+          "maneirismo": "Pergunta se convite foi entendido como escolha.",
+          "objetivo": "Acolher sem cobrar fidelidade.",
+          "contradicao": "Teme converter toda conversa em disputa de autoridade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:limo:1",
+          "nome": "Odris Espiral-de-Névoa",
+          "referencia": "comunidade:lxxx:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:limo:1",
+          "nome": "Porção de Dois Ambientes",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Alimentos verificados somente após estabelecer dieta e ambiente; ingredientes específicos em aberto.",
+          "descricao": "Conceito de duas preparações independentes.",
+          "publico_condicional": "Consumidores cuja compatibilidade seja estabelecida.",
+          "dependencias": "Sem nutrição abissal, transformação ou cocção submersa presumida.",
+          "costume_candidato": "Escolher porção não escolhe morada.",
+          "pessoa_referencia": "pessoa:lxxxi:limo:1",
+          "gancho": {
+            "id": "cena:lxxxi:limo:1",
+            "situacao": "Neris quer participar sem retorno obrigatório.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:limo:2",
+          "nome": "Encontro sem Tributo",
+          "categoria": "acolhimento_nao_alimentar",
+          "ingredientes_ou_materiais_candidatos": "Meio e ambiente consentidos.",
+          "descricao": "Hospitalidade sem ingestão ou juramento presumidos.",
+          "publico_condicional": "Abissais e descendentes interessados.",
+          "dependencias": "Sem dieta ou rito confirmados; abissais não são demônios.",
+          "costume_candidato": "Convite não gera dívida ancestral.",
+          "pessoa_referencia": "pessoa:lxxxi:limo:1",
+          "gancho": {
+            "id": "cena:lxxxi:limo:2",
+            "situacao": "Odris teme leitura devocional da presença.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:limo:3",
+          "nome": "O Alimento Não É Mandamento",
+          "categoria": "tabu",
+          "ingredientes_ou_materiais_candidatos": "Consulta de adequação e consentimento.",
+          "descricao": "Distinguir necessidade, preferência e pressão religiosa.",
+          "publico_condicional": "Participantes de refeições possíveis.",
+          "dependencias": "Sem alimento ritual ou interdição confirmada.",
+          "costume_candidato": "Ingestão não é prova de fé.",
+          "pessoa_referencia": "pessoa:lxxxi:limo:1",
+          "gancho": {
+            "id": "cena:lxxxi:limo:3",
+            "situacao": "Uldra contesta significado ritual obrigatório.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxi:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade": "povoamento:liv:13",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "base_anterior": "Cuidado de recifes, pesca e suporte de vigias hipotéticos",
+      "eixo": "Partilhar sem consumir o recife",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxi:corais:1",
+          "nome": "Seli Ramo-de-Tigela",
+          "identidade": "Sereia candidata, mediadora de hospitalidade",
+          "maneirismo": "Pergunta se preferem comida, companhia ou distância.",
+          "objetivo": "Criar encontro sem impor hábitos.",
+          "contradicao": "Reluta em deixar convite sem resposta.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:corais:1",
+          "nome": "Tir Ramo-de-Sossego",
+          "referencia": "comunidade:lxxx:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "propostas_culinarias": [
+        {
+          "id": "mesa:lxxxi:corais:1",
+          "nome": "Porção do Recife Intacto",
+          "categoria": "prato",
+          "ingredientes_ou_materiais_candidatos": "Alimento não sapiente identificado e autorizado; pescado apenas como hipótese.",
+          "descricao": "Composição fria ou de preparo adequado a definir.",
+          "publico_condicional": "Tritões, sereias ou visitantes apenas após dieta verificada.",
+          "dependencias": "Sem pesca, metabolismo, fogo submerso ou estoque confirmado.",
+          "costume_candidato": "Não usar coral vivo como ingrediente ou decoração.",
+          "pessoa_referencia": "pessoa:lxxxi:corais:1",
+          "gancho": {
+            "id": "cena:lxxxi:corais:1",
+            "situacao": "Talen propõe apresentação ramificada sem coleta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:corais:2",
+          "nome": "Mesa de Ramos Abertos",
+          "categoria": "acolhimento_nao_alimentar",
+          "ingredientes_ou_materiais_candidatos": "Representações inertes e meio acordado.",
+          "descricao": "Companhia sem exigir comida comum.",
+          "publico_condicional": "Participantes voluntários.",
+          "dependencias": "Sem acústica, arquitetura ou fisiologia inferida.",
+          "costume_candidato": "Cada pessoa escolhe forma de presença.",
+          "pessoa_referencia": "pessoa:lxxxi:corais:1",
+          "gancho": {
+            "id": "cena:lxxxi:corais:2",
+            "situacao": "Saira prefere espaço livre a exposição.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "mesa:lxxxi:corais:3",
+          "nome": "Recife Não É Despensa",
+          "categoria": "tabu",
+          "ingredientes_ou_materiais_candidatos": "Distinção entre habitat, organismo sapiente e alimento identificado.",
+          "descricao": "Consulta de origem antes de coletar ou oferecer.",
+          "publico_condicional": "Moradores e visitantes.",
+          "dependencias": "Sem espécie, renovabilidade ou captura consentida presumida.",
+          "costume_candidato": "Beleza não justifica coleta.",
+          "pessoa_referencia": "pessoa:lxxxi:corais:1",
+          "gancho": {
+            "id": "cena:lxxxi:corais:3",
+            "situacao": "Patrono quer decorar porção com matéria incerta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "receita_executavel": false,
+          "ingredientes_confirmados": false,
+          "metabolismo_confirmado": false,
+          "preparo_confirmado": false,
+          "consumo_confirmado": false,
+          "seguranca_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "prazo_conservacao": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxxi:1",
+      "nome": "Comer exige matéria",
+      "regra": "Nome não produz ingredientes, água, calor ou trabalho."
+    },
+    {
+      "id": "principio:lxxxi:2",
+      "nome": "Não deduzir dieta da forma",
+      "regra": "Linhagem, aparência e ambiente não estabelecem metabolismo."
+    },
+    {
+      "id": "principio:lxxxi:3",
+      "nome": "Separar pessoa de alimento",
+      "regra": "Não apropriar corpos ou descendentes sapientes."
+    },
+    {
+      "id": "principio:lxxxi:4",
+      "nome": "Identificação não é comestibilidade",
+      "regra": "Verificar origem, adequação e segurança."
+    },
+    {
+      "id": "principio:lxxxi:5",
+      "nome": "Provisão não é promessa",
+      "regra": "Registro não comprova estoque."
+    },
+    {
+      "id": "principio:lxxxi:6",
+      "nome": "Reserva não é sobra",
+      "regra": "Separar consumo de sementes e inóculo."
+    },
+    {
+      "id": "principio:lxxxi:7",
+      "nome": "Água por finalidade",
+      "regra": "Irrigação, água marinha ou desconhecida não equivalem a potável."
+    },
+    {
+      "id": "principio:lxxxi:8",
+      "nome": "Conservação não é aparência",
+      "regra": "Não declarar seguro sem método e condição comprovados."
+    },
+    {
+      "id": "principio:lxxxi:9",
+      "nome": "Mesa não é dívida",
+      "regra": "Convite não cria lealdade ou tributo."
+    },
+    {
+      "id": "principio:lxxxi:10",
+      "nome": "Hospitalidade sem ingestão",
+      "regra": "Companhia não exige comida, fé ou explicação fisiológica."
+    },
+    {
+      "id": "principio:lxxxi:11",
+      "nome": "Gosto individual",
+      "regra": "Não determinar paladar por espécie ou facção."
+    },
+    {
+      "id": "principio:lxxxi:12",
+      "nome": "Culinária não é bônus",
+      "regra": "Não exportar efeitos, preço ou crafting automaticamente."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxxi:1",
+      "pergunta": "O ingrediente existe ou é sugestão?"
+    },
+    {
+      "id": "checagem:lxxxi:2",
+      "pergunta": "Quem consome e qual dieta foi estabelecida?"
+    },
+    {
+      "id": "checagem:lxxxi:3",
+      "pergunta": "É alimento identificado, organismo sapiente, reserva ou matéria desconhecida?"
+    },
+    {
+      "id": "checagem:lxxxi:4",
+      "pergunta": "Quais condições de água, preparo e guarda são necessárias?"
+    },
+    {
+      "id": "checagem:lxxxi:5",
+      "pergunta": "Quem trabalha e controla a distribuição?"
+    },
+    {
+      "id": "checagem:lxxxi:6",
+      "pergunta": "É possível recusar sem perder acolhimento?"
+    },
+    {
+      "id": "checagem:lxxxi:7",
+      "pergunta": "O nome é metáfora, costume candidato ou fato?"
+    },
+    {
+      "id": "checagem:lxxxi:8",
+      "pergunta": "Que dados faltam antes de integrar aos jogos?"
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente.",
+    "Preparações, ingredientes e costumes são ficcionais e condicionais, não receitas executáveis nem orientação de segurança alimentar.",
+    "Não confirmar cultivo, pesca, coleta, água, estoque, cozinha, combustível, forno, fermentação, conservação, validade ou comércio.",
+    "Não atribuir metabolismo, paladar, digestão, fome, tolerância, nutrição ou comestibilidade a povos pela aparência.",
+    "Não consumir ou coletar seres sapientes, partes de corpos, possíveis descendentes, substratos ou organismos desconhecidos; consulta não substitui verificação de adequação.",
+    "Nenhuma refeição, preparo, ingestão, doença, festa, colheita ou transação ocorreu retroativamente; nenhum ingrediente ou efeito homologado."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXXII sugerido: O estranho à porta — aprofundar encontros entre viajantes e comunidades, hospitalidade, primeiros contatos, mal-entendidos, visitas e pequenas aventuras autônomas; distinguir encontros possíveis de rotas, alianças e acontecimentos confirmados."
+}

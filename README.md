@@ -136,6 +136,10 @@ O [dossiê de estética e direção artística](docs/A_BELEZA_DO_ESTRANHO_CICLO7
 
 O [dossiê de objetos pessoais e cotidianos](docs/INVENTARIO_PEQUENAS_MARAVILHAS_CICLO80.md) aprofunda **16 comunidades**, com **48 objetos candidatos em 11 categorias, 16 personagens inéditos, 32 retomados, 48 vínculos objeto-pessoa e 48 ganchos de interação**. [Dados estruturados](data/propostas/inventario-pequenas-maravilhas-ciclo80.json). Nenhum objeto, efeito mágico, preço, posse, evento ou item de inventário é homologado automaticamente.
 
+## Ciclo LXXXI — As mesas da Carcaça
+
+O [dossiê de culinária e hospitalidade](docs/AS_MESAS_DA_CARCACA_CICLO81.md) retoma **17 comunidades**, com **51 propostas em 7 categorias, 17 personagens inéditos, 21 retomados e 51 ganchos**. [Dados estruturados](data/propostas/as-mesas-da-carcaca-ciclo81.json). Ingredientes, dietas, preparo, conservação e hospitalidade são condicionais; nenhuma receita ou acontecimento é homologado automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
