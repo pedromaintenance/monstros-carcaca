@@ -108,6 +108,10 @@ O [dossiê de serviços invisíveis, segurança e infraestrutura cotidiana](docs
 
 O [dossiê de propriedade, custódia e acesso coletivo](docs/PROPRIEDADE_INFRAESTRUTURA_ACESSO_COLETIVO_CICLO73.md) aprofunda **12 comunidades preexistentes**, com **36 arranjos candidatos, 24 personagens inéditos, 24 retomados, 24 cenas, 12 princípios materiais e 12 comparações sem contato**. [Dados estruturados](data/propostas/propriedade-infraestrutura-acesso-coletivo-ciclo73.json). Nenhum contrato, tributo, título, preço, instalação ou acontecimento foi homologado; propriedade, segurança e acesso permanecem condicionais.
 
+## Ciclo LXXIV — O que circula entre os povos
+
+O [dossiê sobre circulação, trocas e crédito](docs/CIRCULACAO_RECURSOS_TROCAS_CREDITO_CICLO74.md) aprofunda **12 comunidades preexistentes**, com **36 trocas candidatas, 24 personagens inéditos, 24 retomados, 24 cenas, 10 modalidades analíticas e 12 comparações sem contato**. [Dados estruturados](data/propostas/circulacao-recursos-trocas-credito-ciclo74.json). Nenhuma transação, moeda, preço, tributo, mercado ou rota é homologada automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
