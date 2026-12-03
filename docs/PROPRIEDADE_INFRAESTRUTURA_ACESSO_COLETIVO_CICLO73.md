@@ -18,11 +18,11 @@ A posse de um molde pode ser pessoal, mas isso não resolve quem decide sobre o 
 
 ### Três arranjos possíveis, ainda não adotados
 
-**Reserva de forno por trabalho** (`arranjo:lxxiii:forjas:1`). **Serviço relacionado:** `sistema:lxxii:forjas:1`. **Participantes:** Mestres e equipes que preparam e limpam a bancada. Ferramentas pessoais permanecem com seus titulares; uso da capacidade comum é negociado por necessidade e condições seguras. **Contradição:** O mestre pode tentar converter contribuição passada em prioridade vitalícia.
+**Reserva de forno por trabalho** (`arranjo:lxxiii:forjas:1`). **Serviço relacionado:** `sistema:lxxii:forjas:3`. **Participantes:** Mestres e equipes que preparam e limpam a bancada. Ferramentas pessoais permanecem com seus titulares; uso da capacidade comum é negociado por necessidade e condições seguras. **Contradição:** O mestre pode tentar converter contribuição passada em prioridade vitalícia.
 
 **Custódia da escória** (`arranjo:lxxiii:forjas:2`). **Serviço relacionado:** `sistema:lxxii:forjas:2`. **Participantes:** Trabalhadores e moradores expostos. Quem recolhe resíduos não adquire automaticamente propriedade nem obrigação de receber material perigoso. **Contradição:** Um comprador promete pagar só pelo metal útil, deixando o rejeito aos aprendizes.
 
-**Direito de interromper a forja** (`arranjo:lxxiii:forjas:3`). **Serviço relacionado:** `sistema:lxxii:forjas:3`. **Participantes:** Operadores de diferentes portes e pessoas expostas. A encomenda não compra o direito de exigir operação insegura; interrupção é discutida com quem sofre o risco. **Contradição:** Uma interrupção injustificada também pode deixar uma ferramenta de sobrevivência sem reparo.
+**Direito de interromper a forja** (`arranjo:lxxiii:forjas:3`). **Serviço relacionado:** `sistema:lxxii:forjas:1`. **Participantes:** Operadores de diferentes portes e pessoas expostas. A encomenda não compra o direito de exigir operação insegura; interrupção é discutida com quem sofre o risco. **Contradição:** Uma interrupção injustificada também pode deixar uma ferramenta de sobrevivência sem reparo.
 
 ### Pessoas candidatas
 
@@ -50,9 +50,9 @@ Um mecanismo de alarme pode pertencer à oficina sem que seus fabricantes tenham
 
 **Empréstimo de alertas** (`arranjo:lxxiii:sinos:1`). **Serviço relacionado:** `sistema:lxxii:sinos:1`. **Participantes:** Oficina e usuários. A manutenção pode ser remunerada em material ou trabalho negociado, sem vender identidades dos usuários. **Contradição:** O financiador exige registros individuais como garantia.
 
-**Peças de uso reservado** (`arranjo:lxxiii:sinos:2`). **Serviço relacionado:** `sistema:lxxii:sinos:2`. **Participantes:** Recuperadores e abrigos. Separar o estoque pessoal de peças cedidas para proteção comum; consentir antes de realocar. **Contradição:** A reserva pode paralisar reparo de uma porta de uso cotidiano.
+**Peças de uso reservado** (`arranjo:lxxiii:sinos:2`). **Serviço relacionado:** `sistema:lxxii:sinos:3`. **Participantes:** Recuperadores e abrigos. Separar o estoque pessoal de peças cedidas para proteção comum; consentir antes de realocar. **Contradição:** A reserva pode paralisar reparo de uma porta de uso cotidiano.
 
-**Recusa de encomenda de vigilância** (`arranjo:lxxiii:sinos:3`). **Serviço relacionado:** `sistema:lxxii:sinos:3`. **Participantes:** Trabalhadores e moradores. Negociar finalidade e negar funções invasivas, sem alegar que todo ressonador é capaz de espionar. **Contradição:** A perda do patrono ameaça a sobrevivência da oficina.
+**Recusa de encomenda de vigilância** (`arranjo:lxxiii:sinos:3`). **Serviço relacionado:** `sistema:lxxii:sinos:2`. **Participantes:** Trabalhadores e moradores. Negociar finalidade e negar funções invasivas, sem alegar que todo ressonador é capaz de espionar. **Contradição:** A perda do patrono ameaça a sobrevivência da oficina.
 
 ### Pessoas candidatas
 
@@ -108,11 +108,11 @@ O direito de usar abrigo e combustível não precisa coincidir com fidelidade re
 
 ### Três arranjos possíveis, ainda não adotados
 
-**Reserva de combustível por finalidade** (`arranjo:lxxiii:chama:1`). **Serviço relacionado:** `sistema:lxxii:chama:1`. **Participantes:** Moradores e responsáveis pelo depósito candidato. Diferenciar calor, iluminação e rito; acesso essencial não condicionado a profissão de fé. **Contradição:** Um ex-sacerdote reivindica a primeira parte de toda reserva.
+**Reserva de combustível por finalidade** (`arranjo:lxxiii:chama:1`). **Serviço relacionado:** `sistema:lxxii:chama:2`. **Participantes:** Moradores e responsáveis pelo depósito candidato. Diferenciar calor, iluminação e rito; acesso essencial não condicionado a profissão de fé. **Contradição:** Um ex-sacerdote reivindica a primeira parte de toda reserva.
 
-**Guarda de abrigo sem título** (`arranjo:lxxiii:chama:2`). **Serviço relacionado:** `sistema:lxxii:chama:2`. **Participantes:** Famílias e reparadores. Contribuição de reparo não constitui automaticamente posse exclusiva do abrigo. **Contradição:** Quem possui instrumentos pode ameaçar retirar seu trabalho.
+**Guarda de abrigo sem título** (`arranjo:lxxiii:chama:2`). **Serviço relacionado:** `sistema:lxxii:chama:3`. **Participantes:** Famílias e reparadores. Contribuição de reparo não constitui automaticamente posse exclusiva do abrigo. **Contradição:** Quem possui instrumentos pode ameaçar retirar seu trabalho.
 
-**Mapa sob custódia limitada** (`arranjo:lxxiii:chama:3`). **Serviço relacionado:** `sistema:lxxii:chama:3`. **Participantes:** Pessoas que necessitam sair. Compartilhar somente informações necessárias à segurança e sem converter guarda em poder de confinamento. **Contradição:** Lideranças podem restringir a saída invocando a proteção do grupo.
+**Mapa sob custódia limitada** (`arranjo:lxxiii:chama:3`). **Serviço relacionado:** `sistema:lxxii:chama:1`. **Participantes:** Pessoas que necessitam sair. Compartilhar somente informações necessárias à segurança e sem converter guarda em poder de confinamento. **Contradição:** Lideranças podem restringir a saída invocando a proteção do grupo.
 
 ### Pessoas candidatas
 
@@ -168,7 +168,7 @@ Hospitalidade não elimina custos nem converte automaticamente cuidado em obriga
 
 ### Três arranjos possíveis, ainda não adotados
 
-**Panela de uso comum** (`arranjo:lxxiii:panela:1`). **Serviço relacionado:** `sistema:lxxii:panela:1`. **Participantes:** Cozinheiros, anfitriões e convidados. Distinguir utensílio pessoal de peça cedida; restituição não condicionada à origem da família. **Contradição:** Um anfitrião reclama exclusividade porque trouxe a maior panela.
+**Panela de uso comum** (`arranjo:lxxiii:panela:1`). **Serviço relacionado:** `sistema:lxxii:panela:2`. **Participantes:** Cozinheiros, anfitriões e convidados. Distinguir utensílio pessoal de peça cedida; restituição não condicionada à origem da família. **Contradição:** Um anfitrião reclama exclusividade porque trouxe a maior panela.
 
 **Contribuição conforme capacidade** (`arranjo:lxxiii:panela:2`). **Serviço relacionado:** `sistema:lxxii:panela:2`. **Participantes:** Convidados e equipe de limpeza. Oferecer tarefas, materiais ou tempo de acordo com condições e consentimento. **Contradição:** A contribuição igualitária pode punir quem está doente ou cansado.
 
@@ -200,7 +200,7 @@ O sigilo protege pessoas e habitats, mas também pode concentrar poder sobre que
 
 **Custódia de materiais caídos** (`arranjo:lxxiii:bosque:1`). **Serviço relacionado:** `sistema:lxxii:bosque:1`. **Participantes:** Moradores e seres dependentes do bosque. A retirada depende de avaliação do habitat e não de título sobre a mata inteira. **Contradição:** Um doador exige madeira em troca de auxílio.
 
-**Abrigo sem contrapartida de segredo** (`arranjo:lxxiii:bosque:2`). **Serviço relacionado:** `sistema:lxxii:bosque:2`. **Participantes:** Famílias e guardiões. Acolher conforme capacidade sem comprar ou vender informações de localização. **Contradição:** Um guarda usa o controle do acesso para favorecer aliados.
+**Abrigo sem contrapartida de segredo** (`arranjo:lxxiii:bosque:2`). **Serviço relacionado:** `sistema:lxxii:bosque:3`. **Participantes:** Famílias e guardiões. Acolher conforme capacidade sem comprar ou vender informações de localização. **Contradição:** Um guarda usa o controle do acesso para favorecer aliados.
 
 **Ferramentas de retirada compartilhadas** (`arranjo:lxxiii:bosque:3`). **Serviço relacionado:** `sistema:lxxii:bosque:3`. **Participantes:** Reparadores e usuários. Distinguir posse dos instrumentos de direito a bloquear sua utilização em perigo. **Contradição:** Um grupo teme que ceder ferramentas exponha a comunidade.
 
@@ -260,9 +260,9 @@ Equipamentos de emergência podem ser particulares, mas o socorro não deve conv
 
 **Cabos sob custódia de emergência** (`arranjo:lxxiii:porto:1`). **Serviço relacionado:** `sistema:lxxii:porto:1`. **Participantes:** Detentores e pessoas que sabem avaliar fibras. A cessão não confirma resistência; prioridade de resgate deve ser negociada sem vender garantia. **Contradição:** Um comerciante retira cabos candidatos para transporte de mercadoria.
 
-**Acolhimento sem penhor corporal** (`arranjo:lxxiii:porto:2`). **Serviço relacionado:** `sistema:lxxii:porto:2`. **Participantes:** Anfitriões e sobreviventes. Não transformar assistência em servidão, apreensão de bens ou submissão a um capitão. **Contradição:** O anfitrião tenta cobrar trabalho futuro indeterminado.
+**Acolhimento sem penhor corporal** (`arranjo:lxxiii:porto:2`). **Serviço relacionado:** `sistema:lxxii:porto:3`. **Participantes:** Anfitriões e sobreviventes. Não transformar assistência em servidão, apreensão de bens ou submissão a um capitão. **Contradição:** O anfitrião tenta cobrar trabalho futuro indeterminado.
 
-**Guarda de material recuperado** (`arranjo:lxxiii:porto:3`). **Serviço relacionado:** `sistema:lxxii:porto:3`. **Participantes:** Coletores e habitantes do litoral. Identificar origem, propriedade reclamada e habitat antes de repartir detrito. **Contradição:** Uma tripulação exige tudo que chegou à margem.
+**Guarda de material recuperado** (`arranjo:lxxiii:porto:3`). **Serviço relacionado:** `sistema:lxxii:porto:2`. **Participantes:** Coletores e habitantes do litoral. Identificar origem, propriedade reclamada e habitat antes de repartir detrito. **Contradição:** Uma tripulação exige tudo que chegou à margem.
 
 ### Pessoas candidatas
 
@@ -290,9 +290,9 @@ Se um suporte pode ser um ser sapiente ou habitat, propriedade e consentimento n
 
 **Custódia de matéria inerte** (`arranjo:lxxiii:jardim:1`). **Serviço relacionado:** `sistema:lxxii:jardim:1`. **Participantes:** Cuidadores e usuários. Distinguir artefato inerte, habitat e possível corpo sapiente antes de decidir uso. **Contradição:** Uma patrulha chama todo coral de material de defesa.
 
-**Repouso sem concessão sonora** (`arranjo:lxxiii:jardim:2`). **Serviço relacionado:** `sistema:lxxii:jardim:2`. **Participantes:** Habitantes afetados. Negociar períodos e locais candidatos de menor ruído sem afirmar acústica conhecida. **Contradição:** Um chefe reivindica exclusividade de emissão de avisos.
+**Repouso sem concessão sonora** (`arranjo:lxxiii:jardim:2`). **Serviço relacionado:** `sistema:lxxii:jardim:3`. **Participantes:** Habitantes afetados. Negociar períodos e locais candidatos de menor ruído sem afirmar acústica conhecida. **Contradição:** Um chefe reivindica exclusividade de emissão de avisos.
 
-**Intervenção sob responsabilidade** (`arranjo:lxxiii:jardim:3`). **Serviço relacionado:** `sistema:lxxii:jardim:3`. **Participantes:** Quem propõe barreiras e quem sofre efeitos. Exigir avaliação e consentimento quando inteligível antes de apropriar espaço ou modificar fluxo. **Contradição:** O proponente declara sua proteção bem comum para silenciar dissenso.
+**Intervenção sob responsabilidade** (`arranjo:lxxiii:jardim:3`). **Serviço relacionado:** `sistema:lxxii:jardim:2`. **Participantes:** Quem propõe barreiras e quem sofre efeitos. Exigir avaliação e consentimento quando inteligível antes de apropriar espaço ou modificar fluxo. **Contradição:** O proponente declara sua proteção bem comum para silenciar dissenso.
 
 ### Pessoas candidatas
 
@@ -348,11 +348,11 @@ A condição de subjugação torna a propriedade uma questão de poder efetivo, 
 
 ### Três arranjos possíveis, ainda não adotados
 
-**Ferramentas sob guarda dos trabalhadores** (`arranjo:lxxiii:mascaras:1`). **Serviço relacionado:** `sistema:lxxii:mascaras:1`. **Participantes:** Costureiras e reparadores candidatos. Discutir custódia e uso das agulhas sem presumir que a Corte respeita o acordo. **Contradição:** O patrono ameaça retirar ferramentas após uma recusa de encomenda.
+**Ferramentas sob guarda dos trabalhadores** (`arranjo:lxxiii:mascaras:1`). **Serviço relacionado:** `sistema:lxxii:mascaras:2`. **Participantes:** Costureiras e reparadores candidatos. Discutir custódia e uso das agulhas sem presumir que a Corte respeita o acordo. **Contradição:** O patrono ameaça retirar ferramentas após uma recusa de encomenda.
 
-**Autoria sem exposição forçada** (`arranjo:lxxiii:mascaras:2`). **Serviço relacionado:** `sistema:lxxii:mascaras:2`. **Participantes:** Artesãos e usuários. Preservar marcas de autoria quando desejado, sem obrigar trabalhadores subjugados a se identificar publicamente. **Contradição:** O reconhecimento pode virar prova de desobediência.
+**Autoria sem exposição forçada** (`arranjo:lxxiii:mascaras:2`). **Serviço relacionado:** `sistema:lxxii:mascaras:3`. **Participantes:** Artesãos e usuários. Preservar marcas de autoria quando desejado, sem obrigar trabalhadores subjugados a se identificar publicamente. **Contradição:** O reconhecimento pode virar prova de desobediência.
 
-**Responsabilidade pelo custo do luxo** (`arranjo:lxxiii:mascaras:3`). **Serviço relacionado:** `sistema:lxxii:mascaras:3`. **Participantes:** Patronos, trabalhadores e moradores afetados. O preço da encomenda não elimina limpeza, descanso ou riscos; discutir condições sem fixar valores. **Contradição:** O nobre exige acabamento e joga resíduos e horas adicionais sobre a oficina.
+**Responsabilidade pelo custo do luxo** (`arranjo:lxxiii:mascaras:3`). **Serviço relacionado:** `sistema:lxxii:mascaras:1`. **Participantes:** Patronos, trabalhadores e moradores afetados. O preço da encomenda não elimina limpeza, descanso ou riscos; discutir condições sem fixar valores. **Contradição:** O nobre exige acabamento e joga resíduos e horas adicionais sobre a oficina.
 
 ### Pessoas candidatas
 
