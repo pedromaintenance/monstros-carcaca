@@ -1,0 +1,1511 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo73:propriedade-infraestrutura",
+  "titulo": "Ciclo LXXIII — A quem pertence o que mantém todos vivos?",
+  "data_registro": "2026-12-03",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "A propriedade é uma relação entre pessoas mediada por condições materiais; distinguir posse, custódia, acesso, decisão e responsabilidade sem impor um regime econômico universal.",
+  "fontes": [
+    "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json",
+    "docs/SERVICOS_INVISIVEIS_INFRAESTRUTURA_CICLO72.md"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 12,
+    "assentamentos_novos": 0,
+    "arranjos_candidatos": 36,
+    "personagens_ineditos": 24,
+    "personagens_retornados": 24,
+    "cenas_nao_ocorridas": 24,
+    "principios_materiais": 12,
+    "perguntas_operacionais": 7,
+    "interfaces_hipoteticas": 12,
+    "novas_rotas": 0,
+    "novas_especies": 0
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxiii:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "Thargrid",
+      "origem": "povoamento:xlvi:thargrid-montanhas:03",
+      "continuidade": "comunidade:lxxii:forjas",
+      "povos_propostos": "Gigantes do fogo e anões metalúrgicos propostos, trabalhadores de outras linhagens",
+      "eixo": "O forno não é o molde",
+      "tese": "A posse de um molde pode ser pessoal, mas isso não resolve quem decide sobre o calor, a exaustão e a bancada compartilhada.",
+      "base_anterior": "Forjas de gigantes do fogo, anões metalúrgicos e trabalhadores de outras linhagens, com bancadas em escalas corporais distintas. A câmara de mestres alternada e o dissenso são anteriores; a cavidade não tem coordenadas nem ventilação comprovada.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:forjas:1",
+          "nome": "Reserva de forno por trabalho",
+          "referencia_servico": "sistema:lxxii:forjas:1",
+          "participantes": "Mestres e equipes que preparam e limpam a bancada",
+          "proposta": "Ferramentas pessoais permanecem com seus titulares; uso da capacidade comum é negociado por necessidade e condições seguras.",
+          "contradicao": "O mestre pode tentar converter contribuição passada em prioridade vitalícia.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:forjas:2",
+          "nome": "Custódia da escória",
+          "referencia_servico": "sistema:lxxii:forjas:2",
+          "participantes": "Trabalhadores e moradores expostos",
+          "proposta": "Quem recolhe resíduos não adquire automaticamente propriedade nem obrigação de receber material perigoso.",
+          "contradicao": "Um comprador promete pagar só pelo metal útil, deixando o rejeito aos aprendizes.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:forjas:3",
+          "nome": "Direito de interromper a forja",
+          "referencia_servico": "sistema:lxxii:forjas:3",
+          "participantes": "Operadores de diferentes portes e pessoas expostas",
+          "proposta": "A encomenda não compra o direito de exigir operação insegura; interrupção é discutida com quem sofre o risco.",
+          "contradicao": "Uma interrupção injustificada também pode deixar uma ferramenta de sobrevivência sem reparo.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:forjas:1",
+          "nome": "Brena Martelo-Oco",
+          "identidade": "Anã candidata, aprendiz que empresta ferramentas",
+          "objetivo": "Manter seu martelo sem dever obediência ao mestre que o consertou.",
+          "contradicao": "Usa ferramentas herdadas e hesita em compartilhar com quem nada possui.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:forjas:2",
+          "nome": "Odran Sete-Tenazes",
+          "identidade": "Gigante do fogo candidato, negociador de encomendas",
+          "objetivo": "Reservar capacidade para sustento antes do prestígio.",
+          "contradicao": "Recebe reconhecimento dos mestres quando aceita pedidos cerimoniais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:forjas:1",
+          "nome": "Dorma Cinza-da-Válvula",
+          "referencia": "comunidade:lxxii:forjas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:forjas:2",
+          "nome": "Havron Malha-Curta",
+          "referencia": "comunidade:lxxii:forjas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:forjas:1",
+          "nome": "A armadura e a dobradiça",
+          "situacao": "Um patrono pede precedência para uma armadura; um abrigo necessita de dobradiça.",
+          "escolhas": "Dorma e Havron podem questionar quem assume risco e tempo; Brena propõe separar ferramentas de capacidade de forno.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:forjas:2",
+          "nome": "A escória do proprietário ausente",
+          "situacao": "O dono de um molde reclama toda sobra, mas se recusa a receber rejeitos.",
+          "escolhas": "Odran pode negociar responsabilidade pelo material ou suspender a entrega; nenhum reaproveitamento é presumido.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:sinos",
+      "nome": "Casa dos Sinos sem Badalo",
+      "setor": "Rio Ancestral",
+      "origem": "povoamento:xlv:17",
+      "continuidade": "comunidade:lxxii:sinos",
+      "povos_propostos": "Gnomos mecânicos e cuidadores de pequenas criaturas sinantrópicas",
+      "eixo": "Quem possui o aviso possui o segredo?",
+      "tese": "Um mecanismo de alarme pode pertencer à oficina sem que seus fabricantes tenham direito de registrar pessoas.",
+      "base_anterior": "Oficina colegiada de gnomos mecânicos com aparelhos ópticos e ressonadores candidatos. Alertas por vibração e pausa já foram propostos, mas sua cobertura, energia e transmissão real não foram demonstradas.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:sinos:1",
+          "nome": "Empréstimo de alertas",
+          "referencia_servico": "sistema:lxxii:sinos:1",
+          "participantes": "Oficina e usuários",
+          "proposta": "A manutenção pode ser remunerada em material ou trabalho negociado, sem vender identidades dos usuários.",
+          "contradicao": "O financiador exige registros individuais como garantia.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:sinos:2",
+          "nome": "Peças de uso reservado",
+          "referencia_servico": "sistema:lxxii:sinos:2",
+          "participantes": "Recuperadores e abrigos",
+          "proposta": "Separar o estoque pessoal de peças cedidas para proteção comum; consentir antes de realocar.",
+          "contradicao": "A reserva pode paralisar reparo de uma porta de uso cotidiano.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:sinos:3",
+          "nome": "Recusa de encomenda de vigilância",
+          "referencia_servico": "sistema:lxxii:sinos:3",
+          "participantes": "Trabalhadores e moradores",
+          "proposta": "Negociar finalidade e negar funções invasivas, sem alegar que todo ressonador é capaz de espionar.",
+          "contradicao": "A perda do patrono ameaça a sobrevivência da oficina.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:sinos:1",
+          "nome": "Gilda Dente-de-Cobre",
+          "identidade": "Gnoma candidata, montadora de pequenos fechos",
+          "objetivo": "Receber material sem ter de entregar nomes de usuários.",
+          "contradicao": "Aceita encomendas opacas quando teme ficar sem trabalho.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:sinos:2",
+          "nome": "Rovin Duas-Pausas",
+          "identidade": "Gnomo candidato, guardador de ferramentas emprestadas",
+          "objetivo": "Garantir devolução sem expulsar quem não pode reparar.",
+          "contradicao": "Seu controle de peças pode virar um cadastro de moradores.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:sinos:1",
+          "nome": "Tessa Campânula-Rasa",
+          "referencia": "comunidade:lxxii:sinos",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:sinos:2",
+          "nome": "Drel Chave-Quebrada",
+          "referencia": "comunidade:lxxii:sinos",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:sinos:1",
+          "nome": "O preço do silêncio",
+          "situacao": "Um cliente oferece componentes em troca de uma lista de abrigos.",
+          "escolhas": "Tessa e Drel podem testar a finalidade declarada; Gilda exige alternativa de sustento.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:sinos:2",
+          "nome": "O fecho que ninguém pode devolver",
+          "situacao": "Um usuário danifica uma peça emprestada protegendo seu abrigo.",
+          "escolhas": "Rovin pode repartir o custo, pedir reparo voluntário ou cobrar reposição sem impor servidão.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:horta",
+      "nome": "Horta dos Anéis de Cinza",
+      "setor": "Eldroth",
+      "origem": "povoamento:xlv:27",
+      "continuidade": "comunidade:lxxii:horta",
+      "povos_propostos": "Miconídeos propostos e viajantes que não compartilham sua linguagem química",
+      "eixo": "A madeira de quem?",
+      "tese": "Um substrato candidato pode ser suporte de vida e memorial ao mesmo tempo; a apropriação depende de relações que ainda precisam ser compreendidas.",
+      "base_anterior": "Horta de miconídeos e viajantes com linguagem química não necessariamente compartilhada. A decomposição de madeira caída é parte possível da vida local, mas não há fungos específicos, produção de alimento ou taxa de crescimento homologados.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:horta:1",
+          "nome": "Custódia de substrato",
+          "referencia_servico": "sistema:lxxii:horta:1",
+          "participantes": "Habitantes e seres afetados",
+          "proposta": "Decidir sobre retirada, preservação ou decomposição mediante consulta, não por simples ocupação.",
+          "contradicao": "Visitantes confundem madeira caída com bem sem dono.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:horta:2",
+          "nome": "Memorial sob guarda",
+          "referencia_servico": "sistema:lxxii:horta:2",
+          "participantes": "Restauradores e grupos de memória",
+          "proposta": "Distinguir guarda temporária de direito de excluir outros seres do suporte.",
+          "contradicao": "Uma inscrição importante pode permanecer sobre material que precisa ser avaliado.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:horta:3",
+          "nome": "Responsabilidade por descarte",
+          "referencia_servico": "sistema:lxxii:horta:3",
+          "participantes": "Quem produz resíduo e quem recebe",
+          "proposta": "Quem oferece material não transfere automaticamente risco ao ecossistema.",
+          "contradicao": "Uma doação vantajosa pode ser despejo disfarçado.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:horta:1",
+          "nome": "Vema Rastro-de-Esporo",
+          "identidade": "Miconídea candidata, mediadora de uso do substrato",
+          "objetivo": "Evitar a venda de suporte vivo como madeira comum.",
+          "contradicao": "Sua leitura química pode não expressar a vontade de outros.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:horta:2",
+          "nome": "Iram Nó-de-Fibra",
+          "identidade": "Humano candidato, coletor de madeira caída",
+          "objetivo": "Obter matéria para reparos sem invadir memoriais.",
+          "contradicao": "Tem dificuldade em aceitar que não retirar nada também seja trabalho.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:horta:1",
+          "nome": "Nessa Micélio-Entrelaçado",
+          "referencia": "comunidade:lxxii:horta",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:horta:2",
+          "nome": "Darom Tábua-Guardada",
+          "referencia": "comunidade:lxxii:horta",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:horta:1",
+          "nome": "O tronco empenhado",
+          "situacao": "Um visitante tenta trocar por alimento um tronco que pode sustentar moradores.",
+          "escolhas": "Nessa, Darom e Vema precisam identificar usos e formas de consulta antes de decidir.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:horta:2",
+          "nome": "A doação do pintor",
+          "situacao": "Um artesão oferece material rejeitado em troca de direito de descarte.",
+          "escolhas": "Iram pode exigir identificação e recusar o acordo, sem pressupor que fungos neutralizam o resíduo.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:chama",
+      "nome": "O Refúgio da Chama Apagada",
+      "setor": "Garganta",
+      "origem": "povoamento:xlvi:garganta-entorno:05",
+      "continuidade": "comunidade:lxxii:chama",
+      "povos_propostos": "Humanos ex-devotos de Yolskaariin, meio-demônios e goblins propostos",
+      "eixo": "A chama que não cobra oração",
+      "tese": "O direito de usar abrigo e combustível não precisa coincidir com fidelidade religiosa ou linhagem.",
+      "base_anterior": "Abrigos de pedra de ex-devotos de Yolskaariin, meio-demônios e goblins, sem água, posições e provisões comprovadas. A memória do templo solar corrompido não transforma toda chama em rito nem todo descendente demoníaco em suspeito.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:chama:1",
+          "nome": "Reserva de combustível por finalidade",
+          "referencia_servico": "sistema:lxxii:chama:1",
+          "participantes": "Moradores e responsáveis pelo depósito candidato",
+          "proposta": "Diferenciar calor, iluminação e rito; acesso essencial não condicionado a profissão de fé.",
+          "contradicao": "Um ex-sacerdote reivindica a primeira parte de toda reserva.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:chama:2",
+          "nome": "Guarda de abrigo sem título",
+          "referencia_servico": "sistema:lxxii:chama:2",
+          "participantes": "Famílias e reparadores",
+          "proposta": "Contribuição de reparo não constitui automaticamente posse exclusiva do abrigo.",
+          "contradicao": "Quem possui instrumentos pode ameaçar retirar seu trabalho.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:chama:3",
+          "nome": "Mapa sob custódia limitada",
+          "referencia_servico": "sistema:lxxii:chama:3",
+          "participantes": "Pessoas que necessitam sair",
+          "proposta": "Compartilhar somente informações necessárias à segurança e sem converter guarda em poder de confinamento.",
+          "contradicao": "Lideranças podem restringir a saída invocando a proteção do grupo.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:chama:1",
+          "nome": "Runa Fagulha-Seca",
+          "identidade": "Meio-demônio candidato, carregador de materiais",
+          "objetivo": "Ter acesso ao calor sem provar pureza espiritual.",
+          "contradicao": "Teme que contestar o círculo resulte em isolamento.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:chama:2",
+          "nome": "Silma Pedra-de-Porta",
+          "identidade": "Humana candidata, negociadora de reparos",
+          "objetivo": "Reconhecer trabalho das famílias sem vender acesso ao abrigo.",
+          "contradicao": "Sua preferência por antigos devotos pode excluir recém-chegados.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:chama:1",
+          "nome": "Ferra Cinza-de-Guardião",
+          "referencia": "comunidade:lxxii:chama",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:chama:2",
+          "nome": "Piku Pote-Resfriado",
+          "referencia": "comunidade:lxxii:chama",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:chama:1",
+          "nome": "O feixe votivo",
+          "situacao": "Uma liderança propõe reservar combustível para um rito antes de aquecer moradores.",
+          "escolhas": "Ferra e Runa podem separar necessidades, culto voluntário e disponibilidade real.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:chama:2",
+          "nome": "A chave do benfeitor",
+          "situacao": "Quem oferece ferramentas pede direito de escolher moradores.",
+          "escolhas": "Piku e Silma podem discutir empréstimo e custódia sem revelar entradas nem confirmar obras.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:cumbucas",
+      "nome": "Conselho das Sete Cumbucas",
+      "setor": "Caatinga",
+      "origem": "povoamento:liv:01",
+      "continuidade": "comunidade:lxxii:cumbucas",
+      "povos_propostos": "Orcs de clãs distintos, goblins oleiros e famílias humanas exiladas",
+      "eixo": "O barro não é a água",
+      "tese": "Possuir recipientes não equivale a controlar uma fonte; decisões de escassez devem distinguir disponibilidade material e pertencimento.",
+      "base_anterior": "Coletivo de orcs, goblins e humanos exilados com cerâmica e reservas apenas possíveis. Não há nascente identificada, cisterna construída, safra ou água potável demonstradas.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:cumbucas:1",
+          "nome": "Cumbucas de empréstimo",
+          "referencia_servico": "sistema:lxxii:cumbucas:1",
+          "participantes": "Oleiros, usuários e famílias",
+          "proposta": "A posse do recipiente e o direito de utilizá-lo podem ser separados; reposição negociada conforme capacidade.",
+          "contradicao": "Um clã exige caução que exilados não possuem.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:cumbucas:2",
+          "nome": "Sombra sem dívida hereditária",
+          "referencia_servico": "sistema:lxxii:cumbucas:2",
+          "participantes": "Quem repara abrigo e quem depende dele",
+          "proposta": "Contribuição ao reparo pode ser trabalho voluntário ou acordo limitado, sem dívida transmitida aos descendentes.",
+          "contradicao": "O grupo que trouxe material quer excluir famílias rivais.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:cumbucas:3",
+          "nome": "Queima sob responsabilidade",
+          "referencia_servico": "sistema:lxxii:cumbucas:3",
+          "participantes": "Oleiros e moradores afetados",
+          "proposta": "Decidir sobre material e resíduos antes de cobrar pelo uso dos fornos candidatos.",
+          "contradicao": "Um credor reclama as peças e deixa custos e riscos aos trabalhadores.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:cumbucas:1",
+          "nome": "Gorha Boca-de-Barro",
+          "identidade": "Orc candidata, guardadora de recipientes cedidos",
+          "objetivo": "Não transformar inventário em privilégio de clã.",
+          "contradicao": "Guarda para parentes as peças que considera mais confiáveis.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:cumbucas:2",
+          "nome": "Timo Caco-Azul",
+          "identidade": "Goblin candidato, oleiro de reparos pequenos",
+          "objetivo": "Conseguir material sem se vincular a credor permanente.",
+          "contradicao": "Pode aceitar um adiantamento cujo custo não compreende.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:cumbucas:1",
+          "nome": "Dura Poeira-Segura",
+          "referencia": "comunidade:lxxii:cumbucas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:cumbucas:2",
+          "nome": "Meka Barro-Quente",
+          "referencia": "comunidade:lxxii:cumbucas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:cumbucas:1",
+          "nome": "A caução do exilado",
+          "situacao": "Uma família não possui objeto para oferecer em troca de um recipiente.",
+          "escolhas": "Dura e Gorha podem discutir uso, devolução e risco sem prometer água inexistente.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:cumbucas:2",
+          "nome": "O credor do forno",
+          "situacao": "Um fornecedor candidato reclama a próxima produção em pagamento de combustível.",
+          "escolhas": "Meka e Timo podem contestar termos, limitar a encomenda ou buscar arranjo alternativo sem definir preço.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "origem": "povoamento:lv:05",
+      "continuidade": "comunidade:lxxii:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "eixo": "O hóspede, a panela e o trabalho",
+      "tese": "Hospitalidade não elimina custos nem converte automaticamente cuidado em obrigação gratuita.",
+      "base_anterior": "O Pouso da Panela Retornada é comunidade hobbit anfitriã proposta. A fama de bons pratos não garante abastecimento, leitos ou instalações sanitárias; Grama-Cortada não tem rei ou exército permanente.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:panela:1",
+          "nome": "Panela de uso comum",
+          "referencia_servico": "sistema:lxxii:panela:1",
+          "participantes": "Cozinheiros, anfitriões e convidados",
+          "proposta": "Distinguir utensílio pessoal de peça cedida; restituição não condicionada à origem da família.",
+          "contradicao": "Um anfitrião reclama exclusividade porque trouxe a maior panela.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:panela:2",
+          "nome": "Contribuição conforme capacidade",
+          "referencia_servico": "sistema:lxxii:panela:2",
+          "participantes": "Convidados e equipe de limpeza",
+          "proposta": "Oferecer tarefas, materiais ou tempo de acordo com condições e consentimento.",
+          "contradicao": "A contribuição igualitária pode punir quem está doente ou cansado.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:panela:3",
+          "nome": "Fundo de reparos sem patrono",
+          "referencia_servico": "sistema:lxxii:panela:3",
+          "participantes": "Famílias e reparadores",
+          "proposta": "Separar pequenas reservas candidatas para reparos essenciais, com prestação de contas local.",
+          "contradicao": "Um contador concentra decisões por conhecer melhor os registros.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:panela:1",
+          "nome": "Mila Tampa-Trocada",
+          "identidade": "Hobbit candidata, cozinheira itinerante",
+          "objetivo": "Preservar utensílios comuns sem cobrar hospitalidade por pessoa.",
+          "contradicao": "Costuma emprestar peças sem perguntar aos demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:panela:2",
+          "nome": "Bodo Pano-de-Mesa",
+          "identidade": "Hobbit candidato, anotador de contribuições",
+          "objetivo": "Tornar visível quem limpa depois da refeição.",
+          "contradicao": "Gosta tanto de registros que pode confundir ajuda com dívida.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:panela:1",
+          "nome": "Lina Cesto-Lavado",
+          "referencia": "comunidade:lxxii:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:panela:2",
+          "nome": "Nebo Banco-Torto",
+          "referencia": "comunidade:lxxii:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:panela:1",
+          "nome": "A panela do convidado rico",
+          "situacao": "Um visitante oferece utensílio em troca de veto sobre os convites.",
+          "escolhas": "Lina e Mila podem aceitar empréstimo limitado, recusar a condição ou reorganizar a refeição.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:panela:2",
+          "nome": "O banco e a dívida",
+          "situacao": "Um móvel quebra durante encontro e alguém quer cobrar a família que o usou.",
+          "escolhas": "Nebo e Bodo podem discutir desgaste, responsabilidade e capacidade de contribuir.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:bosque",
+      "nome": "Bosque da Hospitalidade Estreita",
+      "setor": "Ironwood",
+      "origem": "povoamento:xlvi:ironwood:01",
+      "continuidade": "comunidade:lxxii:bosque",
+      "povos_propostos": "Gnomos da floresta, fadas refugiadas e famílias élficas propostas",
+      "eixo": "Não se compra o direito de conhecer um refúgio",
+      "tese": "O sigilo protege pessoas e habitats, mas também pode concentrar poder sobre quem pode entrar ou sair.",
+      "base_anterior": "Bosque de gnomos, fadas refugiadas e famílias élficas com moradias ocultas propostas. Ilusão não impede fogo, quedas, resíduos ou desabamento de material; nenhuma rota ou conexão com Eldroth foi homologada.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:bosque:1",
+          "nome": "Custódia de materiais caídos",
+          "referencia_servico": "sistema:lxxii:bosque:1",
+          "participantes": "Moradores e seres dependentes do bosque",
+          "proposta": "A retirada depende de avaliação do habitat e não de título sobre a mata inteira.",
+          "contradicao": "Um doador exige madeira em troca de auxílio.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:bosque:2",
+          "nome": "Abrigo sem contrapartida de segredo",
+          "referencia_servico": "sistema:lxxii:bosque:2",
+          "participantes": "Famílias e guardiões",
+          "proposta": "Acolher conforme capacidade sem comprar ou vender informações de localização.",
+          "contradicao": "Um guarda usa o controle do acesso para favorecer aliados.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:bosque:3",
+          "nome": "Ferramentas de retirada compartilhadas",
+          "referencia_servico": "sistema:lxxii:bosque:3",
+          "participantes": "Reparadores e usuários",
+          "proposta": "Distinguir posse dos instrumentos de direito a bloquear sua utilização em perigo.",
+          "contradicao": "Um grupo teme que ceder ferramentas exponha a comunidade.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:bosque:1",
+          "nome": "Olin Casca-de-Luz",
+          "identidade": "Gnomo candidato, organizador de empréstimos",
+          "objetivo": "Dividir material sem revelar esconderijos.",
+          "contradicao": "Confia em velhos pactos que nem todos conhecem.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:bosque:2",
+          "nome": "Maera Asa-Velada",
+          "identidade": "Fada refugiada candidata, defensora de quem chega",
+          "objetivo": "Impedir que auxílio dependa de filiação política.",
+          "contradicao": "Pode minimizar ameaças concretas em nome da acolhida.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:bosque:1",
+          "nome": "Ero Folha-Cautelosa",
+          "referencia": "comunidade:lxxii:bosque",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:bosque:2",
+          "nome": "Valira Bruma-Pequena",
+          "referencia": "comunidade:lxxii:bosque",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:bosque:1",
+          "nome": "A doação com mapa",
+          "situacao": "Um benfeitor oferece material exigindo acesso à localização do bosque.",
+          "escolhas": "Ero e Olin podem negociar entrega sem revelar rota; Maera questiona a exclusão de necessitados.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:bosque:2",
+          "nome": "O abrigo de um adversário",
+          "situacao": "Um ferido suspeito de colaboração pede acesso temporário.",
+          "escolhas": "Valira pode separar socorro, risco e responsabilidade sem decretar culpa nem expor moradores.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:terreiro",
+      "nome": "O Terreiro dos Panos Virados",
+      "setor": "Costa Sul",
+      "origem": "povoamento:xlix:costa:10",
+      "continuidade": "comunidade:lxxii:terreiro",
+      "povos_propostos": "famílias orcs e humanas deslocadas, com alguns elfos de Eldroth propostos",
+      "eixo": "O inventário não é a lista de fugitivos",
+      "tese": "Recursos de abrigo devem poder ser conferidos sem que a contabilidade produza um instrumento de perseguição.",
+      "base_anterior": "Famílias orcs e humanas deslocadas, com alguns elfos de Eldroth apenas candidatos, vivem em alojamentos propostos. Não há abastecimento público, tratamento de esgoto ou fonte de água potável confirmados.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:terreiro:1",
+          "nome": "Guarda de panos comuns",
+          "referencia_servico": "sistema:lxxii:terreiro:1",
+          "participantes": "Trabalhadores de reparo e usuários",
+          "proposta": "Empréstimo condicionado a necessidade e estado real, não a nome completo ou origem.",
+          "contradicao": "Um comerciante exige cadastro nominal para fiar material.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:terreiro:2",
+          "nome": "Reserva de água por uso",
+          "referencia_servico": "sistema:lxxii:terreiro:2",
+          "participantes": "Moradores e responsáveis pela avaliação",
+          "proposta": "Distinguir água segura de água de outras finalidades sem vender garantia inexistente.",
+          "contradicao": "Um administrador cobra pela promessa de potabilidade.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:terreiro:3",
+          "nome": "Trabalho de cuidado reconhecido",
+          "referencia_servico": "sistema:lxxii:terreiro:3",
+          "participantes": "Pessoas que lavam, costuram e cuidam",
+          "proposta": "Acesso aos recursos não pode depender exclusivamente de horas de trabalho.",
+          "contradicao": "Quem tem tempo de contribuir tenta monopolizar decisões.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:terreiro:1",
+          "nome": "Gara Trama-de-Sal",
+          "identidade": "Orc candidata, remendadora de panos de abrigo",
+          "objetivo": "Organizar reparos sem separar famílias por procedência.",
+          "contradicao": "Pode privilegiar peças visíveis para demonstrar eficiência.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:terreiro:2",
+          "nome": "Téo Nome-Coberto",
+          "identidade": "Humano candidato, guardador de inventários anônimos",
+          "objetivo": "Contar material sem contar fugitivos.",
+          "contradicao": "Teme tanto rastreamento que evita até registros de perda.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:terreiro:1",
+          "nome": "Brana Linha-de-Água",
+          "referencia": "comunidade:lxxii:terreiro",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:terreiro:2",
+          "nome": "Demi Pote-Sem-Nome",
+          "referencia": "comunidade:lxxii:terreiro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:terreiro:1",
+          "nome": "O fiado que pede sobrenomes",
+          "situacao": "Um vendedor promete panos se receber nomes dos moradores.",
+          "escolhas": "Brana, Demi e Téo podem negociar inventário agregado ou rejeitar o crédito.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:terreiro:2",
+          "nome": "Água para quem trabalhou",
+          "situacao": "Alguém quer premiar com água as pessoas que fizeram mais reparos.",
+          "escolhas": "Gara pode questionar a regra, verificar a água disponível e defender necessidades distintas.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "origem": "povoamento:liv:09",
+      "continuidade": "comunidade:lxxii:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "eixo": "Salvar não é possuir",
+      "tese": "Equipamentos de emergência podem ser particulares, mas o socorro não deve converter-se em captura ou dívida automática.",
+      "base_anterior": "Comunidade insular proposta de tortles, tabaxis e famílias marinheiras. Nome de Porto não prova doca, maré favorável, navios existentes, áreas de reparo ou acesso a água doce.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:porto:1",
+          "nome": "Cabos sob custódia de emergência",
+          "referencia_servico": "sistema:lxxii:porto:1",
+          "participantes": "Detentores e pessoas que sabem avaliar fibras",
+          "proposta": "A cessão não confirma resistência; prioridade de resgate deve ser negociada sem vender garantia.",
+          "contradicao": "Um comerciante retira cabos candidatos para transporte de mercadoria.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:porto:2",
+          "nome": "Acolhimento sem penhor corporal",
+          "referencia_servico": "sistema:lxxii:porto:2",
+          "participantes": "Anfitriões e sobreviventes",
+          "proposta": "Não transformar assistência em servidão, apreensão de bens ou submissão a um capitão.",
+          "contradicao": "O anfitrião tenta cobrar trabalho futuro indeterminado.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:porto:3",
+          "nome": "Guarda de material recuperado",
+          "referencia_servico": "sistema:lxxii:porto:3",
+          "participantes": "Coletores e habitantes do litoral",
+          "proposta": "Identificar origem, propriedade reclamada e habitat antes de repartir detrito.",
+          "contradicao": "Uma tripulação exige tudo que chegou à margem.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:porto:1",
+          "nome": "Saru Casco-de-Linho",
+          "identidade": "Tortle candidato, reparador de tecidos",
+          "objetivo": "Preservar material disponível para emergência.",
+          "contradicao": "Seu conservadorismo retém tecido necessário a abrigos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:porto:2",
+          "nome": "Mina Sal-nos-Bigodes",
+          "identidade": "Tabaxi candidata, mediadora de acordos de pouso",
+          "objetivo": "Impedir que náufragos sejam convertidos em devedores.",
+          "contradicao": "Às vezes promete ajuda além da capacidade local.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:porto:1",
+          "nome": "Nerka Vela-Curta",
+          "referencia": "comunidade:lxxii:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:porto:2",
+          "nome": "Liri Areia-Marcada",
+          "referencia": "comunidade:lxxii:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:porto:1",
+          "nome": "O cabo do mercador",
+          "situacao": "Uma peça candidata a resgate é pedida para um negócio privado.",
+          "escolhas": "Nerka e Saru podem conferir finalidade e condição sem assumir capacidade técnica.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:porto:2",
+          "nome": "O resgatado sem moeda",
+          "situacao": "Um anfitrião quer tomar o equipamento de um sobrevivente como pagamento.",
+          "escolhas": "Liri e Mina podem negociar auxílio sem declarar resgate ocorrido ou absolver delitos.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:jardim",
+      "nome": "Jardim das Canções Recuperadas",
+      "setor": "Águas Azuis",
+      "origem": "povoamento:liv:16",
+      "continuidade": "comunidade:lxxii:jardim",
+      "povos_propostos": "Sereias, Tritões e cuidadores de corais sapientes propostos",
+      "eixo": "O recife não é uma pedreira",
+      "tese": "Se um suporte pode ser um ser sapiente ou habitat, propriedade e consentimento não podem ser confundidos.",
+      "base_anterior": "Jardim candidato de sereias, tritões e cuidadores de corais sapientes, sem corrente, profundidade, acústica ou biologia do coral definidas. Sons e barreiras podem afetar os habitantes, não apenas patrulhas.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:jardim:1",
+          "nome": "Custódia de matéria inerte",
+          "referencia_servico": "sistema:lxxii:jardim:1",
+          "participantes": "Cuidadores e usuários",
+          "proposta": "Distinguir artefato inerte, habitat e possível corpo sapiente antes de decidir uso.",
+          "contradicao": "Uma patrulha chama todo coral de material de defesa.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:jardim:2",
+          "nome": "Repouso sem concessão sonora",
+          "referencia_servico": "sistema:lxxii:jardim:2",
+          "participantes": "Habitantes afetados",
+          "proposta": "Negociar períodos e locais candidatos de menor ruído sem afirmar acústica conhecida.",
+          "contradicao": "Um chefe reivindica exclusividade de emissão de avisos.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:jardim:3",
+          "nome": "Intervenção sob responsabilidade",
+          "referencia_servico": "sistema:lxxii:jardim:3",
+          "participantes": "Quem propõe barreiras e quem sofre efeitos",
+          "proposta": "Exigir avaliação e consentimento quando inteligível antes de apropriar espaço ou modificar fluxo.",
+          "contradicao": "O proponente declara sua proteção bem comum para silenciar dissenso.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:jardim:1",
+          "nome": "Nair Maré-Lisa",
+          "identidade": "Sereia candidata, intérprete de pedidos de repouso",
+          "objetivo": "Reconhecer usos conflitantes sem falar por todos.",
+          "contradicao": "Confunde às vezes concordância de seu grupo com consenso.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:jardim:2",
+          "nome": "Doran Concha-sem-Selo",
+          "identidade": "Tritão candidato, guardador de artefatos inertes",
+          "objetivo": "Evitar que matéria viva seja contabilizada como estoque.",
+          "contradicao": "Pode bloquear reparo útil por dúvida sobre sua origem.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:jardim:1",
+          "nome": "Eriam Maré-Não-Dita",
+          "referencia": "comunidade:lxxii:jardim",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:jardim:2",
+          "nome": "Lysha Coral-Contado",
+          "referencia": "comunidade:lxxii:jardim",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:jardim:1",
+          "nome": "A concessão do coral",
+          "situacao": "Uma patrulha promete proteção em troca de controle de um trecho candidato.",
+          "escolhas": "Eriam, Lysha e Doran podem pedir avaliação e recusar apropriação sem consentimento comprovado.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:jardim:2",
+          "nome": "A canção comprada",
+          "situacao": "Um patrono quer prioridade sonora em troca de ferramentas.",
+          "escolhas": "Nair pode discutir repouso e comunicação sem presumir propagação acústica.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:tintas",
+      "nome": "A Vila das Tintas de Polvo",
+      "setor": "Águas Azuis",
+      "origem": "povoamento:liv:15",
+      "continuidade": "comunidade:lxxii:tintas",
+      "povos_propostos": "Polvos inteligentes de sociedade própria, espécie proposta",
+      "eixo": "A cor do corpo não se vende com o suporte",
+      "tese": "Possuir uma superfície de exibição não dá direito à expressão corporal nem à interpretação dos padrões de um povo sapiente candidato.",
+      "base_anterior": "Polvos inteligentes de sociedade própria, ainda candidata. Padrões cromáticos podem constituir expressão e deliberação, mas não são idioma universal. Tampouco foi estabelecido que suas mudanças de cor produzam pigmento removível.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:tintas:1",
+          "nome": "Autoria sem domínio corporal",
+          "referencia_servico": "sistema:lxxii:tintas:1",
+          "participantes": "Artistas e intérpretes candidatos",
+          "proposta": "Ceder uso de um desenho não implica ceder controle do corpo ou autorização para extrair material.",
+          "contradicao": "Um comprador tenta tratar a exibição como propriedade da pessoa.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:tintas:2",
+          "nome": "Suportes de exibição partilhados",
+          "referencia_servico": "sistema:lxxii:tintas:2",
+          "participantes": "Fabricantes e usuários",
+          "proposta": "Negociar acesso e reparo de matéria inerte sem impor código único.",
+          "contradicao": "O detentor da superfície proíbe sinais discordantes.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:tintas:3",
+          "nome": "Descarte por origem conhecida",
+          "referencia_servico": "sistema:lxxii:tintas:3",
+          "participantes": "Produtores e habitantes afetados",
+          "proposta": "Não transferir resíduo sem avaliação nem declarar toda tinta intercambiável.",
+          "contradicao": "Um comprador financia apenas o material vistoso e abandona o resto.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:tintas:1",
+          "nome": "Oru Quatro-Contrastes",
+          "identidade": "Polvo sapiente candidato, reparador de suportes",
+          "objetivo": "Manter superfícies disponíveis a expressões discordantes.",
+          "contradicao": "Prefere padrões que ele próprio consegue reconhecer.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:tintas:2",
+          "nome": "Sema Cor-Recusada",
+          "identidade": "Polva sapiente candidata, negociadora de autoria",
+          "objetivo": "Separar cessão de imagem de consentimento corporal.",
+          "contradicao": "Pode contestar até reproduções voluntariamente autorizadas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:tintas:1",
+          "nome": "Toru Mancha-Desfeita",
+          "referencia": "comunidade:lxxii:tintas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:tintas:2",
+          "nome": "Nema Oito-Silêncios",
+          "referencia": "comunidade:lxxii:tintas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:tintas:1",
+          "nome": "O padrão do patrono",
+          "situacao": "Um financiador pede exclusividade sobre sinais cromáticos de quem usa uma superfície.",
+          "escolhas": "Toru, Nema e Sema podem distinguir autoria, exibição e expressão do corpo.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:tintas:2",
+          "nome": "A tinta sem origem",
+          "situacao": "Uma oferta de material depende de aceitar resíduo não identificado.",
+          "escolhas": "Oru pode suspender o acordo sem atribuir propriedades biológicas à tinta.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxiii:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "origem": "povoamento:lv:02",
+      "continuidade": "comunidade:lxxii:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "eixo": "A máscara pertence a quem a veste ou a quem a fez?",
+      "tese": "A condição de subjugação torna a propriedade uma questão de poder efetivo, e não apenas de acordo formal.",
+      "base_anterior": "Ateliê de costureiras subjugadas, figurinistas e glamour de origem não determinada. A aristocracia pode impor encomendas com materiais perigosos sem examinar condições de trabalho. Não há edifício, mercado ou ventilação confirmados.",
+      "arranjos_candidatos": [
+        {
+          "id": "arranjo:lxxiii:mascaras:1",
+          "nome": "Ferramentas sob guarda dos trabalhadores",
+          "referencia_servico": "sistema:lxxii:mascaras:1",
+          "participantes": "Costureiras e reparadores candidatos",
+          "proposta": "Discutir custódia e uso das agulhas sem presumir que a Corte respeita o acordo.",
+          "contradicao": "O patrono ameaça retirar ferramentas após uma recusa de encomenda.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:mascaras:2",
+          "nome": "Autoria sem exposição forçada",
+          "referencia_servico": "sistema:lxxii:mascaras:2",
+          "participantes": "Artesãos e usuários",
+          "proposta": "Preservar marcas de autoria quando desejado, sem obrigar trabalhadores subjugados a se identificar publicamente.",
+          "contradicao": "O reconhecimento pode virar prova de desobediência.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        },
+        {
+          "id": "arranjo:lxxiii:mascaras:3",
+          "nome": "Responsabilidade pelo custo do luxo",
+          "referencia_servico": "sistema:lxxii:mascaras:3",
+          "participantes": "Patronos, trabalhadores e moradores afetados",
+          "proposta": "O preço da encomenda não elimina limpeza, descanso ou riscos; discutir condições sem fixar valores.",
+          "contradicao": "O nobre exige acabamento e joga resíduos e horas adicionais sobre a oficina.",
+          "adotado": false,
+          "propriedade_confirmada": false,
+          "infraestrutura_confirmada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxiii:mascaras:1",
+          "nome": "Vessa Bainha-Cega",
+          "identidade": "Costureira candidata subjugada, guardadora de moldes",
+          "objetivo": "Conservar a autoria sem colocar colegas em risco.",
+          "contradicao": "Oculta informações de trabalho até de possíveis aliados.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxiii:mascaras:2",
+          "nome": "Renato Fio-de-Chumbo",
+          "identidade": "Humano candidato, afiador de ferramentas",
+          "objetivo": "Negociar posse das ferramentas e tempo de reparo.",
+          "contradicao": "Aceita favores de patronos que depois cobram silêncio.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:mascaras:1",
+          "nome": "Ysra Poeira-de-Baile",
+          "referencia": "comunidade:lxxii:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:mascaras:2",
+          "nome": "Pavel Agulha-Lenta",
+          "referencia": "comunidade:lxxii:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxiii:mascaras:1",
+          "nome": "A agulha emprestada",
+          "situacao": "Um patrono ameaça recolher as ferramentas se a equipe negar trabalho adicional.",
+          "escolhas": "Ysra, Pavel e Renato podem negociar coletivamente, buscar ajuda ou preservar recursos sem declarar vitória.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxiii:mascaras:2",
+          "nome": "O nome dentro da máscara",
+          "situacao": "Uma peça guarda marca de autoria e o cliente exige que seja apagada.",
+          "escolhas": "Vessa pode avaliar riscos e vontade dos artesãos; nenhuma denúncia ou punição aconteceu.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxiii:1",
+      "nome": "Posse não equivale a acesso",
+      "regra": "Separar titularidade, guarda, uso, decisão e responsabilidade por falha.",
+      "tensao": "O dono de ferramenta reivindica controle de toda a atividade."
+    },
+    {
+      "id": "principio:lxxiii:2",
+      "nome": "Capacidade não nasce do título",
+      "regra": "Uma concessão não cria material, água, mão de obra ou segurança.",
+      "tensao": "O título é apresentado como se fosse recurso físico."
+    },
+    {
+      "id": "principio:lxxiii:3",
+      "nome": "Reprodução material",
+      "regra": "Incluir limpeza, descanso, manutenção e cuidado entre os custos reais.",
+      "tensao": "A produção visível absorve recursos que sustentam a vida."
+    },
+    {
+      "id": "principio:lxxiii:4",
+      "nome": "Consentimento situado",
+      "regra": "Consultar pessoas e seres afetados conforme formas de comunicação demonstradas.",
+      "tensao": "Um representante fala por toda uma espécie."
+    },
+    {
+      "id": "principio:lxxiii:5",
+      "nome": "Dívida limitada",
+      "regra": "Não converter empréstimo em servidão, parentesco obrigatório ou dívida hereditária.",
+      "tensao": "O credor tenta perpetuar dependência."
+    },
+    {
+      "id": "principio:lxxiii:6",
+      "nome": "Organização sem romantização",
+      "regra": "Acordos coletivos precisam de revisão, contestação e prestação de contas.",
+      "tensao": "Um conselho pode reproduzir privilégios locais."
+    },
+    {
+      "id": "principio:lxxiii:7",
+      "nome": "Segredo não é propriedade de pessoas",
+      "regra": "Registros de recursos não devem identificar refugiados sem necessidade e consentimento.",
+      "tensao": "O financiador exige nomes em troca de material."
+    },
+    {
+      "id": "principio:lxxiii:8",
+      "nome": "Direito de recusa e risco",
+      "regra": "Não presumir que o trabalhador subjugado possa recusar sem consequências.",
+      "tensao": "Uma regra escrita encobre relações coercitivas."
+    },
+    {
+      "id": "principio:lxxiii:9",
+      "nome": "Responsabilidade pelos resíduos",
+      "regra": "Não transferir custos materiais a quem não decidiu a produção.",
+      "tensao": "A doação oculta descarte."
+    },
+    {
+      "id": "principio:lxxiii:10",
+      "nome": "Pluralidade histórica",
+      "regra": "Distinguir clã, oficina, hospitalidade, corte e sociedades submersas.",
+      "tensao": "Projetar um único regime jurídico sobre toda a Carcaça."
+    },
+    {
+      "id": "principio:lxxiii:11",
+      "nome": "Escassez sem quantificação fictícia",
+      "regra": "Identificar dependências e alternativas antes de propor cobrança.",
+      "tensao": "Inventar preço ou tributo para encerrar a discussão."
+    },
+    {
+      "id": "principio:lxxiii:12",
+      "nome": "Acordos não são acontecimentos",
+      "regra": "Usar as cenas para jogar e decidir, não para registrar resultados retroativos.",
+      "tensao": "Uma hipótese de mesa vira fato no atlas."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxiii:1",
+      "pergunta": "Quem possui a ferramenta, quem a guarda e quem depende de seu uso?"
+    },
+    {
+      "id": "checagem:lxxiii:2",
+      "pergunta": "Que recursos existem realmente e quais são apenas projetos?"
+    },
+    {
+      "id": "checagem:lxxiii:3",
+      "pergunta": "Quem pode recusar uma ordem e quais consequências plausíveis enfrenta?"
+    },
+    {
+      "id": "checagem:lxxiii:4",
+      "pergunta": "Quem assume o custo de reparo, repouso e descarte?"
+    },
+    {
+      "id": "checagem:lxxiii:5",
+      "pergunta": "Quem tem voz na decisão e quem ficou de fora?"
+    },
+    {
+      "id": "checagem:lxxiii:6",
+      "pergunta": "Que informação precisa ser guardada sem identificar pessoas vulneráveis?"
+    },
+    {
+      "id": "checagem:lxxiii:7",
+      "pergunta": "Que acordo pode ser revisto e que resultado depende de jogo?"
+    }
+  ],
+  "interfaces_nao_comprovadas": [
+    {
+      "id": "comparacao:lxxiii:1",
+      "de": "comunidade:lxxiii:forjas",
+      "para": "comunidade:lxxiii:mascaras",
+      "tema": "O proprietário da encomenda tenta controlar o tempo de manutenção, sob regimes sociais distintos.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:2",
+      "de": "comunidade:lxxiii:sinos",
+      "para": "comunidade:lxxiii:terreiro",
+      "tema": "Contabilidade de recursos e privacidade podem entrar em conflito.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:3",
+      "de": "comunidade:lxxiii:cumbucas",
+      "para": "comunidade:lxxiii:panela",
+      "tema": "Utensílios cedidos exigem acordos de devolução e reparo; não implicam abastecimento comum.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:4",
+      "de": "comunidade:lxxiii:horta",
+      "para": "comunidade:lxxiii:jardim",
+      "tema": "Habitat vivo não é estoque automaticamente disponível.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:5",
+      "de": "comunidade:lxxiii:chama",
+      "para": "comunidade:lxxiii:bosque",
+      "tema": "Guarda de abrigo não equivale a autoridade sobre seus moradores.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:6",
+      "de": "comunidade:lxxiii:porto",
+      "para": "comunidade:lxxiii:terreiro",
+      "tema": "Recursos de socorro não devem produzir dependência permanente.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:7",
+      "de": "comunidade:lxxiii:tintas",
+      "para": "comunidade:lxxiii:mascaras",
+      "tema": "Autoria e propriedade do suporte têm limites distintos em contextos de poder diferentes.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:8",
+      "de": "comunidade:lxxiii:forjas",
+      "para": "comunidade:lxxiii:cumbucas",
+      "tema": "Controle dos instrumentos e dos resíduos não acompanha necessariamente a posse da matéria.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:9",
+      "de": "comunidade:lxxiii:panela",
+      "para": "comunidade:lxxiii:porto",
+      "tema": "Hospitalidade e reparação de desgaste não exigem uma economia monetária comum.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:10",
+      "de": "comunidade:lxxiii:jardim",
+      "para": "comunidade:lxxiii:tintas",
+      "tema": "Consentimento e expressão não pressupõem idioma ou biologia compartilhada.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:11",
+      "de": "comunidade:lxxiii:sinos",
+      "para": "comunidade:lxxiii:bosque",
+      "tema": "A guarda de informação pode proteger ou restringir pessoas.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    },
+    {
+      "id": "comparacao:lxxiii:12",
+      "de": "comunidade:lxxiii:chama",
+      "para": "comunidade:lxxiii:mascaras",
+      "tema": "Dependência material pode tornar recusa religiosa ou laboral arriscada.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "servico_compartilhado": false
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas."
+  ],
+  "proximo_recorte_sugerido": "O próximo recorte sugerido é a circulação de recursos e a negociação de excedentes: empréstimos, trocas, garantias, reciprocidades e dependências entre pessoas, sem presumir contatos, rotas ou mercados."
+}

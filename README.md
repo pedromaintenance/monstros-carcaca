@@ -104,6 +104,10 @@ O [dossiê sobre trabalho cultural e economia dos ofícios](docs/ARTISTAS_OFICIO
 
 O [dossiê de serviços invisíveis, segurança e infraestrutura cotidiana](docs/SERVICOS_INVISIVEIS_INFRAESTRUTURA_CICLO72.md) aprofunda **12 comunidades preexistentes**, com **36 serviços candidatos, 24 espaços, 24 personagens inéditos, 21 retomados, 24 cenas, 12 princípios materiais e 18 comparações sem contato**. [Dados estruturados](data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json). Nenhum serviço foi instalado ou declarado seguro; água, rotas, produção, engenharia local e cronologia continuam condicionais.
 
+## Ciclo LXXIII — A quem pertence o que mantém todos vivos?
+
+O [dossiê de propriedade, custódia e acesso coletivo](docs/PROPRIEDADE_INFRAESTRUTURA_ACESSO_COLETIVO_CICLO73.md) aprofunda **12 comunidades preexistentes**, com **36 arranjos candidatos, 24 personagens inéditos, 24 retomados, 24 cenas, 12 princípios materiais e 12 comparações sem contato**. [Dados estruturados](data/propostas/propriedade-infraestrutura-acesso-coletivo-ciclo73.json). Nenhum contrato, tributo, título, preço, instalação ou acontecimento foi homologado; propriedade, segurança e acesso permanecem condicionais.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
