@@ -132,6 +132,10 @@ O [dossiê de lazer, amizades e tempo livre](docs/O_TEMPO_QUE_NOS_PERTENCE_CICLO
 
 O [dossiê de estética e direção artística](docs/A_BELEZA_DO_ESTRANHO_CICLO79.md) aprofunda **16 comunidades preexistentes**, com **16 direções artísticas, 48 práticas candidatas, 32 personagens inéditos, 4 retomados, 32 cenas e 12 comparações sem contato**. [Dados estruturados](data/propostas/a-beleza-do-estranho-ciclo79.json). Paletas, silhuetas e motivos são propostas editoriais: nenhum asset, artefato, espécie, espaço ou código cultural é homologado automaticamente.
 
+## Ciclo LXXX — Inventário das pequenas maravilhas
+
+O [dossiê de objetos pessoais e cotidianos](docs/INVENTARIO_PEQUENAS_MARAVILHAS_CICLO80.md) aprofunda **16 comunidades**, com **48 objetos candidatos em 11 categorias, 16 personagens inéditos, 32 retomados, 48 vínculos objeto-pessoa e 48 ganchos de interação**. [Dados estruturados](data/propostas/inventario-pequenas-maravilhas-ciclo80.json). Nenhum objeto, efeito mágico, preço, posse, evento ou item de inventário é homologado automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

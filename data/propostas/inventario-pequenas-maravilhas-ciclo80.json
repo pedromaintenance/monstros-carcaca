@@ -1,0 +1,2777 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo80:inventario-pequenas-maravilhas",
+  "titulo": "Ciclo LXXX — Inventário das pequenas maravilhas",
+  "data_registro": "2026-12-03",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Um objeto pode interessar por uso cotidiano, gosto, afeto ou narrativa, sem recompensa mecânica. Registro de proposta não é instância de inventário.",
+  "fontes": [
+    "data/propostas/a-beleza-do-estranho-ciclo79.json",
+    "docs/A_BELEZA_DO_ESTRANHO_CICLO79.md"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "assentamentos_novos": 0,
+    "objetos_candidatos": 48,
+    "categorias_de_objeto": 11,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 32,
+    "vinculos_objeto_pessoa": 48,
+    "cenas_nao_ocorridas": 48,
+    "principios_materiais": 12,
+    "perguntas_operacionais": 8,
+    "artefatos_homologados": 0,
+    "efeitos_magicos_homologados": 0,
+    "assets_produzidos": 0
+  },
+  "categorias": [
+    {
+      "id": "adorno",
+      "descricao": "Acessório de expressão individual, sem efeito ou status automático."
+    },
+    {
+      "id": "vestuario",
+      "descricao": "Traje ou acabamento, sem proteção técnica presumida."
+    },
+    {
+      "id": "brinquedo",
+      "descricao": "Objeto lúdico com condições de uso por verificar."
+    },
+    {
+      "id": "jogo",
+      "descricao": "Peças e proposta de brincadeira, sem bônus mecânico."
+    },
+    {
+      "id": "ferramenta",
+      "descricao": "Objeto de trabalho candidato, sujeito a condição e adequação."
+    },
+    {
+      "id": "utensilio",
+      "descricao": "Objeto doméstico sem garantia de contenção ou higiene."
+    },
+    {
+      "id": "instrumento_artistico",
+      "descricao": "Suporte ou instrumento de criação, sem capacidade universal."
+    },
+    {
+      "id": "obra_artistica",
+      "descricao": "Representação ou composição, sem prova histórica."
+    },
+    {
+      "id": "lembranca",
+      "descricao": "Objeto sentimental, sem confirmar evento ou posse."
+    },
+    {
+      "id": "miniatura",
+      "descricao": "Representação imaginada, sem confirmar modelo real."
+    },
+    {
+      "id": "curiosidade",
+      "descricao": "Objeto peculiar de apreciação ou interação."
+    }
+  ],
+  "contagem_por_categoria": {
+    "adorno": 10,
+    "vestuario": 4,
+    "brinquedo": 4,
+    "jogo": 5,
+    "ferramenta": 1,
+    "utensilio": 2,
+    "instrumento_artistico": 3,
+    "obra_artistica": 6,
+    "lembranca": 7,
+    "miniatura": 3,
+    "curiosidade": 3
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxx:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "origem": "povoamento:xlvi:garganta-entorno:03",
+      "continuidade": "comunidade:lxxix:corujas",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "referencia_direcao_artistica": "direcao:lxxix:corujas",
+      "paleta_editorial": [
+        "#342D29",
+        "#B68B4E",
+        "#77928B"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:corujas:1",
+          "nome": "Nix Arruela-de-Festa",
+          "identidade": "Goblin candidata, colecionadora de brinquedos",
+          "maneirismo": "Imita ruídos de máquinas imaginárias.",
+          "objetivo": "Colecionar coisas sem função produtiva.",
+          "contradicao": "Troca suas favoritas por curiosidades ainda mais estranhas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:corujas:1",
+          "nome": "Zib Rebite-de-Lua",
+          "referencia": "comunidade:lxxix:corujas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:corujas:2",
+          "nome": "Della Bico-de-Cobre",
+          "referencia": "comunidade:lxxix:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:corujas:1",
+          "nome": "Cabo das Sete Mãos",
+          "categoria": "ferramenta",
+          "referencia_estetica": "estetica:lxxix:corujas:1",
+          "aparencia": "Empunhadura escura, sete marcas desencontradas, rebite oblíquo.",
+          "materiais_propostos": "Madeira inerte e metal reaproveitado",
+          "uso_narrativo": "Empunhadura de oficina se adequada.",
+          "proveniencia_candidata": "Zib poderia reservar uma marca ao próximo reparador.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:corujas:1",
+            "nome": "Zib Rebite-de-Lua",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:corujas:1",
+            "situacao": "Um aprendiz reconhece uma marca parecida com a sua e pergunta quem a fez.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não confirmar reparos ou resistência.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:corujas:2",
+          "nome": "Corujinha de Pálpebras Tortas",
+          "categoria": "brinquedo",
+          "referencia_estetica": "estetica:lxxix:corujas:2",
+          "aparencia": "Ave de placas curvas, olhos desiguais e bico redondo.",
+          "materiais_propostos": "Metal, vidro inerte ou substitutos",
+          "uso_narrativo": "Enfeite e personagem de brincadeiras.",
+          "proveniencia_candidata": "Della poderia concebê-la como alternativa a modelos militares.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:corujas:2",
+            "nome": "Della Bico-de-Cobre",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:corujas:2",
+            "situacao": "Alguém pede ao viajante um nome e uma história absurda para a coruja.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem consciência, mecanismo funcional ou magia.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:corujas:3",
+          "nome": "Avental dos Bolsos Errados",
+          "categoria": "vestuario",
+          "referencia_estetica": "estetica:lxxix:corujas:3",
+          "aparencia": "Bolsos em alturas diferentes e remendos verdes e ocres.",
+          "materiais_propostos": "Tecido reaproveitado e linha",
+          "uso_narrativo": "Guardar pequenos objetos se adequado.",
+          "proveniencia_candidata": "Nix imagina bolsos que representam lugares inventados.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:corujas:1",
+            "nome": "Nix Arruela-de-Festa",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:corujas:3",
+            "situacao": "Ela propõe uma troca por um botão interessante.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não constitui proteção térmica.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "origem": "povoamento:xlv:22",
+      "continuidade": "comunidade:lxxix:toldas",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "referencia_direcao_artistica": "direcao:lxxix:toldas",
+      "paleta_editorial": [
+        "#5D5841",
+        "#BA784F",
+        "#E2CB9A"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:toldas:1",
+          "nome": "Nelo Botão-de-Semente",
+          "identidade": "Humano candidato, inventor de jogos domésticos",
+          "maneirismo": "Nomeia peças com apelidos de comida imaginária.",
+          "objetivo": "Inventar um jogo sem vencedor obrigatório.",
+          "contradicao": "Muda as regras no meio da partida.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:toldas:1",
+          "nome": "Pika Retalho-de-Cheia",
+          "referencia": "comunidade:lxxix:toldas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:toldas:2",
+          "nome": "Lauro Linha-de-Semente",
+          "referencia": "comunidade:lxxix:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:toldas:1",
+          "nome": "Painel do Espaço em Branco",
+          "categoria": "lembranca",
+          "referencia_estetica": "estetica:lxxix:toldas:1",
+          "aparencia": "Retalhos em ocre e creme, região central vazia.",
+          "materiais_propostos": "Tecido e linha",
+          "uso_narrativo": "Decoração ou suporte de história escolhida.",
+          "proveniencia_candidata": "Pika poderia reservar o vazio para aquilo que a família não quer narrar.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:toldas:1",
+            "nome": "Pika Retalho-de-Cheia",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:toldas:1",
+            "situacao": "Visitante propõe preencher o vazio; Pika pode recusar.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem confirmar perdas, cheias ou estoques.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:toldas:2",
+          "nome": "Estojo das Sementes de Mentira",
+          "categoria": "brinquedo",
+          "referencia_estetica": "estetica:lxxix:toldas:2",
+          "aparencia": "Caixa com peças achatadas em formas de sementes inventadas.",
+          "materiais_propostos": "Madeira, argila inerte ou equivalente",
+          "uso_narrativo": "Ordenar peças e inventar nomes.",
+          "proveniencia_candidata": "Lauro poderia criar lembrança que não revele cultivos.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:toldas:2",
+            "nome": "Lauro Linha-de-Semente",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:toldas:2",
+            "situacao": "Uma criança inventa uma planta impossível e pede outra ideia.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não cria espécie, alimento ou safra.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:toldas:3",
+          "nome": "Miniatura da Tolda Reversível",
+          "categoria": "miniatura",
+          "referencia_estetica": "estetica:lxxix:toldas:3",
+          "aparencia": "Cobertura de retalhos com duas faces decoradas.",
+          "materiais_propostos": "Tecido e hastes inertes",
+          "uso_narrativo": "Cenário de brinquedo.",
+          "proveniencia_candidata": "Nelo imagina faces para estações de uma história fictícia.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:toldas:1",
+            "nome": "Nelo Botão-de-Semente",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:toldas:3",
+            "situacao": "Escolher o lado que representa uma festa inventada.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não comprova abrigo, calendário ou impermeabilidade.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "origem": null,
+      "continuidade": "comunidade:lxxix:no",
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "referencia_direcao_artistica": "direcao:lxxix:no",
+      "paleta_editorial": [
+        "#51443B",
+        "#B8A37D",
+        "#577B80"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:no:1",
+          "nome": "Tess Ponta-de-Riso",
+          "identidade": "Goblin candidata, criadora de adornos",
+          "maneirismo": "Apaga a última linha se o desenho fica perfeito.",
+          "objetivo": "Oferecer presentes sem exigir retorno.",
+          "contradicao": "Interpreta recusa como crítica ao gosto.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:no:1",
+          "nome": "Jessa Trama-Aberta",
+          "referencia": "comunidade:lxxix:no",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:no:2",
+          "nome": "Mauro Ponta-Livre",
+          "referencia": "comunidade:lxxix:no",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:no:1",
+          "nome": "Pingente do Nó Aberto",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:no:1",
+          "aparencia": "Laço achatado com extremidades separadas, areia e verde-água.",
+          "materiais_propostos": "Madeira, cerâmica ou metal inerte",
+          "uso_narrativo": "Adorno sem função de amarração.",
+          "proveniencia_candidata": "Jessa poderia oferecê-lo como expressão pessoal de autonomia.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:no:1",
+            "nome": "Jessa Trama-Aberta",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:no:1",
+            "situacao": "Um interessado gosta do desenho, mas rejeita interpretação imposta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem símbolo oficial ou resistência comprovada.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:no:2",
+          "nome": "Faixa das Mãos Desiguais",
+          "categoria": "vestuario",
+          "referencia_estetica": "estetica:lxxix:no:2",
+          "aparencia": "Faixa segmentada com padrões diferentes e borda neutra.",
+          "materiais_propostos": "Tecido e linha",
+          "uso_narrativo": "Adorno individual ou compartilhado.",
+          "proveniencia_candidata": "Mauro poderia contribuir com segmentos discretos.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:no:2",
+            "nome": "Mauro Ponta-Livre",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:no:2",
+            "situacao": "Comprador exige assinatura exclusiva; consultar autores.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem propriedade coletiva ou identificação de refugiados.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:no:3",
+          "nome": "Jogo dos Vazios",
+          "categoria": "jogo",
+          "referencia_estetica": "estetica:lxxix:no:3",
+          "aparencia": "Tabuleiro de espaços negativos e peças de contorno incompleto.",
+          "materiais_propostos": "Suporte plano e fichas inertes",
+          "uso_narrativo": "Alternar peças para compor figuras sem fechar todos os vazios.",
+          "proveniencia_candidata": "Tess imagina que cada jogador possa terminar com figura diferente.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:no:1",
+            "nome": "Tess Ponta-de-Riso",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:no:3",
+            "situacao": "Inventar uma variante sem prêmio obrigatório.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não usar rede real ou impor regras culturais universais.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "origem": "povoamento:xlvi:thargrid-montanhas:04",
+      "continuidade": "comunidade:lxxix:gemas",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "referencia_direcao_artistica": "direcao:lxxix:gemas",
+      "paleta_editorial": [
+        "#222C3A",
+        "#716F8E",
+        "#C0B8AC"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:gemas:1",
+          "nome": "Olin Faceta-de-Bolso",
+          "identidade": "Svirfneblin candidato, apreciador de miniaturas",
+          "maneirismo": "Descreve primeiro o que não brilha.",
+          "objetivo": "Criar um jogo apreciável por mais de um meio.",
+          "contradicao": "Impacienta-se com interpretações secretas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:gemas:1",
+          "nome": "Durn Faceta-Mansa",
+          "referencia": "comunidade:lxxix:gemas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:gemas:2",
+          "nome": "Neli Pedra-sem-Brilho",
+          "referencia": "comunidade:lxxix:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:gemas:1",
+          "nome": "Broche da Gema Feia",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:gemas:1",
+          "aparencia": "Faceta fosca irregular, cinza e violeta.",
+          "materiais_propostos": "Pedra inerte ou substituto",
+          "uso_narrativo": "Adorno pessoal.",
+          "proveniencia_candidata": "Durn poderia preferir a ausência de brilho.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:gemas:1",
+            "nome": "Durn Faceta-Mansa",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:gemas:1",
+            "situacao": "Visitante despreza a peça e depois percebe que aprecia sua forma.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem mineração, gema valiosa ou material confirmado.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:gemas:2",
+          "nome": "Tabuleta dos Caminhos Inventados",
+          "categoria": "jogo",
+          "referencia_estetica": "estetica:lxxix:gemas:2",
+          "aparencia": "Placa de geometrias quebradas e pontos desconexos.",
+          "materiais_propostos": "Suporte inerte gravável",
+          "uso_narrativo": "Compor labirintos imaginários.",
+          "proveniencia_candidata": "Neli poderia demonstrar que geometria nem sempre é cartografia.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:gemas:2",
+            "nome": "Neli Pedra-sem-Brilho",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:gemas:2",
+            "situacao": "Comprador tenta obter mapa verdadeiro a partir do desenho.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Nenhuma passagem ou localização real codificada.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:gemas:3",
+          "nome": "Conta dos Três Relevos",
+          "categoria": "curiosidade",
+          "referencia_estetica": "estetica:lxxix:gemas:3",
+          "aparencia": "Peça compacta com três superfícies distintas.",
+          "materiais_propostos": "Argila, pedra ou equivalente inerte",
+          "uso_narrativo": "Apreciar diferenças por meio escolhido.",
+          "proveniencia_candidata": "Olin imagina oferecer uma forma compacta a um amigo.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:gemas:1",
+            "nome": "Olin Faceta-de-Bolso",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:gemas:3",
+            "situacao": "Um participante prefere descrição em vez de toque.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem impor sentidos ou capacidades.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:raizes",
+      "nome": "Oratório das Raízes Sem Nome",
+      "setor": "Ironwood",
+      "origem": "povoamento:xlvi:ironwood:05",
+      "continuidade": "comunidade:lxxix:raizes",
+      "povos_propostos": "Elfos, fadas, gnomos e criaturas vegetais sapientes propostas",
+      "referencia_direcao_artistica": "direcao:lxxix:raizes",
+      "paleta_editorial": [
+        "#2E4339",
+        "#8A7251",
+        "#B8B9A1"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:raizes:1",
+          "nome": "Fira Folha-de-Rascunho",
+          "identidade": "Fada candidata, ilustradora amadora",
+          "maneirismo": "Começa toda figura com uma linha interrompida.",
+          "objetivo": "Fazer retrato que agrade ao retratado.",
+          "contradicao": "Quer corrigir desenhos já considerados concluídos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:raizes:1",
+          "nome": "Arel Folha-Desigual",
+          "referencia": "comunidade:lxxix:raizes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:raizes:2",
+          "nome": "Mura Raiz-de-Canto",
+          "referencia": "comunidade:lxxix:raizes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:raizes:1",
+          "nome": "Caderno da Raiz Interrompida",
+          "categoria": "instrumento_artistico",
+          "referencia_estetica": "estetica:lxxix:raizes:1",
+          "aparencia": "Suportes com ramificações incompletas nas margens.",
+          "materiais_propostos": "Suporte de registro autorizado",
+          "uso_narrativo": "Guardar esboços ou descrições.",
+          "proveniencia_candidata": "Arel poderia usar margens para lembrar que rupturas não precisam ser escondidas.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:raizes:1",
+            "nome": "Arel Folha-Desigual",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:raizes:1",
+            "situacao": "Desenho incompleto convida o jogador a sugerir continuação.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem cura, memória vegetal ou segredo de rota.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:raizes:2",
+          "nome": "Retrato que Não Exige Poda",
+          "categoria": "obra_artistica",
+          "referencia_estetica": "estetica:lxxix:raizes:2",
+          "aparencia": "Forma vegetal individual com margens vazias.",
+          "materiais_propostos": "Suporte inerte autorizado",
+          "uso_narrativo": "Representar pessoa conforme sua escolha.",
+          "proveniencia_candidata": "Mura poderia orientar o retrato sem intervenção corporal.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:raizes:2",
+            "nome": "Mura Raiz-de-Canto",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:raizes:2",
+            "situacao": "Um visitante propõe retocar a imagem; a retratada decide.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não fixar anatomia ou retirar matéria viva.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:raizes:3",
+          "nome": "Moldura do Retorno Incompleto",
+          "categoria": "lembranca",
+          "referencia_estetica": "estetica:lxxix:raizes:3",
+          "aparencia": "Contorno entrelaçado e aberto num canto.",
+          "materiais_propostos": "Material inerte identificado",
+          "uso_narrativo": "Enquadrar imagem ou deixar espaço para criação futura.",
+          "proveniencia_candidata": "Fira poderia deixar o canto para uma imagem ainda não feita.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:raizes:1",
+            "nome": "Fira Folha-de-Rascunho",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:raizes:3",
+            "situacao": "Alguém pergunta se a abertura tem significado histórico; pode ser gosto.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem recuperação ecológica ou ocupação confirmada.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "origem": "povoamento:xlv:30",
+      "continuidade": "comunidade:lxxix:velorio",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "referencia_direcao_artistica": "direcao:lxxix:velorio",
+      "paleta_editorial": [
+        "#25252C",
+        "#8E9A9B",
+        "#B6A085"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:velorio:1",
+          "nome": "Edras Botão-de-Inverno",
+          "identidade": "Morto-vivo consciente candidato, colecionador de enfeites",
+          "maneirismo": "Nomeia cada acessório antes de imaginar sua forma.",
+          "objetivo": "Ter um objeto que não seja chamado de funerário.",
+          "contradicao": "Desconfia de presentes com histórias de morte.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:velorio:1",
+          "nome": "Varn Fivela-de-Outono",
+          "referencia": "comunidade:lxxix:velorio",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:velorio:2",
+          "nome": "Selma Véu-de-Amanhã",
+          "referencia": "comunidade:lxxix:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:velorio:1",
+          "nome": "Fivela do Dia Seguinte",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:velorio:1",
+          "aparencia": "Fivela de linhas limpas, cinza e bege.",
+          "materiais_propostos": "Metal ou equivalente inerte",
+          "uso_narrativo": "Acessório se compatível com usuário.",
+          "proveniencia_candidata": "Varn poderia escolhê-la como afirmação de gosto atual.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:velorio:1",
+            "nome": "Varn Fivela-de-Outono",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:velorio:1",
+            "situacao": "Um parente prefere joia antiga; Varn pode desejar novidade.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem preservação corporal, magia ou biografia definida.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:velorio:2",
+          "nome": "Retrato do Amanhã",
+          "categoria": "obra_artistica",
+          "referencia_estetica": "estetica:lxxix:velorio:2",
+          "aparencia": "Duas silhuetas abertas, uma voltada a espaço vazio.",
+          "materiais_propostos": "Suporte e pigmento por verificar",
+          "uso_narrativo": "Representar um desejo futuro.",
+          "proveniencia_candidata": "Selma poderia retratar alguém pelo que deseja ser.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:velorio:2",
+            "nome": "Selma Véu-de-Amanhã",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:velorio:2",
+            "situacao": "O retratado pede um detalhe inesperado.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem profecia, memória ou aparência biológica confirmada.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:velorio:3",
+          "nome": "Caixinha de Botões Improváveis",
+          "categoria": "lembranca",
+          "referencia_estetica": "estetica:lxxix:velorio:3",
+          "aparencia": "Estojo de botões incompatíveis em tons discretos.",
+          "materiais_propostos": "Materiais inertes identificados",
+          "uso_narrativo": "Colecionar e trocar enfeites por gosto.",
+          "proveniencia_candidata": "Edras imagina uma coleção sem obrigação memorial.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:velorio:1",
+            "nome": "Edras Botão-de-Inverno",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:velorio:3",
+            "situacao": "Seu botão favorito não tem história; inventar um nome.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não é relíquia ou objeto de culto confirmado.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:sombras",
+      "nome": "A Horta das Sombras Curtas",
+      "setor": "Caatinga",
+      "origem": "povoamento:xlvi:caatinga:03",
+      "continuidade": "comunidade:lxxix:sombras",
+      "povos_propostos": "Cactáceas sencientes propostas e cuidadores goblins temporários",
+      "referencia_direcao_artistica": "direcao:lxxix:sombras",
+      "paleta_editorial": [
+        "#777B45",
+        "#CFAC68",
+        "#C66D55"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:sombras:1",
+          "nome": "Tiko Contorno-de-Sol",
+          "identidade": "Goblin candidato, inventor de figuras vazadas",
+          "maneirismo": "Observa primeiro o espaço entre desenhos.",
+          "objetivo": "Fazer uma peça de que Tara goste sem exigir que pose.",
+          "contradicao": "Entusiasma-se demais com exposições.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:sombras:1",
+          "nome": "Tara Espinho-de-Pausa",
+          "referencia": "comunidade:lxxix:sombras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:sombras:2",
+          "nome": "Bibi Sombra-de-Telha",
+          "referencia": "comunidade:lxxix:sombras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:sombras:1",
+          "nome": "Quadro da Sombra Ausente",
+          "categoria": "obra_artistica",
+          "referencia_estetica": "estetica:lxxix:sombras:1",
+          "aparencia": "Contornos espinhosos abstratos e centro vazio.",
+          "materiais_propostos": "Suporte inerte e meio gráfico escolhido",
+          "uso_narrativo": "Contemplar formas imaginadas.",
+          "proveniencia_candidata": "Tara poderia escolher figura sem flores nem representação literal de seu corpo.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:sombras:1",
+            "nome": "Tara Espinho-de-Pausa",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:sombras:1",
+            "situacao": "Visitante pede preencher silhueta; a autora decide.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem inferir fotossíntese, sombra real ou anatomia.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:sombras:2",
+          "nome": "Adorno da Flor Inventada",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:sombras:2",
+          "aparencia": "Peça plana de cinco pétalas fictícias em tons terrosos.",
+          "materiais_propostos": "Argila, madeira ou equivalente inerte",
+          "uso_narrativo": "Adorno independente de organismo vivo.",
+          "proveniencia_candidata": "Bibi poderia substituir motivo que exigiria coleta.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:sombras:2",
+            "nome": "Bibi Sombra-de-Telha",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:sombras:2",
+            "situacao": "Um presente floral pode ou não agradar Tara.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não colher flores, brotos ou corpos.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:sombras:3",
+          "nome": "Cartas de Contornos Vazados",
+          "categoria": "jogo",
+          "referencia_estetica": "estetica:lxxix:sombras:3",
+          "aparencia": "Cartões com recortes abstratos combináveis.",
+          "materiais_propostos": "Suportes inertes adequados",
+          "uso_narrativo": "Compor figuras fictícias por meio escolhido.",
+          "proveniencia_candidata": "Tiko imagina brincar sem escolher modelos vivos.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:sombras:1",
+            "nome": "Tiko Contorno-de-Sol",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:sombras:3",
+            "situacao": "Criar figura e título, sem vencedor obrigatório.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem presumir iluminação, visão ou sentidos.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:areia",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "Caatinga",
+      "origem": "povoamento:xlvi:caatinga:05",
+      "continuidade": "comunidade:lxxix:areia",
+      "povos_propostos": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+      "referencia_direcao_artistica": "direcao:lxxix:areia",
+      "paleta_editorial": [
+        "#6A4937",
+        "#CEB48A",
+        "#4D7273"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:areia:1",
+          "nome": "Krik Pausa-de-Grão",
+          "identidade": "Insetoide sapiente candidato, apreciador de padrões",
+          "maneirismo": "Solicita confirmação antes de repetir composição.",
+          "objetivo": "Criar arte que não seja chamada de mensagem.",
+          "contradicao": "Rejeita padrões regulares mesmo quando os admira.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:areia:1",
+          "nome": "Kesh Intervalo-de-Areia",
+          "referencia": "comunidade:lxxix:areia",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:areia:2",
+          "nome": "Rikka Grão-Desigual",
+          "referencia": "comunidade:lxxix:areia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:areia:1",
+          "nome": "Disco dos Intervalos",
+          "categoria": "instrumento_artistico",
+          "referencia_estetica": "estetica:lxxix:areia:1",
+          "aparencia": "Disco com grupos assimétricos de relevos e regiões lisas.",
+          "materiais_propostos": "Matéria inerte identificada",
+          "uso_narrativo": "Compor superfícies ou descrever intervalos.",
+          "proveniencia_candidata": "Kesh poderia criar padrão sem instrução ou ordem.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:areia:1",
+            "nome": "Kesh Intervalo-de-Areia",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:areia:1",
+            "situacao": "Forasteiro interpreta obra como código.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem estabelecer vibração, idioma ou sentido universal.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:areia:2",
+          "nome": "Placa dos Grãos Desiguais",
+          "categoria": "curiosidade",
+          "referencia_estetica": "estetica:lxxix:areia:2",
+          "aparencia": "Placa de pontos espaçados de tamanhos distintos.",
+          "materiais_propostos": "Suporte inerte e material de relevo",
+          "uso_narrativo": "Apreciar padrões e criar variantes.",
+          "proveniencia_candidata": "Rikka poderia propor forma sem representar casta.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:areia:2",
+            "nome": "Rikka Grão-Desigual",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:areia:2",
+            "situacao": "Observador atribui posição social à peça.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não inferir anatomia, casta ou função social.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:areia:3",
+          "nome": "Caixa de Pausas",
+          "categoria": "jogo",
+          "referencia_estetica": "estetica:lxxix:areia:3",
+          "aparencia": "Estojo de peças abstratas para representar intervalos.",
+          "materiais_propostos": "Suportes inertes adaptáveis",
+          "uso_narrativo": "Organizar composição até alguém escolher parar.",
+          "proveniencia_candidata": "Krik imagina jogo sem decifração obrigatória.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:areia:1",
+            "nome": "Krik Pausa-de-Grão",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:areia:3",
+            "situacao": "Propor regra em meio acordado.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem presumir audição, escrita ou mecanismo.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "Costa Sul",
+      "origem": "povoamento:xlix:costa:02",
+      "continuidade": "comunidade:lxxix:sobrenomes",
+      "povos_propostos": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+      "referencia_direcao_artistica": "direcao:lxxix:sobrenomes",
+      "paleta_editorial": [
+        "#8F4E41",
+        "#365D63",
+        "#D2BB96"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:sobrenomes:1",
+          "nome": "Nara Dois-Retalhos",
+          "identidade": "Humana candidata, colecionadora doméstica",
+          "maneirismo": "Pergunta se o presente precisa ter história.",
+          "objetivo": "Ter objetos que não sejam prova de parentesco.",
+          "contradicao": "Exagera origens quando se empolga.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:sobrenomes:1",
+          "nome": "Gara Dois-Contrastes",
+          "referencia": "comunidade:lxxix:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:sobrenomes:2",
+          "nome": "Elio Bainha-de-Mar",
+          "referencia": "comunidade:lxxix:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:sobrenomes:1",
+          "nome": "Pano das Bordas Diferentes",
+          "categoria": "utensilio",
+          "referencia_estetica": "estetica:lxxix:sobrenomes:1",
+          "aparencia": "Pano com borda rubra e outra azul-esverdeada.",
+          "materiais_propostos": "Tecido e linha",
+          "uso_narrativo": "Cobertura leve ou decoração se adequada.",
+          "proveniencia_candidata": "Gara poderia apreciar contrastes sem escolher lado familiar.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:sobrenomes:1",
+            "nome": "Gara Dois-Contrastes",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:sobrenomes:1",
+            "situacao": "Parente quer remover uma borda; consultar usuário.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem linhagem, uso sanitário ou propriedade comprovados.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:sobrenomes:2",
+          "nome": "Medalhão sem Sobrenome",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:sobrenomes:2",
+          "aparencia": "Pequeno medalhão sem brasão, duas linhas livres.",
+          "materiais_propostos": "Metal ou madeira inerte",
+          "uso_narrativo": "Adorno de gosto pessoal.",
+          "proveniencia_candidata": "Elio poderia escolher forma sem emblema de família.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:sobrenomes:2",
+            "nome": "Elio Bainha-de-Mar",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:sobrenomes:2",
+            "situacao": "Visitante interpreta ausência de brasão como ruptura.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem herança, emblema ou culpa coletiva.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:sobrenomes:3",
+          "nome": "Caixa dos Presentes sem História",
+          "categoria": "lembranca",
+          "referencia_estetica": "estetica:lxxix:sobrenomes:3",
+          "aparencia": "Estojo com divisórias e motivos contrastantes.",
+          "materiais_propostos": "Madeira ou suporte inerte",
+          "uso_narrativo": "Guardar lembranças sem exigir relato pessoal.",
+          "proveniencia_candidata": "Nara imagina divisória para objetos que ninguém quer explicar.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:sobrenomes:1",
+            "nome": "Nara Dois-Retalhos",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:sobrenomes:3",
+            "situacao": "Aceitar ou recusar presente sem pressionar doador.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Silêncio não prova titularidade; origem material ainda importa.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "origem": "comunidade:xlvii:submersa:02",
+      "continuidade": "comunidade:lxxix:limo",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "referencia_direcao_artistica": "direcao:lxxix:limo",
+      "paleta_editorial": [
+        "#241F37",
+        "#52646A",
+        "#9E5A58"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:limo:1",
+          "nome": "Odris Espiral-de-Névoa",
+          "identidade": "Abissal marinho candidato, apreciador de formas",
+          "maneirismo": "Pergunta se uma forma é apenas forma.",
+          "objetivo": "Ter peça apreciada sem interpretação sacerdotal.",
+          "contradicao": "Rejeita até leituras religiosas voluntárias quando impaciente.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:limo:1",
+          "nome": "Uldra Limo-de-Véu",
+          "referencia": "comunidade:lxxix:limo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:limo:2",
+          "nome": "Neris Maré-de-Fora",
+          "referencia": "comunidade:lxxix:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:limo:1",
+          "nome": "Espiral sem Altar",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:limo:1",
+          "aparencia": "Volutas densas, referência rubra e escura.",
+          "materiais_propostos": "Material inerte compatível com meio por verificar",
+          "uso_narrativo": "Adorno ou contemplação.",
+          "proveniencia_candidata": "Uldra poderia criar composição não devocional.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:limo:1",
+            "nome": "Uldra Limo-de-Véu",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:limo:1",
+            "situacao": "Sacerdote reivindica sentido sagrado; discutir intenção e risco.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem sinal divino, magia ou origem demoníaca.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:limo:2",
+          "nome": "Dupla Face de Maré",
+          "categoria": "lembranca",
+          "referencia_estetica": "estetica:lxxix:limo:2",
+          "aparencia": "Duas superfícies, uma densa e outra aberta.",
+          "materiais_propostos": "Suporte inerte identificado",
+          "uso_narrativo": "Representar pertencimentos diferentes.",
+          "proveniencia_candidata": "Neris poderia imaginar lembrança de possibilidades, não de viagem ocorrida.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:limo:2",
+            "nome": "Neris Maré-de-Fora",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:limo:2",
+            "situacao": "Interlocutor exige escolher lado verdadeiro.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem transformação, migração ou resistência subaquática.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:limo:3",
+          "nome": "Figuras da Profundidade Inventada",
+          "categoria": "brinquedo",
+          "referencia_estetica": "estetica:lxxix:limo:3",
+          "aparencia": "Pequenas formas abstratas sem espécies identificáveis.",
+          "materiais_propostos": "Suporte inerte adequado ao meio",
+          "uso_narrativo": "Inventar fábulas sobre objetos e paisagens.",
+          "proveniencia_candidata": "Odris imagina figuras sem divindades ou monstros reais.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:limo:1",
+            "nome": "Odris Espiral-de-Névoa",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:limo:3",
+            "situacao": "Visitante inventa animal impossível em ficção.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não cria criatura, entidade ou ecologia.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "origem": "comunidade:xlvii:submersa:07",
+      "continuidade": "comunidade:lxxix:corais",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "referencia_direcao_artistica": "direcao:lxxix:corais",
+      "paleta_editorial": [
+        "#245C65",
+        "#75B5AD",
+        "#E2A98A"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:corais:1",
+          "nome": "Tir Ramo-de-Sossego",
+          "identidade": "Tritão candidato, colecionador de composições",
+          "maneirismo": "Deixa parte da obra sem título.",
+          "objetivo": "Ter coleção sem função militar.",
+          "contradicao": "Confunde minimalismo com superioridade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:corais:1",
+          "nome": "Talen Ramo-de-Areia",
+          "referencia": "comunidade:lxxix:corais",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:corais:2",
+          "nome": "Saira Maré-de-Vazio",
+          "referencia": "comunidade:lxxix:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:corais:1",
+          "nome": "Broche do Recife Desenhado",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:corais:1",
+          "aparencia": "Ramificação aberta azul-esverdeada e pêssego.",
+          "materiais_propostos": "Material inerte, sem coral vivo",
+          "uso_narrativo": "Adorno se compatível com usuário.",
+          "proveniencia_candidata": "Talen poderia criar alternativa a emblema militar.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:corais:1",
+            "nome": "Talen Ramo-de-Areia",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:corais:1",
+            "situacao": "Autoridade quer adotar motivo como insígnia.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem confirmar recife, coleta ou autoridade comum.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:corais:2",
+          "nome": "Moldura de Água Imaginada",
+          "categoria": "obra_artistica",
+          "referencia_estetica": "estetica:lxxix:corais:2",
+          "aparencia": "Contorno leve com grandes aberturas.",
+          "materiais_propostos": "Suporte inerte compatível por verificar",
+          "uso_narrativo": "Enquadrar imagem ou apreciar vazio.",
+          "proveniencia_candidata": "Saira poderia deixar o ambiente fora da obra.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:corais:2",
+            "nome": "Saira Maré-de-Vazio",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:corais:2",
+            "situacao": "Patrono quer preencher cada espaço.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem corrente, pressão, iluminação ou efeito na água.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:corais:3",
+          "nome": "Conjunto dos Ramos Separados",
+          "categoria": "jogo",
+          "referencia_estetica": "estetica:lxxix:corais:3",
+          "aparencia": "Peças ramificadas que não precisam encaixar.",
+          "materiais_propostos": "Material inerte, sem coral vivo",
+          "uso_narrativo": "Criar composições por meio acordado.",
+          "proveniencia_candidata": "Tir imagina jogo sem figura final única.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:corais:1",
+            "nome": "Tir Ramo-de-Sossego",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:corais:3",
+            "situacao": "Deixar composição incompleta ou propor versões distintas.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem mecanismo comprovado ou símbolo político.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:tintas",
+      "nome": "A Vila das Tintas de Polvo",
+      "setor": "Águas Azuis",
+      "origem": "comunidade:xlvii:submersa:10",
+      "continuidade": "comunidade:lxxix:tintas",
+      "povos_propostos": "Polvos inteligentes de sociedade própria, espécie proposta",
+      "referencia_direcao_artistica": "direcao:lxxix:tintas",
+      "paleta_editorial": [
+        "#343C63",
+        "#E19A5E",
+        "#A5D2C5"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:tintas:1",
+          "nome": "Ilo Borda-de-Sol",
+          "identidade": "Polvo sapiente candidato, colecionador de versões",
+          "maneirismo": "Pergunta se pode reproduzir antes de pedir cópia.",
+          "objetivo": "Ter coleção que não vire dicionário cromático.",
+          "contradicao": "Confunde crítica estética com pedido de tradução.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:tintas:1",
+          "nome": "Omi Mancha-de-Sol",
+          "referencia": "comunidade:lxxix:tintas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:tintas:2",
+          "nome": "Suo Borda-de-Névoa",
+          "referencia": "comunidade:lxxix:tintas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:tintas:1",
+          "nome": "Quadro de Contrastes Livres",
+          "categoria": "obra_artistica",
+          "referencia_estetica": "estetica:lxxix:tintas:1",
+          "aparencia": "Campos cromáticos abertos, referência laranja e azul.",
+          "materiais_propostos": "Suporte inerte e meio gráfico por verificar",
+          "uso_narrativo": "Apreciar contrastes sem traduzir instruções.",
+          "proveniencia_candidata": "Omi poderia criar obra para ser apreciada, não obedecida.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:tintas:1",
+            "nome": "Omi Mancha-de-Sol",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:tintas:1",
+            "situacao": "Comprador procura mensagem militar.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem pigmento corporal, idioma ou visão universal.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:tintas:2",
+          "nome": "Moldura das Bordas Soltas",
+          "categoria": "instrumento_artistico",
+          "referencia_estetica": "estetica:lxxix:tintas:2",
+          "aparencia": "Contornos abertos com versões desenhadas ou partes móveis candidatas.",
+          "materiais_propostos": "Material inerte adequado ao meio",
+          "uso_narrativo": "Organizar apresentação quando suporte adequado.",
+          "proveniencia_candidata": "Suo poderia preferir enquadramentos diferentes.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:tintas:2",
+            "nome": "Suo Borda-de-Névoa",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:tintas:2",
+            "situacao": "Autor deseja alterar a apresentação depois de um convite.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem mecanismo, flutuabilidade ou exposição corporal confirmados.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:tintas:3",
+          "nome": "Álbum das Versões Discordantes",
+          "categoria": "lembranca",
+          "referencia_estetica": "estetica:lxxix:tintas:3",
+          "aparencia": "Conjunto de registros de variantes sem versão final obrigatória.",
+          "materiais_propostos": "Suportes e método de registro por verificar",
+          "uso_narrativo": "Guardar reproduções autorizadas.",
+          "proveniencia_candidata": "Ilo imagina coleção em que cada autor decide divulgação.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:tintas:1",
+            "nome": "Ilo Borda-de-Sol",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:tintas:3",
+            "situacao": "Uma versão pode ser retirada por solicitação do autor.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem direito automático de reprodução, gramática ou arquivo existente.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "origem": "povoamento-proposto:ateliê-das-mascaras",
+      "continuidade": "comunidade:lxxix:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "referencia_direcao_artistica": "direcao:lxxix:mascaras",
+      "paleta_editorial": [
+        "#291F38",
+        "#BDA36C",
+        "#9C445E"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:mascaras:1",
+          "nome": "Vela Agulha-de-Sombra",
+          "identidade": "Humana candidata, desenhista de acessórios",
+          "maneirismo": "Nomeia trajes antes de escolher usuário.",
+          "objetivo": "Ter objeto belo que não pertença à Corte.",
+          "contradicao": "Esconde ideias mesmo de colaboradores.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:mascaras:1",
+          "nome": "Rhel Seda-de-Cinza",
+          "referencia": "comunidade:lxxix:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:mascaras:2",
+          "nome": "Mara Bainha-de-Fenda",
+          "referencia": "comunidade:lxxix:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:mascaras:1",
+          "nome": "Máscara de Acabamento Duplo",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:mascaras:1",
+          "aparencia": "Face polida e face com junção aparente, assimétricas.",
+          "materiais_propostos": "Tecido e suporte por verificar",
+          "uso_narrativo": "Adorno ou peça teatral se adequada.",
+          "proveniencia_candidata": "Rhel poderia propor contraste de luxo e trabalho visível.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:mascaras:1",
+            "nome": "Rhel Seda-de-Cinza",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:mascaras:1",
+            "situacao": "Cliente exige apagar marca de autoria.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem glamour, disfarce eficaz ou protocolo.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:mascaras:2",
+          "nome": "Bainha de Assinatura Oculta",
+          "categoria": "vestuario",
+          "referencia_estetica": "estetica:lxxix:mascaras:2",
+          "aparencia": "Faixa discreta com motivo interior escolhido pela autora.",
+          "materiais_propostos": "Tecido e linha",
+          "uso_narrativo": "Detalhe de traje, não registro jurídico.",
+          "proveniencia_candidata": "Mara poderia projetá-la para peça pessoal.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:mascaras:2",
+            "nome": "Mara Bainha-de-Fenda",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:mascaras:2",
+            "situacao": "Patrono exige descobrir quem fez a marca; preservar escolha e risco.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem produção, autoria registrada ou segurança sob coerção.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:mascaras:3",
+          "nome": "Leque sem Audiência",
+          "categoria": "curiosidade",
+          "referencia_estetica": "estetica:lxxix:mascaras:3",
+          "aparencia": "Peça dobrável imaginada em violeta, dourado fosco e rubro.",
+          "materiais_propostos": "Suportes inertes e tecido",
+          "uso_narrativo": "Acessório pessoal ou teatral se adequado.",
+          "proveniencia_candidata": "Vela imagina figurino para quem não quer apresentar-se à Corte.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:mascaras:1",
+            "nome": "Vela Agulha-de-Sombra",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:mascaras:3",
+            "situacao": "Aventureiro propõe cena cômica privada; consultar a autora.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem articulação funcional, magia ou liberdade de recusa presumida.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:cercas",
+      "nome": "Campos das Cercas Relutantes",
+      "setor": "Grama-Cortada",
+      "origem": null,
+      "continuidade": "comunidade:lxxix:cercas",
+      "povos_propostos": "Hobbits herdeiros, agricultores e reparadores de cercas",
+      "referencia_direcao_artistica": "direcao:lxxix:cercas",
+      "paleta_editorial": [
+        "#596843",
+        "#BB8655",
+        "#E8D4AB"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:cercas:1",
+          "nome": "Bela Tábua-de-Riso",
+          "identidade": "Hobbit candidata, colecionadora de miniaturas",
+          "maneirismo": "Acrescenta curvas onde esperam retas.",
+          "objetivo": "Montar casa de brinquedo sem modelo real.",
+          "contradicao": "Ofende-se quando chamam miniatura de planta.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:cercas:1",
+          "nome": "Pella Cerca-de-Riso",
+          "referencia": "comunidade:lxxix:cercas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:cercas:2",
+          "nome": "Borin Tábua-de-Festa",
+          "referencia": "comunidade:lxxix:cercas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:cercas:1",
+          "nome": "Casa de Três Portas Inúteis",
+          "categoria": "miniatura",
+          "referencia_estetica": "estetica:lxxix:cercas:1",
+          "aparencia": "Casa impossível com portas desencontradas e linhas curvas.",
+          "materiais_propostos": "Madeira, argila ou papel inerte",
+          "uso_narrativo": "Brinquedo ou decoração fictícia.",
+          "proveniencia_candidata": "Pella poderia inventá-la para divertir visitantes.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:cercas:1",
+            "nome": "Pella Cerca-de-Riso",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:cercas:1",
+            "situacao": "Dar função absurda a uma das portas.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem construção, propriedade ou acesso real.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:cercas:2",
+          "nome": "Copo da Borda que Não Fecha",
+          "categoria": "utensilio",
+          "referencia_estetica": "estetica:lxxix:cercas:2",
+          "aparencia": "Copo com motivo aberto na superfície, sem furo adicional.",
+          "materiais_propostos": "Cerâmica ou outro material adequado",
+          "uso_narrativo": "Recipiente se material e condição permitirem.",
+          "proveniencia_candidata": "Borin poderia desenhar contorno incompleto sem prejudicar função.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:cercas:2",
+            "nome": "Borin Tábua-de-Festa",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:cercas:2",
+            "situacao": "Vizinho interpreta padrão como divisa.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem potabilidade, estanqueidade ou propriedade confirmadas.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:cercas:3",
+          "nome": "Cercadinho de Bolso",
+          "categoria": "brinquedo",
+          "referencia_estetica": "estetica:lxxix:cercas:3",
+          "aparencia": "Pequenas ripas de formas desencontradas.",
+          "materiais_propostos": "Material inerte adequado aos participantes",
+          "uso_narrativo": "Compor cercados fictícios ou figuras.",
+          "proveniencia_candidata": "Bela imagina jogo em que nada precisa ser cercado.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:cercas:1",
+            "nome": "Bela Tábua-de-Riso",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:cercas:3",
+            "situacao": "Criar forma aberta e inventar finalidade.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem cerca real, disputa de terra ou escala.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:flores",
+      "nome": "O Jardim das Flores que Escutam",
+      "setor": "Cauda",
+      "origem": "comunidade:xlvii:cauda:06",
+      "continuidade": "comunidade:lxxix:flores",
+      "povos_propostos": "Plantas conscientes e polinizadores inteligentes propostos",
+      "referencia_direcao_artistica": "direcao:lxxix:flores",
+      "paleta_editorial": [
+        "#43354D",
+        "#B66B91",
+        "#8DAD83"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:flores:1",
+          "nome": "Piri Voo-de-Rascunho",
+          "identidade": "Polinizador inteligente candidato, apreciador de miniaturas",
+          "maneirismo": "Pergunta se uma figura pode ser desfeita.",
+          "objetivo": "Criar sem tratar pessoas como ornamento.",
+          "contradicao": "Presume que todos gostam de espaços vazios.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:flores:1",
+          "nome": "Lira Broto-sem-Moldura",
+          "referencia": "comunidade:lxxix:flores",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:flores:2",
+          "nome": "Fenn Pólen-de-Fábula",
+          "referencia": "comunidade:lxxix:flores",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:flores:1",
+          "nome": "Retrato de Centro Ausente",
+          "categoria": "obra_artistica",
+          "referencia_estetica": "estetica:lxxix:flores:1",
+          "aparencia": "Composição floral abstrata sem figura central.",
+          "materiais_propostos": "Suporte inerte e meio consentido",
+          "uso_narrativo": "Representar pessoa sem exigir deslocamento.",
+          "proveniencia_candidata": "Lira poderia orientar imagem sem ocupar destaque.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:flores:1",
+            "nome": "Lira Broto-sem-Moldura",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:flores:1",
+            "situacao": "Nobre quer pôr uma pessoa vegetal no centro; consultar sua vontade.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem floração, anatomia ou presença física.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:flores:2",
+          "nome": "Jardim de Bolso Imaginário",
+          "categoria": "miniatura",
+          "referencia_estetica": "estetica:lxxix:flores:2",
+          "aparencia": "Formas não vivas com espaços livres e volumes estilizados.",
+          "materiais_propostos": "Material inerte identificado",
+          "uso_narrativo": "Variar paisagens fictícias.",
+          "proveniencia_candidata": "Fenn poderia criar jardim sem fixar moradores em posições.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:flores:2",
+            "nome": "Fenn Pólen-de-Fábula",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:flores:2",
+            "situacao": "Comprador pede figuras vivas no lugar das miniaturas.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem jardim, iluminação ou polinização confirmados.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:flores:3",
+          "nome": "Broche da Flor que Não Foi Colhida",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:flores:3",
+          "aparencia": "Motivo floral abstrato rosa e verde.",
+          "materiais_propostos": "Argila, metal ou equivalente inerte",
+          "uso_narrativo": "Adorno sem matéria viva.",
+          "proveniencia_candidata": "Piri imagina oferecê-lo a quem aprecia forma sem querer colher.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:flores:1",
+            "nome": "Piri Voo-de-Rascunho",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:flores:3",
+            "situacao": "Pessoa quer substituir peça por broto verdadeiro.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Não coletar corpos, sementes ou pigmentos.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxx:discordia",
+      "nome": "As Salas da Discórdia Azul",
+      "setor": "Cauda",
+      "origem": "comunidade:xlvii:cauda:08",
+      "continuidade": "comunidade:lxxix:discordia",
+      "povos_propostos": "Famílias de meio-demônios, humanos e desertores feéricos",
+      "referencia_direcao_artistica": "direcao:lxxix:discordia",
+      "paleta_editorial": [
+        "#30394D",
+        "#A45B55",
+        "#D5C4A6"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxx:discordia:1",
+          "nome": "Teren Linha-de-Véspera",
+          "identidade": "Humano candidato, colecionador de retratos",
+          "maneirismo": "Pergunta como alguém quer aparecer antes de desenhar.",
+          "objetivo": "Criar lembrança sem prova de inocência ou culpa.",
+          "contradicao": "Tem dificuldade de aceitar recusa de retrato.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:discordia:1",
+          "nome": "Riva Azul-de-Fenda",
+          "referencia": "comunidade:lxxix:discordia",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxix:discordia:2",
+          "nome": "Eran Véspera-de-Pano",
+          "referencia": "comunidade:lxxix:discordia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "objetos_candidatos": [
+        {
+          "id": "objeto:lxxx:discordia:1",
+          "nome": "Pingente dos Dois Contornos",
+          "categoria": "adorno",
+          "referencia_estetica": "estetica:lxxix:discordia:1",
+          "aparencia": "Linhas sobrepostas de cores distintas, sem emblema.",
+          "materiais_propostos": "Metal ou material inerte",
+          "uso_narrativo": "Adorno escolhido pelo usuário.",
+          "proveniencia_candidata": "Riva poderia expressar gosto sem símbolo de linhagem.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:discordia:1",
+            "nome": "Riva Azul-de-Fenda",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:discordia:1",
+            "situacao": "Observador acusa portador pelo motivo; distinguir aparência de evidência.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem poder, marca demoníaca ou filiação.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:discordia:2",
+          "nome": "Pano da Véspera sem Brasão",
+          "categoria": "vestuario",
+          "referencia_estetica": "estetica:lxxix:discordia:2",
+          "aparencia": "Faixa de contraste discreto, sem insígnia.",
+          "materiais_propostos": "Tecido e linha",
+          "uso_narrativo": "Acessório ou decoração.",
+          "proveniencia_candidata": "Eran poderia escolher forma que não peça absolvição.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxix:discordia:2",
+            "nome": "Eran Véspera-de-Pano",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:discordia:2",
+            "situacao": "Conhecido exige sinal público de reconciliação.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem perdão, crime, guarnição ou biografia nova.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "objeto:lxxx:discordia:3",
+          "nome": "Porta-Retratos de Versões Abertas",
+          "categoria": "lembranca",
+          "referencia_estetica": "estetica:lxxix:discordia:3",
+          "aparencia": "Moldura com dois espaços independentes.",
+          "materiais_propostos": "Suporte inerte identificado",
+          "uso_narrativo": "Guardar imagens consentidas sem exigir acordo.",
+          "proveniencia_candidata": "Teren imagina retirar uma imagem sem destruir a outra.",
+          "vinculo_pessoal": {
+            "pessoa_id": "pessoa:lxxx:discordia:1",
+            "nome": "Teren Linha-de-Véspera",
+            "tipo": "possivel_criador_ou_interessado",
+            "posse_confirmada": false,
+            "autoria_confirmada": false
+          },
+          "gancho": {
+            "id": "cena:lxxx:discordia:3",
+            "situacao": "Duas pessoas preferem versões divergentes; aceitar separação.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "limite": "Sem parentesco, reconciliação ou posse de imagem confirmados.",
+          "existencia_confirmada": false,
+          "fabricacao_confirmada": false,
+          "propriedades_verificadas": false,
+          "magia_confirmada": false,
+          "preco": null,
+          "moeda": null,
+          "peso": null,
+          "dimensoes": null,
+          "raridade_mecanica": null,
+          "efeito_mecanico": null,
+          "quantidade": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxx:1",
+      "nome": "Valor narrativo não é valor comercial",
+      "regra": "Preço, moeda e raridade ficam nulos."
+    },
+    {
+      "id": "principio:lxxx:2",
+      "nome": "Possibilidade não é posse",
+      "regra": "NPC vinculado não é dono confirmado."
+    },
+    {
+      "id": "principio:lxxx:3",
+      "nome": "Proveniência não é evento",
+      "regra": "História candidata permanece condicional."
+    },
+    {
+      "id": "principio:lxxx:4",
+      "nome": "Objeto não é corpo",
+      "regra": "Não apropriar matéria viva ou sapiente."
+    },
+    {
+      "id": "principio:lxxx:5",
+      "nome": "Descrição não é função testada",
+      "regra": "Forma não confirma desempenho ou segurança."
+    },
+    {
+      "id": "principio:lxxx:6",
+      "nome": "Não precisa ser mágico",
+      "regra": "Valor narrativo não exige bônus."
+    },
+    {
+      "id": "principio:lxxx:7",
+      "nome": "Presente não é dívida",
+      "regra": "Oferta e recusa não geram obrigação automática."
+    },
+    {
+      "id": "principio:lxxx:8",
+      "nome": "Inventário não é direito de saque",
+      "regra": "Considerar consentimento e custódia."
+    },
+    {
+      "id": "principio:lxxx:9",
+      "nome": "Paleta não é material",
+      "regra": "Cores são propostas editoriais."
+    },
+    {
+      "id": "principio:lxxx:10",
+      "nome": "Catálogo não é instanciação",
+      "regra": "ID não cria item em campanha."
+    },
+    {
+      "id": "principio:lxxx:11",
+      "nome": "Ficção não é história",
+      "regra": "Miniaturas não confirmam lugares ou espécies."
+    },
+    {
+      "id": "principio:lxxx:12",
+      "nome": "Integração explícita",
+      "regra": "Null significa indefinido, não zero; não exportar automaticamente."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxx:1",
+      "pergunta": "O objeto é conhecido no cânone ou é proposta?"
+    },
+    {
+      "id": "checagem:lxxx:2",
+      "pergunta": "Quem quer criá-lo, usá-lo ou guardá-lo?"
+    },
+    {
+      "id": "checagem:lxxx:3",
+      "pergunta": "O vínculo é interesse, autoria ou posse confirmada?"
+    },
+    {
+      "id": "checagem:lxxx:4",
+      "pergunta": "Os materiais são adequados ao ambiente e usuário?"
+    },
+    {
+      "id": "checagem:lxxx:5",
+      "pergunta": "É possível interagir sem adquirir ou destruir?"
+    },
+    {
+      "id": "checagem:lxxx:6",
+      "pergunta": "A história foi vivida ou é condicional?"
+    },
+    {
+      "id": "checagem:lxxx:7",
+      "pergunta": "Que informação requer autorização?"
+    },
+    {
+      "id": "checagem:lxxx:8",
+      "pergunta": "Que campos mecânicos precisam de decisão antes de exportar?"
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXXI sugerido: As mesas da Carcaça — desenvolver alimentação, cozinha, sabores, bebidas não necessariamente alcoólicas, refeições de celebração, utensílios, partilha e tabus, distinguindo culinária proposta de ingredientes, metabolismo, abastecimento e segurança efetivamente estabelecidos."
+}
