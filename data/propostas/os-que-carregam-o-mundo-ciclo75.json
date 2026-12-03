@@ -1,0 +1,1742 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo75:transporte-trabalho",
+  "titulo": "Ciclo LXXV — Os que carregam o mundo",
+  "data_registro": "2026-12-03",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Mobilidade depende de trabalho, ambiente, equipamento, cuidado, autonomia e poder; troca proposta não comprova deslocamento.",
+  "fontes": [
+    "data/propostas/circulacao-recursos-trocas-credito-ciclo74.json",
+    "docs/CIRCULACAO_RECURSOS_TROCAS_CREDITO_CICLO74.md"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 12,
+    "assentamentos_novos": 0,
+    "praticas_candidatas": 36,
+    "personagens_ineditos": 24,
+    "personagens_retornados": 24,
+    "cenas_nao_ocorridas": 24,
+    "principios_materiais": 12,
+    "etapas_de_preparacao": 8,
+    "interfaces_hipoteticas": 12,
+    "novas_rotas": 0,
+    "novas_especies": 0,
+    "deslocamentos_confirmados": 0
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxv:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "Thargrid",
+      "origem": "povoamento:xlvi:thargrid-montanhas:03",
+      "continuidade": "comunidade:lxxiv:forjas",
+      "povos_propostos": "Gigantes do fogo e anões metalúrgicos propostos, trabalhadores de outras linhagens",
+      "base_anterior": "Forjas de gigantes do fogo, anões metalúrgicos e trabalhadores de outras linhagens, com bancadas em escalas corporais distintas. A câmara de mestres alternada e o dissenso são anteriores; a cavidade não tem coordenadas nem ventilação comprovada.",
+      "eixo": "O peso tem tamanho e dono",
+      "tese": "Escalas corporais distintas alteram o manuseio, não a autonomia de quem trabalha.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:forjas:1",
+          "nome": "Berço de peça desmontável",
+          "referencia_troca": "troca:lxxiv:forjas:1",
+          "proposta": "Suporte removível candidato para peças de formato conhecido.",
+          "dependencias": "Avaliar massa, geometria, material e espaço de passagem.",
+          "contradicao": "Comprador exige entrega inteira sem verificar dimensões.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:forjas:2",
+          "nome": "Retorno da carga rejeitada",
+          "referencia_troca": "troca:lxxiv:forjas:2",
+          "proposta": "Separar peças recuperáveis de material desconhecido antes de transportar.",
+          "dependencias": "Identificar origem, risco, destino e contenção.",
+          "contradicao": "Fornecedor joga custo de retorno sobre carregadores.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:forjas:3",
+          "nome": "Passagem de mão em mão",
+          "referencia_troca": "troca:lxxiv:forjas:3",
+          "proposta": "Revezamento candidato entre equipes de portes diferentes, com sinais de parada acordados.",
+          "dependencias": "Avaliar força individual, calor, superfície e fadiga.",
+          "contradicao": "Mestre trata gigante como substituto de equipamento.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:forjas:1",
+          "nome": "Ragna Cunha-Solta",
+          "identidade": "Anã candidata, conferente de peças",
+          "gesto": "Desenha a silhueta da peça antes de discutir entrega.",
+          "objetivo": "Reunir ferramentas próprias.",
+          "contradicao": "Tem vergonha de admitir erro de avaliação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:forjas:2",
+          "nome": "Volgar Ombro-de-Cinza",
+          "identidade": "Gigante do fogo candidato, carregador",
+          "gesto": "Coleciona histórias de coisas leves que ninguém conseguiu carregar.",
+          "objetivo": "Construir brinquedos para pessoas menores.",
+          "contradicao": "Aceita peso excessivo para preservar sua fama.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:forjas:1",
+          "nome": "Kelda Três-Rebites",
+          "referencia": "comunidade:lxxiv:forjas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:forjas:2",
+          "nome": "Rudek Brasa-de-Bolso",
+          "referencia": "comunidade:lxxiv:forjas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:forjas:1",
+          "nome": "A peça maior que a passagem",
+          "situacao": "Uma encomenda hipotética parece não caber no acesso.",
+          "escolhas": "Ragna e Rudek podem conferir dimensões, renegociar ou propor desmontagem.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:forjas:2",
+          "nome": "O ombro do gigante",
+          "situacao": "Um mestre quer substituir toda a equipe por Volgar.",
+          "escolhas": "Kelda e os carregadores podem contestar a tarefa e avaliar alternativas.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:sinos",
+      "nome": "Casa dos Sinos sem Badalo",
+      "setor": "Rio Ancestral",
+      "origem": "povoamento:xlv:17",
+      "continuidade": "comunidade:lxxiv:sinos",
+      "povos_propostos": "Gnomos mecânicos e cuidadores de pequenas criaturas sinantrópicas",
+      "base_anterior": "Oficina colegiada de gnomos mecânicos com aparelhos ópticos e ressonadores candidatos. Alertas por vibração e pausa já foram propostos, mas sua cobertura, energia e transmissão real não foram demonstradas.",
+      "eixo": "Mensagens também são carga",
+      "tese": "Enviar um aviso não garante que seu receptor o compreenda.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:sinos:1",
+          "nome": "Caixa para peças delicadas",
+          "referencia_troca": "troca:lxxiv:sinos:1",
+          "proposta": "Embalagem candidata com divisórias e registro de condição.",
+          "dependencias": "Verificar fragilidade, fixação e meio de transporte.",
+          "contradicao": "Vendedor prefere aparência à proteção.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:sinos:2",
+          "nome": "Passagem de custódia",
+          "referencia_troca": "troca:lxxiv:sinos:2",
+          "proposta": "Registro limitado de entrega e estado dos componentes.",
+          "dependencias": "Separar identificação de peça e dados de usuários.",
+          "contradicao": "Depositante exige nomes de moradores.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:sinos:3",
+          "nome": "Mensagem por mais de um sentido",
+          "referencia_troca": "troca:lxxiv:sinos:3",
+          "proposta": "Mensageiro candidato combina gesto, sinal ou registro conforme receptor.",
+          "dependencias": "Não presumir código universal, alcance, alfabetização ou rota.",
+          "contradicao": "Contratante exige confirmação sem consultar destinatário.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:sinos:1",
+          "nome": "Eli Campainha-Embrulhada",
+          "identidade": "Gnomo candidato, embalador",
+          "gesto": "Pousa a mão no objeto antes de fechar a caixa.",
+          "objetivo": "Criar um teatro de mecanismos.",
+          "contradicao": "Protege tão bem os objetos que dificulta inspeção.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:sinos:2",
+          "nome": "Mira Passo-de-Eco",
+          "identidade": "Gnoma candidata, mensageira",
+          "gesto": "Repete pedidos com suas palavras e espera correção.",
+          "objetivo": "Entregar mensagens inteligíveis.",
+          "contradicao": "Confia demais em quem usa seus sinais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:sinos:1",
+          "nome": "Pim Olho-de-Latão",
+          "referencia": "comunidade:lxxiv:sinos",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:sinos:2",
+          "nome": "Nali Fecho-de-Nuvem",
+          "referencia": "comunidade:lxxiv:sinos",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:sinos:1",
+          "nome": "A caixa que não pode ser aberta",
+          "situacao": "Um comprador exige transportar componente lacrado sem inspeção.",
+          "escolhas": "Pim e Eli podem negociar custódia ou recusar.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:sinos:2",
+          "nome": "O aviso recebido errado",
+          "situacao": "Dois usuários interpretam uma mensagem de teste de modos distintos.",
+          "escolhas": "Mira e Nali podem revisar o código sem confirmar rede de comunicação.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:horta",
+      "nome": "Horta dos Anéis de Cinza",
+      "setor": "Eldroth",
+      "origem": "povoamento:xlv:27",
+      "continuidade": "comunidade:lxxiv:horta",
+      "povos_propostos": "Miconídeos propostos e viajantes que não compartilham sua linguagem química",
+      "base_anterior": "Horta de miconídeos e viajantes com linguagem química não necessariamente compartilhada. A decomposição de madeira caída é parte possível da vida local, mas não há fungos específicos, produção de alimento ou taxa de crescimento homologados.",
+      "eixo": "Nem todo caminho deve permanecer aberto",
+      "tese": "Passagem não equivale a direito de extração de matéria viva ou memorial.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:horta:1",
+          "nome": "Carga de fibra sem arrancamento",
+          "referencia_troca": "troca:lxxiv:horta:1",
+          "proposta": "Recipiente candidato separa matéria inerte de substrato vivo.",
+          "dependencias": "Verificar procedência e dependências ecológicas.",
+          "contradicao": "Comprador quer recolher diretamente do habitat.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:horta:2",
+          "nome": "Transporte de memória",
+          "referencia_troca": "troca:lxxiv:horta:2",
+          "proposta": "Berço candidato para fragmento inerte retirado com consentimento.",
+          "dependencias": "Avaliar contexto, integridade e consulta.",
+          "contradicao": "Restaurador quer levar inscrição sem devolução.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:horta:3",
+          "nome": "Passagem de visita reversível",
+          "referencia_troca": "troca:lxxiv:horta:3",
+          "proposta": "Acordo local de passagem e retirada de objetos trazidos.",
+          "dependencias": "Não criar trilha ou assumir tolerância ao tráfego.",
+          "contradicao": "Visitantes abandonam resíduos como presentes.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:horta:1",
+          "nome": "Isha Hifa-Errante",
+          "identidade": "Miconídea candidata, observadora de passagens",
+          "gesto": "Interrompe conversas quando o substrato requer atenção.",
+          "objetivo": "Compreender como visitantes descrevem lembranças.",
+          "contradicao": "Trata quase todo deslocamento como dano iminente.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:horta:2",
+          "nome": "Taren Sola-de-Casca",
+          "identidade": "Humano candidato, carregador de objetos",
+          "gesto": "Conta a história de sua sacola antes da própria.",
+          "objetivo": "Voltar a desenhar por prazer.",
+          "contradicao": "Transporta objetos de contexto desconhecido.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:horta:1",
+          "nome": "Sira Véu-de-Húmus",
+          "referencia": "comunidade:lxxiv:horta",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:horta:2",
+          "nome": "Belto Nó-de-Madeira",
+          "referencia": "comunidade:lxxiv:horta",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:horta:1",
+          "nome": "O passo sobre a lembrança",
+          "situacao": "Um grupo propõe passar por substrato que pode ser memorial.",
+          "escolhas": "Sira e Isha podem consultar afetados e interromper a passagem.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:horta:2",
+          "nome": "O fragmento que não volta",
+          "situacao": "Cliente deseja transportar inscrição sem prever restituição.",
+          "escolhas": "Belto e Taren podem discutir consentimento e guarda.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:chama",
+      "nome": "O Refúgio da Chama Apagada",
+      "setor": "Garganta",
+      "origem": "povoamento:xlvi:garganta-entorno:05",
+      "continuidade": "comunidade:lxxiv:chama",
+      "povos_propostos": "Humanos ex-devotos de Yolskaariin, meio-demônios e goblins propostos",
+      "base_anterior": "Abrigos de pedra de ex-devotos de Yolskaariin, meio-demônios e goblins, sem água, posições e provisões comprovadas. A memória do templo solar corrompido não transforma toda chama em rito nem todo descendente demoníaco em suspeito.",
+      "eixo": "Carregar sem carregar a antiga fé",
+      "tese": "Apoio a deslocamentos não pode depender de juramento ou divulgação do refúgio.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:chama:1",
+          "nome": "Feixes sob separação",
+          "referencia_troca": "troca:lxxiv:chama:1",
+          "proposta": "Separar combustível identificado de utensílios e outros materiais.",
+          "dependencias": "Verificar adequação, peso, risco e destino.",
+          "contradicao": "Vendedor exige transportar símbolos devocionais.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:chama:2",
+          "nome": "Conjunto de reparo portátil",
+          "referencia_troca": "troca:lxxiv:chama:2",
+          "proposta": "Estojo candidato de ferramentas emprestadas por finalidade.",
+          "dependencias": "Verificar condição, porte, necessidade e devolução.",
+          "contradicao": "Credor converte carregador em garantia.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:chama:3",
+          "nome": "Acompanhamento consentido",
+          "referencia_troca": "troca:lxxiv:chama:3",
+          "proposta": "Apoio a uma pessoa que deseja deslocar-se, sem destino público.",
+          "dependencias": "Avaliar vontade, condição, segurança e recursos.",
+          "contradicao": "Antigo líder reivindica poder sobre saídas.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:chama:1",
+          "nome": "Brek Pavio-Apagado",
+          "identidade": "Goblin candidato, carregador de utensílios",
+          "gesto": "Rima nomes de ferramentas quando fica nervoso.",
+          "objetivo": "Compor canções sem tema religioso.",
+          "contradicao": "Aceita pedidos demais por medo de perder trabalho.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:chama:2",
+          "nome": "Ilyan Cinza-de-Asa",
+          "identidade": "Meio-demônio candidato, acompanhante",
+          "gesto": "Pergunta antes de tocar corpo ou bagagem.",
+          "objetivo": "Ser reconhecido pela companhia e não pela ascendência.",
+          "contradicao": "Confunde autonomia com recusa de ajuda necessária.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:chama:1",
+          "nome": "Kavo Cinza-na-Unha",
+          "referencia": "comunidade:lxxiv:chama",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:chama:2",
+          "nome": "Néria Sol-sem-Altar",
+          "referencia": "comunidade:lxxiv:chama",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:chama:1",
+          "nome": "O símbolo dentro do feixe",
+          "situacao": "Oferta de material depende de transportar objeto ritual.",
+          "escolhas": "Kavo, Néria e Brek podem separar a exigência da carga ou rejeitá-la.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:chama:2",
+          "nome": "A pessoa que quer partir",
+          "situacao": "Morador pede ajuda para sair, mas guardião exige autorização.",
+          "escolhas": "Ilyan pode discutir consentimento e risco sem revelar itinerário.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:cumbucas",
+      "nome": "Conselho das Sete Cumbucas",
+      "setor": "Caatinga",
+      "origem": "povoamento:liv:01",
+      "continuidade": "comunidade:lxxiv:cumbucas",
+      "povos_propostos": "Orcs de clãs distintos, goblins oleiros e famílias humanas exiladas",
+      "base_anterior": "Coletivo de orcs, goblins e humanos exilados com cerâmica e reservas apenas possíveis. Não há nascente identificada, cisterna construída, safra ou água potável demonstradas.",
+      "eixo": "A sombra e o peso da cerâmica",
+      "tese": "Recipientes transportados não criam água e esforço humano não é recurso ilimitado.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:cumbucas:1",
+          "nome": "Cestos de divisórias reparáveis",
+          "referencia_troca": "troca:lxxiv:cumbucas:1",
+          "proposta": "Suportes candidatos para separar cerâmica de tamanhos distintos.",
+          "dependencias": "Verificar fragilidade, equilíbrio e capacidade.",
+          "contradicao": "Cliente não reconhece trabalho de acondicionamento.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:cumbucas:2",
+          "nome": "Acordo de repouso",
+          "referencia_troca": "troca:lxxiv:cumbucas:2",
+          "proposta": "Pausa, sombra e auxílio condicionados a necessidade, não clã.",
+          "dependencias": "Verificar clima, água, distância e abrigo real.",
+          "contradicao": "Fiador cobra esforço adicional de devedores.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:cumbucas:3",
+          "nome": "Matéria antes da queima",
+          "referencia_troca": "troca:lxxiv:cumbucas:3",
+          "proposta": "Separar barro identificado, combustível e peças frágeis.",
+          "dependencias": "Não presumir montaria, veículo, forno ou fonte de matéria.",
+          "contradicao": "Intermediário inclui material desconhecido na carga.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:cumbucas:1",
+          "nome": "Dorga Costas-de-Cesto",
+          "identidade": "Orc candidata, acondicionadora",
+          "gesto": "Assobia uma melodia diferente para cada objeto.",
+          "objetivo": "Ensinar música a quem quiser aprender.",
+          "contradicao": "Julga com mais rigor clãs rivais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:cumbucas:2",
+          "nome": "Pek Roda-de-Barro",
+          "identidade": "Goblin candidato, reparador de suportes",
+          "gesto": "Risca veículos imaginários no chão.",
+          "objetivo": "Criar suporte reparável sem ferramenta rara.",
+          "contradicao": "Entusiasma-se antes de testar utilidade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:cumbucas:1",
+          "nome": "Orga Cumbuca-Rachada",
+          "referencia": "comunidade:lxxiv:cumbucas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:cumbucas:2",
+          "nome": "Niko Barro-de-Vento",
+          "referencia": "comunidade:lxxiv:cumbucas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:cumbucas:1",
+          "nome": "A cumbuca que ninguém quer carregar",
+          "situacao": "Credor exige deslocar peça frágil sem prever perdas.",
+          "escolhas": "Orga, Dorga e Pek podem avaliar suporte e responsabilidade.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:cumbucas:2",
+          "nome": "O descanso descontado",
+          "situacao": "Intermediário quer descontar pausas de obrigação de trabalho.",
+          "escolhas": "Niko pode renegociar com os carregadores sem fixar jornada.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "origem": "povoamento:lv:05",
+      "continuidade": "comunidade:lxxiv:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "base_anterior": "O Pouso da Panela Retornada é comunidade hobbit anfitriã proposta. A fama de bons pratos não garante abastecimento, leitos ou instalações sanitárias; Grama-Cortada não tem rei ou exército permanente.",
+      "eixo": "O caminho tem fome",
+      "tese": "Hospitalidade sustenta deslocamentos, mas não é serviço inesgotável.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:panela:1",
+          "nome": "Utensílio de viagem retornável",
+          "referencia_troca": "troca:lxxiv:panela:1",
+          "proposta": "Bolsa candidata para utensílio emprestado.",
+          "dependencias": "Verificar porte, condição, finalidade e devolução.",
+          "contradicao": "Anfitrião exige data de retorno incalculável.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:panela:2",
+          "nome": "Pouso sem tabela universal",
+          "referencia_troca": "troca:lxxiv:panela:2",
+          "proposta": "Acolhimento candidato com descanso e contribuição voluntária.",
+          "dependencias": "Confirmar alimento, espaço, higiene e consentimento.",
+          "contradicao": "Visitante compra privilégio com presentes.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:panela:3",
+          "nome": "Conserto de bagagem",
+          "referencia_troca": "troca:lxxiv:panela:3",
+          "proposta": "Remendo de bolsa ou cesta candidata antes de deslocamento.",
+          "dependencias": "Identificar material e carga, sem garantir resistência.",
+          "contradicao": "Reparador perde o próprio repouso.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:panela:1",
+          "nome": "Filo Sandália-Remendada",
+          "identidade": "Hobbit candidato, carregador de bagagens",
+          "gesto": "Dá nomes de parentes às sacolas.",
+          "objetivo": "Reunir receitas e histórias de viagem.",
+          "contradicao": "Não consegue cobrar de amigos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:panela:2",
+          "nome": "Nara Colher-de-Bolso",
+          "identidade": "Hobbit candidata, organizadora de pousos",
+          "gesto": "Pergunta se o hóspede deseja silêncio ou conversa.",
+          "objetivo": "Ter um canto onde ninguém lhe peça comida.",
+          "contradicao": "Promete acolhimento quando a equipe está exausta.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:panela:1",
+          "nome": "Pina Migalha-de-Festa",
+          "referencia": "comunidade:lxxiv:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:panela:2",
+          "nome": "Toblo Bolso-de-Pano",
+          "referencia": "comunidade:lxxiv:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:panela:1",
+          "nome": "A bagagem do convidado importante",
+          "situacao": "Hóspede exige prioridade de reparo.",
+          "escolhas": "Pina e Filo podem comparar necessidade e acordos.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:panela:2",
+          "nome": "O viajante sem história",
+          "situacao": "Visitante cansado não quer conversar e anfitrião exige reciprocidade.",
+          "escolhas": "Nara e Toblo podem separar descanso e dádiva.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:bosque",
+      "nome": "Bosque da Hospitalidade Estreita",
+      "setor": "Ironwood",
+      "origem": "povoamento:xlvi:ironwood:01",
+      "continuidade": "comunidade:lxxiv:bosque",
+      "povos_propostos": "Gnomos da floresta, fadas refugiadas e famílias élficas propostas",
+      "base_anterior": "Bosque de gnomos, fadas refugiadas e famílias élficas com moradias ocultas propostas. Ilusão não impede fogo, quedas, resíduos ou desabamento de material; nenhuma rota ou conexão com Eldroth foi homologada.",
+      "eixo": "Passagem não é propriedade do segredo",
+      "tese": "A mobilidade exige autonomia e proteção da localização, sem pressupor rede clandestina.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:bosque:1",
+          "nome": "Ferramentas sem origem exposta",
+          "referencia_troca": "troca:lxxiv:bosque:1",
+          "proposta": "Embalagem candidata com dados mínimos de custódia.",
+          "dependencias": "Confirmar procedência internamente sem expor local sensível.",
+          "contradicao": "Fornecedor exige rastrear destinatários.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:bosque:2",
+          "nome": "Apoio a quem não viaja sozinho",
+          "referencia_troca": "troca:lxxiv:bosque:2",
+          "proposta": "Acompanhamento adaptado à necessidade individual.",
+          "dependencias": "Avaliar acessibilidade, vontade, fadiga e recursos.",
+          "contradicao": "Organizador exige filiação política.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:bosque:3",
+          "nome": "Revezamento de guarda e reparo",
+          "referencia_troca": "troca:lxxiv:bosque:3",
+          "proposta": "Turnos candidatos de acompanhamento e avaliação de instrumentos.",
+          "dependencias": "Não assumir patrulha, itinerário ou esconderijo.",
+          "contradicao": "Guardião de material tenta controlar saídas.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:bosque:1",
+          "nome": "Brin Folha-no-Calcanhar",
+          "identidade": "Gnomo candidato, acompanhante",
+          "gesto": "Nunca começa perguntando de onde alguém veio.",
+          "objetivo": "Cultivar plantas com alguém sem falar de guerra.",
+          "contradicao": "Evita perguntas necessárias por cautela.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:bosque:2",
+          "nome": "Aelia Asa-de-Orvalho",
+          "identidade": "Fada refugiada candidata, avaliadora de bagagens",
+          "gesto": "Pergunta o que precisa ficar junto do corpo.",
+          "objetivo": "Criar adornos sem esconder autoria.",
+          "contradicao": "Toma sua bagagem como modelo universal.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:bosque:1",
+          "nome": "Fenn Folha-de-Vidro",
+          "referencia": "comunidade:lxxiv:bosque",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:bosque:2",
+          "nome": "Luma Asa-de-Breu",
+          "referencia": "comunidade:lxxiv:bosque",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:bosque:1",
+          "nome": "A bagagem que deve ficar",
+          "situacao": "Organizador exige abandonar objeto de memória.",
+          "escolhas": "Luma, Brin e Aelia podem discutir alternativas sem revelar destino.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:bosque:2",
+          "nome": "O guarda que não deixa sair",
+          "situacao": "Acompanhante impede uma pessoa de interromper deslocamento hipotético.",
+          "escolhas": "Fenn pode mediar autonomia e risco.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:terreiro",
+      "nome": "O Terreiro dos Panos Virados",
+      "setor": "Costa Sul",
+      "origem": "povoamento:xlix:costa:10",
+      "continuidade": "comunidade:lxxiv:terreiro",
+      "povos_propostos": "famílias orcs e humanas deslocadas, com alguns elfos de Eldroth propostos",
+      "base_anterior": "Famílias orcs e humanas deslocadas, com alguns elfos de Eldroth apenas candidatos, vivem em alojamentos propostos. Não há abastecimento público, tratamento de esgoto ou fonte de água potável confirmados.",
+      "eixo": "A bagagem de quem perdeu a casa",
+      "tese": "Objetos de memória e sustento não justificam inventariar pessoas vulneráveis.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:terreiro:1",
+          "nome": "Fardos de pano por finalidade",
+          "referencia_troca": "troca:lxxiv:terreiro:1",
+          "proposta": "Separação candidata de panos de abrigo, reparo e uso pessoal.",
+          "dependencias": "Verificar higiene, material e consentimento.",
+          "contradicao": "Intermediário privilegia pano vendável.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:terreiro:2",
+          "nome": "Recipientes sem promessa de água",
+          "referencia_troca": "troca:lxxiv:terreiro:2",
+          "proposta": "Acondicionar recipientes identificados para reduzir dano.",
+          "dependencias": "Verificar peso, estado e finalidade; não inferir água potável.",
+          "contradicao": "Vendedor anuncia solução de abastecimento.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:terreiro:3",
+          "nome": "Acompanhamento de famílias",
+          "referencia_troca": "troca:lxxiv:terreiro:3",
+          "proposta": "Apoio voluntário e organização de bagagem individual.",
+          "dependencias": "Não pressupor parentesco, capacidade, destino ou itinerário.",
+          "contradicao": "Ajudante exige nomes e trabalho futuro.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:terreiro:1",
+          "nome": "Gresha Nó-de-Pano",
+          "identidade": "Orc candidata, acondicionadora",
+          "gesto": "Pergunta qual objeto não pode ser perdido.",
+          "objetivo": "Colecionar histórias autorizadas sobre objetos.",
+          "contradicao": "Pode preservar lembranças em detrimento de recursos imediatos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:terreiro:2",
+          "nome": "Mateo Sandália-sem-Par",
+          "identidade": "Humano candidato, reparador de bolsas",
+          "gesto": "Faz piadas sobre calçados desiguais.",
+          "objetivo": "Voltar a criar coisas belas sem função urgente.",
+          "contradicao": "Oferece ajuda sem conferir tempo ou material.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:terreiro:1",
+          "nome": "Dara Bainha-de-Vento",
+          "referencia": "comunidade:lxxiv:terreiro",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:terreiro:2",
+          "nome": "Lino Papel-Dobrado",
+          "referencia": "comunidade:lxxiv:terreiro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:terreiro:1",
+          "nome": "O fardo com nome demais",
+          "situacao": "Comprador exige etiqueta nominal para transportar tecido.",
+          "escolhas": "Lino e Gresha podem negociar identificação apenas da carga.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:terreiro:2",
+          "nome": "O recipiente vazio mais caro",
+          "situacao": "Intermediário promete água no destino em troca de trabalho.",
+          "escolhas": "Dara e Mateo podem questionar a promessa ou recusar.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "origem": "povoamento:liv:09",
+      "continuidade": "comunidade:lxxiv:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "base_anterior": "Comunidade insular proposta de tortles, tabaxis e famílias marinheiras. Nome de Porto não prova doca, maré favorável, navios existentes, áreas de reparo ou acesso a água doce.",
+      "eixo": "Quem trabalha enquanto o mar decide",
+      "tese": "Navegação depende de condições reais e repouso; o nome de um porto não prova frota ou cais.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:porto:1",
+          "nome": "Fibras e carga sob avaliação",
+          "referencia_troca": "troca:lxxiv:porto:1",
+          "proposta": "Amarrações, velas e proteção de carga candidatas por finalidade.",
+          "dependencias": "Avaliar desgaste, resistência, casco candidato e ambiente.",
+          "contradicao": "Comerciante exige partida sem avaliação.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:porto:2",
+          "nome": "Pouso e vigília voluntária",
+          "referencia_troca": "troca:lxxiv:porto:2",
+          "proposta": "Acordos candidatos de repouso e acompanhamento.",
+          "dependencias": "Confirmar água e abrigo, sem declarar escala ou salvamento.",
+          "contradicao": "Capitão reivindica todo trabalho de quem recebe pouso.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:porto:3",
+          "nome": "Achados em custódia de transporte",
+          "referencia_troca": "troca:lxxiv:porto:3",
+          "proposta": "Recipiente candidato para objeto inerte de origem disputada.",
+          "dependencias": "Distinguir guarda de direito de venda; não inferir naufrágio.",
+          "contradicao": "Atravessador quer mover objeto antes de esclarecer titularidade.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:porto:1",
+          "nome": "Korra Casco-de-Vigília",
+          "identidade": "Tortle candidata, barqueira",
+          "gesto": "Coleciona versos de maré sem chamá-los previsão.",
+          "objetivo": "Dormir sem dever vigília a ninguém.",
+          "contradicao": "Aceita turnos demais para provar confiança.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:porto:2",
+          "nome": "Sivan Rabo-de-Vela",
+          "identidade": "Tabaxi candidato, conferente de cargas",
+          "gesto": "Pergunta a história da corda antes de aceitar a palavra do mercador.",
+          "objetivo": "Narrar viagens sem exagero.",
+          "contradicao": "Minimiza riscos alheios pelo gosto de aventura.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:porto:1",
+          "nome": "Tarek Casco-de-Sal",
+          "referencia": "comunidade:lxxiv:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:porto:2",
+          "nome": "Zira Bigode-de-Maré",
+          "referencia": "comunidade:lxxiv:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:porto:1",
+          "nome": "A vela que precisa zarpar",
+          "situacao": "Contratante quer material não avaliado em partida hipotética.",
+          "escolhas": "Tarek, Korra e Sivan podem suspender, avaliar ou mudar finalidade.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:porto:2",
+          "nome": "A vigília que virou dívida",
+          "situacao": "Anfitrião exige serviço de bordo indeterminado em troca de descanso.",
+          "escolhas": "Zira pode contestar a obrigação; não se confirma embarque.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:jardim",
+      "nome": "Jardim das Canções Recuperadas",
+      "setor": "Águas Azuis",
+      "origem": "povoamento:liv:16",
+      "continuidade": "comunidade:lxxiv:jardim",
+      "povos_propostos": "Sereias, Tritões e cuidadores de corais sapientes propostos",
+      "base_anterior": "Jardim candidato de sereias, tritões e cuidadores de corais sapientes, sem corrente, profundidade, acústica ou biologia do coral definidas. Sons e barreiras podem afetar os habitantes, não apenas patrulhas.",
+      "eixo": "Trânsito dentro de um mundo vivo",
+      "tese": "Técnicas terrestres não valem automaticamente debaixo d'água.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:jardim:1",
+          "nome": "Suporte de artefato inerte",
+          "referencia_troca": "troca:lxxiv:jardim:1",
+          "proposta": "Recipiente candidato que não capture organismo ou habitat.",
+          "dependencias": "Avaliar flutuabilidade, fixação, corrente e origem quando houver dados.",
+          "contradicao": "Comprador trata coral como carga.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:jardim:2",
+          "nome": "Acompanhamento sem comando universal",
+          "referencia_troca": "troca:lxxiv:jardim:2",
+          "proposta": "Comunicação e apoio adaptados aos participantes.",
+          "dependencias": "Não inferir alcance acústico, velocidade ou fisiologia.",
+          "contradicao": "Autoridade quer impor sinal universal.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:jardim:3",
+          "nome": "Passagem condicionada por barreira",
+          "referencia_troca": "troca:lxxiv:jardim:3",
+          "proposta": "Avaliação de possível passagem perto de obstáculo não vivo.",
+          "dependencias": "Verificar fluxo, profundidade, habitat e consulta.",
+          "contradicao": "Patrono quer monopolizar passagem por financiar avaliação.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:jardim:1",
+          "nome": "Lyria Maré-de-Lado",
+          "identidade": "Sereia candidata, acompanhante submersa",
+          "gesto": "Pergunta como cada pessoa prefere receber avisos.",
+          "objetivo": "Ensinar canções por prazer.",
+          "contradicao": "Insiste em comunicação quando pedem silêncio.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:jardim:2",
+          "nome": "Neron Pedra-Flutuante",
+          "identidade": "Tritão candidato, conferente de artefatos",
+          "gesto": "Recusa chamar objeto de leve sem considerar o meio.",
+          "objetivo": "Organizar acervo de instrumentos de origem conhecida.",
+          "contradicao": "Curiosidade atrasa auxílio urgente.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:jardim:1",
+          "nome": "Selya Canto-Entre-Pedras",
+          "referencia": "comunidade:lxxiv:jardim",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:jardim:2",
+          "nome": "Maron Concha-de-Dúvida",
+          "referencia": "comunidade:lxxiv:jardim",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:jardim:1",
+          "nome": "A carga que muda de peso",
+          "situacao": "Proposta de mover artefato presume comportamento conhecido na água.",
+          "escolhas": "Maron e Neron podem exigir avaliação.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:jardim:2",
+          "nome": "O aviso da patrulha",
+          "situacao": "Chefe tenta controlar passagem com sinal não avaliado.",
+          "escolhas": "Selya e Lyria podem consultar afetados sem estabelecer corredor.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:tintas",
+      "nome": "A Vila das Tintas de Polvo",
+      "setor": "Águas Azuis",
+      "origem": "povoamento:liv:15",
+      "continuidade": "comunidade:lxxiv:tintas",
+      "povos_propostos": "Polvos inteligentes de sociedade própria, espécie proposta",
+      "base_anterior": "Polvos inteligentes de sociedade própria, ainda candidata. Padrões cromáticos podem constituir expressão e deliberação, mas não são idioma universal. Tampouco foi estabelecido que suas mudanças de cor produzam pigmento removível.",
+      "eixo": "O corpo não é veículo obrigatório",
+      "tese": "Anatomia não determina obrigação de carregar nem capacidade universal.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:tintas:1",
+          "nome": "Exposição portátil consentida",
+          "referencia_troca": "troca:lxxiv:tintas:1",
+          "proposta": "Suporte inerte candidato de desenho autorizado.",
+          "dependencias": "Verificar material, autoria e finalidade; não inferir pigmento corporal.",
+          "contradicao": "Cliente exige levar autor como parte da obra.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:tintas:2",
+          "nome": "Carga com apoio voluntário",
+          "referencia_troca": "troca:lxxiv:tintas:2",
+          "proposta": "Movimentação de suporte conforme capacidade individual.",
+          "dependencias": "Avaliar fixação, meio e consentimento; não impor uso de apêndices.",
+          "contradicao": "Comprador trata anatomia como equipamento gratuito.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:tintas:3",
+          "nome": "Custódia de material em trânsito",
+          "referencia_troca": "troca:lxxiv:tintas:3",
+          "proposta": "Separar material identificado de resíduo e matéria viva.",
+          "dependencias": "Não pressupor corrente, trajeto ou neutralização.",
+          "contradicao": "Fornecedor abandona embalagem e resíduo ao destinatário.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:tintas:1",
+          "nome": "Uro Contorno-de-Viagem",
+          "identidade": "Polvo sapiente candidato, carregador de suportes",
+          "gesto": "Escolhe como apresentar-se antes de negociar.",
+          "objetivo": "Exibir os próprios desenhos.",
+          "contradicao": "Confunde capacidade pessoal com disponibilidade permanente.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:tintas:2",
+          "nome": "Ila Mancha-sem-Moldura",
+          "identidade": "Polva sapiente candidata, acompanhante de artistas",
+          "gesto": "Prefere interromper acordo a simular compreensão.",
+          "objetivo": "Conhecer expressões sem impor gramática.",
+          "contradicao": "Interpreta hesitação como recusa definitiva.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:tintas:1",
+          "nome": "Iru Mancha-Viajante",
+          "referencia": "comunidade:lxxiv:tintas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:tintas:2",
+          "nome": "Voa Oito-Contornos",
+          "referencia": "comunidade:lxxiv:tintas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:tintas:1",
+          "nome": "A obra que exige o artista",
+          "situacao": "Comprador exige presença corporal do autor junto da exibição.",
+          "escolhas": "Iru, Voa e Ila podem distinguir licença, trabalho e consentimento.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:tintas:2",
+          "nome": "O suporte que custa um corpo",
+          "situacao": "Pessoa é pressionada a carregar por possuir muitos apêndices.",
+          "escolhas": "Uro pode contestar e renegociar a tarefa.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxv:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "origem": "povoamento:lv:02",
+      "continuidade": "comunidade:lxxiv:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "base_anterior": "Ateliê de costureiras subjugadas, figurinistas e glamour de origem não determinada. A aristocracia pode impor encomendas com materiais perigosos sem examinar condições de trabalho. Não há edifício, mercado ou ventilação confirmados.",
+      "eixo": "A entrega invisível do luxo",
+      "tese": "Prestígio da encomenda e risco da entrega recaem sobre pessoas diferentes sob a Corte.",
+      "praticas_candidatas": [
+        {
+          "id": "transporte:lxxv:mascaras:1",
+          "nome": "Caixa de acabamento identificado",
+          "referencia_troca": "troca:lxxiv:mascaras:1",
+          "proposta": "Embalagem candidata de ferramentas e peças, com condição registrada.",
+          "dependencias": "Avaliar fragilidade e exposição; não presumir carruagem ou glamour protetor.",
+          "contradicao": "Patrono exige responsabilidade por qualquer dano.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:mascaras:2",
+          "nome": "Entrega com autoria preservada",
+          "referencia_troca": "troca:lxxiv:mascaras:2",
+          "proposta": "Acordo candidato sobre marca, guarda e identificação.",
+          "dependencias": "Consultar autores e avaliar risco de exposição.",
+          "contradicao": "Atravessador vende anonimato obrigatório como favor.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        },
+        {
+          "id": "transporte:lxxv:mascaras:3",
+          "nome": "Tempo de entrega negociado",
+          "referencia_troca": "troca:lxxiv:mascaras:3",
+          "proposta": "Preparação, acondicionamento, deslocamento e repouso candidatos.",
+          "dependencias": "Sem prazo ou rota; avaliar capacidade de recusa sob coerção.",
+          "contradicao": "Patrono desconta atraso e exige vigília.",
+          "implementada": false,
+          "equipamento_confirmado": false,
+          "seguranca_comprovada": false,
+          "rota_confirmada": false,
+          "deslocamento_confirmado": false,
+          "capacidade": null,
+          "duracao": null,
+          "distancia": null
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxv:mascaras:1",
+          "nome": "Vaelis Broche-de-Gelo",
+          "identidade": "Shadow fey candidato, conferente de entregas",
+          "gesto": "Endireita o broche antes de transmitir ordem desagradável.",
+          "objetivo": "Poder escolher suas encomendas.",
+          "contradicao": "Transfere riscos para proteger cargo.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxv:mascaras:2",
+          "nome": "Tália Bainha-de-Estrada",
+          "identidade": "Humana candidata, carregadora de figurinos",
+          "gesto": "Repara uma dobra enquanto ouve ordens.",
+          "objetivo": "Transportar apenas sua própria mala sem pedir licença.",
+          "contradicao": "Oculta cansaço para proteger colegas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxiv:mascaras:1",
+          "nome": "Ossian Fivela-de-Cera",
+          "referencia": "comunidade:lxxiv:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxiv:mascaras:2",
+          "nome": "Leda Ponto-Escondido",
+          "referencia": "comunidade:lxxiv:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxv:mascaras:1",
+          "nome": "A entrega sem tempo",
+          "situacao": "Nobre exige levar peça antes de discutir acondicionamento e repouso.",
+          "escolhas": "Leda, Tália e Vaelis podem expor custos e riscos sem prometer vitória.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxv:mascaras:2",
+          "nome": "A assinatura na caixa",
+          "situacao": "Intermediário exige apagar autoria e revelar responsável por danos.",
+          "escolhas": "Ossian pode defender patrono ou negociar custódia; autores decidem sob risco.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxv:1",
+      "nome": "Carga não é capacidade",
+      "regra": "Separar massa, forma, fragilidade, ambiente e capacidade verificada.",
+      "tensao": "A força presumida de uma espécie substitui avaliação."
+    },
+    {
+      "id": "principio:lxxv:2",
+      "nome": "Escala corporal não é destino",
+      "regra": "Adaptar equipamento e tarefa ao indivíduo.",
+      "tensao": "Gigantes são tratados como guindastes e polvos como ferramentas."
+    },
+    {
+      "id": "principio:lxxv:3",
+      "nome": "Repouso integra o deslocamento",
+      "regra": "Reconhecer pausas, sono, hidratação e cuidado conforme necessidades reais.",
+      "tensao": "A pressa apaga o esforço."
+    },
+    {
+      "id": "principio:lxxv:4",
+      "nome": "Meio determina condição",
+      "regra": "Distinguir cavernas, superfície, água e habitats vivos.",
+      "tensao": "Técnica terrestre é declarada eficaz no mar."
+    },
+    {
+      "id": "principio:lxxv:5",
+      "nome": "Custódia não é propriedade",
+      "regra": "Distinguir guarda, entrega e autorização.",
+      "tensao": "Receptor reivindica direito de venda."
+    },
+    {
+      "id": "principio:lxxv:6",
+      "nome": "Pessoa não é carga",
+      "regra": "Acompanhamento exige consentimento e possibilidade de recusa.",
+      "tensao": "Assistência vira controle de destino."
+    },
+    {
+      "id": "principio:lxxv:7",
+      "nome": "Mensagem não é entendimento",
+      "regra": "Confirmar compreensão conforme receptor real.",
+      "tensao": "Emissor afirma que todos receberam porque enviou."
+    },
+    {
+      "id": "principio:lxxv:8",
+      "nome": "Hospedagem não é estoque",
+      "regra": "Verificar capacidade, água, alimentação e descanso.",
+      "tensao": "Hospitalidade vira recurso inesgotável."
+    },
+    {
+      "id": "principio:lxxv:9",
+      "nome": "Segredo não é itinerário",
+      "regra": "Proteger localização sem inventar rede de fuga.",
+      "tensao": "Fornecedor exige mapa em troca de auxílio."
+    },
+    {
+      "id": "principio:lxxv:10",
+      "nome": "Custo não acaba no preço",
+      "regra": "Considerar acondicionamento, avaria, espera, retorno e manutenção.",
+      "tensao": "Patrono transfere perdas ao trabalhador."
+    },
+    {
+      "id": "principio:lxxv:11",
+      "nome": "Ecologia integra a passagem",
+      "regra": "Consultar afetados e avaliar substrato.",
+      "tensao": "Tráfego transforma habitat em obstáculo descartável."
+    },
+    {
+      "id": "principio:lxxv:12",
+      "nome": "Barreira política não é natural",
+      "regra": "Separar impedimento físico, coerção e autoridade.",
+      "tensao": "Ordem de nobre se apresenta como necessidade técnica."
+    }
+  ],
+  "etapas_de_preparacao": [
+    {
+      "id": "etapa:lxxv:1",
+      "nome": "Reconhecer demanda",
+      "pergunta": "O que ou quem precisa deslocar-se e por vontade de quem?",
+      "execucao_confirmada": false
+    },
+    {
+      "id": "etapa:lxxv:2",
+      "nome": "Identificar carga",
+      "pergunta": "O objeto existe e sua condição e procedência são conhecidas?",
+      "execucao_confirmada": false
+    },
+    {
+      "id": "etapa:lxxv:3",
+      "nome": "Avaliar pessoas",
+      "pergunta": "Quais capacidades individuais, necessidades e consentimentos importam?",
+      "execucao_confirmada": false
+    },
+    {
+      "id": "etapa:lxxv:4",
+      "nome": "Verificar meio e equipamento",
+      "pergunta": "Que passagem, suporte ou veículo realmente existe e foi avaliado?",
+      "execucao_confirmada": false
+    },
+    {
+      "id": "etapa:lxxv:5",
+      "nome": "Negociar responsabilidade",
+      "pergunta": "Quem decide, guarda, responde por dano e pode interromper?",
+      "execucao_confirmada": false
+    },
+    {
+      "id": "etapa:lxxv:6",
+      "nome": "Preparar repouso e contingência",
+      "pergunta": "Quais recursos foram confirmados e o que fazer se faltarem?",
+      "execucao_confirmada": false
+    },
+    {
+      "id": "etapa:lxxv:7",
+      "nome": "Decidir partir ou não",
+      "pergunta": "Suspender, renegociar ou prosseguir conforme condições narrativas verificadas.",
+      "execucao_confirmada": false
+    },
+    {
+      "id": "etapa:lxxv:8",
+      "nome": "Receber e encerrar",
+      "pergunta": "Conferir condição, compreensão, restituição e cuidado após eventual chegada.",
+      "execucao_confirmada": false
+    }
+  ],
+  "interfaces_nao_comprovadas": [
+    {
+      "id": "comparacao:lxxv:1",
+      "de": "comunidade:lxxv:forjas",
+      "para": "comunidade:lxxv:cumbucas",
+      "tema": "Metal de grande escala e cerâmica frágil exigem avaliações próprias.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:2",
+      "de": "comunidade:lxxv:forjas",
+      "para": "comunidade:lxxv:mascaras",
+      "tema": "Urgência das encomendas externaliza risco sob regimes distintos.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:3",
+      "de": "comunidade:lxxv:sinos",
+      "para": "comunidade:lxxv:bosque",
+      "tema": "Entender mensagem e proteger segredo são questões diferentes.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:4",
+      "de": "comunidade:lxxv:sinos",
+      "para": "comunidade:lxxv:jardim",
+      "tema": "Percepção de avisos depende de meio e receptores.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:5",
+      "de": "comunidade:lxxv:horta",
+      "para": "comunidade:lxxv:jardim",
+      "tema": "O habitat pode sofrer com deslocamentos, sem conexão ecológica inferida.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:6",
+      "de": "comunidade:lxxv:chama",
+      "para": "comunidade:lxxv:bosque",
+      "tema": "Acompanhamento não autoriza controle de destino.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:7",
+      "de": "comunidade:lxxv:cumbucas",
+      "para": "comunidade:lxxv:terreiro",
+      "tema": "Recipientes transportados não equivalem a abastecimento.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:8",
+      "de": "comunidade:lxxv:panela",
+      "para": "comunidade:lxxv:porto",
+      "tema": "Pouso depende de recursos específicos; não demonstra escala comum.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:9",
+      "de": "comunidade:lxxv:panela",
+      "para": "comunidade:lxxv:terreiro",
+      "tema": "Bagagem e necessidade não criam dívida automática.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:10",
+      "de": "comunidade:lxxv:porto",
+      "para": "comunidade:lxxv:jardim",
+      "tema": "Navegação de superfície e trânsito subaquático são distintos.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:11",
+      "de": "comunidade:lxxv:tintas",
+      "para": "comunidade:lxxv:mascaras",
+      "tema": "Transportar obra não transfere domínio sobre autor.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxv:12",
+      "de": "comunidade:lxxv:tintas",
+      "para": "comunidade:lxxv:jardim",
+      "tema": "Mobilidade submersa depende de meio e corpos; não implica idioma comum.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "deslocamento_confirmado": false
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXVI sugerido: A palavra em trânsito — desenvolver idiomas, intérpretes, cartas, rumores, reputações, testemunhos, mensageiros e mediações interculturais, distinguindo informação transmitida, compreensão e conhecimento confirmado."
+}
