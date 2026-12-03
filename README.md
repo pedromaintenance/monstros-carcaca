@@ -124,6 +124,10 @@ O [dossiê de comunicação, expressões e disputas pela informação](docs/A_PA
 
 O [dossiê de aprendizagem, transmissão e brincadeiras](docs/O_QUE_SE_APRENDE_E_ENSINA_CICLO77.md) retoma **14 comunidades dos ciclos LII–LV**, com **42 práticas candidatas, 28 personagens inéditos, 14 brincadeiras, 28 cenas, 12 princípios e 12 comparações sem contato**. [Dados estruturados](data/propostas/o-que-se-aprende-e-ensina-ciclo77.json). Nenhuma escola, técnica, proficiência, rito, idioma, aprendizagem ou acontecimento foi homologado automaticamente.
 
+## Ciclo LXXVIII — O tempo que nos pertence
+
+O [dossiê de lazer, amizades e tempo livre](docs/O_TEMPO_QUE_NOS_PERTENCE_CICLO78.md) aprofunda **14 comunidades preexistentes**, com **42 práticas candidatas, 28 personagens inéditos, 28 retomados, 28 vínculos possíveis, 28 cenas, 12 princípios e 12 comparações sem contato**. [Dados estruturados](data/propostas/o-tempo-que-nos-pertence-ciclo78.json). Nenhum vínculo, encontro, romance, evento, espécie ou tecnologia é homologado automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

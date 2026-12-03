@@ -1,0 +1,2284 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo78:tempo-livre",
+  "titulo": "Ciclo LXXVIII — O tempo que nos pertence",
+  "data_registro": "2026-12-03",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Habitantes têm desejos e prazeres não redutíveis ao trabalho; lazer, intimidade e vínculos dependem de condições materiais, autonomia e consentimento.",
+  "fontes": [
+    "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+    "docs/O_QUE_SE_APRENDE_E_ENSINA_CICLO77.md"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 14,
+    "assentamentos_novos": 0,
+    "praticas_candidatas": 42,
+    "personagens_ineditos": 28,
+    "personagens_retornados": 28,
+    "vinculos_candidatos": 28,
+    "cenas_nao_ocorridas": 28,
+    "principios_materiais": 12,
+    "perguntas_operacionais": 8,
+    "interfaces_hipoteticas": 12,
+    "relacoes_confirmadas": 0,
+    "novas_rotas": 0,
+    "novas_especies": 0
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxviii:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "Garganta",
+      "origem": "povoamento:xlvi:garganta-entorno:02",
+      "continuidade": "comunidade:lxxvii:rasuras",
+      "povos_propostos": "Gnomos arqueólogos, humanos copistas e guardiões espirituais propostos",
+      "base_anterior": {
+        "modo_de_viver": "Fragmentos escritos são copiados, comparados e preservados em suportes de origem ainda indeterminada; o grupo depende de comida e ferramentas não identificadas.",
+        "organizacao": "Os guardiões escolhem quem pode reproduzir cada cópia, mas ninguém recebe poder automático para declarar a interpretação definitiva de inscrições Yokai.",
+        "cultura": "Uma cópia é considerada mais confiável quando preserva lacunas e rasuras; completar um fragmento imaginando a palavra ausente é uma infração de ofício.",
+        "contradicao": "A Corte deseja converter arqueologia em prova de propriedade e controlar o acesso aos registros."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:rasuras:1",
+      "eixo": "Coisas que não precisam ser decifradas",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:rasuras:1",
+          "nome": "Bestiário das letras impossíveis",
+          "proposta": "Inventar criaturas a partir de sinais inteiramente fictícios, com nomes absurdos e histórias curtas.",
+          "dependencias": "Suporte reutilizável ou descrição oral; sem copiar inscrições Yokai.",
+          "contradicao": "Um participante insiste em classificar toda invenção como hipótese arqueológica.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:rasuras:2",
+          "nome": "Retratos de palavras",
+          "proposta": "Descrever um amigo por meio de uma palavra inventada, se ele quiser participar.",
+          "dependencias": "Meio de expressão compartilhado e consentimento para divulgar.",
+          "contradicao": "Uma descrição carinhosa pode ser entendida como zombaria.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:rasuras:3",
+          "nome": "A tarde sem cópia",
+          "proposta": "Reservar ocasião voluntária para conversar, repousar ou simplesmente não ler.",
+          "dependencias": "Tempo disponível e espaço consentido, sem horário fixo.",
+          "contradicao": "O patrono considera o intervalo material desperdiçado.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:rasuras:1",
+          "nome": "Nera Ponto-de-Lua",
+          "identidade": "Gnoma candidata, colecionadora de palavras inventadas",
+          "passatempo": "Cria nomes pomposos para coisas pequenas.",
+          "maneirismo": "Sussurra os títulos antes de revelar o que significam.",
+          "objetivo": "Escrever um livro de absurdos sem notas de rodapé.",
+          "contradicao": "Corrige piadas como se fossem erros de cópia.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:rasuras:2",
+          "nome": "Joren Pena-de-Vento",
+          "identidade": "Humano candidato adulto, desenhista amador",
+          "passatempo": "Desenha criaturas imaginárias sem modelo.",
+          "maneirismo": "Ri quando o próprio desenho não faz sentido.",
+          "objetivo": "Encontrar companhia para desenhar sem obrigação.",
+          "contradicao": "Esconde desenhos de que mais gosta por vergonha.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:rasuras:1",
+          "nome": "Tressa Margem-Vazia",
+          "referencia": "comunidade:lxxvii:rasuras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:rasuras:2",
+          "nome": "Ivo Tinta-Torta",
+          "referencia": "comunidade:lxxvii:rasuras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:rasuras:1",
+          "pessoas": [
+            "pessoa:lxxviii:rasuras:1",
+            "pessoa:lxxvii:rasuras:1"
+          ],
+          "nomes": [
+            "Nera Ponto-de-Lua",
+            "Tressa Margem-Vazia"
+          ],
+          "proposta": "Amizade possível pela invenção de sinais sem significado histórico.",
+          "tensao": "Tressa pode confundir fantasia com falsificação.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:rasuras:2",
+          "pessoas": [
+            "pessoa:lxxviii:rasuras:2",
+            "pessoa:lxxvii:rasuras:2"
+          ],
+          "nomes": [
+            "Joren Pena-de-Vento",
+            "Ivo Tinta-Torta"
+          ],
+          "proposta": "Companhia possível para trocar desenhos e histórias.",
+          "tensao": "Ivo pode sentir inveja da liberdade criativa de Joren.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:rasuras:1",
+          "nome": "O monstro de três vírgulas",
+          "situacao": "Nera inventa uma criatura e convida os visitantes a acrescentar detalhes.",
+          "escolhas": "Participar, inventar uma história ou recusar; nenhuma criatura passa ao bestiário.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:rasuras:2",
+          "nome": "O retrato que ninguém encomendou",
+          "situacao": "Joren quer oferecer a Ivo um desenho, mas não sabe se será bem recebido.",
+          "escolhas": "Ajudar a escolher como oferecer o presente sem exigir reciprocidade.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:greda",
+      "nome": "Assembleia da Greda Escura",
+      "setor": "Rio Ancestral",
+      "origem": "povoamento:xlv:16",
+      "continuidade": "comunidade:lxxvii:greda",
+      "povos_propostos": "Povo anfíbio sapiente de pele argilosa, linhagem inteiramente proposta",
+      "base_anterior": {
+        "modo_de_viver": "Câmaras parcialmente inundáveis e trabalho de sedimentos; o regime alimentar e a posição hidrológica ainda precisam ser definidos.",
+        "organizacao": "As decisões demandam relatos de pessoas de três gerações; isso não implica que todos os idosos concordem nem que jovens não possam recusar.",
+        "cultura": "Objetos quebrados são remontados deixando as linhas visíveis, valorizando a memória material do conserto.",
+        "contradicao": "Agentes coloniais tentam tributar a margem como propriedade e a comunidade a reconhece como espaço de vida compartilhada."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:greda:1",
+      "eixo": "A alegria de uma forma imperfeita",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:greda:1",
+          "nome": "Galeria das coisas tortas",
+          "proposta": "Compartilhar desenhos ou objetos inertes de formas engraçadas, sem corrigir suas imperfeições.",
+          "dependencias": "Materiais identificados e autorizados; não utilizar corpos ou habitat.",
+          "contradicao": "Um participante tenta avaliar tudo pelo acabamento.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:greda:2",
+          "nome": "Concurso de histórias minúsculas",
+          "proposta": "Contar ficções muito breves sobre objetos imaginados.",
+          "dependencias": "Meio de comunicação acordado; sem alegar tradição universal.",
+          "contradicao": "Um narrador monopoliza a atenção.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:greda:3",
+          "nome": "Encontro sem deliberação",
+          "proposta": "Reunir-se por companhia sem transformar conversa em assembleia.",
+          "dependencias": "Tempo e lugar consentidos; não definir câmaras ou regime alimentar.",
+          "contradicao": "Lideranças tentam incluir pauta de trabalho.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:greda:1",
+          "nome": "Aru Riso-de-Fenda",
+          "identidade": "Pessoa anfíbia de pele argilosa candidata, apreciadora de formas insólitas",
+          "passatempo": "Inventa nomes para objetos imaginários.",
+          "maneirismo": "Repete a piada mais devagar quando ninguém ri.",
+          "objetivo": "Ter amigos que não queiram discutir tributo o tempo todo.",
+          "contradicao": "Faz graça em ocasiões inadequadas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:greda:2",
+          "nome": "Mel Greda-de-Sonho",
+          "identidade": "Pessoa anfíbia de pele argilosa candidata, narradora de ficção",
+          "passatempo": "Cria histórias que terminam no começo.",
+          "maneirismo": "Pergunta se o outro prefere um final triste ou engraçado.",
+          "objetivo": "Contar uma história que Ura não consiga prever.",
+          "contradicao": "Não aceita facilmente sugestões de final.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:greda:1",
+          "nome": "Ura Linha-Refeita",
+          "referencia": "comunidade:lxxvii:greda",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:greda:2",
+          "nome": "Grel Margem-Nova",
+          "referencia": "comunidade:lxxvii:greda",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:greda:1",
+          "pessoas": [
+            "pessoa:lxxviii:greda:1",
+            "pessoa:lxxvii:greda:1"
+          ],
+          "nomes": [
+            "Aru Riso-de-Fenda",
+            "Ura Linha-Refeita"
+          ],
+          "proposta": "Afinidade possível pelo apreço de formas imperfeitas.",
+          "tensao": "Ura pode querer preservar até os desenhos que Aru deseja abandonar.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:greda:2",
+          "pessoas": [
+            "pessoa:lxxviii:greda:2",
+            "pessoa:lxxvii:greda:2"
+          ],
+          "nomes": [
+            "Mel Greda-de-Sonho",
+            "Grel Margem-Nova"
+          ],
+          "proposta": "Rivalidade amistosa candidata entre inventores de histórias.",
+          "tensao": "Grel pode contestar por hábito, não por gostar da narrativa.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:greda:1",
+          "nome": "A coisa mais torta",
+          "situacao": "Os participantes escolhem a forma mais engraçada entre desenhos consentidos.",
+          "escolhas": "Criar uma forma, elogiar a invenção de outro ou inventar prêmio simbólico.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:greda:2",
+          "nome": "Uma conversa sem pauta",
+          "situacao": "Aru quer reunir conhecidos sem que a ocasião vire deliberação.",
+          "escolhas": "Ajudar a manter o encontro informal ou respeitar quem prefere ficar sozinho.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:conchas",
+      "nome": "Círculo das Conchas Sonoras",
+      "setor": "Foz",
+      "origem": null,
+      "continuidade": "comunidade:lxxvii:conchas",
+      "povos_propostos": "Colônia proposta de moluscos anfíbios sapientes, com visitantes de outros povos somente se a ecologia permitir",
+      "base_anterior": {
+        "modo_de_viver": "Comunidade em substrato úmido do setor da Foz ainda não localizado; depende de condições de água e alimentação não estudadas.",
+        "organizacao": "Ressonâncias coletivas representam acordos; interpretar um padrão acústico como consentimento requer intérpretes reconhecidos pelos próprios moradores.",
+        "cultura": "Memória é mantida em sequências de vibrações entre conchas vivas, sem declarar que isso traduza inscrições Yokai ou segredos da Biblioteca.",
+        "contradicao": "Mercadores querem vender conchas como instrumentos raros, sem reconhecer que cada concha pode ser parte do próprio corpo de alguém."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:conchas:1",
+      "eixo": "O prazer de uma expressão sem tradução",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:conchas:1",
+          "nome": "Variações sem julgamento",
+          "proposta": "Compartilhar expressões voluntárias pelo meio escolhido, sem exigir significado comum.",
+          "dependencias": "Consultar participantes; não presumir semântica acústica ou percepção.",
+          "contradicao": "Um visitante insiste em escolher a expressão mais correta.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:conchas:2",
+          "nome": "Companhia em silêncio",
+          "proposta": "Permanecer em companhia sem obrigação de comunicar.",
+          "dependencias": "Condições ambientais e consentimento individuais; sem fisiologia presumida.",
+          "contradicao": "Um mediador interpreta silêncio como ofensa.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:conchas:3",
+          "nome": "História de um mundo inventado",
+          "proposta": "Criar paisagens fictícias por meios acessíveis aos participantes.",
+          "dependencias": "Não estabelecer mapa, espécie nova ou alcance de ressonância.",
+          "contradicao": "Um colecionador quer possuir o relato como artefato.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:conchas:1",
+          "nome": "Elo Intervalo-Longo",
+          "identidade": "Molusco anfíbio sapiente candidato, apreciador de narrativas absurdas",
+          "passatempo": "Inventa personagens que esquecem a própria história.",
+          "maneirismo": "Solicita pausa quando prefere apenas companhia.",
+          "objetivo": "Ter um companheiro de histórias sem obrigação de interpretar tudo.",
+          "contradicao": "Abandona narrativas no momento mais interessante.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:conchas:2",
+          "nome": "Suri Forma-de-Maré",
+          "identidade": "Molusco anfíbio sapiente candidato, inventor de paisagens fictícias",
+          "passatempo": "Propõe cenários impossíveis e versões divergentes.",
+          "maneirismo": "Pede confirmação antes de continuar uma troca expressiva.",
+          "objetivo": "Compartilhar uma ficção sem que visitante procure significado ritual.",
+          "contradicao": "Pode confundir curiosidade legítima com apropriação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:conchas:1",
+          "nome": "Viri Concha-de-Intervalo",
+          "referencia": "comunidade:lxxvii:conchas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:conchas:2",
+          "nome": "Olo Ressonância-Primeira",
+          "referencia": "comunidade:lxxvii:conchas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:conchas:1",
+          "pessoas": [
+            "pessoa:lxxviii:conchas:1",
+            "pessoa:lxxvii:conchas:1"
+          ],
+          "nomes": [
+            "Elo Intervalo-Longo",
+            "Viri Concha-de-Intervalo"
+          ],
+          "proposta": "Companhia silenciosa candidata, sem vínculo biológico estabelecido.",
+          "tensao": "Viri pode se preocupar com a ausência de confirmação.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:conchas:2",
+          "pessoas": [
+            "pessoa:lxxviii:conchas:2",
+            "pessoa:lxxvii:conchas:2"
+          ],
+          "nomes": [
+            "Suri Forma-de-Maré",
+            "Olo Ressonância-Primeira"
+          ],
+          "proposta": "Parceria possível na invenção de histórias.",
+          "tensao": "Olo pode repetir versões que Suri gostaria de modificar.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:conchas:1",
+          "nome": "Um conto que não precisa acabar",
+          "situacao": "Elo convida alguém a continuar uma ficção por um meio acordado.",
+          "escolhas": "Acrescentar um detalhe, pedir interpretação ou deixar a história inacabada.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:conchas:2",
+          "nome": "O visitante sem palavras",
+          "situacao": "Alguém deseja companhia sem compreender as expressões dos moradores.",
+          "escolhas": "Consultar formas de presença aceitas, sem impor contato ou tradução.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:pedra",
+      "nome": "A Vila da Pedra que Respira",
+      "setor": "Thargrid",
+      "origem": "povoamento:xlvi:thargrid-montanhas:06",
+      "continuidade": "comunidade:lxxvii:pedra",
+      "povos_propostos": "Elementais de pedra com organização própria e escultores gigantes propostos",
+      "base_anterior": {
+        "materialidade": "Restauração de rocha e escultura mineral; metabolismo dos habitantes hipotéticos não definido.",
+        "pratica_cultural_candidata": "Uma fissura pode ser memória de família, não simplesmente defeito de material.",
+        "conflito_material": "Uma obra defensiva pretende remover a parede que alguém reconhece como parente."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:pedra:1",
+      "eixo": "Esculturas que existem só na imaginação",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:pedra:1",
+          "nome": "Museu de formas inexistentes",
+          "proposta": "Descrever esculturas imaginárias e escolher títulos humorísticos.",
+          "dependencias": "Meio expressivo acordado; nenhuma intervenção em rocha ou corpo.",
+          "contradicao": "Um patrono encomenda a realização de obra que era ficção.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:pedra:2",
+          "nome": "Coleção de sombras descritas",
+          "proposta": "Compartilhar descrições de contornos observados ou inventados.",
+          "dependencias": "Não presumir iluminação, visão ou ambiente específico.",
+          "contradicao": "Um admirador confunde descrição com mapa.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:pedra:3",
+          "nome": "Visita sem projeto",
+          "proposta": "Oferecer companhia sem discutir obra, restauração ou fissuras.",
+          "dependencias": "Consentimento e condição local verificados.",
+          "contradicao": "Um escultor tenta transformar visita em reunião de trabalho.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:pedra:1",
+          "nome": "Orma Veio-de-Riso",
+          "identidade": "Elemental de pedra candidato, apreciador de ficção escultural",
+          "passatempo": "Dá títulos ridículos a formas imaginadas.",
+          "maneirismo": "Convida o outro a escolher como descrever a forma.",
+          "objetivo": "Inventar algo que não precise existir fisicamente.",
+          "contradicao": "Detesta que mudem seus títulos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:pedra:2",
+          "nome": "Halla Cinzel-de-Nuvem",
+          "identidade": "Gigante escultora candidata adulta, artista amadora de formas abstratas",
+          "passatempo": "Cria obras em desenho ou descrição.",
+          "maneirismo": "Começa pela parte mais improvável da escultura.",
+          "objetivo": "Ter companhia que não compare seu talento ao de mestres.",
+          "contradicao": "Se preocupa excessivamente com elogios.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:pedra:1",
+          "nome": "Bruma Veio-de-Lembrança",
+          "referencia": "comunidade:lxxvii:pedra",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:pedra:2",
+          "nome": "Hrod Cinzel-de-Madeira",
+          "referencia": "comunidade:lxxvii:pedra",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:pedra:1",
+          "pessoas": [
+            "pessoa:lxxviii:pedra:1",
+            "pessoa:lxxvii:pedra:1"
+          ],
+          "nomes": [
+            "Orma Veio-de-Riso",
+            "Bruma Veio-de-Lembrança"
+          ],
+          "proposta": "Amizade possível por relatos que não exigem preservar objetos.",
+          "tensao": "Bruma pode querer conservar cada versão abandonada.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:pedra:2",
+          "pessoas": [
+            "pessoa:lxxviii:pedra:2",
+            "pessoa:lxxvii:pedra:2"
+          ],
+          "nomes": [
+            "Halla Cinzel-de-Nuvem",
+            "Hrod Cinzel-de-Madeira"
+          ],
+          "proposta": "Companhia artística possível, sem pressupor idade, atração ou vínculo romântico.",
+          "tensao": "Hrod pode transformar uma conversa artística em competição.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:pedra:1",
+          "nome": "A escultura de nada",
+          "situacao": "Orma propõe descrever uma obra que ninguém poderia fabricar.",
+          "escolhas": "Inventar com ele, dar título ou admirar sem concretizar.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:pedra:2",
+          "nome": "O elogio inesperado",
+          "situacao": "Halla procura uma maneira de dizer a Hrod que aprecia sua companhia.",
+          "escolhas": "Ajudar a expressar apreço artístico sem pressupor reciprocidade ou romance.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:relampagos",
+      "nome": "O Ninho dos Relâmpagos Mudos",
+      "setor": "Ironwood",
+      "origem": "povoamento:xlvi:ironwood:04",
+      "continuidade": "comunidade:lxxvii:relampagos",
+      "povos_propostos": "Corvídeos inteligentes propostos e guardiões feéricos sem espécie fixada",
+      "base_anterior": {
+        "materialidade": "Ninhos propostos de corvídeos inteligentes; dieta, número de filhotes e migração ainda ignorados.",
+        "pratica_cultural_candidata": "Assembleias das aves priorizam cuidado com jovens e memória do território, sem subordinação a rangers.",
+        "conflito_material": "Batedores querem usar indivíduos como correio sem sua autorização."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:relampagos:1",
+      "eixo": "Uma história que não é relatório",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:relampagos:1",
+          "nome": "Contos de horizontes absurdos",
+          "proposta": "Inventar lugares impossíveis, sem valor de reconhecimento territorial.",
+          "dependencias": "Meio expressivo compartilhado; não usar rotas reais.",
+          "contradicao": "Um guardião quer transformar a ficção em informe.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:relampagos:2",
+          "nome": "Imitação voluntária",
+          "proposta": "Participantes inventam e repetem gestos ou expressões consentidas para divertir-se.",
+          "dependencias": "Não pressupor capacidade vocal, voo ou código comum.",
+          "contradicao": "Uma imitação pode ferir alguém.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:relampagos:3",
+          "nome": "Companhia sem vigília",
+          "proposta": "Encontro opcional sem função de alerta ou transporte de ordens.",
+          "dependencias": "Avaliar ambiente e necessidades individuais; não estabelecer escala de serviço.",
+          "contradicao": "Um batedor tenta requisitar os presentes.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:relampagos:1",
+          "nome": "Rakk Pena-de-Fábula",
+          "identidade": "Corvídeo inteligente candidato, inventor de mundos imaginários",
+          "passatempo": "Cria histórias sobre lugares que admite nunca ter visto.",
+          "maneirismo": "Anuncia quando uma narrativa é inteiramente inventada.",
+          "objetivo": "Fazer rir Karr sem transformar o encontro em lição.",
+          "contradicao": "Tem dificuldade de encerrar uma história.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:relampagos:2",
+          "nome": "Leth Bruma-de-Folha",
+          "identidade": "Pessoa feérica candidata adulta, apreciadora de jogos narrativos",
+          "passatempo": "Inventa personagens covardes que se tornam amigos.",
+          "maneirismo": "Pede autorização antes de imitar alguém.",
+          "objetivo": "Ser convidada por amizade, não por função de guardiã.",
+          "contradicao": "Tenta resolver todo desacordo como mediadora.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:relampagos:1",
+          "nome": "Karr Pena-de-Dúvida",
+          "referencia": "comunidade:lxxvii:relampagos",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:relampagos:2",
+          "nome": "Vessa Folha-em-Voo",
+          "referencia": "comunidade:lxxvii:relampagos",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:relampagos:1",
+          "pessoas": [
+            "pessoa:lxxviii:relampagos:1",
+            "pessoa:lxxvii:relampagos:1"
+          ],
+          "nomes": [
+            "Rakk Pena-de-Fábula",
+            "Karr Pena-de-Dúvida"
+          ],
+          "proposta": "Amizade possível fundada em histórias declaradamente fictícias.",
+          "tensao": "Karr pode pedir provas até de uma piada.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:relampagos:2",
+          "pessoas": [
+            "pessoa:lxxviii:relampagos:2",
+            "pessoa:lxxvii:relampagos:2"
+          ],
+          "nomes": [
+            "Leth Bruma-de-Folha",
+            "Vessa Folha-em-Voo"
+          ],
+          "proposta": "Companhia candidata para ocasiões sem função de tutela.",
+          "tensao": "Vessa pode voltar a falar em nome dos demais.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:relampagos:1",
+          "nome": "A terra onde as árvores contam piadas",
+          "situacao": "Rakk apresenta um cenário absurdo e convida os ouvintes a completar a fábula.",
+          "escolhas": "Inventar personagem sem estabelecer novo lugar da Carcaça.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:relampagos:2",
+          "nome": "Hoje não somos correio",
+          "situacao": "Um batedor pede serviço durante encontro recreativo candidato.",
+          "escolhas": "Participantes podem negociar, aceitar voluntariamente ou recusar conforme riscos locais.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:casulo",
+      "nome": "O Casulo das Sete Vigílias",
+      "setor": "Eldroth",
+      "origem": "povoamento:xlv:26",
+      "continuidade": "comunidade:lxxvii:casulo",
+      "povos_propostos": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+      "base_anterior": {
+        "materialidade": "Seda orgânica, caça a insetos e proteção de ovos; produção e ecologia ainda propostas.",
+        "pratica_cultural_candidata": "Fios necessários ao cuidado das crias não são mercadoria de quem simplesmente os encontra.",
+        "conflito_material": "Resistentes e patrulhas querem seda, mas a exploração pode destruir ninhos."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:casulo:1",
+      "eixo": "Formas feitas apenas porque são belas",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:casulo:1",
+          "nome": "Tramas de imaginação",
+          "proposta": "Criar padrões por descrição ou suporte inerte autorizado, sem produzir cordame.",
+          "dependencias": "Não retirar seda ou tocar ovos; meio escolhido pelos participantes.",
+          "contradicao": "Comprador tenta converter brincadeira em amostra comercial.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:casulo:2",
+          "nome": "Variações sem vencedor",
+          "proposta": "Propor interpretações diferentes de um desenho fictício.",
+          "dependencias": "Não estabelecer percepção, técnica ou gramática universal.",
+          "contradicao": "Alguém insiste em premiar uma única forma.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:casulo:3",
+          "nome": "Companhia à distância escolhida",
+          "proposta": "Compartilhar tempo sem impor proximidade corporal.",
+          "dependencias": "Necessidades individuais, habitat e consentimento por verificar.",
+          "contradicao": "Visitante interpreta distância como hostilidade.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:casulo:1",
+          "nome": "Setha Fio-de-Festa",
+          "identidade": "Aranha inteligente candidata, inventora de padrões não utilitários",
+          "passatempo": "Cria composições que deliberadamente não servem como suporte.",
+          "maneirismo": "Deixa que outros escolham se querem comentar.",
+          "objetivo": "Ter tempo para criar sem receber encomenda.",
+          "contradicao": "Fica ressentida quando ninguém aprecia a forma.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:casulo:2",
+          "nome": "Kirr Trama-de-Lua",
+          "identidade": "Aranha inteligente candidata, apreciadora de histórias de formas",
+          "passatempo": "Inventa histórias para padrões imaginários.",
+          "maneirismo": "Pergunta se pode acrescentar uma versão.",
+          "objetivo": "Compartilhar um passatempo sem dever produção.",
+          "contradicao": "Entusiasma-se e esquece de perguntar se os outros querem continuar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:casulo:1",
+          "nome": "Sivra Fio-de-Pergunta",
+          "referencia": "comunidade:lxxvii:casulo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:casulo:2",
+          "nome": "Keth Trama-Inacabada",
+          "referencia": "comunidade:lxxvii:casulo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:casulo:1",
+          "pessoas": [
+            "pessoa:lxxviii:casulo:1",
+            "pessoa:lxxvii:casulo:1"
+          ],
+          "nomes": [
+            "Setha Fio-de-Festa",
+            "Sivra Fio-de-Pergunta"
+          ],
+          "proposta": "Afinidade artística candidata entre pessoas que desejam tempo para criar.",
+          "tensao": "Sivra pode priorizar deveres de cuidado em qualquer ocasião.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:casulo:2",
+          "pessoas": [
+            "pessoa:lxxviii:casulo:2",
+            "pessoa:lxxvii:casulo:2"
+          ],
+          "nomes": [
+            "Kirr Trama-de-Lua",
+            "Keth Trama-Inacabada"
+          ],
+          "proposta": "Parceria recreativa possível na criação de formas.",
+          "tensao": "Keth pode mexer em uma representação sem pedir.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:casulo:1",
+          "nome": "Uma trama inútil",
+          "situacao": "Um visitante pergunta quanto vale uma forma criada somente por diversão.",
+          "escolhas": "Setha pode explicar que não está à venda; aventureiros podem apreciar a criação.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:casulo:2",
+          "nome": "A história que ficou pendurada",
+          "situacao": "Kirr deseja concluir narrativa com Keth, mas o outro quer parar.",
+          "escolhas": "Respeitar pausa, continuar sozinho ou combinar outro encontro sem marcar data.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:cascos",
+      "nome": "Canto dos Cascos Sem Rei",
+      "setor": "Caatinga",
+      "origem": "povoamento:xlvi:caatinga:02",
+      "continuidade": "comunidade:lxxvii:cascos",
+      "povos_propostos": "Centauros viajantes propostos, orcs e criadores de animais ainda não identificados",
+      "base_anterior": {
+        "autoridade_proposta": "Pacto entre bandos sem chefe vitalício, negociado em assembleia sazonal",
+        "subsistencia_condicional": "Cuidado de animais e manutenção de arreios; água e forragem sem localização definida",
+        "conflito_documentado_na_proposta": "Um grupo deseja firmar trégua com agricultores costeiros; outro teme perder autonomia",
+        "pratica_cultural_nova_proposta": "Pactos de passagem poderiam ser renovados a cada encontro, sem chefia vitalícia.",
+        "contradicao_a_explorar": "Alguns viajantes desejam repouso em terras cultivadas; outros receiam tributo perpétuo."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:cascos:1",
+      "eixo": "Descansar sem contar quilômetros",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:cascos:1",
+          "nome": "Desafio de invenção de caminhos",
+          "proposta": "Inventar travessias fictícias e obstáculos absurdos em narrativas.",
+          "dependencias": "Não confirmar trajeto, água, território ou capacidade física.",
+          "contradicao": "Um viajante insiste em transformar tudo em plano real.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:cascos:2",
+          "nome": "Jogos de ritmo voluntário",
+          "proposta": "Criar ritmos pelo meio escolhido, sentado ou em movimento consentido.",
+          "dependencias": "Sem exigir corrida, resistência ou anatomia universal.",
+          "contradicao": "Um competidor trata limite corporal como derrota moral.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:cascos:3",
+          "nome": "Roda de companhia sem chefia",
+          "proposta": "Conversar, brincar ou repousar sem necessidade de pauta de passagem.",
+          "dependencias": "Recursos e espaço consentido ainda por verificar.",
+          "contradicao": "Um líder pretende usar encontro para renovar fidelidade.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:cascos:1",
+          "nome": "Asha Casco-de-Causo",
+          "identidade": "Centaura candidata adulta, inventora de desafios narrativos",
+          "passatempo": "Cria viagens imaginárias que terminam onde começaram.",
+          "maneirismo": "Ri de suas próprias reviravoltas.",
+          "objetivo": "Dividir um descanso com alguém sem discutir fronteiras.",
+          "contradicao": "Fica competitiva mesmo em brincadeiras cooperativas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:cascos:2",
+          "nome": "Brok Correia-de-Riso",
+          "identidade": "Orc candidato adulto, apreciador de ritmo e histórias",
+          "passatempo": "Improvisa versos sobre objetos comuns.",
+          "maneirismo": "Pede que os outros escolham o andamento.",
+          "objetivo": "Aprender a divertir-se sem justificar utilidade.",
+          "contradicao": "Promete ser bom perdedor e nem sempre consegue.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:cascos:1",
+          "nome": "Sera Casco-de-Vento",
+          "referencia": "comunidade:lxxvii:cascos",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:cascos:2",
+          "nome": "Grom Couro-Torto",
+          "referencia": "comunidade:lxxvii:cascos",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:cascos:1",
+          "pessoas": [
+            "pessoa:lxxviii:cascos:1",
+            "pessoa:lxxvii:cascos:1"
+          ],
+          "nomes": [
+            "Asha Casco-de-Causo",
+            "Sera Casco-de-Vento"
+          ],
+          "proposta": "Amizade candidata por encontros sem deliberação.",
+          "tensao": "Sera pode transformar ficção em debate de pactos.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:cascos:2",
+          "pessoas": [
+            "pessoa:lxxviii:cascos:2",
+            "pessoa:lxxvii:cascos:2"
+          ],
+          "nomes": [
+            "Brok Correia-de-Riso",
+            "Grom Couro-Torto"
+          ],
+          "proposta": "Possível aproximação romântica entre adultos pelo humor compartilhado.",
+          "tensao": "Grom pode confundir convite de lazer com pedido de conserto.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:cascos:1",
+          "nome": "O caminho que volta sozinho",
+          "situacao": "Asha desafia visitantes a contar a viagem imaginária mais curta e absurda.",
+          "escolhas": "Narrar sem registrar itinerário ou deslocamento real.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:cascos:2",
+          "nome": "O convite que não é serviço",
+          "situacao": "Brok quer convidar Grom para um momento de lazer, mas teme ser mal interpretado.",
+          "escolhas": "Ajudar a formular o convite e respeitar resposta livre.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:praia",
+      "nome": "A Vigia da Praia Sem Sinos",
+      "setor": "Costa Sul",
+      "origem": "povoamento:xlix:costa:04",
+      "continuidade": "comunidade:lxxvii:praia",
+      "povos_propostos": "humanos veteranos, orcs de famílias aliadas e tortles marinheiros visitantes propostos",
+      "base_anterior": {
+        "autoridade_proposta": "comandante de vigia por serviço e disciplina, não soberano civil de vilas vizinhas",
+        "subsistencia_condicional": "vigilância e reparos de equipamento; rancho e abastecimento não localizados",
+        "conflito_documentado_na_proposta": "defensores exigem embarcações para resgate; responsáveis pela aldeia próxima preferem guardar mantimentos",
+        "pratica_cultural_nova_proposta": "O registro de resgatados pode proteger pessoas sem convertê-las em suspeitas permanentes.",
+        "contradicao_a_explorar": "Vigias desejam embarcações e provisões para buscar cativos; agricultores temem faltar alimento."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:praia:1",
+      "eixo": "Ser pessoa depois da vigia",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:praia:1",
+          "nome": "Contos de criaturas inexistentes",
+          "proposta": "Inventar monstros ridículos para histórias de descanso.",
+          "dependencias": "Não importar criatura para bestiário, nem declarar aparição.",
+          "contradicao": "Um veterano interpreta a ficção como treinamento.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:praia:2",
+          "nome": "Disputa de pontaria imaginária",
+          "proposta": "Descrever lançamentos fantásticos de objetos fictícios; escolher por criatividade.",
+          "dependencias": "Sem arma real, equipamento, risco físico ou prática militar.",
+          "contradicao": "Um participante quer impor mérito de combate.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:praia:3",
+          "nome": "Círculo de descanso escolhido",
+          "proposta": "Reunir conhecidos em ocasião de folga candidata, sem uniforme ou obrigação de relato.",
+          "dependencias": "Não pressupor escala, espaço, alimento ou guarda disponível.",
+          "contradicao": "Comandante quer convocar todos para serviço.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:praia:1",
+          "nome": "Mara Sal-de-Gargalhada",
+          "identidade": "Humana candidata adulta, contadora de histórias cômicas",
+          "passatempo": "Inventa monstros que têm medo de pequenas coisas.",
+          "maneirismo": "Faz voz dramática para situações banais.",
+          "objetivo": "Ter amigos que a conheçam fora da função de vigia.",
+          "contradicao": "Usa humor para evitar conversas difíceis.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:praia:2",
+          "nome": "Garek Areia-de-Verso",
+          "identidade": "Orc candidato adulto, poeta amador",
+          "passatempo": "Compõe versos sobre momentos tranquilos.",
+          "maneirismo": "Pede aos ouvintes que escolham o título.",
+          "objetivo": "Ser admirado por algo que não envolva coragem.",
+          "contradicao": "Interpreta crítica artística como ataque pessoal.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:praia:1",
+          "nome": "Roa Sal-de-Testemunho",
+          "referencia": "comunidade:lxxvii:praia",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:praia:2",
+          "nome": "Dargan Olho-de-Praia",
+          "referencia": "comunidade:lxxvii:praia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:praia:1",
+          "pessoas": [
+            "pessoa:lxxviii:praia:1",
+            "pessoa:lxxvii:praia:1"
+          ],
+          "nomes": [
+            "Mara Sal-de-Gargalhada",
+            "Roa Sal-de-Testemunho"
+          ],
+          "proposta": "Amizade possível por humor e repouso.",
+          "tensao": "Roa pode ter dificuldade em desligar-se do papel de tutora.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:praia:2",
+          "pessoas": [
+            "pessoa:lxxviii:praia:2",
+            "pessoa:lxxvii:praia:2"
+          ],
+          "nomes": [
+            "Garek Areia-de-Verso",
+            "Dargan Olho-de-Praia"
+          ],
+          "proposta": "Afinidade candidata pela vontade de existir além da vigia.",
+          "tensao": "Dargan pode achar que precisa demonstrar utilidade para merecer companhia.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:praia:1",
+          "nome": "O monstro que perdeu a própria cauda",
+          "situacao": "Mara propõe uma história coletiva de criatura inteiramente fictícia.",
+          "escolhas": "Inventar final engraçado ou assustador; não gerar ficha canônica.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:praia:2",
+          "nome": "A folga que ninguém sabe usar",
+          "situacao": "Garek quer ler um poema a amigos que só conseguem falar de trabalho.",
+          "escolhas": "Escutar, sugerir outro tema ou respeitar o desejo de solitude.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:vento",
+      "nome": "Mosteiro dos Registros de Vento",
+      "setor": "Ilhas da Costa Sul",
+      "origem": "comunidade:xlvii:ilha:01",
+      "continuidade": "comunidade:lxxvii:vento",
+      "povos_propostos": "Tortles guardiões e peregrinos de outras espécies",
+      "base_anterior": {
+        "autoridade_proposta": "Círculo de monges responsável por decidir quem pode narrar uma memória",
+        "subsistencia_condicional": "Abrigo de viajantes, preservação oral e pequenos reparos; alimentos e água por verificar",
+        "conflito_documentado_na_proposta": "Registros sobre capturas no mar expõem famílias que preferem ocultar seu passado",
+        "pratica_cultural_nova_proposta": "Memórias confiadas a monges tortles podem exigir sigilo com prazo negociado.",
+        "contradicao_a_explorar": "Registros de captura podem salvar desaparecidos ou expor sobreviventes escondidos."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:vento:1",
+      "eixo": "Um conto sem testemunha",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:vento:1",
+          "nome": "Versos sem memória real",
+          "proposta": "Inventar canções e histórias expressamente fictícias.",
+          "dependencias": "Meio escolhido; sem divulgar relato protegido.",
+          "contradicao": "Peregrino confunde ficção com depoimento.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:vento:2",
+          "nome": "Pequenas coleções consentidas",
+          "proposta": "Reunir títulos, descrições ou objetos inertes de origem autorizada.",
+          "dependencias": "Não presumir acervo, acesso ou recursos locais.",
+          "contradicao": "Visitante exige levar a coleção como recordação.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:vento:3",
+          "nome": "Retiro escolhido",
+          "proposta": "Alternar companhia e solitude conforme vontade individual.",
+          "dependencias": "Condições de abrigo e sustento por verificar; sem rito oficial.",
+          "contradicao": "Um guardião interpreta isolamento como obrigação espiritual.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:vento:1",
+          "nome": "Tora Casco-de-Brisa",
+          "identidade": "Tortle candidata, inventora de contos leves",
+          "passatempo": "Cria protagonistas que não querem ser heróis.",
+          "maneirismo": "Diz claramente quando começa uma ficção.",
+          "objetivo": "Ser ouvida por diversão e não por valor documental.",
+          "contradicao": "Tem dificuldade de aceitar histórias tristes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:vento:2",
+          "nome": "Alen Vento-de-Bolso",
+          "identidade": "Peregrino humano candidato adulto, colecionador de títulos imaginários",
+          "passatempo": "Guarda listas de nomes de histórias inventadas.",
+          "maneirismo": "Pergunta se pode acrescentar título à lista.",
+          "objetivo": "Ter um amigo que prefira companhia tranquila.",
+          "contradicao": "Confunde troca de lembranças com promessa de manter contato.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:vento:1",
+          "nome": "Orua Casco-de-Pergaminho",
+          "referencia": "comunidade:lxxvii:vento",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:vento:2",
+          "nome": "Nilo Vento-sem-Verso",
+          "referencia": "comunidade:lxxvii:vento",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:vento:1",
+          "pessoas": [
+            "pessoa:lxxviii:vento:1",
+            "pessoa:lxxvii:vento:1"
+          ],
+          "nomes": [
+            "Tora Casco-de-Brisa",
+            "Orua Casco-de-Pergaminho"
+          ],
+          "proposta": "Amizade candidata entre narradoras que distinguem ficção de testemunho.",
+          "tensao": "Orua pode tentar proteger até ficção que Tora deseja divulgar.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:vento:2",
+          "pessoas": [
+            "pessoa:lxxviii:vento:2",
+            "pessoa:lxxvii:vento:2"
+          ],
+          "nomes": [
+            "Alen Vento-de-Bolso",
+            "Nilo Vento-sem-Verso"
+          ],
+          "proposta": "Companhia possível para criar títulos absurdos.",
+          "tensao": "Nilo pode dramatizar a lista como se fosse acervo histórico.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:vento:1",
+          "nome": "O herói que preferiu cochilar",
+          "situacao": "Tora convida peregrinos a inventar aventuras sem heroísmo.",
+          "escolhas": "Contar história, escutar ou descansar sem obrigação.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:vento:2",
+          "nome": "O título de presente",
+          "situacao": "Alen quer oferecer um título inventado a Nilo.",
+          "escolhas": "Escolher se o presente pode ser repetido e não exigir agradecimento.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "origem": "comunidade:xlvii:submersa:01",
+      "continuidade": "comunidade:lxxvii:pupilas",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "base_anterior": {
+        "autoridade_proposta": "Conselho teocrático cuja visão da vontade de Daegon é disputada",
+        "subsistencia_condicional": "Coleta nas cavernas e manutenção de abrigos; água e alimento sob estudo",
+        "conflito_documentado_na_proposta": "Uma facção acusa outra de produzir falsos sinais divinos",
+        "pratica_cultural_nova_proposta": "Sinais religiosos podem admitir interpretações rivais; a divergência não significa necessariamente abandono da fé.",
+        "contradicao_a_explorar": "Sacerdotes acusam opositores de fabricar prodígios para autorizar capturas sacrificiais."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:pupilas:1",
+      "eixo": "Rir também pode ser uma forma de viver",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:pupilas:1",
+          "nome": "Fábulas de objetos teimosos",
+          "proposta": "Inventar histórias de objetos inertes com vontades absurdas, sem atribuir milagre.",
+          "dependencias": "Meio de comunicação escolhido; nenhuma doutrina ou efeito mágico.",
+          "contradicao": "Sacerdote interpreta ficção como alegoria religiosa obrigatória.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:pupilas:2",
+          "nome": "Debate de absurdos",
+          "proposta": "Defender por diversão teses evidentemente fictícias e trocar de posição.",
+          "dependencias": "Sem afirmar vontade de Daegon, culto ou prodígio.",
+          "contradicao": "Uma facção interpreta brincadeira como fidelidade política.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:pupilas:3",
+          "nome": "Encontro de companhia sem rito",
+          "proposta": "Propor convivência sem obrigação de culto ou interpretação.",
+          "dependencias": "Recursos, ambiente e possibilidade de recusa ainda incertos.",
+          "contradicao": "Autoridade reclama o tempo de todos para atividade devocional.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:pupilas:1",
+          "nome": "Klu Bolha-de-Causo",
+          "identidade": "Kuo-Toa candidato adulto, inventor de fábulas absurdas",
+          "passatempo": "Cria histórias de objetos que se recusam a obedecer.",
+          "maneirismo": "Anuncia que a história não é revelação.",
+          "objetivo": "Fazer Gluk rir de algo sem discutir teologia.",
+          "contradicao": "Gosta de provocar mesmo quando a ocasião é arriscada.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:pupilas:2",
+          "nome": "Vesha Olho-de-Riso",
+          "identidade": "Kuo-Toa candidata adulta, apreciadora de jogos de interpretação",
+          "passatempo": "Inventa respostas diferentes para perguntas banais.",
+          "maneirismo": "Pede licença antes de brincar com crenças alheias.",
+          "objetivo": "Ter companhia que não pergunte a qual facção pertence.",
+          "contradicao": "Evita pessoas cuja posição política desconhece.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:pupilas:1",
+          "nome": "Gluk Olho-de-Questão",
+          "referencia": "comunidade:lxxvii:pupilas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:pupilas:2",
+          "nome": "Shaa Pupila-Errante",
+          "referencia": "comunidade:lxxvii:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:pupilas:1",
+          "pessoas": [
+            "pessoa:lxxviii:pupilas:1",
+            "pessoa:lxxvii:pupilas:1"
+          ],
+          "nomes": [
+            "Klu Bolha-de-Causo",
+            "Gluk Olho-de-Questão"
+          ],
+          "proposta": "Amizade possível por fábulas sem pretensão religiosa.",
+          "tensao": "Gluk pode temer interpretações sacerdotais.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:pupilas:2",
+          "pessoas": [
+            "pessoa:lxxviii:pupilas:2",
+            "pessoa:lxxvii:pupilas:2"
+          ],
+          "nomes": [
+            "Vesha Olho-de-Riso",
+            "Shaa Pupila-Errante"
+          ],
+          "proposta": "Afinidade recreativa candidata por perguntas absurdas.",
+          "tensao": "Shaa pode transformar diversão em investigação arriscada.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:pupilas:1",
+          "nome": "A concha que queria um chapéu",
+          "situacao": "Klu oferece uma fábula declaradamente fictícia e pede um final.",
+          "escolhas": "Participar ou ouvir, sem definir crença, criatura ou milagre.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:pupilas:2",
+          "nome": "O riso interpretado",
+          "situacao": "Uma autoridade tenta atribuir significado doutrinário a uma brincadeira.",
+          "escolhas": "Vesha pode esclarecer intenção, interromper ou negociar conforme coerção local.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:espumas",
+      "nome": "Biblioteca das Espumas Silenciosas",
+      "setor": "Águas Azuis",
+      "origem": "comunidade:xlvii:submersa:08",
+      "continuidade": "comunidade:lxxvii:espumas",
+      "povos_propostos": "Sereias cantoras, Tritões visitantes e seres marinhos menores",
+      "base_anterior": {
+        "autoridade_proposta": "Guardiãs de genealogias e representantes das famílias, sem monarquia universal",
+        "subsistencia_condicional": "Tradição oral, proteção de cantos e coleta de sustento ainda a definir",
+        "conflito_documentado_na_proposta": "Uma canção contém informação que uma patrulha deseja censurar",
+        "pratica_cultural_nova_proposta": "Genealogias cantadas podem conservar versões discordantes sem um arquivo oficial único.",
+        "contradicao_a_explorar": "Um comandante quer censurar uma canção que relata erro militar antigo."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:espumas:1",
+      "eixo": "Uma canção que não precisa lembrar ninguém",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:espumas:1",
+          "nome": "Canções de mundos impossíveis",
+          "proposta": "Criar ficções e melodias ou outros meios consentidos sem genealogia real.",
+          "dependencias": "Não presumir alcance acústico, fisiologia ou idioma.",
+          "contradicao": "Uma família exige que toda criação preserve a linhagem.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:espumas:2",
+          "nome": "Histórias em dupla",
+          "proposta": "Alternar contribuições voluntárias numa narrativa inventada.",
+          "dependencias": "Acordar meio e autoria, sem impor participação.",
+          "contradicao": "Um participante reivindica sozinho o resultado.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:espumas:3",
+          "nome": "Pausa sem canto",
+          "proposta": "Compartilhar repouso ou companhia sem obrigação de produzir som.",
+          "dependencias": "Necessidades individuais e ambiente por verificar.",
+          "contradicao": "Uma guardiã trata silêncio como perda de tradição.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:espumas:1",
+          "nome": "Lysa Espuma-de-Fábula",
+          "identidade": "Sereia candidata adulta, compositora amadora de ficções",
+          "passatempo": "Inventa histórias sobre lugares impossíveis.",
+          "maneirismo": "Pergunta se pode continuar uma criação alheia.",
+          "objetivo": "Fazer uma obra que não seja registro de parentesco.",
+          "contradicao": "Fica insegura diante de versões alternativas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:espumas:2",
+          "nome": "Oren Maré-sem-Título",
+          "identidade": "Tritão candidato adulto, apreciador de narrativas em dupla",
+          "passatempo": "Cria finais que deixam espaço para outra história.",
+          "maneirismo": "Oferece a primeira contribuição a quem deseja participar.",
+          "objetivo": "Ter companhia para criar sem encomenda.",
+          "contradicao": "Confunde parceria artística com afinidade afetiva automática.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:espumas:1",
+          "nome": "Maelis Espuma-de-Versão",
+          "referencia": "comunidade:lxxvii:espumas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:espumas:2",
+          "nome": "Iren Canto-Interrompido",
+          "referencia": "comunidade:lxxvii:espumas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:espumas:1",
+          "pessoas": [
+            "pessoa:lxxviii:espumas:1",
+            "pessoa:lxxvii:espumas:1"
+          ],
+          "nomes": [
+            "Lysa Espuma-de-Fábula",
+            "Maelis Espuma-de-Versão"
+          ],
+          "proposta": "Amizade candidata entre amantes de versões narrativas.",
+          "tensao": "Maelis pode querer preservar todas as variantes.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:espumas:2",
+          "pessoas": [
+            "pessoa:lxxviii:espumas:2",
+            "pessoa:lxxvii:espumas:2"
+          ],
+          "nomes": [
+            "Oren Maré-sem-Título",
+            "Iren Canto-Interrompido"
+          ],
+          "proposta": "Afinidade artística possível; nenhum romance ou reciprocidade presumidos.",
+          "tensao": "Iren pode querer divulgar a obra antes de consultar Oren.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:espumas:1",
+          "nome": "A canção de coisa nenhuma",
+          "situacao": "Lysa quer criar uma ficção que não tenha função de memória familiar.",
+          "escolhas": "Ajudar com ideia ou escutar sem pedir genealogia.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:espumas:2",
+          "nome": "O segundo final",
+          "situacao": "Oren e Iren discordam sobre concluir ou continuar uma narrativa.",
+          "escolhas": "Negociar versões, autoria e desejo de compartilhar.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "origem": "povoamento-proposto:salas-de-protocolo",
+      "continuidade": "comunidade:lxxvii:favor",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "base_anterior": {
+        "contradicao": "O cerimonial depende de trabalho subjugado. Concessões informais podem tornar-se dívidas impagáveis."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:favor:1",
+      "eixo": "A vida que o protocolo não consegue possuir",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:favor:1",
+          "nome": "Comédias de reverências",
+          "proposta": "Inventar cerimônias absurdas e falas ficcionais, quando participantes considerarem possível.",
+          "dependencias": "Não definir protocolo verdadeiro nem garantir proteção à sátira.",
+          "contradicao": "Patrono tenta punir quem considera desrespeitoso.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:favor:2",
+          "nome": "Retratos sem títulos",
+          "proposta": "Criar retratos por descrição, desenho ou outro meio consentido, sem usar patente.",
+          "dependencias": "Material e privacidade por verificar.",
+          "contradicao": "Nobre exige incluir brasão ou sinal de hierarquia.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:favor:3",
+          "nome": "Convite sem favor",
+          "proposta": "Propor companhia sem dívida, serviço ou promessa de patronato.",
+          "dependencias": "Consentimento real sob subjugação não presumido; possibilidade de recusa.",
+          "contradicao": "Servidor teme que aceitar ou recusar seja interpretado como obrigação.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:favor:1",
+          "nome": "Vaela Broche-de-Papel",
+          "identidade": "Shadow fey candidata adulta, apreciadora de comédias de etiqueta",
+          "passatempo": "Inventa personagens que esquecem títulos pomposos.",
+          "maneirismo": "Ri antes de terminar a própria frase.",
+          "objetivo": "Encontrar amigos que não desejem sua influência.",
+          "contradicao": "Ignora o risco que sua sátira pode impor a servidores.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:favor:2",
+          "nome": "Lino Punho-de-Verso",
+          "identidade": "Servidor humano candidato adulto, desenhista amador",
+          "passatempo": "Cria retratos de pessoas sem insígnias, somente quando desejados.",
+          "maneirismo": "Pergunta se o desenho deve ser guardado ou descartado.",
+          "objetivo": "Ter um momento em que não precise pedir permissão para desenhar.",
+          "contradicao": "Aceita companhia que não deseja para evitar conflito.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:favor:1",
+          "nome": "Sael Broche-de-Pergunta",
+          "referencia": "comunidade:lxxvii:favor",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:favor:2",
+          "nome": "Dina Bainha-de-Promessa",
+          "referencia": "comunidade:lxxvii:favor",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:favor:1",
+          "pessoas": [
+            "pessoa:lxxviii:favor:1",
+            "pessoa:lxxvii:favor:1"
+          ],
+          "nomes": [
+            "Vaela Broche-de-Papel",
+            "Sael Broche-de-Pergunta"
+          ],
+          "proposta": "Amizade candidata pela sátira do protocolo, sem garantia de segurança.",
+          "tensao": "Sael pode tentar transformar brincadeira em instrução.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:favor:2",
+          "pessoas": [
+            "pessoa:lxxviii:favor:2",
+            "pessoa:lxxvii:favor:2"
+          ],
+          "nomes": [
+            "Lino Punho-de-Verso",
+            "Dina Bainha-de-Promessa"
+          ],
+          "proposta": "Companhia possível entre servidores adultos, sem vínculo romântico presumido.",
+          "tensao": "Dina e Lino podem hesitar em recusar convites por medo de dívida.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:favor:1",
+          "nome": "O duque de três chapéus",
+          "situacao": "Vaela propõe uma comédia fictícia de títulos inventados.",
+          "escolhas": "Avaliar vontade e risco dos participantes; não confirmar apresentação.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:favor:2",
+          "nome": "Um retrato sem senhor",
+          "situacao": "Lino quer desenhar Dina sem insígnias de serviço.",
+          "escolhas": "Consultar desejo, guarda e privacidade sem atribuir obrigação afetiva.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:historias",
+      "nome": "Vila das Histórias Cruzadas",
+      "setor": "Grama-Cortada",
+      "origem": null,
+      "continuidade": "comunidade:lxxvii:historias",
+      "povos_propostos": "Hobbits narradores, jovens aprendizes e famílias antigas",
+      "base_anterior": {
+        "contradicao": "A memória oral protege costumes, mas pode também apagar as versões dos que partiram."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:historias:1",
+      "eixo": "Amizades que não precisam virar lenda",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:historias:1",
+          "nome": "Causos de finais trocados",
+          "proposta": "Inventar narrativas divertidas e trocar seus finais entre participantes.",
+          "dependencias": "Não atribuir histórias a família real ou propriedade.",
+          "contradicao": "Um narrador tenta converter piada em tradição obrigatória.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:historias:2",
+          "nome": "Coleção de pequenas alegrias",
+          "proposta": "Compartilhar descrições de coisas apreciadas, sem precisar comprá-las.",
+          "dependencias": "Meio acessível e consentido, sem presumir estoque.",
+          "contradicao": "Participante transforma apreciação em competição por prestígio.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:historias:3",
+          "nome": "Encontro sem plateia",
+          "proposta": "Convidar um amigo para escutar ou conversar sem obrigação de entreter.",
+          "dependencias": "Tempo, lugar e consentimento por verificar.",
+          "contradicao": "Uma família exige presença de todos para preservar costume.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:historias:1",
+          "nome": "Bela Bolso-de-Causo",
+          "identidade": "Hobbit candidata adulta, apreciadora de finais absurdos",
+          "passatempo": "Cria histórias sobre coisas que não deram certo.",
+          "maneirismo": "Muda o tom de voz quando chega ao desfecho.",
+          "objetivo": "Contar uma história sem pedir aprovação familiar.",
+          "contradicao": "Fica ressentida se alguém antecipa a piada.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:historias:2",
+          "nome": "Pim Colher-de-Lua",
+          "identidade": "Hobbit candidato adulto, colecionador de pequenas histórias alegres",
+          "passatempo": "Anota ou memoriza títulos de histórias que recebeu autorização para guardar.",
+          "maneirismo": "Pede que cada pessoa escolha seu próprio título.",
+          "objetivo": "Encontrar companhia para conversar sem plateia.",
+          "contradicao": "Coleciona tanto que esquece de ouvir até o fim.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:historias:1",
+          "nome": "Mina Colher-de-Versos",
+          "referencia": "comunidade:lxxvii:historias",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:historias:2",
+          "nome": "Tolo Pés-de-Página",
+          "referencia": "comunidade:lxxvii:historias",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:historias:1",
+          "pessoas": [
+            "pessoa:lxxviii:historias:1",
+            "pessoa:lxxvii:historias:1"
+          ],
+          "nomes": [
+            "Bela Bolso-de-Causo",
+            "Mina Colher-de-Versos"
+          ],
+          "proposta": "Amizade possível pela criação de ficções sem disputa familiar.",
+          "tensao": "Mina pode tentar conciliar versões que não precisam coincidir.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:historias:2",
+          "pessoas": [
+            "pessoa:lxxviii:historias:2",
+            "pessoa:lxxvii:historias:2"
+          ],
+          "nomes": [
+            "Pim Colher-de-Lua",
+            "Tolo Pés-de-Página"
+          ],
+          "proposta": "Possível amizade criativa com Tolo, sem estabelecer encontro ocorrido.",
+          "tensao": "Tolo pode acrescentar invenções sem distinguir a origem.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:historias:1",
+          "nome": "A pior história do mundo",
+          "situacao": "Bela convida os participantes a inventar o desfecho mais desajeitado possível.",
+          "escolhas": "Brincar, rir ou mudar de assunto sem criar fato histórico.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:historias:2",
+          "nome": "O amigo que não quer contar",
+          "situacao": "Pim deseja companhia de Tolo, mas o outro prefere não entreter ninguém.",
+          "escolhas": "Oferecer encontro silencioso ou respeitar recusa.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxviii:costelas",
+      "nome": "A Oficina das Costelas Negadas",
+      "setor": "Cauda",
+      "origem": "comunidade:xlvii:cauda:02",
+      "continuidade": "comunidade:lxxvii:costelas",
+      "povos_propostos": "Artesãos feéricos, gnomos e seres minerais propostos",
+      "base_anterior": {
+        "contradicao": "Uma ordem de extração ameaça material que alguns moradores consideram corpo ou patrimônio."
+      },
+      "referencia_brincadeira": "brincadeira:lxxvii:costelas:1",
+      "eixo": "Criar sem precisar extrair",
+      "praticas_candidatas": [
+        {
+          "id": "lazer:lxxviii:costelas:1",
+          "nome": "Engenhocas impossíveis",
+          "proposta": "Desenhar ou descrever máquinas fictícias com funções engraçadas.",
+          "dependencias": "Sem construir, extrair material ou atribuir efeito mágico.",
+          "contradicao": "Patrono quer transformar passatempo em encomenda exclusiva.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:costelas:2",
+          "nome": "Galeria sem matéria disputada",
+          "proposta": "Compartilhar representações de objetos imaginários sem intervenção real.",
+          "dependencias": "Meio consentido e origem conhecida se houver suporte.",
+          "contradicao": "Artífice exige usar fragmento de origem contestada.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "lazer:lxxviii:costelas:3",
+          "nome": "Companhia fora da bancada",
+          "proposta": "Conversar sobre gostos que não envolvam técnica ou produção.",
+          "dependencias": "Tempo e espaço não presumidos.",
+          "contradicao": "Mestre exige que toda reunião produza resultado.",
+          "adotada": false,
+          "evento_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxviii:costelas:1",
+          "nome": "Elior Roda-de-Nuvem",
+          "identidade": "Artífice feérico candidato adulto, desenhista de máquinas imaginárias",
+          "passatempo": "Inventa engenhocas para resolver problemas que não existem.",
+          "maneirismo": "Explica primeiro a função mais absurda.",
+          "objetivo": "Fazer amigos que não peçam protótipos.",
+          "contradicao": "Fica tentado a prometer que a invenção pode funcionar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxviii:costelas:2",
+          "nome": "Noro Veio-de-Brincadeira",
+          "identidade": "Ser mineral candidato, apreciador de histórias de objetos",
+          "passatempo": "Cria nomes para máquinas que jamais precisam existir.",
+          "maneirismo": "Escolhe como compartilhar uma ideia, sem presumir meio universal.",
+          "objetivo": "Encontrar alguém que aprecie sua imaginação sem desejar sua matéria.",
+          "contradicao": "Pode interpretar curiosidade técnica como ameaça pessoal.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:costelas:1",
+          "nome": "Evrin Cinzel-sem-Selo",
+          "referencia": "comunidade:lxxvii:costelas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:costelas:2",
+          "nome": "Nima Pedra-de-Rascunho",
+          "referencia": "comunidade:lxxvii:costelas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "vinculos_candidatos": [
+        {
+          "id": "vinculo:lxxviii:costelas:1",
+          "pessoas": [
+            "pessoa:lxxviii:costelas:1",
+            "pessoa:lxxvii:costelas:1"
+          ],
+          "nomes": [
+            "Elior Roda-de-Nuvem",
+            "Evrin Cinzel-sem-Selo"
+          ],
+          "proposta": "Afinidade candidata por desenho sem encomenda.",
+          "tensao": "Evrin pode tratar todo esboço como projeto de ensino.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        },
+        {
+          "id": "vinculo:lxxviii:costelas:2",
+          "pessoas": [
+            "pessoa:lxxviii:costelas:2",
+            "pessoa:lxxvii:costelas:2"
+          ],
+          "nomes": [
+            "Noro Veio-de-Brincadeira",
+            "Nima Pedra-de-Rascunho"
+          ],
+          "proposta": "Parceria recreativa possível em invenções fictícias.",
+          "tensao": "Nima pode querer materializar ideia antes de consultar origem.",
+          "reciprocidade_confirmada": false,
+          "relacao_confirmada": false,
+          "consentimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxviii:costelas:1",
+          "nome": "A máquina de guardar suspiros",
+          "situacao": "Elior inventa uma engenhoca impossível e solicita nomes para ela.",
+          "escolhas": "Criar descrição sem homologar tecnologia ou magia.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxviii:costelas:2",
+          "nome": "A exposição que não vende",
+          "situacao": "Noro propõe compartilhar desenhos sem ofertar obra ou matéria.",
+          "escolhas": "Participar, apreciar ou respeitar recusa, sem estabelecer exposição realizada.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxviii:1",
+      "nome": "Tempo livre tem valor próprio",
+      "regra": "Não exigir que lazer gere riqueza, perícia, treinamento ou prestígio."
+    },
+    {
+      "id": "principio:lxxviii:2",
+      "nome": "Descanso depende de meios",
+      "regra": "Considerar sustento, cuidado, espaço e capacidade real de interromper tarefas."
+    },
+    {
+      "id": "principio:lxxviii:3",
+      "nome": "Amizade não é dívida",
+      "regra": "Um convite ou presente não cria obrigação de retorno."
+    },
+    {
+      "id": "principio:lxxviii:4",
+      "nome": "Afeto não é reciprocidade automática",
+      "regra": "Distinguir interesse, convite, resposta, consentimento e vínculo."
+    },
+    {
+      "id": "principio:lxxviii:5",
+      "nome": "Intimidade inclui solitude",
+      "regra": "Respeitar quem deseja companhia, silêncio ou distância."
+    },
+    {
+      "id": "principio:lxxviii:6",
+      "nome": "Romance entre adultos",
+      "regra": "Somente explorar possibilidades românticas entre adultos; manter idades numéricas indefinidas e não impor relações."
+    },
+    {
+      "id": "principio:lxxviii:7",
+      "nome": "Povos não são funções",
+      "regra": "Não reduzir espécie ou linhagem a talento produtivo, militar ou sensorial."
+    },
+    {
+      "id": "principio:lxxviii:8",
+      "nome": "Ficção não canoniza criatura",
+      "regra": "Histórias absurdas e máquinas imaginadas não integram atlas, bestiário ou tecnologia automaticamente."
+    },
+    {
+      "id": "principio:lxxviii:9",
+      "nome": "Brincadeira não é prova",
+      "regra": "Distinguir fábula, representação, memória e acontecimento."
+    },
+    {
+      "id": "principio:lxxviii:10",
+      "nome": "Acesso desigual ao ócio",
+      "regra": "O poder de dispor do próprio tempo depende de relações concretas, não só de desejo."
+    },
+    {
+      "id": "principio:lxxviii:11",
+      "nome": "Consentimento também sob coerção",
+      "regra": "Não pressupor liberdade de recusar convites sob subjugação, dependência ou autoridade religiosa."
+    },
+    {
+      "id": "principio:lxxviii:12",
+      "nome": "Nem toda cena exige conflito",
+      "regra": "Permitir que uma conversa, piada ou momento de beleza seja o próprio acontecimento narrativo."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxviii:1",
+      "pergunta": "O que esta pessoa faz quando ninguém exige nada dela?"
+    },
+    {
+      "id": "checagem:lxxviii:2",
+      "pergunta": "Ela quer companhia, silêncio, atividade ou repouso?"
+    },
+    {
+      "id": "checagem:lxxviii:3",
+      "pergunta": "O passatempo depende de recurso ou meio já confirmado?"
+    },
+    {
+      "id": "checagem:lxxviii:4",
+      "pergunta": "Quem pode participar e quem prefere não participar?"
+    },
+    {
+      "id": "checagem:lxxviii:5",
+      "pergunta": "Um convite é livre de obrigação ou há coerção?"
+    },
+    {
+      "id": "checagem:lxxviii:6",
+      "pergunta": "O personagem deseja afeto, reconhecimento, humor ou apenas tranquilidade?"
+    },
+    {
+      "id": "checagem:lxxviii:7",
+      "pergunta": "O que está sendo inventado em jogo e o que é fato do cenário?"
+    },
+    {
+      "id": "checagem:lxxviii:8",
+      "pergunta": "A cena pode terminar de forma agradável sem produzir recompensa ou missão?"
+    }
+  ],
+  "interfaces_nao_comprovadas": [
+    {
+      "id": "comparacao:lxxviii:1",
+      "de": "comunidade:lxxviii:rasuras",
+      "para": "comunidade:lxxviii:costelas",
+      "tema": "Desenhar o impossível não cria tecnologia nem prova histórica.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:2",
+      "de": "comunidade:lxxviii:greda",
+      "para": "comunidade:lxxviii:pedra",
+      "tema": "A beleza da imperfeição não autoriza intervenção em corpos.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:3",
+      "de": "comunidade:lxxviii:conchas",
+      "para": "comunidade:lxxviii:espumas",
+      "tema": "Companhia sem expressão obrigatória pode existir por meios distintos.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:4",
+      "de": "comunidade:lxxviii:relampagos",
+      "para": "comunidade:lxxviii:praia",
+      "tema": "Lazer não é treinamento de vigia por definição.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:5",
+      "de": "comunidade:lxxviii:casulo",
+      "para": "comunidade:lxxviii:costelas",
+      "tema": "Criação artística não precisa tornar-se mercadoria ou encomenda.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:6",
+      "de": "comunidade:lxxviii:cascos",
+      "para": "comunidade:lxxviii:historias",
+      "tema": "Contar histórias imaginárias não confirma viagens.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:7",
+      "de": "comunidade:lxxviii:vento",
+      "para": "comunidade:lxxviii:pupilas",
+      "tema": "Fábula não é depoimento ou revelação.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:8",
+      "de": "comunidade:lxxviii:favor",
+      "para": "comunidade:lxxviii:pupilas",
+      "tema": "Autoridade pode limitar lazer em regimes distintos, sem analogia total.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:9",
+      "de": "comunidade:lxxviii:historias",
+      "para": "comunidade:lxxviii:rasuras",
+      "tema": "Ficção pode ser preservada sem tornar-se prova de propriedade.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:10",
+      "de": "comunidade:lxxviii:pedra",
+      "para": "comunidade:lxxviii:casulo",
+      "tema": "Representação artística não implica direito sobre matéria viva.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:11",
+      "de": "comunidade:lxxviii:praia",
+      "para": "comunidade:lxxviii:cascos",
+      "tema": "Repouso não deve ser prêmio por desempenho.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxviii:12",
+      "de": "comunidade:lxxviii:vento",
+      "para": "comunidade:lxxviii:favor",
+      "tema": "Convite e presente não são dívida automática.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "costume_compartilhado_confirmado": false
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXIX sugerido: A beleza do estranho — ampliar estética cotidiana, ornamentação, vestuário, arquitetura imaginada, gostos, formas de arte e sensibilidades não humanoides; diversificar comunidades e separar práticas candidatas de artefatos, espaços e capacidades confirmados."
+}
