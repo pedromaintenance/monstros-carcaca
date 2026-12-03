@@ -1,0 +1,1863 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo76:palavra-em-transito",
+  "titulo": "Ciclo LXXVI — A palavra em trânsito",
+  "data_registro": "2026-12-03",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "A circulação simbólica depende de meios, sentidos, memória, trabalho, poder e interpretação. Transmitir não equivale a compreender, consentir ou comprovar.",
+  "fontes": [
+    "data/propostas/os-que-carregam-o-mundo-ciclo75.json",
+    "docs/OS_QUE_CARREGAM_O_MUNDO_CICLO75.md"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 12,
+    "assentamentos_novos": 0,
+    "praticas_candidatas": 36,
+    "expressoes_candidatas": 24,
+    "personagens_ineditos": 24,
+    "personagens_retornados": 24,
+    "cenas_nao_ocorridas": 24,
+    "distincoes_analiticas": 12,
+    "perguntas_operacionais": 8,
+    "interfaces_hipoteticas": 12,
+    "idiomas_novos_homologados": 0,
+    "novas_rotas": 0,
+    "novas_especies": 0
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxvi:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "Thargrid",
+      "origem": "povoamento:xlvi:thargrid-montanhas:03",
+      "continuidade": "comunidade:lxxv:forjas",
+      "povos_propostos": "Gigantes do fogo e anões metalúrgicos propostos, trabalhadores de outras linhagens",
+      "base_anterior": "Forjas de gigantes do fogo, anões metalúrgicos e trabalhadores de outras linhagens, com bancadas em escalas corporais distintas. A câmara de mestres alternada e o dissenso são anteriores; a cavidade não tem coordenadas nem ventilação comprovada.",
+      "eixo": "A palavra que atravessa o estrondo",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:forjas:1",
+          "nome": "Desenho de encomenda",
+          "referencia_transporte": "transporte:lxxv:forjas:1",
+          "meio": "Esboço, demonstração e fala",
+          "proposta": "Representar a forma de uma peça e confirmar se todos entenderam a mesma encomenda.",
+          "dependencias": "Não pressupor escrita, escala padronizada ou unidade de medida comum.",
+          "contradicao": "O mestre usa a ambiguidade para cobrar erro do aprendiz.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:forjas:2",
+          "nome": "Marca de retorno",
+          "referencia_transporte": "transporte:lxxv:forjas:2",
+          "meio": "Marca ou testemunho consentido",
+          "proposta": "Distinguir peça rejeitada de material aceito na passagem de custódia.",
+          "dependencias": "A marca não prova origem nem propriedade por si.",
+          "contradicao": "Um comprador imita marca de aprovação.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:forjas:3",
+          "nome": "Palavra de parada",
+          "referencia_transporte": "transporte:lxxv:forjas:3",
+          "meio": "Sinal combinado localmente",
+          "proposta": "Negociar um aviso reconhecível por quem trabalha em portes e posições distintos.",
+          "dependencias": "Nenhum sinal tem cobertura ou compreensão garantidas.",
+          "contradicao": "Um mestre declara que só sua voz autoriza parar.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:forjas:1",
+          "expressao": "Martelo emprestado não bate sozinho.",
+          "sentido": "Lembrar que a ferramenta não substitui quem trabalha.",
+          "contexto": "Resposta de aprendiz a quem atribui todo mérito ao dono.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:forjas:2",
+          "expressao": "Até a brasa precisa de sossego.",
+          "sentido": "Descanso e espera podem ser necessários.",
+          "contexto": "Dito jocoso quando alguém exige pressa.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:forjas:1",
+          "nome": "Elda Voz-de-Rebite",
+          "identidade": "Anã candidata, desenhista de encomendas",
+          "voz": "Faz perguntas em vez de corrigir diretamente; desenha no ar quando faltam palavras.",
+          "objetivo": "Assinar uma peça que desenhou.",
+          "contradicao": "Às vezes deixa mestre assumir crédito para proteger seu emprego.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:forjas:2",
+          "nome": "Gorvann Eco-de-Bancada",
+          "identidade": "Gigante do fogo candidato, contador de histórias de oficina",
+          "voz": "Começa seus relatos pelo objeto mais pequeno.",
+          "objetivo": "Que as histórias dos aprendizes sejam ouvidas.",
+          "contradicao": "Transforma lembranças próprias em versão definitiva dos acontecimentos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:forjas:1",
+          "nome": "Ragna Cunha-Solta",
+          "referencia": "comunidade:lxxv:forjas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:forjas:2",
+          "nome": "Volgar Ombro-de-Cinza",
+          "referencia": "comunidade:lxxv:forjas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:forjas:1",
+          "nome": "A marca que não era do mestre",
+          "situacao": "Uma peça candidata traz marca atribuída a um mestre que nega sua origem.",
+          "escolhas": "Elda e Ragna podem comparar testemunhos e desenhos sem presumir falsificação.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:forjas:2",
+          "nome": "A ordem que ninguém ouviu",
+          "situacao": "Volgar relata que não compreendeu uma ordem cujo emissor insiste ter dado.",
+          "escolhas": "Gorvann pode ouvir as partes e distinguir emissão, recepção e compreensão.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:sinos",
+      "nome": "Casa dos Sinos sem Badalo",
+      "setor": "Rio Ancestral",
+      "origem": "povoamento:xlv:17",
+      "continuidade": "comunidade:lxxv:sinos",
+      "povos_propostos": "Gnomos mecânicos e cuidadores de pequenas criaturas sinantrópicas",
+      "base_anterior": "Oficina colegiada de gnomos mecânicos com aparelhos ópticos e ressonadores candidatos. Alertas por vibração e pausa já foram propostos, mas sua cobertura, energia e transmissão real não foram demonstradas.",
+      "eixo": "O aviso não é a mensagem",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:sinos:1",
+          "nome": "Cartão de condição",
+          "referencia_transporte": "transporte:lxxv:sinos:1",
+          "meio": "Desenho ou texto candidato",
+          "proposta": "Explicar o que foi observado numa peça antes de fechar a caixa.",
+          "dependencias": "Não inferir alfabeto comum, alfabetização ou mecanismo funcional.",
+          "contradicao": "O vendedor troca descrição de teste por promessa de segurança.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:sinos:2",
+          "nome": "Testemunho de custódia",
+          "referencia_transporte": "transporte:lxxv:sinos:2",
+          "meio": "Registro limitado e relato oral",
+          "proposta": "Confirmar objeto recebido sem incluir nomes de usuários protegidos.",
+          "dependencias": "Um testemunho pode errar e um recibo não prova funcionamento.",
+          "contradicao": "Um patrono exige identificar cada abrigo.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:sinos:3",
+          "nome": "Eco conferido",
+          "referencia_transporte": "transporte:lxxv:sinos:3",
+          "meio": "Repetição, gesto ou sinal tátil consentido",
+          "proposta": "Pedir ao receptor que demonstre o significado percebido.",
+          "dependencias": "Não presumir transmissão à distância nem percepção universal.",
+          "contradicao": "O emissor considera silêncio confirmação.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:sinos:1",
+          "expressao": "Sino bonito não acorda ninguém por educação.",
+          "sentido": "A aparência de um aviso não garante sua eficácia.",
+          "contexto": "Ironia de mecânicos diante de anúncios exagerados.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:sinos:2",
+          "expressao": "Devolve a palavra antes da peça.",
+          "sentido": "Confirmar entendimento antes de aceitar um compromisso.",
+          "contexto": "Pedido entre mensageiros e clientes.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:sinos:1",
+          "nome": "Tilli Olho-de-Pausa",
+          "identidade": "Gnoma candidata, revisora de avisos",
+          "voz": "Oferece duas formas de explicar o mesmo pedido.",
+          "objetivo": "Criar histórias que possam ser compartilhadas por pessoas com sentidos distintos.",
+          "contradicao": "Insiste em confirmar até conversas em que isso é inconveniente.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:sinos:2",
+          "nome": "Bram Letra-de-Mola",
+          "identidade": "Gnomo candidato, escriba de encomendas",
+          "voz": "Lê cada promessa em voz alta quando o interlocutor deseja.",
+          "objetivo": "Ser conhecido por registrar dúvidas tão bem quanto certezas.",
+          "contradicao": "Tem dificuldade de recusar encomendas de patronos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:sinos:1",
+          "nome": "Eli Campainha-Embrulhada",
+          "referencia": "comunidade:lxxv:sinos",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:sinos:2",
+          "nome": "Mira Passo-de-Eco",
+          "referencia": "comunidade:lxxv:sinos",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:sinos:1",
+          "nome": "O cartão trocado",
+          "situacao": "Dois componentes candidatos trazem cartões de condição contraditórios.",
+          "escolhas": "Eli e Bram podem reconstruir registros, suspender a entrega e ouvir quem avaliou.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:sinos:2",
+          "nome": "O silêncio do destinatário",
+          "situacao": "Um contratante declara entregue uma mensagem porque não recebeu resposta.",
+          "escolhas": "Mira e Tilli podem pedir confirmação por meio acordado sem presumir falha ou culpa.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:horta",
+      "nome": "Horta dos Anéis de Cinza",
+      "setor": "Eldroth",
+      "origem": "povoamento:xlv:27",
+      "continuidade": "comunidade:lxxv:horta",
+      "povos_propostos": "Miconídeos propostos e viajantes que não compartilham sua linguagem química",
+      "base_anterior": "Horta de miconídeos e viajantes com linguagem química não necessariamente compartilhada. A decomposição de madeira caída é parte possível da vida local, mas não há fungos específicos, produção de alimento ou taxa de crescimento homologados.",
+      "eixo": "Uma lembrança não tem tradução única",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:horta:1",
+          "nome": "Descrição do substrato",
+          "referencia_transporte": "transporte:lxxv:horta:1",
+          "meio": "Observação, expressão química candidata e interpretação humana",
+          "proposta": "Consultar habitantes antes de nomear matéria como sobra.",
+          "dependencias": "Não atribuir significado químico universal nem presumir consentimento.",
+          "contradicao": "O visitante traduz pausa como autorização.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:horta:2",
+          "nome": "Relato de memória situado",
+          "referencia_transporte": "transporte:lxxv:horta:2",
+          "meio": "Narrativa, desenho e testemunho",
+          "proposta": "Registrar quem atribui significado a fragmento ou lugar.",
+          "dependencias": "Não comprovar evento passado por uma história isolada.",
+          "contradicao": "Um restaurador substitui outras lembranças por sua versão.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:horta:3",
+          "nome": "Pedido de passagem",
+          "referencia_transporte": "transporte:lxxv:horta:3",
+          "meio": "Consulta multimodal candidata",
+          "proposta": "Distinguir saudação, pergunta, recusa e compreensão quando demonstráveis.",
+          "dependencias": "Não inventar código miconídeo, trilha ou capacidade sensorial.",
+          "contradicao": "O viajante interpreta cordialidade como licença de entrada.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:horta:1",
+          "expressao": "Madeira caída não é palavra morta.",
+          "sentido": "O que parece abandonado pode guardar história ou sustentar vida.",
+          "contexto": "Expressão candidata de visitantes; não tradução literal miconídea.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:horta:2",
+          "expressao": "Nem toda pausa é um sim.",
+          "sentido": "Ausência de resposta não estabelece concordância.",
+          "contexto": "Advertência entre mediadores.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:horta:1",
+          "nome": "Esha Véu-de-Raiz",
+          "identidade": "Miconídea candidata, mediadora de relatos",
+          "voz": "Espera que o interlocutor termine antes de propor interpretação.",
+          "objetivo": "Preservar versões diferentes de uma lembrança.",
+          "contradicao": "Pode evitar decidir mesmo quando a consulta exige ação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:horta:2",
+          "nome": "Miro Casca-Escrita",
+          "identidade": "Humano candidato, registrador de histórias de objetos",
+          "voz": "Pergunta quem mais deveria contar a história.",
+          "objetivo": "Aprender a desenhar relatos sem tomar posse deles.",
+          "contradicao": "A beleza de uma narrativa às vezes o convence mais que a evidência.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:horta:1",
+          "nome": "Isha Hifa-Errante",
+          "referencia": "comunidade:lxxv:horta",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:horta:2",
+          "nome": "Taren Sola-de-Casca",
+          "referencia": "comunidade:lxxv:horta",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:horta:1",
+          "nome": "A lembrança vendida como verdade",
+          "situacao": "Um visitante quer publicar uma interpretação de um memorial como fato.",
+          "escolhas": "Isha, Esha e Miro podem pedir autorização e registrar divergências.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:horta:2",
+          "nome": "A saudação mal entendida",
+          "situacao": "Taren interpreta uma interação como permissão de passagem.",
+          "escolhas": "Os mediadores podem rever compreensão e suspender o movimento.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:chama",
+      "nome": "O Refúgio da Chama Apagada",
+      "setor": "Garganta",
+      "origem": "povoamento:xlvi:garganta-entorno:05",
+      "continuidade": "comunidade:lxxv:chama",
+      "povos_propostos": "Humanos ex-devotos de Yolskaariin, meio-demônios e goblins propostos",
+      "base_anterior": "Abrigos de pedra de ex-devotos de Yolskaariin, meio-demônios e goblins, sem água, posições e provisões comprovadas. A memória do templo solar corrompido não transforma toda chama em rito nem todo descendente demoníaco em suspeito.",
+      "eixo": "Palavras depois da antiga fé",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:chama:1",
+          "nome": "Vocabulário de utensílios",
+          "referencia_transporte": "transporte:lxxv:chama:1",
+          "meio": "Fala e humor",
+          "proposta": "Separar nomes de objetos de fórmulas devocionais quando os participantes desejarem.",
+          "dependencias": "Não estabelecer liturgia de Yolskaariin nem proibir toda expressão religiosa.",
+          "contradicao": "Um antigo líder trata mudança de nome como blasfêmia.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:chama:2",
+          "nome": "Promessa de reparo",
+          "referencia_transporte": "transporte:lxxv:chama:2",
+          "meio": "Relato ou registro de acordo",
+          "proposta": "Explicitar obrigação material sem juramento religioso imposto.",
+          "dependencias": "Não presumir contrato vigente ou testemunho infalível.",
+          "contradicao": "O credor acrescenta condição espiritual depois.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:chama:3",
+          "nome": "Pedido de companhia",
+          "referencia_transporte": "transporte:lxxv:chama:3",
+          "meio": "Consulta privada e consentida",
+          "proposta": "Confirmar o que a pessoa deseja e o que prefere não comunicar.",
+          "dependencias": "Não identificar refúgio, saída ou destino.",
+          "contradicao": "Um guardião exige saber os motivos íntimos de quem parte.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:chama:1",
+          "expressao": "A panela não pede oração.",
+          "sentido": "Objeto de uso cotidiano não exige devoção.",
+          "contexto": "Brincadeira de ex-devotos; outros podem considerá-la ofensiva.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:chama:2",
+          "expressao": "Cinza não conta quem acendeu.",
+          "sentido": "Origem ou aparência não demonstra culpa.",
+          "contexto": "Resposta a suspeitas de linhagem.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:chama:1",
+          "nome": "Niva Fogo-sem-Nome",
+          "identidade": "Humana candidata, guardadora de histórias de ex-devotos",
+          "voz": "Distingue sempre o que viu do que lhe ensinaram.",
+          "objetivo": "Poder narrar o passado sem ser obrigada a defendê-lo.",
+          "contradicao": "Protege antigas amizades quando relatos as contradizem.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:chama:2",
+          "nome": "Drok Três-Rimas",
+          "identidade": "Goblin candidato, compositor de versos de trabalho",
+          "voz": "Rima até quando está pedindo desculpas.",
+          "objetivo": "Fazer rir pessoas que não partilham sua fé.",
+          "contradicao": "Uma piada sua pode ferir quem ainda acredita.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:chama:1",
+          "nome": "Brek Pavio-Apagado",
+          "referencia": "comunidade:lxxv:chama",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:chama:2",
+          "nome": "Ilyan Cinza-de-Asa",
+          "referencia": "comunidade:lxxv:chama",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:chama:1",
+          "nome": "O juramento acrescentado",
+          "situacao": "Um credor afirma que promessa de ferramenta incluía rito.",
+          "escolhas": "Niva, Brek e Ilyan podem comparar versões e discutir consentimento.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:chama:2",
+          "nome": "A canção proibida",
+          "situacao": "Uma liderança candidata quer impedir versos que ridicularizam o culto anterior.",
+          "escolhas": "Drok pode defender sátira, ouvir ofendidos ou negociar espaço sem proclamar novo decreto.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:cumbucas",
+      "nome": "Conselho das Sete Cumbucas",
+      "setor": "Caatinga",
+      "origem": "povoamento:liv:01",
+      "continuidade": "comunidade:lxxv:cumbucas",
+      "povos_propostos": "Orcs de clãs distintos, goblins oleiros e famílias humanas exiladas",
+      "base_anterior": "Coletivo de orcs, goblins e humanos exilados com cerâmica e reservas apenas possíveis. Não há nascente identificada, cisterna construída, safra ou água potável demonstradas.",
+      "eixo": "A palavra vale mais que o clã?",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:cumbucas:1",
+          "nome": "Descrição do recipiente",
+          "referencia_transporte": "transporte:lxxv:cumbucas:1",
+          "meio": "Demonstração, desenho ou testemunho",
+          "proposta": "Distinguir condição e finalidade de peça candidata.",
+          "dependencias": "Não presumir potabilidade nem unidade comum de capacidade.",
+          "contradicao": "O vendedor chama qualquer recipiente de seguro.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:cumbucas:2",
+          "nome": "Testemunha de repouso",
+          "referencia_transporte": "transporte:lxxv:cumbucas:2",
+          "meio": "Relato acordado entre participantes",
+          "proposta": "Registrar que pausa não equivale a abandono de obrigação.",
+          "dependencias": "Não fixar jornada, viagem ou costume obrigatório.",
+          "contradicao": "Um fiador reinterpreta repouso como quebra de palavra.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:cumbucas:3",
+          "nome": "Memória de lote",
+          "referencia_transporte": "transporte:lxxv:cumbucas:3",
+          "meio": "Marcas candidatas de procedência",
+          "proposta": "Distinguir matéria, peça não queimada e objeto avaliado.",
+          "dependencias": "Não inferir forno, estoque ou produção confirmados.",
+          "contradicao": "Um clã falsamente atribui material ruim a rivais.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:cumbucas:1",
+          "expressao": "Cumbuca cheia de promessa mata a sede de ninguém.",
+          "sentido": "Promessa de abastecimento não é recurso material.",
+          "contexto": "Dito de oleiros em negociações.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:cumbucas:2",
+          "expressao": "Sombra não tem sobrenome.",
+          "sentido": "Repouso não deveria depender do clã.",
+          "contexto": "Provocação quando famílias disputam prioridade.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:cumbucas:1",
+          "nome": "Grava Dente-de-Barro",
+          "identidade": "Orc candidata, testemunha de acordos",
+          "voz": "Conta a versão de cada lado antes de emitir opinião.",
+          "objetivo": "Impedir que promessas antigas prejudiquem descendentes.",
+          "contradicao": "Atribui credibilidade excessiva a parentes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:cumbucas:2",
+          "nome": "Zeki Caco-Falante",
+          "identidade": "Goblin candidato, contador de histórias de oleiros",
+          "voz": "Usa peças quebradas como metáforas, não como provas.",
+          "objetivo": "Que um dia seus causos sejam lembrados fora de seu círculo.",
+          "contradicao": "Inventa detalhes para tornar a história mais divertida.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:cumbucas:1",
+          "nome": "Dorga Costas-de-Cesto",
+          "referencia": "comunidade:lxxv:cumbucas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:cumbucas:2",
+          "nome": "Pek Roda-de-Barro",
+          "referencia": "comunidade:lxxv:cumbucas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:cumbucas:1",
+          "nome": "A promessa herdada",
+          "situacao": "Uma família é acusada de descumprir palavra dada por antepassado.",
+          "escolhas": "Grava e Dorga podem distinguir relato, obrigação e identidade.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:cumbucas:2",
+          "nome": "O boato da fornada",
+          "situacao": "Circula relato de peças defeituosas atribuídas a um clã.",
+          "escolhas": "Pek e Zeki podem investigar origem e corrigir a narrativa sem declarar produção existente.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "origem": "povoamento:lv:05",
+      "continuidade": "comunidade:lxxv:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "base_anterior": "O Pouso da Panela Retornada é comunidade hobbit anfitriã proposta. A fama de bons pratos não garante abastecimento, leitos ou instalações sanitárias; Grama-Cortada não tem rei ou exército permanente.",
+      "eixo": "O direito de contar e de calar",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:panela:1",
+          "nome": "Recado junto do utensílio",
+          "referencia_transporte": "transporte:lxxv:panela:1",
+          "meio": "Mensagem oral ou marca de guarda",
+          "proposta": "Distinguir empréstimo, presente e devolução desejada.",
+          "dependencias": "Não presumir escrita, prazo ou empréstimo consumado.",
+          "contradicao": "Um anfitrião muda o significado do recado.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:panela:2",
+          "nome": "Roda de causos voluntária",
+          "referencia_transporte": "transporte:lxxv:panela:2",
+          "meio": "Contação oral, escuta e humor",
+          "proposta": "Permitir que hóspedes contem ou não contem histórias.",
+          "dependencias": "Não estabelecer rito obrigatório ou história factual por repetição.",
+          "contradicao": "O anfitrião trata silêncio como ingratidão.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:panela:3",
+          "nome": "Relato do reparo",
+          "referencia_transporte": "transporte:lxxv:panela:3",
+          "meio": "Descrição prática e testemunho",
+          "proposta": "Distinguir desgaste anterior de dano alegado.",
+          "dependencias": "Não presumir resistência ou ocorrência de viagem.",
+          "contradicao": "Uma família acusa outra sem ter observado a avaria.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:panela:1",
+          "expressao": "Causo não enche panela, mas faz companhia.",
+          "sentido": "História pode ter valor sem equivaler a alimento.",
+          "contexto": "Brincadeira entre anfitriões e contadores.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:panela:2",
+          "expressao": "Quem cochila não deve história.",
+          "sentido": "Descanso não exige entretenimento em troca.",
+          "contexto": "Resposta a hóspedes pressionados a conversar.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:panela:1",
+          "nome": "Meri Colher-de-Causo",
+          "identidade": "Hobbit candidata, narradora de histórias domésticas",
+          "voz": "Faz uma pausa dramática até para anunciar sopa.",
+          "objetivo": "Contar histórias que não dependam de humilhar vizinhos.",
+          "contradicao": "Troca nomes quando teme desagradar amigos, confundindo versões.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:panela:2",
+          "nome": "Poldo Carta-sem-Lacre",
+          "identidade": "Hobbit candidato, leitor e redator de recados",
+          "voz": "Pergunta se deve ler em voz alta ou em particular.",
+          "objetivo": "Ajudar quem deseja mandar recado sem expor intimidade.",
+          "contradicao": "Gosta demais de conhecer finais de histórias alheias.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:panela:1",
+          "nome": "Filo Sandália-Remendada",
+          "referencia": "comunidade:lxxv:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:panela:2",
+          "nome": "Nara Colher-de-Bolso",
+          "referencia": "comunidade:lxxv:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:panela:1",
+          "nome": "O causo que virou dívida",
+          "situacao": "Um narrador transforma uma gentileza em relato público de obrigação.",
+          "escolhas": "Meri, Filo e Nara podem discutir versões e reparar reputação.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:panela:2",
+          "nome": "O recado lido à mesa",
+          "situacao": "Um destinatário reclama que mensagem particular foi lida publicamente.",
+          "escolhas": "Poldo pode reconhecer o erro e negociar limites sem confirmar ocorrência.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:bosque",
+      "nome": "Bosque da Hospitalidade Estreita",
+      "setor": "Ironwood",
+      "origem": "povoamento:xlvi:ironwood:01",
+      "continuidade": "comunidade:lxxv:bosque",
+      "povos_propostos": "Gnomos da floresta, fadas refugiadas e famílias élficas propostas",
+      "base_anterior": "Bosque de gnomos, fadas refugiadas e famílias élficas com moradias ocultas propostas. Ilusão não impede fogo, quedas, resíduos ou desabamento de material; nenhuma rota ou conexão com Eldroth foi homologada.",
+      "eixo": "Silêncio também é escolha",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:bosque:1",
+          "nome": "Proveniência sem endereço",
+          "referencia_transporte": "transporte:lxxv:bosque:1",
+          "meio": "Registro mínimo de material e testemunho",
+          "proposta": "Explicar condição de um objeto sem expor localização sensível.",
+          "dependencias": "Não inventar rede secreta, fornecedor ou rota.",
+          "contradicao": "Um interessado exige nomes como prova de confiança.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:bosque:2",
+          "nome": "Nome escolhido",
+          "referencia_transporte": "transporte:lxxv:bosque:2",
+          "meio": "Consulta privada e apresentação consentida",
+          "proposta": "Respeitar como uma pessoa deseja ser chamada.",
+          "dependencias": "Não pressupor parentesco, identidade anterior ou nome verdadeiro.",
+          "contradicao": "Um guardião exige contar o passado como condição de ajuda.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:bosque:3",
+          "nome": "Rumor sob reserva",
+          "referencia_transporte": "transporte:lxxv:bosque:3",
+          "meio": "Relato de fonte e incerteza",
+          "proposta": "Separar alerta observado de suspeita ou medo.",
+          "dependencias": "Não comprovar ameaça por repetição.",
+          "contradicao": "Uma acusação contra recém-chegados vira justificativa de exclusão.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:bosque:1",
+          "expressao": "Folha dobrada não é mapa.",
+          "sentido": "Informação parcial não autoriza localizar alguém.",
+          "contexto": "Resposta a pedidos indiscretos.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:bosque:2",
+          "expressao": "O medo também inventa pegadas.",
+          "sentido": "Suspeita pode produzir relatos sem evidência.",
+          "contexto": "Advertência diante de acusações.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:bosque:1",
+          "nome": "Senn Casca-de-Carta",
+          "identidade": "Gnomo candidato, redator de relatos locais",
+          "voz": "Pergunta se uma informação é necessária antes de escrevê-la.",
+          "objetivo": "Guardar histórias sem transformar memória em lista de perseguição.",
+          "contradicao": "Pode apagar informação útil para esclarecer injustiça.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:bosque:2",
+          "nome": "Elyra Asa-de-Intervalo",
+          "identidade": "Fada refugiada candidata, mediadora de apresentações",
+          "voz": "Oferece tempo para que cada pessoa se apresente como quiser.",
+          "objetivo": "Criar confiança sem exigir confissão de passado.",
+          "contradicao": "Desconfia de toda pergunta, mesmo das que ajudariam a proteger moradores.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:bosque:1",
+          "nome": "Brin Folha-no-Calcanhar",
+          "referencia": "comunidade:lxxv:bosque",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:bosque:2",
+          "nome": "Aelia Asa-de-Orvalho",
+          "referencia": "comunidade:lxxv:bosque",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:bosque:1",
+          "nome": "O boato de colaboração",
+          "situacao": "Uma suspeita de colaboração com a Corte é repetida sem observação identificada.",
+          "escolhas": "Brin, Elyra e Senn podem distinguir alerta, evidência e preconceito.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:bosque:2",
+          "nome": "A carta que pede nomes",
+          "situacao": "Um doador exige uma relação de acolhidos como garantia.",
+          "escolhas": "Aelia pode discutir informação necessária e recusa sem divulgar local.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:terreiro",
+      "nome": "O Terreiro dos Panos Virados",
+      "setor": "Costa Sul",
+      "origem": "povoamento:xlix:costa:10",
+      "continuidade": "comunidade:lxxv:terreiro",
+      "povos_propostos": "famílias orcs e humanas deslocadas, com alguns elfos de Eldroth propostos",
+      "base_anterior": "Famílias orcs e humanas deslocadas, com alguns elfos de Eldroth apenas candidatos, vivem em alojamentos propostos. Não há abastecimento público, tratamento de esgoto ou fonte de água potável confirmados.",
+      "eixo": "A voz de quem perdeu seus papéis",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:terreiro:1",
+          "nome": "Etiqueta de finalidade",
+          "referencia_transporte": "transporte:lxxv:terreiro:1",
+          "meio": "Marca de objeto e explicação consentida",
+          "proposta": "Identificar tipo de pano e uso sem identificar pessoas vulneráveis.",
+          "dependencias": "Não presumir estoque, escrita ou código geral.",
+          "contradicao": "Um comprador exige nome completo na carga.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:terreiro:2",
+          "nome": "Aviso de água por finalidade",
+          "referencia_transporte": "transporte:lxxv:terreiro:2",
+          "meio": "Relato preciso e demonstração",
+          "proposta": "Distinguir recipiente, origem desconhecida e água avaliada.",
+          "dependencias": "Não afirmar potabilidade por propaganda ou tradução.",
+          "contradicao": "Um intermediário chama toda água oferecida de segura.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:terreiro:3",
+          "nome": "Testemunho de pertencimento",
+          "referencia_transporte": "transporte:lxxv:terreiro:3",
+          "meio": "História oral e escuta privada",
+          "proposta": "Permitir relatos divergentes sobre pertences e deslocamento.",
+          "dependencias": "Não fixar genealogia, migração ou acontecimento passado.",
+          "contradicao": "Uma autoridade descarta quem não tem documento.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:terreiro:1",
+          "expressao": "Pano sem nome ainda cobre.",
+          "sentido": "A necessidade de abrigo não depende de identificação pública.",
+          "contexto": "Resposta a exigências cadastrais.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:terreiro:2",
+          "expressao": "Recipiente cheio de palavra continua vazio.",
+          "sentido": "Promessa não é abastecimento.",
+          "contexto": "Sátira a vendedores de garantias.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:terreiro:1",
+          "nome": "Rasha Linha-de-Relato",
+          "identidade": "Orc candidata, narradora de histórias de pertences",
+          "voz": "Pergunta se o dono deseja que a história seja repetida.",
+          "objetivo": "Preservar memórias que não constam em documentos.",
+          "contradicao": "Pode insistir em narrativas que o interlocutor prefere esquecer.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:terreiro:2",
+          "nome": "Davi Selo-de-Pano",
+          "identidade": "Humano candidato, redator de recibos limitados",
+          "voz": "Mostra o que anotou antes de guardar.",
+          "objetivo": "Ajudar pessoas a contestar cobranças sem expor nomes.",
+          "contradicao": "Confia excessivamente em documentos que ele mesmo produziu.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:terreiro:1",
+          "nome": "Gresha Nó-de-Pano",
+          "referencia": "comunidade:lxxv:terreiro",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:terreiro:2",
+          "nome": "Mateo Sandália-sem-Par",
+          "referencia": "comunidade:lxxv:terreiro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:terreiro:1",
+          "nome": "O papel que vale mais que a pessoa",
+          "situacao": "Um vendedor nega devolver objeto por ausência de recibo.",
+          "escolhas": "Gresha, Rasha e Davi podem ouvir relatos e examinar procedência.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:terreiro:2",
+          "nome": "A promessa mal traduzida",
+          "situacao": "Um aviso sobre recipiente é interpretado como garantia de água.",
+          "escolhas": "Mateo pode corrigir a mensagem sem anunciar abastecimento.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "origem": "povoamento:liv:09",
+      "continuidade": "comunidade:lxxv:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "base_anterior": "Comunidade insular proposta de tortles, tabaxis e famílias marinheiras. Nome de Porto não prova doca, maré favorável, navios existentes, áreas de reparo ou acesso a água doce.",
+      "eixo": "O mar também carrega histórias falsas",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:porto:1",
+          "nome": "Relato de condição da carga",
+          "referencia_transporte": "transporte:lxxv:porto:1",
+          "meio": "Descrição, testemunho e marca candidata",
+          "proposta": "Distinguir observação de fibras e promessa de navegabilidade.",
+          "dependencias": "Não comprovar embarcação, maré, rota ou resistência por relato.",
+          "contradicao": "Mercador vende história de bravura como prova técnica.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:porto:2",
+          "nome": "Chamado de repouso",
+          "referencia_transporte": "transporte:lxxv:porto:2",
+          "meio": "Fala ou sinal acordado com participantes",
+          "proposta": "Pedir descanso, substituição ou apoio sem impor dívida.",
+          "dependencias": "Não presumir tripulação, escala ou aviso universal.",
+          "contradicao": "Capitão chama pedido de descanso de deslealdade.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:porto:3",
+          "nome": "História de achado",
+          "referencia_transporte": "transporte:lxxv:porto:3",
+          "meio": "Testemunho de procedência sob reserva",
+          "proposta": "Separar objeto observado de relato de sua origem.",
+          "dependencias": "Não confirmar naufrágio, dono ou localização do achado.",
+          "contradicao": "Atravessador inventa passado prestigioso para elevar valor.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:porto:1",
+          "expressao": "Maré não assina recibo.",
+          "sentido": "Previsão ou promessa não elimina incerteza.",
+          "contexto": "Ironia de trabalhadores marítimos.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:porto:2",
+          "expressao": "Corda de história não sustenta carga.",
+          "sentido": "Reputação não substitui avaliação material.",
+          "contexto": "Advertência entre conferentes.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:porto:1",
+          "nome": "Ossa Casco-de-Causo",
+          "identidade": "Tortle candidata, narradora de relatos marítimos",
+          "voz": "Inicia cada história dizendo o que não sabe.",
+          "objetivo": "Reunir versões sem inventar uma epopeia única.",
+          "contradicao": "Acrescenta suspense quando teme perder ouvintes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:porto:2",
+          "nome": "Ravi Bigode-de-Tinta",
+          "identidade": "Tabaxi candidato, registrador de custódia de objetos",
+          "voz": "Desenha um ponto de interrogação junto de procedências incertas.",
+          "objetivo": "Evitar que achados disputados sejam vendidos como certezas.",
+          "contradicao": "Às vezes acredita demais em relatos de gente conhecida.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:porto:1",
+          "nome": "Korra Casco-de-Vigília",
+          "referencia": "comunidade:lxxv:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:porto:2",
+          "nome": "Sivan Rabo-de-Vela",
+          "referencia": "comunidade:lxxv:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:porto:1",
+          "nome": "O naufrágio que todo mundo conhece",
+          "situacao": "Um objeto candidato recebe três relatos incompatíveis de procedência.",
+          "escolhas": "Sivan, Ossa e Ravi podem comparar fontes sem confirmar naufrágio.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:porto:2",
+          "nome": "O capitão que comprou reputação",
+          "situacao": "Um contratante exige partida baseada em histórias de suas viagens.",
+          "escolhas": "Korra pode contestar promessa com avaliação e pedir repouso.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:jardim",
+      "nome": "Jardim das Canções Recuperadas",
+      "setor": "Águas Azuis",
+      "origem": "povoamento:liv:16",
+      "continuidade": "comunidade:lxxv:jardim",
+      "povos_propostos": "Sereias, Tritões e cuidadores de corais sapientes propostos",
+      "base_anterior": "Jardim candidato de sereias, tritões e cuidadores de corais sapientes, sem corrente, profundidade, acústica ou biologia do coral definidas. Sons e barreiras podem afetar os habitantes, não apenas patrulhas.",
+      "eixo": "O som que não significa acordo",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:jardim:1",
+          "nome": "Descrição de artefato",
+          "referencia_transporte": "transporte:lxxv:jardim:1",
+          "meio": "Demonstração, fala ou outro meio acordado",
+          "proposta": "Compartilhar condição e origem possível de matéria inerte.",
+          "dependencias": "Não inferir sentidos, alcance acústico, idioma ou biologia comuns.",
+          "contradicao": "Um comprador chama objeto de inerte sem consulta.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:jardim:2",
+          "nome": "Escuta confirmada",
+          "referencia_transporte": "transporte:lxxv:jardim:2",
+          "meio": "Mediação individual e retorno de interpretação",
+          "proposta": "Distinguir emissão, percepção e compreensão quando possíveis.",
+          "dependencias": "Não impor silêncio ou comunicação a quem não consentiu.",
+          "contradicao": "Uma autoridade anuncia consenso antes de ouvir divergências.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:jardim:3",
+          "nome": "Relato de passagem",
+          "referencia_transporte": "transporte:lxxv:jardim:3",
+          "meio": "Descrição de observação e incerteza",
+          "proposta": "Distinguir obstáculo observado de hipótese sobre fluxo e acesso.",
+          "dependencias": "Não fixar profundidade, corrente ou corredor.",
+          "contradicao": "Patrono apresenta conjectura como autorização de intervenção.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:jardim:1",
+          "expressao": "Cantar não é consentir.",
+          "sentido": "Expressão não constitui aceitação automática.",
+          "contexto": "Formulação portuguesa candidata, não tradução de língua submarina.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:jardim:2",
+          "expressao": "O eco não é testemunha de si mesmo.",
+          "sentido": "Repetição de relato não produz confirmação independente.",
+          "contexto": "Dito entre mediadores.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:jardim:1",
+          "nome": "Ariela Voz-sem-Coro",
+          "identidade": "Sereia candidata, intérprete de desacordos",
+          "voz": "Pede autorização antes de repetir uma expressão alheia.",
+          "objetivo": "Dar espaço às versões minoritárias.",
+          "contradicao": "Pode dificultar acordos simples ao buscar concordância excessiva.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:jardim:2",
+          "nome": "Teren Concha-de-Escuta",
+          "identidade": "Tritão candidato, narrador de observações",
+          "voz": "Distingue o que percebeu do que alguém lhe contou.",
+          "objetivo": "Ensinar crianças a perguntar pela origem de histórias.",
+          "contradicao": "Seu rigor às vezes parece desprezo por narrativas afetivas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:jardim:1",
+          "nome": "Lyria Maré-de-Lado",
+          "referencia": "comunidade:lxxv:jardim",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:jardim:2",
+          "nome": "Neron Pedra-Flutuante",
+          "referencia": "comunidade:lxxv:jardim",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:jardim:1",
+          "nome": "O consenso cantado",
+          "situacao": "Uma autoridade diz que uma expressão coletiva aprovou uma barreira.",
+          "escolhas": "Lyria, Ariela e Teren podem solicitar interpretação independente sem afirmar significado.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:jardim:2",
+          "nome": "A história da passagem fácil",
+          "situacao": "Um relato promete passagem submersa sem observação suficiente.",
+          "escolhas": "Neron pode pedir evidência e suspender a promessa sem traçar rota.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:tintas",
+      "nome": "A Vila das Tintas de Polvo",
+      "setor": "Águas Azuis",
+      "origem": "povoamento:liv:15",
+      "continuidade": "comunidade:lxxv:tintas",
+      "povos_propostos": "Polvos inteligentes de sociedade própria, espécie proposta",
+      "base_anterior": "Polvos inteligentes de sociedade própria, ainda candidata. Padrões cromáticos podem constituir expressão e deliberação, mas não são idioma universal. Tampouco foi estabelecido que suas mudanças de cor produzam pigmento removível.",
+      "eixo": "A cor que o visitante não sabe ler",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:tintas:1",
+          "nome": "Apresentação de desenho",
+          "referencia_transporte": "transporte:lxxv:tintas:1",
+          "meio": "Exibição voluntária em suporte candidato",
+          "proposta": "Explicar escopo de autorização de uma imagem sem controlar corpo do autor.",
+          "dependencias": "Não inferir gramática cromática universal nem extração de pigmento.",
+          "contradicao": "Comprador trata expressão corporal como obra vendida.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:tintas:2",
+          "nome": "Pedido de ajuda",
+          "referencia_transporte": "transporte:lxxv:tintas:2",
+          "meio": "Meio de comunicação escolhido pelos envolvidos",
+          "proposta": "Confirmar se uma oferta de movimentação é aceita.",
+          "dependencias": "Não atribuir significado fixo a cor, gesto ou número de apêndices.",
+          "contradicao": "Observador interpreta entusiasmo como obrigação.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:tintas:3",
+          "nome": "Descrição de matéria",
+          "referencia_transporte": "transporte:lxxv:tintas:3",
+          "meio": "Marca ou mediação de procedência",
+          "proposta": "Distinguir suporte, resíduo e organismo em relato.",
+          "dependencias": "Não declarar pigmentos, composição ou tratamento equivalentes.",
+          "contradicao": "Fornecedor inventa origem para vender material.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:tintas:1",
+          "expressao": "Cor vista não é palavra entendida.",
+          "sentido": "Perceber não é interpretar corretamente.",
+          "contexto": "Formulação editorial em português, sem código cromático estabelecido.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:tintas:2",
+          "expressao": "A moldura não fala pelo artista.",
+          "sentido": "O suporte não transfere autoria ou consentimento.",
+          "contexto": "Máxima candidata de negociação.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:tintas:1",
+          "nome": "Nuro Mancha-de-Pergunta",
+          "identidade": "Polvo sapiente candidato, mediador de exposições",
+          "voz": "Prefere solicitar confirmação a atribuir sentido a padrão alheio.",
+          "objetivo": "Ver expressões próprias discutidas sem tradução imposta.",
+          "contradicao": "Pode confundir dúvida honesta com invasão.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:tintas:2",
+          "nome": "Ena Contorno-Inacabado",
+          "identidade": "Polva sapiente candidata, narradora de histórias de obras",
+          "voz": "Deixa espaço para uma segunda versão da mesma história.",
+          "objetivo": "Reunir relatos autorizados sobre arte.",
+          "contradicao": "Aprecia tanto versões incompletas que hesita em corrigir enganos claros.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:tintas:1",
+          "nome": "Uro Contorno-de-Viagem",
+          "referencia": "comunidade:lxxv:tintas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:tintas:2",
+          "nome": "Ila Mancha-sem-Moldura",
+          "referencia": "comunidade:lxxv:tintas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:tintas:1",
+          "nome": "A cor que assinou um contrato",
+          "situacao": "Comprador declara que uma mudança cromática autorizou reprodução.",
+          "escolhas": "Ila, Uro e Nuro podem questionar interpretação sem definir gramática.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:tintas:2",
+          "nome": "A história da tinta rara",
+          "situacao": "Um fornecedor atribui matéria a corpo sapiente sem comprovar origem.",
+          "escolhas": "Ena pode registrar dúvida, consultar envolvidos e impedir falsa atribuição.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvi:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "origem": "povoamento:lv:02",
+      "continuidade": "comunidade:lxxv:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "base_anterior": "Ateliê de costureiras subjugadas, figurinistas e glamour de origem não determinada. A aristocracia pode impor encomendas com materiais perigosos sem examinar condições de trabalho. Não há edifício, mercado ou ventilação confirmados.",
+      "eixo": "Quem pode assinar a própria história?",
+      "praticas_candidatas": [
+        {
+          "id": "comunicacao:lxxvi:mascaras:1",
+          "nome": "Descrição da encomenda",
+          "referencia_transporte": "transporte:lxxv:mascaras:1",
+          "meio": "Desenho, registro e testemunho",
+          "proposta": "Identificar condições de acabamento e entrega sem esconder custos.",
+          "dependencias": "Não fixar contrato, material seguro ou direito de recusa efetivo.",
+          "contradicao": "Patrono muda exigência e culpa trabalhadores.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:mascaras:2",
+          "nome": "Marca de autoria sob escolha",
+          "referencia_transporte": "transporte:lxxv:mascaras:2",
+          "meio": "Sinal, relato ou anonimato consentido",
+          "proposta": "Distinguir reconhecimento voluntário de exposição forçada.",
+          "dependencias": "Não presumir proteção da Corte nem autoria confirmada.",
+          "contradicao": "Atravessador vende apagamento como proteção.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        },
+        {
+          "id": "comunicacao:lxxvi:mascaras:3",
+          "nome": "Relato de jornada",
+          "referencia_transporte": "transporte:lxxv:mascaras:3",
+          "meio": "Testemunho e anotação limitada",
+          "proposta": "Distinguir trabalho, espera, reparo e repouso na narrativa de entrega.",
+          "dependencias": "Não fixar jornada, salário, decreto ou ocorrência.",
+          "contradicao": "Nobre apresenta propaganda de eficiência que omite coerção.",
+          "adotada": false,
+          "idioma_confirmado": false,
+          "transmissao_confirmada": false,
+          "compreensao_confirmada": false
+        }
+      ],
+      "expressoes_candidatas": [
+        {
+          "id": "expressao:lxxvi:mascaras:1",
+          "expressao": "Seda não conta as mãos.",
+          "sentido": "Luxo esconde o trabalho que o produz.",
+          "contexto": "Sátira candidata de oficina; sua circulação pode trazer riscos.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        },
+        {
+          "id": "expressao:lxxvi:mascaras:2",
+          "expressao": "O broche fala antes da boca.",
+          "sentido": "Prestígio pode determinar quem é ouvido.",
+          "contexto": "Comentário irônico sobre hierarquia.",
+          "forma_original": null,
+          "idioma_original": null,
+          "tradução_literal": false,
+          "uso_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvi:mascaras:1",
+          "nome": "Neril Véu-de-Tinta",
+          "identidade": "Shadow fey candidato, redator de apresentações aristocráticas",
+          "voz": "Polimenta frases até esconder quem executou o trabalho.",
+          "objetivo": "Ganhar espaço para escrever histórias que não sejam elogios.",
+          "contradicao": "Apaga dissenso para preservar posição.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvi:mascaras:2",
+          "nome": "Liora Ponto-de-Voz",
+          "identidade": "Humana candidata, costureira e autora de versos satíricos",
+          "voz": "Experimenta rimas baixinho enquanto remenda tecido.",
+          "objetivo": "Que seu trabalho tenha voz sem pôr colegas em risco.",
+          "contradicao": "Às vezes deixa a ironia falar quando o silêncio seria mais prudente.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxv:mascaras:1",
+          "nome": "Vaelis Broche-de-Gelo",
+          "referencia": "comunidade:lxxv:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxv:mascaras:2",
+          "nome": "Tália Bainha-de-Estrada",
+          "referencia": "comunidade:lxxv:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxvi:mascaras:1",
+          "nome": "A história oficial da máscara",
+          "situacao": "Um patrono quer divulgar relato que lhe atribui todo o mérito da obra.",
+          "escolhas": "Vaelis, Neril e Liora podem discutir autoria e risco de contestação.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvi:mascaras:2",
+          "nome": "O verso que mudou de boca",
+          "situacao": "Uma sátira circula com atribuições contraditórias e alguém exige punição.",
+          "escolhas": "Tália pode ouvir testemunhas sem confirmar autor ou ocorrência.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "distincoes_analiticas": [
+    {
+      "id": "distincao:lxxvi:1",
+      "nome": "Emissão",
+      "descricao": "Uma pessoa formula ou transmite algo; não prova que alguém recebeu."
+    },
+    {
+      "id": "distincao:lxxvi:2",
+      "nome": "Recepção",
+      "descricao": "Um receptor percebe algo; não prova compreensão."
+    },
+    {
+      "id": "distincao:lxxvi:3",
+      "nome": "Compreensão",
+      "descricao": "O receptor interpreta a mensagem; não prova concordância."
+    },
+    {
+      "id": "distincao:lxxvi:4",
+      "nome": "Consentimento",
+      "descricao": "A pessoa aceita algo específico de modo voluntário quando isso puder ser estabelecido; não se infere de silêncio, cor ou saudação."
+    },
+    {
+      "id": "distincao:lxxvi:5",
+      "nome": "Observação",
+      "descricao": "Relato de algo percebido; distinguir condição, contexto e limites de percepção."
+    },
+    {
+      "id": "distincao:lxxvi:6",
+      "nome": "Testemunho",
+      "descricao": "Relato atribuído a alguém; sujeito a erro, pressão, memória e interpretação."
+    },
+    {
+      "id": "distincao:lxxvi:7",
+      "nome": "Rumor",
+      "descricao": "Informação em circulação cuja origem ou veracidade não foi confirmada; repetição não é corroboração."
+    },
+    {
+      "id": "distincao:lxxvi:8",
+      "nome": "Propaganda",
+      "descricao": "Mensagem orientada a formar adesão ou reputação; pode selecionar fatos, ocultar custos ou inventar alegações."
+    },
+    {
+      "id": "distincao:lxxvi:9",
+      "nome": "Tradução",
+      "descricao": "Mediação de sentido, não equivalência automática entre idiomas ou sentidos."
+    },
+    {
+      "id": "distincao:lxxvi:10",
+      "nome": "Autoria",
+      "descricao": "Distinguir criação, registro, divulgação e autorização; não presumir propriedade do corpo ou identidade."
+    },
+    {
+      "id": "distincao:lxxvi:11",
+      "nome": "Segredo",
+      "descricao": "Limitação de circulação por escolha, risco ou coerção; não constitui evidência de culpa."
+    },
+    {
+      "id": "distincao:lxxvi:12",
+      "nome": "Cânone e conhecimento",
+      "descricao": "O que o mestre sabe não equivale ao que uma personagem sabe, acredita ou pode revelar."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxvi:1",
+      "pergunta": "Quem emitiu a mensagem, com que interesse e em que condições?"
+    },
+    {
+      "id": "checagem:lxxvi:2",
+      "pergunta": "Que meio e idioma foram realmente estabelecidos?"
+    },
+    {
+      "id": "checagem:lxxvi:3",
+      "pergunta": "Quem recebeu e o que conseguiu perceber?"
+    },
+    {
+      "id": "checagem:lxxvi:4",
+      "pergunta": "Que interpretação foi dada e como pode ser conferida?"
+    },
+    {
+      "id": "checagem:lxxvi:5",
+      "pergunta": "O que é observação, relato indireto, opinião ou rumor?"
+    },
+    {
+      "id": "checagem:lxxvi:6",
+      "pergunta": "Há confirmação independente ou apenas repetição da mesma fonte?"
+    },
+    {
+      "id": "checagem:lxxvi:7",
+      "pergunta": "Quem pode ser prejudicado pela divulgação ou atribuição?"
+    },
+    {
+      "id": "checagem:lxxvi:8",
+      "pergunta": "Que fato deve permanecer incerto até ser investigado em jogo?"
+    }
+  ],
+  "interfaces_nao_comprovadas": [
+    {
+      "id": "comparacao:lxxvi:1",
+      "de": "comunidade:lxxvi:forjas",
+      "para": "comunidade:lxxvi:sinos",
+      "tema": "Sinais de parada e avisos exigem entendimento situado, não um código comum.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:2",
+      "de": "comunidade:lxxvi:forjas",
+      "para": "comunidade:lxxvi:mascaras",
+      "tema": "Autoria e crédito pelo trabalho podem ser disputados sob regimes distintos.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:3",
+      "de": "comunidade:lxxvi:sinos",
+      "para": "comunidade:lxxvi:jardim",
+      "tema": "Receber estímulo não garante interpretação, sem alcance comum inferido.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:4",
+      "de": "comunidade:lxxvi:horta",
+      "para": "comunidade:lxxvi:tintas",
+      "tema": "A tradução entre modos de expressão não autoriza gramática universal.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:5",
+      "de": "comunidade:lxxvi:chama",
+      "para": "comunidade:lxxvi:panela",
+      "tema": "Humor pode aliviar tensão ou criar exclusão, sem tradição partilhada comprovada.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:6",
+      "de": "comunidade:lxxvi:chama",
+      "para": "comunidade:lxxvi:mascaras",
+      "tema": "Sátira e crença podem gerar risco social de natureza distinta.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:7",
+      "de": "comunidade:lxxvi:cumbucas",
+      "para": "comunidade:lxxvi:terreiro",
+      "tema": "Promessa sobre água exige evidência material, sem fonte compartilhada.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:8",
+      "de": "comunidade:lxxvi:panela",
+      "para": "comunidade:lxxvi:porto",
+      "tema": "Causos circulam com exageros, mas não se confirma contato entre comunidades.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:9",
+      "de": "comunidade:lxxvi:bosque",
+      "para": "comunidade:lxxvi:terreiro",
+      "tema": "Proteção de testemunhos não exige cadastro de pessoas vulneráveis.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:10",
+      "de": "comunidade:lxxvi:bosque",
+      "para": "comunidade:lxxvi:chama",
+      "tema": "Suspeita e segredo não provam culpa; nenhuma rede de refúgios é confirmada.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:11",
+      "de": "comunidade:lxxvi:porto",
+      "para": "comunidade:lxxvi:jardim",
+      "tema": "Relatos marítimos e submersos não estabelecem a mesma geografia.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxvi:12",
+      "de": "comunidade:lxxvi:tintas",
+      "para": "comunidade:lxxvi:mascaras",
+      "tema": "Autoria, divulgação e exposição corporal são relações distintas.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "idioma_compartilhado_confirmado": false
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXVII sugerido: O que se aprende e o que se ensina — aprofundar mestres de ofício, aprendizes, narradores, professores informais, transmissão de técnicas, saberes proibidos, brincadeiras, formação política e acesso desigual à educação, retomando comunidades menos exploradas quando a base anterior permitir."
+}

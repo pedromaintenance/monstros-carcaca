@@ -116,6 +116,10 @@ O [dossiê sobre circulação, trocas e crédito](docs/CIRCULACAO_RECURSOS_TROCA
 
 O [dossiê de trabalho, transporte e deslocamento](docs/OS_QUE_CARREGAM_O_MUNDO_CICLO75.md) aprofunda **12 comunidades preexistentes**, com **36 práticas candidatas, 24 personagens inéditos, 24 retomados, 24 cenas, 12 princípios, 8 etapas de preparação e 12 comparações sem contato**. [Dados estruturados](data/propostas/os-que-carregam-o-mundo-ciclo75.json). Nenhuma rota, embarcação, capacidade de transporte, passagem ou viagem é homologada automaticamente.
 
+## Ciclo LXXVI — A palavra em trânsito
+
+O [dossiê de comunicação, expressões e disputas pela informação](docs/A_PALAVRA_EM_TRANSITO_CICLO76.md) aprofunda **12 comunidades preexistentes**, com **36 práticas candidatas, 24 expressões populares, 24 personagens inéditos, 24 retomados, 24 cenas, 12 distinções analíticas e 12 comparações sem contato**. [Dados estruturados](data/propostas/a-palavra-em-transito-ciclo76.json). Nenhum idioma, tradução literal, rumor, acusação, transmissão ou evento foi homologado automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
