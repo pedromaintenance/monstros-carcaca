@@ -1,0 +1,2029 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo79:estetica",
+  "titulo": "Ciclo LXXIX — A beleza do estranho",
+  "data_registro": "2026-12-03",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Estéticas decorrem de práticas culturais, escolhas pessoais, materialidade e poder; referências visuais editoriais não são fatos do mundo.",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+    "data/propostas/artistas-oficios-mercados-descanso-ciclo71.json",
+    "data/propostas/a-palavra-em-transito-ciclo76.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "assentamentos_novos": 0,
+    "praticas_candidatas": 48,
+    "direcoes_artisticas": 16,
+    "personagens_ineditos": 32,
+    "personagens_retornados": 4,
+    "cenas_nao_ocorridas": 32,
+    "principios_materiais": 12,
+    "perguntas_operacionais": 8,
+    "interfaces_hipoteticas": 12,
+    "assets_produzidos": 0,
+    "novas_rotas": 0,
+    "novas_especies": 0
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxix:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "origem": "povoamento:xlvi:garganta-entorno:03",
+      "continuidade": "ciclo52:comunidade:g-corujas",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "base_anterior": {
+        "modo_de_viver": "Oficinas pequenas reparam ferramentas de escavação e autômatos; o metal utilizado deve ser recebido, reciclado ou extraído por meios ainda a determinar.",
+        "organizacao": "Um conselho de reparadores regula o direito de recusar encomendas que convertam ferramentas civis em instrumentos de repressão.",
+        "cultura": "Uma ferramenta reparada conserva uma marca de todas as mãos que nela trabalharam; valoriza-se continuidade de trabalho, não propriedade nobiliárquica.",
+        "contradicao": "Varys ordena controle dos autômatos e a oficina discute sabotagem, colaboração coagida e sobrevivência."
+      },
+      "eixo": "A beleza de ter sido consertado",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:corujas",
+        "paleta_editorial": [
+          "#342D29",
+          "#B68B4E",
+          "#77928B"
+        ],
+        "silhuetas_e_motivos": "Bronze envelhecido, curvas de bico e rebites assimétricos; pequenas silhuetas mecânicas não sencientes.",
+        "restricao": "Evitar autômatos conscientes ou metal disponível por inferência.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:corujas:1",
+          "nome": "Rebite de assinatura",
+          "proposta": "Marcas de reparadores compõem ornamento irregular em ferramenta civil candidata.",
+          "dependencias": "Metal e permissão do titular a verificar.",
+          "contradicao": "Um mestre prefere apagar marcas de aprendizes.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:corujas:2",
+          "nome": "Pássaro de sombra",
+          "proposta": "Desenho de coruja mecânica com placas sobrepostas e olhos de vidro apenas conceituais.",
+          "dependencias": "Não confirmar mecanismo, vidro ou funcionamento.",
+          "contradicao": "Um comprador prefere a aparência de máquina militar.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:corujas:3",
+          "nome": "Avental de remendos",
+          "proposta": "Traje candidato com remendos geométricos de diferentes origens.",
+          "dependencias": "Tecido e uso individual por verificar.",
+          "contradicao": "Uma fundidora prefere esconder as manchas.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:corujas:1",
+          "nome": "Zib Rebite-de-Lua",
+          "identidade": "Goblin candidato, decorador de ferramentas",
+          "aparencia_candidata": "Avental assimétrico, pequeno adorno de metal inerte candidato.",
+          "objetivo": "Ser reconhecido pelo desenho e não pela rapidez.",
+          "excentricidade": "Gosta de deixar um rebite deliberadamente desalinhado.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:corujas:2",
+          "nome": "Della Bico-de-Cobre",
+          "identidade": "Gnoma candidata, desenhista de autômatos",
+          "aparencia_candidata": "Gola arredondada e broche de coruja imaginado.",
+          "objetivo": "Criar uma ave puramente ornamental.",
+          "excentricidade": "Acha as máquinas lisas excessivamente solenes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:corujas:1",
+          "nome": "A coruja sem ordem",
+          "situacao": "Um comprador pede aparência militar numa ave ornamental candidata.",
+          "escolhas": "Zib e Della podem discutir finalidade, recusar ou redesenhar.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:corujas:2",
+          "nome": "A marca no cabo",
+          "situacao": "Um aprendiz deseja preservar sua marca numa ferramenta cuja decoração é disputada.",
+          "escolhas": "Ouvir autoria e titularidade sem afirmar fabricação.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "origem": "povoamento:xlv:22",
+      "continuidade": "ciclo52:comunidade:r-toldas",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "base_anterior": {
+        "modo_de_viver": "Hortas de margem sujeitas a inundação, secagem e armazenagem de alimentos; nenhuma produção constante nem potabilidade foi confirmada.",
+        "organizacao": "Assembleia familiar guarda dois sistemas incompatíveis de registrar propriedade e produção.",
+        "cultura": "Depois das cheias, cada família registra primeiro o que perdeu e depois o que recebeu; o direito à ajuda nasce do reconhecimento público da perda.",
+        "contradicao": "Os fiscais querem taxar a colheita registrada e até sementes destinadas ao replantio."
+      },
+      "eixo": "As cores daquilo que se perdeu",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:toldas",
+        "paleta_editorial": [
+          "#5D5841",
+          "#BA784F",
+          "#E2CB9A"
+        ],
+        "silhuetas_e_motivos": "Toldos em camadas, costuras de contraste e motivos de sementes; composição horizontal evocando margens.",
+        "restricao": "Não afirmar safra, enchente ocorrida, tecido disponível ou água segura.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:toldas:1",
+          "nome": "Costura de perda e retorno",
+          "proposta": "Painel candidato com espaços vazios e preenchimentos simbólicos escolhidos por famílias.",
+          "dependencias": "Consentimento; não expor perdas ou identidade sem autorização.",
+          "contradicao": "Fiscal interpreta ornamento como registro tributável.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:toldas:2",
+          "nome": "Faixas de sementes imaginadas",
+          "proposta": "Desenhos de sementes estilizadas em tecidos ou suporte inerte.",
+          "dependencias": "Não estabelecer espécies cultivadas, excedente ou material.",
+          "contradicao": "Um horticultor rejeita figuras que não correspondem a colheita.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:toldas:3",
+          "nome": "Tolda de retalhos",
+          "proposta": "Estudo visual de cobertura com peças de cores divergentes.",
+          "dependencias": "Não comprovar estrutura, impermeabilidade ou abrigo existente.",
+          "contradicao": "Uma família valoriza uniformidade e outra prefere remendos.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:toldas:1",
+          "nome": "Pika Retalho-de-Cheia",
+          "identidade": "Goblin candidata, artista de padrões",
+          "aparencia_candidata": "Faixa ocre e pequenos motivos descontínuos candidatos.",
+          "objetivo": "Pintar algo sem precisar contabilizar produção.",
+          "excentricidade": "Deixa espaços vazios até em desenhos festivos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:toldas:2",
+          "nome": "Lauro Linha-de-Semente",
+          "identidade": "Humano candidato, apreciador de ornamentação doméstica",
+          "aparencia_candidata": "Colete de contraste terroso imaginado.",
+          "objetivo": "Fazer um presente sem revelar história familiar.",
+          "excentricidade": "Insiste que todo padrão conte alguma história.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:toldas:1",
+          "nome": "A tolda que o fiscal lê",
+          "situacao": "Um agente interpreta um motivo decorativo como prova de colheita.",
+          "escolhas": "Separar símbolo de inventário e ouvir quem criou.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:toldas:2",
+          "nome": "O desenho sem perda",
+          "situacao": "Pika deseja criar uma peça alegre sem representar adversidade.",
+          "escolhas": "Lauro e visitantes podem sugerir formas sem impor memória.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "origem": null,
+      "continuidade": "ciclo52:comunidade:f-cooperativa",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "base_anterior": {
+        "modo_de_viver": "Oficina comunitária de cordas, redes, amarrações e reparos; fibras, ferramentas, provisões e fonte de renda ainda indefinidas.",
+        "organizacao": "Cada pessoa participa do uso das ferramentas comuns; dívidas individuais não autorizam domínio sobre o corpo ou a família de outra pessoa.",
+        "cultura": "Uma corda rompida só é descartada após seu uso ser explicado a aprendizes; acidentes de trabalho são registrados sem transformar vítimas em culpadas automáticas.",
+        "contradicao": "Intermediários ligados à exploração colonial querem transformar dívida de abastecimento em obrigação hereditária."
+      },
+      "eixo": "O nó como assinatura, não como grilhão",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:no",
+        "paleta_editorial": [
+          "#51443B",
+          "#B8A37D",
+          "#577B80"
+        ],
+        "silhuetas_e_motivos": "Tranças descontínuas, pontas soltas e padrões de entrelaçamento desenhados; contrastes suaves.",
+        "restricao": "Não confirmar fibras, resistência, ferramentas ou episódios de escravização individuais.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:no:1",
+          "nome": "Nó aberto ornamental",
+          "proposta": "Desenho de laço incompleto como motivo de autonomia, sem função estrutural.",
+          "dependencias": "Suporte autorizado; não usar como instrução de amarração.",
+          "contradicao": "Um artesão acha a incompletude feia.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:no:2",
+          "nome": "Borda de várias mãos",
+          "proposta": "Cada colaborador escolhe um segmento visual de padrão coletivo.",
+          "dependencias": "Consentimento e autoria; não registrar nomes vulneráveis.",
+          "contradicao": "Intermediário exige assinatura exclusiva.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:no:3",
+          "nome": "Rede de vazios",
+          "proposta": "Estudo decorativo de espaços negativos em composição plana.",
+          "dependencias": "Não afirmar rede construída ou capacidade de carga.",
+          "contradicao": "Um comprador exige que ornamento também seja equipamento.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:no:1",
+          "nome": "Jessa Trama-Aberta",
+          "identidade": "Goblin candidata, inventora de padrões",
+          "aparencia_candidata": "Faixa trançada apenas conceitual e cores desiguais.",
+          "objetivo": "Criar um ornamento que ninguém precise vender.",
+          "excentricidade": "Perde interesse quando a simetria fica perfeita.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:no:2",
+          "nome": "Mauro Ponta-Livre",
+          "identidade": "Humano candidato, apreciador de desenhos de nós",
+          "aparencia_candidata": "Broche plano inspirado em laço aberto.",
+          "objetivo": "Ser conhecido pelo próprio gosto.",
+          "excentricidade": "Gosta de padrões tão discretos que ninguém os nota.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:no:1",
+          "nome": "O padrão de um só nome",
+          "situacao": "Comprador pede atribuição exclusiva de trabalho coletivo.",
+          "escolhas": "Consultar autores sem divulgar nomes não autorizados.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:no:2",
+          "nome": "A rede que é desenho",
+          "situacao": "Visitante quer usar um ornamento como amarração.",
+          "escolhas": "Explicar finalidade e não prometer resistência.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "origem": "povoamento:xlvi:thargrid-montanhas:04",
+      "continuidade": "povoamento:liii:03",
+      "fonte": "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "base_anterior": {
+        "materialidade": "Lapidação e possível cultivo subterrâneo; sem galerias ou suprimento assumidos.",
+        "pratica_cultural_candidata": "Guias guardam mapas em pares para que ninguém detenha sozinho todas as saídas.",
+        "conflito_material": "Aliados exigem passagens secretas para evacuar refugiados; divulgar os caminhos pode expor o enclave."
+      },
+      "eixo": "O luxo da luz que não precisa brilhar",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:gemas",
+        "paleta_editorial": [
+          "#222C3A",
+          "#716F8E",
+          "#C0B8AC"
+        ],
+        "silhuetas_e_motivos": "Facetas foscas, contrastes entre polido e áspero; adereços pequenos e geometrias compactas.",
+        "restricao": "Não mapear galerias, presumir visão, gemas disponíveis ou fungos luminosos.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:gemas:1",
+          "nome": "Faceta apagada",
+          "proposta": "Adorno conceitual que privilegia superfícies foscas e irregulares.",
+          "dependencias": "Matéria inerte e percepção individual a verificar.",
+          "contradicao": "Um lapidador julga o polimento indispensável.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:gemas:2",
+          "nome": "Mapa que não é mapa",
+          "proposta": "Geometria ornamental abstrata sem referência a passagem real.",
+          "dependencias": "Não usar mapas de saída ou esconderijos.",
+          "contradicao": "Visitante tenta ler padrão como planta do enclave.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:gemas:3",
+          "nome": "Gola de relevos",
+          "proposta": "Adorno candidato com volumes que podem ser descritos por mais de um meio.",
+          "dependencias": "Consentimento, peso e material desconhecidos.",
+          "contradicao": "Um artista prefere forma plana e considera relevo excessivo.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:gemas:1",
+          "nome": "Durn Faceta-Mansa",
+          "identidade": "Svirfneblin candidato, apreciador de formas foscas",
+          "aparencia_candidata": "Gola escura com relevos candidatos.",
+          "objetivo": "Expor arte sem revelar caminhos.",
+          "excentricidade": "Recusa qualquer brilho excessivo em seus desenhos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:gemas:2",
+          "nome": "Neli Pedra-sem-Brilho",
+          "identidade": "Svirfneblin candidata, desenhista de ornamentos",
+          "aparencia_candidata": "Adorno de linhas quebradas imaginado.",
+          "objetivo": "Criar uma forma reconhecível sem ser mapa.",
+          "excentricidade": "Fica irritada quando chamam sua arte de código.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:gemas:1",
+          "nome": "O visitante que vê uma saída",
+          "situacao": "Um observador interpreta ornamento abstrato como mapa.",
+          "escolhas": "Durn e Neli podem esclarecer sem revelar rotas.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:gemas:2",
+          "nome": "O concurso da gema feia",
+          "situacao": "Artistas propõem apreciar uma forma imperfeita em desenho.",
+          "escolhas": "Participar por gosto sem comprovar acervo ou mineração.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:raizes",
+      "nome": "Oratório das Raízes Sem Nome",
+      "setor": "Ironwood",
+      "origem": "povoamento:xlvi:ironwood:05",
+      "continuidade": "povoamento:liii:07",
+      "fonte": "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Elfos, fadas, gnomos e criaturas vegetais sapientes propostas",
+      "base_anterior": {
+        "materialidade": "Cuidado de solo, coleta de sementes e recuperação vegetal; nenhuma cura milagrosa confirmada.",
+        "pratica_cultural_candidata": "Uma árvore que serviu à vigilância pode merecer cuidado ecológico sem absolver as pessoas que a exploraram.",
+        "conflito_material": "A destruição vingativa de vegetação da ocupação ameaça ninhos e raízes."
+      },
+      "eixo": "A beleza não precisa ser inocente",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:raizes",
+        "paleta_editorial": [
+          "#2E4339",
+          "#8A7251",
+          "#B8B9A1"
+        ],
+        "silhuetas_e_motivos": "Motivos de raízes interrompidas, linhas orgânicas não simétricas e contrastes de folhas desenhadas.",
+        "restricao": "Não afirmar cultivo, cura, espécie vegetal, pigmento ou memória biológica.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:raizes:1",
+          "nome": "Raiz interrompida",
+          "proposta": "Motivo gráfico de ramificação que admite falhas e desvios.",
+          "dependencias": "Suporte inerte autorizado; não retirar tecido vegetal.",
+          "contradicao": "Uma moradora rejeita motivo associado à ocupação.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:raizes:2",
+          "nome": "Retrato sem poda",
+          "proposta": "Representação de pessoa vegetal por meio escolhido por ela.",
+          "dependencias": "Não intervir em corpo ou presumir anatomia.",
+          "contradicao": "Um visitante insiste em corrigir a forma.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:raizes:3",
+          "nome": "Moldura de retorno",
+          "proposta": "Composição de linhas desenhadas evocando recuperação sem declarar cura.",
+          "dependencias": "Materiais e consentimento por verificar.",
+          "contradicao": "Um sobrevivente interpreta beleza como absolvição.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:raizes:1",
+          "nome": "Arel Folha-Desigual",
+          "identidade": "Elfo candidato, desenhista de formas orgânicas",
+          "aparencia_candidata": "Manto de motivos quebrados candidato.",
+          "objetivo": "Criar beleza sem apagar violência passada.",
+          "excentricidade": "Desconfia de composições perfeitamente simétricas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:raizes:2",
+          "nome": "Mura Raiz-de-Canto",
+          "identidade": "Criatura vegetal sapiente candidata, apreciadora de retratos",
+          "aparencia_candidata": "Representação definida pela própria personagem; ornamento externo não pressuposto.",
+          "objetivo": "Escolher como deseja ser representada.",
+          "excentricidade": "Prefere descrições que visitantes acham estranhas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:raizes:1",
+          "nome": "O retrato recusado",
+          "situacao": "Um artista oferece embelezar uma pessoa vegetal sem consultá-la.",
+          "escolhas": "Ouvir preferências e mudar o suporte.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:raizes:2",
+          "nome": "A raiz inconveniente",
+          "situacao": "Uma composição evoca vegetação associada à ocupação.",
+          "escolhas": "Distinguir memória, ecologia e gosto sem declarar perdão.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "origem": "povoamento:xlv:30",
+      "continuidade": "povoamento:liii:11",
+      "fonte": "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "base_anterior": {
+        "materialidade": "Mortos conscientes hipotéticos conservam objetos; suas necessidades vitais são desconhecidas.",
+        "pratica_cultural_candidata": "A capacidade de falar pode fundamentar reivindicação de escolha, sem presumir identidade jurídica intacta.",
+        "conflito_material": "Um poder necromântico poderia exigir obediência, mas nenhum controle de Damaris sobre eles está confirmado."
+      },
+      "eixo": "Uma estética para quem ainda escolhe",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:velorio",
+        "paleta_editorial": [
+          "#25252C",
+          "#8E9A9B",
+          "#B6A085"
+        ],
+        "silhuetas_e_motivos": "Tecidos gastos como referência visual, joias discretas, contraste de elegância e ruína; sem anatomia fixada.",
+        "restricao": "Não equiparar mortos conscientes a Damaris; não presumir decomposição, conservação ou necessidade fisiológica.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:velorio:1",
+          "nome": "Adorno de escolha presente",
+          "proposta": "Retrato ou adorno escolhido pelo próprio morto consciente candidato.",
+          "dependencias": "Identidade, material e compatibilidade a verificar.",
+          "contradicao": "Parente insiste em reproduzir aparência de antes.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:velorio:2",
+          "nome": "Objeto sem relíquia obrigatória",
+          "proposta": "Reapresentar objeto pessoal por desenho ou descrição, sem torná-lo memorial compulsório.",
+          "dependencias": "Consentimento e custódia.",
+          "contradicao": "Visitante prefere expor objeto como relíquia funerária.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:velorio:3",
+          "nome": "Roupa para o amanhã",
+          "proposta": "Estudo de vestuário que combina motivos antigos e novas escolhas.",
+          "dependencias": "Não impor cobertura corporal ou função biológica.",
+          "contradicao": "Um observador acha impróprio que o morto siga modas.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:velorio:1",
+          "nome": "Varn Fivela-de-Outono",
+          "identidade": "Morto-vivo consciente candidato, apreciador de elegância",
+          "aparencia_candidata": "Casaco longo conceitual de linhas limpas; anatomia não fixada.",
+          "objetivo": "Experimentar um estilo que nunca escolheu em vida.",
+          "excentricidade": "Detesta quando o chamam de relíquia.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:velorio:2",
+          "nome": "Selma Véu-de-Amanhã",
+          "identidade": "Morta-viva consciente candidata, artista de retratos",
+          "aparencia_candidata": "Adorno geométrico discreto concebido para representação.",
+          "objetivo": "Retratar alguém sem reduzir a pessoa ao passado.",
+          "excentricidade": "Gosta de contrastes que outros consideram mórbidos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:velorio:1",
+          "nome": "O retrato de antes",
+          "situacao": "Família deseja encomendar retrato que ignore escolhas atuais de Varn.",
+          "escolhas": "Consultar a pessoa e distinguir homenagem de imposição.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:velorio:2",
+          "nome": "O ornamento funerário",
+          "situacao": "Uma visitante trata o adorno de Selma como peça de culto.",
+          "escolhas": "Esclarecer autoria e finalidade sem inventar culto.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:sombras",
+      "nome": "A Horta das Sombras Curtas",
+      "setor": "Caatinga",
+      "origem": "povoamento:xlvi:caatinga:03",
+      "continuidade": "povoamento:liv:03",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Cactáceas sencientes propostas e cuidadores goblins temporários",
+      "base_anterior": {
+        "autoridade_proposta": "O conselho vegetal decide com ciclos de crescimento; humanos negociam sem autoridade sobre ele",
+        "subsistencia_condicional": "Fotossíntese e dispersão de sementes hipotéticas; nenhuma produção de água milagrosa",
+        "conflito_documentado_na_proposta": "Povos vizinhos querem colher brotos que os habitantes reconhecem como descendentes",
+        "pratica_cultural_nova_proposta": "Se a cactácea é consciente, brotos podem ser descendentes e não mercadorias.",
+        "contradicao_a_explorar": "Coletores querem levar mudas para sobreviver à estiagem, mas os moradores vegetais recusam a remoção."
+      },
+      "eixo": "O desenho que não exige arrancar a flor",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:sombras",
+        "paleta_editorial": [
+          "#777B45",
+          "#CFAC68",
+          "#C66D55"
+        ],
+        "silhuetas_e_motivos": "Contraste de silhuetas espinhosas e espaços vazios, desenhos de sombra; identidade individual sem corpo padronizado.",
+        "restricao": "Não confirmar brotos, floração, água, fotossíntese ou capacidade sensorial específica.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:sombras:1",
+          "nome": "Sombra imaginada",
+          "proposta": "Composição abstrata de contornos, sem precisar cortar ou mover habitantes.",
+          "dependencias": "Meio escolhido e condições de percepção a verificar.",
+          "contradicao": "Um artista insiste em usar planta como modelo imóvel.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:sombras:2",
+          "nome": "Adorno à parte",
+          "proposta": "Suporte ornamental candidato independente do corpo vegetal.",
+          "dependencias": "Origem, colocação e consentimento por verificar.",
+          "contradicao": "Colecionador exige ornamento feito de broto.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:sombras:3",
+          "nome": "Retrato sem colheita",
+          "proposta": "Descrever pessoa vegetal conforme sua escolha.",
+          "dependencias": "Não presumir parentesco ou reprodução.",
+          "contradicao": "Visitante confunde retrato com catálogo de mudas.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:sombras:1",
+          "nome": "Tara Espinho-de-Pausa",
+          "identidade": "Cactácea sapiente candidata, apreciadora de formas",
+          "aparencia_candidata": "Silhueta individual não fixada, motivos de espaços vazios na referência visual.",
+          "objetivo": "Ser admirada sem virar ornamento de alguém.",
+          "excentricidade": "Prefere representações sem flores.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:sombras:2",
+          "nome": "Bibi Sombra-de-Telha",
+          "identidade": "Goblin candidata, desenhista de contornos",
+          "aparencia_candidata": "Lenço terroso e motivos vazados imaginados.",
+          "objetivo": "Fazer arte sem retirar matéria viva.",
+          "excentricidade": "Às vezes chama tudo de decoração antes de perguntar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:sombras:1",
+          "nome": "A flor que não é moldura",
+          "situacao": "Um comprador pede desenho acompanhado de um broto.",
+          "escolhas": "Tara e Bibi podem separar obra de corpo.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:sombras:2",
+          "nome": "A sombra sem planta",
+          "situacao": "Artistas propõem contornos puramente imaginários.",
+          "escolhas": "Criar formas sem alegar fenômeno natural ou colheita.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:areia",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "Caatinga",
+      "origem": "povoamento:xlvi:caatinga:05",
+      "continuidade": "povoamento:liv:04",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+      "base_anterior": {
+        "autoridade_proposta": "Câmaras de decisão por sinais de vibração, com representantes de castas negociáveis",
+        "subsistencia_condicional": "Coleta de matéria orgânica e aproveitamento de insetos, biologia totalmente proposta",
+        "conflito_documentado_na_proposta": "Forasteiros confundem escavação comunitária com ataque a sepulturas",
+        "pratica_cultural_nova_proposta": "Vibrações no solo podem servir de assembleia; silêncio não equivale a consentimento.",
+        "contradicao_a_explorar": "Forasteiros acusam os escavadores de profanar sepulturas, enquanto eles dizem construir câmaras de cria."
+      },
+      "eixo": "Arte que pode não ser vista",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:areia",
+        "paleta_editorial": [
+          "#6A4937",
+          "#CEB48A",
+          "#4D7273"
+        ],
+        "silhuetas_e_motivos": "Relevos, repetição irregular e pausas; composição visual traduzida apenas para artistas humanos.",
+        "restricao": "Não atribuir visão, vibração, gramática, casta biológica ou arquitetura subterrânea universal.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:areia:1",
+          "nome": "Intervalos de forma",
+          "proposta": "Composição em desenho ou descrição com alternância de espaço e agrupamento.",
+          "dependencias": "Meio de percepção acordado individualmente.",
+          "contradicao": "Um observador interpreta toda pausa como mensagem.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:areia:2",
+          "nome": "Relevo em matéria inerte",
+          "proposta": "Estudo de superfície cuja exploração seja escolhida pelos participantes.",
+          "dependencias": "Origem e segurança do suporte desconhecidas.",
+          "contradicao": "Visitante quer gravar câmara de cria.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:areia:3",
+          "nome": "Adorno sem casta",
+          "proposta": "Representação individual que não depende de suposta categoria biológica.",
+          "dependencias": "Não definir anatomia ou divisão social por aparência.",
+          "contradicao": "Um representante quer padronizar os estilos.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:areia:1",
+          "nome": "Kesh Intervalo-de-Areia",
+          "identidade": "Insetoide sapiente candidato, inventor de composições",
+          "aparencia_candidata": "Silhueta em aberto; preferência por padrões com intervalos longos.",
+          "objetivo": "Ter uma obra apreciada sem ser decifrada como ordem.",
+          "excentricidade": "Pode se irritar com interpretações insistentes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:areia:2",
+          "nome": "Rikka Grão-Desigual",
+          "identidade": "Insetoide sapiente candidata, apreciadora de relevos",
+          "aparencia_candidata": "Referência visual assimétrica, sem fixar apêndices.",
+          "objetivo": "Criar um estilo sem representar sua suposta casta.",
+          "excentricidade": "Rejeita padrões regulares mesmo quando os aprecia.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:areia:1",
+          "nome": "O ornamento que virou ordem",
+          "situacao": "Forasteiro interpreta uma composição como comando de assembleia.",
+          "escolhas": "Pedir mediação sem criar código vibratório.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:areia:2",
+          "nome": "A galeria que não cabe na vista",
+          "situacao": "Visitante não compreende a experiência estética proposta.",
+          "escolhas": "Negociar meio de apresentação sem pressupor percepção.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "Costa Sul",
+      "origem": "povoamento:xlix:costa:02",
+      "continuidade": "povoamento:liv:06",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade_recente": null,
+      "povos_propostos": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+      "base_anterior": {
+        "autoridade_proposta": "autoridade consuetudinária de duas famílias, com arbitragem por parentes idosos",
+        "subsistencia_condicional": "horticultura e criação pequena condicionadas a água, terra e forragem ainda desconhecidas",
+        "conflito_documentado_na_proposta": "a memória de saques de um clã colide com a obrigação familiar de proteger primos da Caatinga",
+        "pratica_cultural_nova_proposta": "Um sobrenome de cada linhagem pode conservar parentesco misto sem apagar a memória de guerra.",
+        "contradicao_a_explorar": "Crianças de família orc-humana são pressionadas a responder por ataques atribuídos a parentes distantes."
+      },
+      "eixo": "Estilos que atravessam famílias",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:sobrenomes",
+        "paleta_editorial": [
+          "#8F4E41",
+          "#365D63",
+          "#D2BB96"
+        ],
+        "silhuetas_e_motivos": "Motivos pareados mas não idênticos, camadas de tecido, silhuetas de trajes domésticos diversos.",
+        "restricao": "Não fixar genealogia, casamento, herança, traços biológicos mistos ou guarda-roupa uniforme.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:sobrenomes:1",
+          "nome": "Duas bordas, uma peça",
+          "proposta": "Desenho de duas bordas distintas numa composição doméstica candidata.",
+          "dependencias": "Material e autoria por verificar.",
+          "contradicao": "Parente quer suprimir um dos motivos.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:sobrenomes:2",
+          "nome": "Retrato sem sobrenome",
+          "proposta": "Retratar gosto individual sem atribuir culpa ou linhagem pela aparência.",
+          "dependencias": "Consentimento, sem confirmar parentesco.",
+          "contradicao": "Um ancião exige símbolo de família.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:sobrenomes:3",
+          "nome": "Adorno emprestado de estilo",
+          "proposta": "Experimentar motivos apreciados de outra tradição com autorização quando necessária.",
+          "dependencias": "Não presumir troca histórica ou propriedade exclusiva cultural.",
+          "contradicao": "Um morador confunde gosto com lealdade política.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:sobrenomes:1",
+          "nome": "Gara Dois-Contrastes",
+          "identidade": "Orc candidata, decoradora de objetos domésticos",
+          "aparencia_candidata": "Faixa dupla em tons contrastantes candidata.",
+          "objetivo": "Fazer uma peça que não represente disputa familiar.",
+          "excentricidade": "Gosta de combinar motivos que parentes evitam.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:sobrenomes:2",
+          "nome": "Elio Bainha-de-Mar",
+          "identidade": "Humano candidato, apreciador de retratos",
+          "aparencia_candidata": "Colete de bordas desencontradas imaginado.",
+          "objetivo": "Ser reconhecido por estilo próprio.",
+          "excentricidade": "Tem dificuldade de contrariar preferências dos idosos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:sobrenomes:1",
+          "nome": "A borda que não devia estar ali",
+          "situacao": "Um parente exige retirar motivo de uma peça.",
+          "escolhas": "Distinguir gosto, memória e pressão familiar.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:sobrenomes:2",
+          "nome": "O retrato sem emblema",
+          "situacao": "Elio prefere aparecer sem marca de linhagem.",
+          "escolhas": "Consultar sua escolha sem atribuir rompimento familiar.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "origem": "comunidade:xlvii:submersa:02",
+      "continuidade": "povoamento:liv:11",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "base_anterior": {
+        "autoridade_proposta": "Sacerdotes de Daegon divididos entre controle por tributos e pregação",
+        "subsistencia_condicional": "Abastecimento vindo da profundidade indeterminado; não pressupor tributo pago",
+        "conflito_documentado_na_proposta": "Os descendentes da superfície recusam o retorno obrigatório ao mar",
+        "pratica_cultural_nova_proposta": "Descendentes anfíbios poderiam reivindicar escolha do próprio habitat e do próprio trabalho.",
+        "contradicao_a_explorar": "Autoridades da profundidade alegam dívidas ancestrais para impor retorno obrigatório."
+      },
+      "eixo": "A profundidade como escolha estética",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:limo",
+        "paleta_editorial": [
+          "#241F37",
+          "#52646A",
+          "#9E5A58"
+        ],
+        "silhuetas_e_motivos": "Volutas densas, formas suspensas e texturas sugeridas de limo, contrastes rubros só como referência artística.",
+        "restricao": "Abissais marinhos distintos do Abismo demoníaco; não inferir metamorfose, liturgia, corrente ou habitat obrigatório.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:limo:1",
+          "nome": "Espiral sem mandamento",
+          "proposta": "Motivo abstrato inspirado na ideia de profundidade, sem signo sagrado estabelecido.",
+          "dependencias": "Meio e materiais por verificar.",
+          "contradicao": "Sacerdote exige leitura devocional.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:limo:2",
+          "nome": "Ornamento de dois ambientes",
+          "proposta": "Estudo de formas que podem representar pertencimentos diferentes sem impor retorno.",
+          "dependencias": "Não afirmar adaptação fisiológica ou objeto anfíbio funcional.",
+          "contradicao": "Uma autoridade trata estilo de superfície como deslealdade.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:limo:3",
+          "nome": "Retrato de transformação aberta",
+          "proposta": "Representação individual escolhida sem fixar etapas biológicas.",
+          "dependencias": "Não inventar transformação ocorrida ou efeito mágico.",
+          "contradicao": "Visitante exige aparência mais monstruosa.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:limo:1",
+          "nome": "Uldra Limo-de-Véu",
+          "identidade": "Abissal marinha candidata, apreciadora de composições densas",
+          "aparencia_candidata": "Contornos e ornamentos em aberto, preferência por contrastes escuros.",
+          "objetivo": "Criar uma imagem sem função ritual.",
+          "excentricidade": "Desconfia de formas que considera superficiais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:limo:2",
+          "nome": "Neris Maré-de-Fora",
+          "identidade": "Descendente anfíbio candidato, desenhista de identidades",
+          "aparencia_candidata": "Referência de traje em camadas, sem anatomia fixada.",
+          "objetivo": "Representar pertencimento sem escolher uma única morada.",
+          "excentricidade": "Pode rejeitar símbolos antigos por associação à coerção.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:limo:1",
+          "nome": "A espiral profana",
+          "situacao": "Autoridade interpreta um motivo não ritual como desafio religioso.",
+          "escolhas": "Uldra pode esclarecer intenção ou recusar exposição conforme risco.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:limo:2",
+          "nome": "O retrato de dois mundos",
+          "situacao": "Neris pede imagem que não imponha habitat.",
+          "escolhas": "Escolher composição sem estabelecer migração ou mudança corporal.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "origem": "comunidade:xlvii:submersa:07",
+      "continuidade": "povoamento:liv:13",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "base_anterior": {
+        "autoridade_proposta": "Assembleia de patrulha intercomunitária, sem soberania sobre todas as águas azuis",
+        "subsistencia_condicional": "Cuidado de recifes, pesca e suporte de vigias hipotéticos",
+        "conflito_documentado_na_proposta": "O conselho discute se deve combater no Mar de Sangue ou proteger sua própria cidade",
+        "pratica_cultural_nova_proposta": "Tritões e sereias podem deliberar juntos sem abrir mão de autoridades próprias.",
+        "contradicao_a_explorar": "A defesa ofensiva de fronteiras compete com a proteção de recifes e moradores."
+      },
+      "eixo": "O belo que não precisa virar fortificação",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:corais",
+        "paleta_editorial": [
+          "#245C65",
+          "#75B5AD",
+          "#E2A98A"
+        ],
+        "silhuetas_e_motivos": "Motivos de ramificação em suportes imaginados, volumes alternados, contraste de espaços livres.",
+        "restricao": "Não colher coral, presumir recife acessível, acústica, iluminação ou aliança militar.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:corais:1",
+          "nome": "Ramificação desenhada",
+          "proposta": "Ornamento inspirado em formas de recife sem usar organismos.",
+          "dependencias": "Suporte inerte identificado e meio consentido.",
+          "contradicao": "Um patrono exige material vivo para ostentar prestígio.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:corais:2",
+          "nome": "Dois motivos em diálogo",
+          "proposta": "Composição de estilos individuais de tritões e sereias sem fundi-los em identidade única.",
+          "dependencias": "Não estabelecer símbolo de autoridade ou bandeira.",
+          "contradicao": "Um comandante quer padronizar toda ornamentação.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:corais:3",
+          "nome": "Vazio preservado",
+          "proposta": "Projeto conceitual de decoração que deixa áreas sem intervenção.",
+          "dependencias": "Condições ambientais e consulta ainda abertas.",
+          "contradicao": "Um defensor considera espaço livre desperdício.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:corais:1",
+          "nome": "Talen Ramo-de-Areia",
+          "identidade": "Tritão candidato, desenhista de motivos",
+          "aparencia_candidata": "Adorno ramificado conceitual sem coral real.",
+          "objetivo": "Criar algo que não seja insígnia de patrulha.",
+          "excentricidade": "Tem dificuldade de abandonar simetria.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:corais:2",
+          "nome": "Saira Maré-de-Vazio",
+          "identidade": "Sereia candidata, apreciadora de composições abertas",
+          "aparencia_candidata": "Formas de contorno leve em referência visual.",
+          "objetivo": "Fazer arte que deixe espaço ao ambiente.",
+          "excentricidade": "Acha ornamentação densa sufocante mesmo quando consentida.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:corais:1",
+          "nome": "A coroa de recife",
+          "situacao": "Um patrocinador exige ornamento feito de coral vivo.",
+          "escolhas": "Propor representação inerte sem confirmar coleta.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:corais:2",
+          "nome": "A bandeira que ninguém pediu",
+          "situacao": "Uma patrulha quer converter obra em emblema.",
+          "escolhas": "Consultar autoria e uso pretendido sem instituir bandeira.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:tintas",
+      "nome": "A Vila das Tintas de Polvo",
+      "setor": "Águas Azuis",
+      "origem": "comunidade:xlvii:submersa:10",
+      "continuidade": "povoamento:liv:15",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "continuidade_recente": "comunidade:lxxvi:tintas",
+      "povos_propostos": "Polvos inteligentes de sociedade própria, espécie proposta",
+      "base_anterior": {
+        "autoridade_proposta": "Conselho por mudança de cor e memória de abrigos",
+        "subsistencia_condicional": "Predação e cultivo de organismos de recife hipotéticos",
+        "conflito_documentado_na_proposta": "Uma cidade tritã deseja controlar seus sinais como código militar",
+        "pratica_cultural_nova_proposta": "Mudanças de cor podem registrar acordos próprios, mas sua leitura exige aprendizado e consentimento.",
+        "contradicao_a_explorar": "Uma guarnição tritã tenta monopolizar sinais cromáticos como código militar."
+      },
+      "eixo": "Cor como expressão, não como propriedade",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:tintas",
+        "paleta_editorial": [
+          "#343C63",
+          "#E19A5E",
+          "#A5D2C5"
+        ],
+        "silhuetas_e_motivos": "Contrastes variáveis e bordas abertas; paleta de asset não representa código cromático.",
+        "restricao": "Não confirmar significado de cores, extração de pigmento ou anatomia funcional universal.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:tintas:1",
+          "nome": "Composição de contraste livre",
+          "proposta": "Obra em meio consentido sem alegar tradução da expressão corporal.",
+          "dependencias": "Não inferir pigmento removível ou língua universal.",
+          "contradicao": "Visitante quer dicionário de cores.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:tintas:2",
+          "nome": "Moldura escolhida",
+          "proposta": "Suporte inerte candidato cujo enquadramento seja negociado pelo autor.",
+          "dependencias": "Material, autoria e uso a verificar.",
+          "contradicao": "Comprador exige controlar forma de apresentação corporal.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:tintas:3",
+          "nome": "Variações de uma mesma ideia",
+          "proposta": "Experimentar versões autorizadas de obra sem fixar significado único.",
+          "dependencias": "Consentimento de reprodução e meio de expressão.",
+          "contradicao": "Crítico trata mudança de gosto como erro de tradução.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:tintas:1",
+          "nome": "Omi Mancha-de-Sol",
+          "identidade": "Polvo sapiente candidato, artista de contrastes",
+          "aparencia_candidata": "Paleta pessoal a escolher; nenhum padrão implica mensagem fixa.",
+          "objetivo": "Criar uma obra que não seja interpretada como ordem.",
+          "excentricidade": "Muda de preferência quando recebe elogios demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:tintas:2",
+          "nome": "Suo Borda-de-Névoa",
+          "identidade": "Polvo sapiente candidato, apreciador de formas abertas",
+          "aparencia_candidata": "Referência abstrata de contornos suaves, corpo não padronizado.",
+          "objetivo": "Apreciar arte sem se tornar tradutor obrigatório.",
+          "excentricidade": "Pode rejeitar perguntas honestas sobre sua obra.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:tintas:1",
+          "nome": "Nuro Mancha-de-Pergunta",
+          "referencia": "comunidade:lxxvi:tintas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:tintas:2",
+          "nome": "Ena Contorno-Inacabado",
+          "referencia": "comunidade:lxxvi:tintas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxix:tintas:1",
+          "nome": "O quadro que virou dicionário",
+          "situacao": "Um comprador pretende vender composição como código militar.",
+          "escolhas": "Omi e Suo podem contestar significado atribuído.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:tintas:2",
+          "nome": "Uma moldura a mais",
+          "situacao": "Um artista pede apoio para enquadrar obra sem controlar seu corpo.",
+          "escolhas": "Consultar suporte e autorização.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "origem": "povoamento-proposto:ateliê-das-mascaras",
+      "continuidade": "povoamento:lv:02",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "continuidade_recente": "comunidade:lxxvi:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "base_anterior": {
+        "contradicao": "A elegância da Corte depende de artesãos que não podem usufruir dos próprios produtos."
+      },
+      "eixo": "Elegância que revela as mãos",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:mascaras",
+        "paleta_editorial": [
+          "#291F38",
+          "#BDA36C",
+          "#9C445E"
+        ],
+        "silhuetas_e_motivos": "Silhuetas cerimoniais alongadas, máscaras assimétricas, bordas com marcas discretas; contraste de luxo e reparo.",
+        "restricao": "Não estabelecer protocolo oficial, glamour funcional, materiais ou liberdade sob subjugação.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:mascaras:1",
+          "nome": "Bainha que assina",
+          "proposta": "Motivo candidato que registra autoria quando desejada.",
+          "dependencias": "Material e risco de exposição avaliados pelos trabalhadores.",
+          "contradicao": "Nobre exige apagar a marca.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:mascaras:2",
+          "nome": "Máscara de dois acabamentos",
+          "proposta": "Estudo de contraste entre face polida e acabamento deliberadamente visível.",
+          "dependencias": "Não confirmar máscara construída ou efeito mágico.",
+          "contradicao": "Cliente trata remendo como defeito social.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:mascaras:3",
+          "nome": "Traje sem audiência",
+          "proposta": "Desenho de vestuário pessoal fora de encomenda aristocrática.",
+          "dependencias": "Tempo, recurso e possibilidade real de recusa a verificar.",
+          "contradicao": "Patrono reivindica toda criação de seus servidores.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:mascaras:1",
+          "nome": "Rhel Seda-de-Cinza",
+          "identidade": "Shadow fey candidato, crítico de figurinos",
+          "aparencia_candidata": "Silhueta cerimonial de linhas rígidas e gola assimétrica candidata.",
+          "objetivo": "Ser admirado por gosto próprio e não por título.",
+          "excentricidade": "Exige discrição de quem assume riscos que ele não sofre.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:mascaras:2",
+          "nome": "Mara Bainha-de-Fenda",
+          "identidade": "Costureira subjugada candidata, artista de remendos",
+          "aparencia_candidata": "Vestuário de tons discretos com detalhe de costura contrastante.",
+          "objetivo": "Criar um traje para si.",
+          "excentricidade": "Às vezes esconde suas melhores ideias até de aliados.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:mascaras:1",
+          "nome": "Neril Véu-de-Tinta",
+          "referencia": "comunidade:lxxvi:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:mascaras:2",
+          "nome": "Liora Ponto-de-Voz",
+          "referencia": "comunidade:lxxvi:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cena:lxxix:mascaras:1",
+          "nome": "A máscara que mostra costura",
+          "situacao": "Um patrono exige apagar autoria de peça candidata.",
+          "escolhas": "Consultar a autora e discutir alternativas sob risco.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:mascaras:2",
+          "nome": "O traje sem comprador",
+          "situacao": "Mara propõe criar um figurino pessoal.",
+          "escolhas": "Negociar tempo e materiais sem presumir permissão da Corte.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:cercas",
+      "nome": "Campos das Cercas Relutantes",
+      "setor": "Grama-Cortada",
+      "origem": null,
+      "continuidade": "povoamento:lv:04",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Hobbits herdeiros, agricultores e reparadores de cercas",
+      "base_anterior": {
+        "contradicao": "Direitos hereditários de terra podem entrar em conflito com caminhos utilizados por toda a comunidade."
+      },
+      "eixo": "O ornamento que não delimita a terra",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:cercas",
+        "paleta_editorial": [
+          "#596843",
+          "#BB8655",
+          "#E8D4AB"
+        ],
+        "silhuetas_e_motivos": "Motivos de ripas desencontradas, curvas de cercado e remendos caseiros; escala doméstica.",
+        "restricao": "Não confirmar cercas, caminhos, herança, produção agrícola ou arquitetura existente.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:cercas:1",
+          "nome": "Cerca em miniatura imaginária",
+          "proposta": "Desenho ornamental de ripas irregulares sem valor cadastral.",
+          "dependencias": "Suporte e autoria por verificar.",
+          "contradicao": "Parente interpreta desenho como reivindicação de terra.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:cercas:2",
+          "nome": "Borda que não fecha",
+          "proposta": "Motivo decorativo de contorno aberto em objeto candidato.",
+          "dependencias": "Não pressupor tecido, madeira ou ferramenta.",
+          "contradicao": "Um herdeiro considera a abertura deselegante.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:cercas:3",
+          "nome": "Retrato da casa sonhada",
+          "proposta": "Projeto visual de espaço doméstico fictício, sem planta real.",
+          "dependencias": "Não confirmar edifício ou área habitável.",
+          "contradicao": "Vizinho tenta usar imagem como evidência de posse.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:cercas:1",
+          "nome": "Pella Cerca-de-Riso",
+          "identidade": "Hobbit candidata, desenhista de casas imaginárias",
+          "aparencia_candidata": "Saia ou colete de motivos curvos candidatos.",
+          "objetivo": "Desenhar a casa mais absurda do condado.",
+          "excentricidade": "Detesta linhas perfeitamente retas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:cercas:2",
+          "nome": "Borin Tábua-de-Festa",
+          "identidade": "Hobbit candidato, apreciador de ornamentos caseiros",
+          "aparencia_candidata": "Colete de tons quentes e bordas abertas imaginadas.",
+          "objetivo": "Fazer decoração sem discutir herança.",
+          "excentricidade": "Interpreta toda crítica como rivalidade de vizinhos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:cercas:1",
+          "nome": "A casa que não existe",
+          "situacao": "Pella apresenta projeto inteiramente imaginário.",
+          "escolhas": "Inventar detalhes sem criar construção ou propriedade.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:cercas:2",
+          "nome": "O desenho da divisa",
+          "situacao": "Uma família tenta usar ornamento para sustentar reivindicação.",
+          "escolhas": "Distinguir arte, testemunho e título.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:flores",
+      "nome": "O Jardim das Flores que Escutam",
+      "setor": "Cauda",
+      "origem": "comunidade:xlvii:cauda:06",
+      "continuidade": "povoamento:lv:09",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Plantas conscientes e polinizadores inteligentes propostos",
+      "base_anterior": {
+        "contradicao": "A Corte pode tratar habitantes vegetais como ornamento; iluminação, água e sustento não estão comprovados."
+      },
+      "eixo": "Ser belo sem ser decoração",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:flores",
+        "paleta_editorial": [
+          "#43354D",
+          "#B66B91",
+          "#8DAD83"
+        ],
+        "silhuetas_e_motivos": "Formas vegetais e espaços vazios, contrastes florais como linguagem de asset, não anatomia.",
+        "restricao": "Não confirmar floração, polinização, água, iluminação, colheita ou consentimento.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:flores:1",
+          "nome": "Retrato vegetal escolhido",
+          "proposta": "Representação que não exige deslocar nem cortar pessoa vegetal.",
+          "dependencias": "Meio, identidade e autorização individuais.",
+          "contradicao": "Nobre quer pessoa presente como ornamento.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:flores:2",
+          "nome": "Jardim imaginário sem habitantes fixos",
+          "proposta": "Projeto visual de espaço que reserva autonomia aos residentes candidatos.",
+          "dependencias": "Não construir jardim nem presumir condições ecológicas.",
+          "contradicao": "Patrono exige disposição ornamental rígida.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:flores:3",
+          "nome": "Adorno sem coleta",
+          "proposta": "Motivos florais em desenho ou suporte inerte de origem conhecida.",
+          "dependencias": "Não usar corpos, sementes ou pigmentos sem comprovação.",
+          "contradicao": "Colecionador prefere matéria viva.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:flores:1",
+          "nome": "Lira Broto-sem-Moldura",
+          "identidade": "Planta consciente candidata, apreciadora de retratos",
+          "aparencia_candidata": "Representação corporal em aberto, preferência por formas não centralizadas.",
+          "objetivo": "Decidir quando deseja ser observada.",
+          "excentricidade": "Desconfia até de elogios bem-intencionados.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:flores:2",
+          "nome": "Fenn Pólen-de-Fábula",
+          "identidade": "Polinizador inteligente candidato, inventor de desenhos",
+          "aparencia_candidata": "Contornos e sentidos não definidos; gosto por cores contrastantes como proposta editorial.",
+          "objetivo": "Criar arte sem ser tratado como auxiliar ornamental.",
+          "excentricidade": "Pode falar por plantas que não consultou.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:flores:1",
+          "nome": "A flor de baile",
+          "situacao": "Um cliente deseja presença ornamental de Lira sem perguntar.",
+          "escolhas": "Consultar vontade e risco sob a Corte.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:flores:2",
+          "nome": "O jardim sem centro",
+          "situacao": "Fenn propõe composição que não imponha posição aos moradores.",
+          "escolhas": "Debater estética sem definir espaço físico.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxix:discordia",
+      "nome": "As Salas da Discórdia Azul",
+      "setor": "Cauda",
+      "origem": "comunidade:xlvii:cauda:08",
+      "continuidade": "povoamento:lv:10",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "continuidade_recente": null,
+      "povos_propostos": "Famílias de meio-demônios, humanos e desertores feéricos",
+      "base_anterior": {
+        "contradicao": "A ascendência é usada para acusar inocentes, enquanto a reparação por crimes reais continua disputada."
+      },
+      "eixo": "A aparência não é testemunho",
+      "direcao_artistica": {
+        "id": "direcao:lxxix:discordia",
+        "paleta_editorial": [
+          "#30394D",
+          "#A45B55",
+          "#D5C4A6"
+        ],
+        "silhuetas_e_motivos": "Estilos contrastantes e motivos deliberadamente pessoais; referências de tecidos em camadas.",
+        "restricao": "Não atribuir chifres, marcas, poderes ou culpa à ascendência; meio-demônios sem subcategorias demoníacas novas.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "praticas_candidatas": [
+        {
+          "id": "estetica:lxxix:discordia:1",
+          "nome": "Adorno sem acusação",
+          "proposta": "Representação escolhida por indivíduo sem tratar linhagem como prova moral.",
+          "dependencias": "Consentimento e material por verificar.",
+          "contradicao": "Visitante interpreta motivo como confissão.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:discordia:2",
+          "nome": "Retrato de gosto atual",
+          "proposta": "Desenho centrado em escolha pessoal, não em origem presumida.",
+          "dependencias": "Não fixar anatomia ou biografia.",
+          "contradicao": "Um parente exige que o passado domine a composição.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        },
+        {
+          "id": "estetica:lxxix:discordia:3",
+          "nome": "Composição de diferenças",
+          "proposta": "Obra coletiva que permite contrastes sem exigir reconciliação.",
+          "dependencias": "Autoria e participação voluntárias; não absolver crimes.",
+          "contradicao": "Alguém considera colaboração perdão obrigatório.",
+          "adotada": false,
+          "artefato_confirmado": false,
+          "espaco_confirmado": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxix:discordia:1",
+          "nome": "Riva Azul-de-Fenda",
+          "identidade": "Meio-demônio candidata, artista de retratos",
+          "aparencia_candidata": "Traje conceitual de linhas sobrepostas; anatomia em aberto.",
+          "objetivo": "Ser retratada sem referência obrigatória à linhagem.",
+          "excentricidade": "Às vezes interpreta pergunta sobre estilo como acusação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxix:discordia:2",
+          "nome": "Eran Véspera-de-Pano",
+          "identidade": "Desertor feérico candidato, apreciador de composições",
+          "aparencia_candidata": "Adorno de contraste discreto candidato, sem insígnia definida.",
+          "objetivo": "Criar algo que não funcione como pedido de absolvição.",
+          "excentricidade": "Tem medo de que qualquer beleza pareça ostentação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "cenas": [
+        {
+          "id": "cena:lxxix:discordia:1",
+          "nome": "O retrato acusado",
+          "situacao": "Um observador atribui culpa a uma escolha estética de Riva.",
+          "escolhas": "Distinguir aparência, evidência e responsabilidade individual.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxix:discordia:2",
+          "nome": "A obra que não perdoa",
+          "situacao": "Eran deseja contribuir para uma composição coletiva.",
+          "escolhas": "Consultar participantes sem transformar arte em reconciliação compulsória.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxix:1",
+      "nome": "Estética não é biologia",
+      "regra": "Não impor anatomia, sensibilidade ou gosto uniforme por linhagem."
+    },
+    {
+      "id": "principio:lxxix:2",
+      "nome": "Paleta não é pigmento",
+      "regra": "Hexadecimais são escolhas de direção artística, não materiais disponíveis ou significados culturais."
+    },
+    {
+      "id": "principio:lxxix:3",
+      "nome": "Ornamento não é função",
+      "regra": "Desenho decorativo não comprova resistência, magia ou capacidade técnica."
+    },
+    {
+      "id": "principio:lxxix:4",
+      "nome": "Corpo não é suporte obrigatório",
+      "regra": "Consentimento e natureza do material antecedem qualquer intervenção."
+    },
+    {
+      "id": "principio:lxxix:5",
+      "nome": "Gosto individual",
+      "regra": "Permitir desacordo e excentricidade dentro de cada cultura."
+    },
+    {
+      "id": "principio:lxxix:6",
+      "nome": "Luxo e trabalho",
+      "regra": "Distinguir quem encomenda, cria, usa e pode usufruir."
+    },
+    {
+      "id": "principio:lxxix:7",
+      "nome": "Beleza não absolve",
+      "regra": "Arte não comprova inocência, culpa ou reconciliação."
+    },
+    {
+      "id": "principio:lxxix:8",
+      "nome": "Estilo não é código",
+      "regra": "Não deduzir língua, comando, facção ou mapa por motivo visual."
+    },
+    {
+      "id": "principio:lxxix:9",
+      "nome": "Representação não é existência",
+      "regra": "Projeto de casa, máquina ou criatura não cria artefato, edifício ou espécie."
+    },
+    {
+      "id": "principio:lxxix:10",
+      "nome": "Memória sem obrigação",
+      "regra": "Permitir criação que não precise testemunhar trauma ou tradição."
+    },
+    {
+      "id": "principio:lxxix:11",
+      "nome": "Acessibilidade situada",
+      "regra": "Meios de percepção e expressão dependem dos indivíduos e ambientes."
+    },
+    {
+      "id": "principio:lxxix:12",
+      "nome": "Arte para si",
+      "regra": "Nem toda criação deve ser vendida, ensinada ou servir ao culto e à guerra."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxix:1",
+      "pergunta": "Que pessoa escolheu este estilo?"
+    },
+    {
+      "id": "checagem:lxxix:2",
+      "pergunta": "É descrição canônica, proposta de arte ou gosto individual?"
+    },
+    {
+      "id": "checagem:lxxix:3",
+      "pergunta": "Quais materiais realmente existem?"
+    },
+    {
+      "id": "checagem:lxxix:4",
+      "pergunta": "Qual meio de percepção foi confirmado?"
+    },
+    {
+      "id": "checagem:lxxix:5",
+      "pergunta": "Quem cria, usa e controla a obra?"
+    },
+    {
+      "id": "checagem:lxxix:6",
+      "pergunta": "O motivo revela informação protegida ou é puramente ornamental?"
+    },
+    {
+      "id": "checagem:lxxix:7",
+      "pergunta": "A forma é consentida por quem ela representa?"
+    },
+    {
+      "id": "checagem:lxxix:8",
+      "pergunta": "O que o artista pode variar sem alterar o cânone?"
+    }
+  ],
+  "interfaces_nao_comprovadas": [
+    {
+      "id": "comparacao:lxxix:1",
+      "de": "comunidade:lxxix:corujas",
+      "para": "comunidade:lxxix:no",
+      "tema": "Marcas de trabalho e autoria podem inspirar ornamento sem técnica compartilhada.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:2",
+      "de": "comunidade:lxxix:toldas",
+      "para": "comunidade:lxxix:cercas",
+      "tema": "Motivos domésticos não constituem registro de propriedade.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:3",
+      "de": "comunidade:lxxix:gemas",
+      "para": "comunidade:lxxix:areia",
+      "tema": "A estética de superfícies não exige uma percepção comum.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:4",
+      "de": "comunidade:lxxix:raizes",
+      "para": "comunidade:lxxix:flores",
+      "tema": "Representar plantas sapientes não autoriza apropriar corpos.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:5",
+      "de": "comunidade:lxxix:velorio",
+      "para": "comunidade:lxxix:discordia",
+      "tema": "A aparência não comprova identidade jurídica, culpa ou lealdade.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:6",
+      "de": "comunidade:lxxix:sombras",
+      "para": "comunidade:lxxix:flores",
+      "tema": "Representação floral não implica colheita.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:7",
+      "de": "comunidade:lxxix:limo",
+      "para": "comunidade:lxxix:corais",
+      "tema": "Estéticas subaquáticas não confirmam contato, ambiente ou doutrina comuns.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:8",
+      "de": "comunidade:lxxix:tintas",
+      "para": "comunidade:lxxix:mascaras",
+      "tema": "Autoria e controle de representação são distintos.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:9",
+      "de": "comunidade:lxxix:sobrenomes",
+      "para": "comunidade:lxxix:discordia",
+      "tema": "Motivos de linhagem não determinam responsabilidade individual.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:10",
+      "de": "comunidade:lxxix:corujas",
+      "para": "comunidade:lxxix:gemas",
+      "tema": "Metal e faceta sugerem contrastes sem inferir fornecedor comum.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:11",
+      "de": "comunidade:lxxix:toldas",
+      "para": "comunidade:lxxix:velorio",
+      "tema": "Memória pode inspirar arte, mas não obriga o artista.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    },
+    {
+      "id": "comparacao:lxxix:12",
+      "de": "comunidade:lxxix:no",
+      "para": "comunidade:lxxix:mascaras",
+      "tema": "Trabalho visível pode disputar prestígio em regimes diferentes.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "estilo_compartilhado_confirmado": false
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXX sugerido: Inventário das pequenas maravilhas — desenvolver objetos pessoais, brinquedos, instrumentos, adornos, utensílios singulares e lembranças com proveniência, uso, história e possíveis ganchos, criando referências de inventário para RPG e jogos sem homologar efeitos mágicos, preços ou artefatos."
+}

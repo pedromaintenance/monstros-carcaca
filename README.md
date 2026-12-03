@@ -128,6 +128,10 @@ O [dossiê de aprendizagem, transmissão e brincadeiras](docs/O_QUE_SE_APRENDE_E
 
 O [dossiê de lazer, amizades e tempo livre](docs/O_TEMPO_QUE_NOS_PERTENCE_CICLO78.md) aprofunda **14 comunidades preexistentes**, com **42 práticas candidatas, 28 personagens inéditos, 28 retomados, 28 vínculos possíveis, 28 cenas, 12 princípios e 12 comparações sem contato**. [Dados estruturados](data/propostas/o-tempo-que-nos-pertence-ciclo78.json). Nenhum vínculo, encontro, romance, evento, espécie ou tecnologia é homologado automaticamente.
 
+## Ciclo LXXIX — A beleza do estranho
+
+O [dossiê de estética e direção artística](docs/A_BELEZA_DO_ESTRANHO_CICLO79.md) aprofunda **16 comunidades preexistentes**, com **16 direções artísticas, 48 práticas candidatas, 32 personagens inéditos, 4 retomados, 32 cenas e 12 comparações sem contato**. [Dados estruturados](data/propostas/a-beleza-do-estranho-ciclo79.json). Paletas, silhuetas e motivos são propostas editoriais: nenhum asset, artefato, espécie, espaço ou código cultural é homologado automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
