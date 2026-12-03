@@ -1,0 +1,1683 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo77:aprendizagem",
+  "titulo": "Ciclo LXXVII — O que se aprende e o que se ensina",
+  "data_registro": "2026-12-03",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Ensino é transmissão e disputa de saber, depende de condições materiais e também cria espaço para curiosidade, autonomia e jogo.",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/propostas/a-palavra-em-transito-ciclo76.json",
+    "data/propostas/filhos-da-montanha-aprendizagem-ciclo65.json",
+    "data/propostas/filhos-do-exilio-memoria-pertencimento-ciclo66.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 14,
+    "assentamentos_novos": 0,
+    "praticas_candidatas": 42,
+    "personagens_ineditos": 28,
+    "personagens_retornados": 0,
+    "brincadeiras_candidatas": 14,
+    "cenas_nao_ocorridas": 28,
+    "principios_materiais": 12,
+    "perguntas_operacionais": 8,
+    "interfaces_hipoteticas": 12,
+    "escolas_homologadas": 0,
+    "novas_rotas": 0,
+    "novas_especies": 0
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxvii:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "Garganta",
+      "origem": "povoamento:xlvi:garganta-entorno:02",
+      "continuidade": "ciclo52:comunidade:g-conclave",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "povos_propostos": "Gnomos arqueólogos, humanos copistas e guardiões espirituais propostos",
+      "base_anterior": {
+        "modo_de_viver": "Fragmentos escritos são copiados, comparados e preservados em suportes de origem ainda indeterminada; o grupo depende de comida e ferramentas não identificadas.",
+        "organizacao": "Os guardiões escolhem quem pode reproduzir cada cópia, mas ninguém recebe poder automático para declarar a interpretação definitiva de inscrições Yokai.",
+        "cultura": "Uma cópia é considerada mais confiável quando preserva lacunas e rasuras; completar um fragmento imaginando a palavra ausente é uma infração de ofício.",
+        "contradicao": "A Corte deseja converter arqueologia em prova de propriedade e controlar o acesso aos registros."
+      },
+      "eixo": "Aprender a não completar o passado",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:rasuras:1",
+          "nome": "A lacuna visível",
+          "proposta": "Copiar uma inscrição deixando a parte ausente marcada como desconhecida.",
+          "dependencias": "Suporte autorizado, tempo, leitura compatível; nenhuma tradução Yokai inferida.",
+          "contradicao": "O patrono oferece recompensa a quem preencher a lacuna.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:rasuras:2",
+          "nome": "Duas mãos, duas leituras",
+          "proposta": "Comparar cópias e anotar onde divergem sem escolher por hierarquia.",
+          "dependencias": "Acesso consentido às cópias; não presumir original disponível.",
+          "contradicao": "O guardião confunde sua responsabilidade de guarda com autoridade interpretativa.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:rasuras:3",
+          "nome": "O direito de dizer não sei",
+          "proposta": "Aprendiz defende uma dúvida diante de uma interpretação conveniente à Corte.",
+          "dependencias": "Proteção e capacidade real de discordância não garantidas.",
+          "contradicao": "Quem controla material de escrita pode impedir a revisão.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:rasuras:1",
+          "nome": "Tressa Margem-Vazia",
+          "identidade": "Gnoma candidata, tutora de copistas",
+          "voz": "Deixa espaço em branco até quando escreve recados.",
+          "objetivo": "Publicar um relato que não esconda dúvidas.",
+          "contradicao": "Tem dificuldade de aceitar hipóteses mesmo quando rotuladas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:rasuras:2",
+          "nome": "Ivo Tinta-Torta",
+          "identidade": "Humano candidato, aprendiz adulto de cópia",
+          "voz": "Lê para si as palavras que não tem certeza de entender.",
+          "objetivo": "Ter uma assinatura reconhecida sem vender sua interpretação.",
+          "contradicao": "Aceita corrigir lacunas para agradar quem lhe fornece material.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:rasuras:1",
+        "nome": "O fragmento impossível",
+        "proposta": "Participantes inventam sinais em pedaços de suporte reutilizável; um trecho é ocultado e os outros distinguem cópia de conjectura.",
+        "limite": "Não reproduzir inscrições reais nem conceder leitura de Yokai.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:rasuras:1",
+          "nome": "A prova perfeita",
+          "situacao": "Um agente da Corte pede que Ivo complete uma cópia para sustentar uma reivindicação de propriedade.",
+          "escolhas": "Tressa pode defender lacunas, buscar testemunhas ou recusar sob risco não resolvido.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:rasuras:2",
+          "nome": "O aprendiz que contradiz o guardião",
+          "situacao": "Duas cópias divergem e o guardião exige uma versão única.",
+          "escolhas": "Investigar proveniência e manter ambas as leituras como hipóteses.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:greda",
+      "nome": "Assembleia da Greda Escura",
+      "setor": "Rio Ancestral",
+      "origem": "povoamento:xlv:16",
+      "continuidade": "ciclo52:comunidade:r-greda",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "povos_propostos": "Povo anfíbio sapiente de pele argilosa, linhagem inteiramente proposta",
+      "base_anterior": {
+        "modo_de_viver": "Câmaras parcialmente inundáveis e trabalho de sedimentos; o regime alimentar e a posição hidrológica ainda precisam ser definidos.",
+        "organizacao": "As decisões demandam relatos de pessoas de três gerações; isso não implica que todos os idosos concordem nem que jovens não possam recusar.",
+        "cultura": "Objetos quebrados são remontados deixando as linhas visíveis, valorizando a memória material do conserto.",
+        "contradicao": "Agentes coloniais tentam tributar a margem como propriedade e a comunidade a reconhece como espaço de vida compartilhada."
+      },
+      "eixo": "Três gerações não são três votos iguais",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:greda:1",
+          "nome": "Conserto com cicatriz",
+          "proposta": "Recompor objeto inerte candidato preservando marca visível do reparo.",
+          "dependencias": "Identificar material e finalidade sem presumir cerâmica ou metabolismo conhecidos.",
+          "contradicao": "Um ancião proíbe solução diferente da sua.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:greda:2",
+          "nome": "Relato de três gerações",
+          "proposta": "Escutar pessoas de idades distintas sobre um problema local.",
+          "dependencias": "Não fixar faixas etárias ou parentesco de linhagem proposta.",
+          "contradicao": "A assembleia escuta jovens apenas para confirmar decisão anterior.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:greda:3",
+          "nome": "Margem não é mercadoria",
+          "proposta": "Distinguir uso de sedimento, habitat e corpo sapiente em exercício de deliberação.",
+          "dependencias": "Não supor argila extraível, hidrologia ou composição corporal.",
+          "contradicao": "Um agente colonial chama toda matéria de recurso tributável.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:greda:1",
+          "nome": "Ura Linha-Refeita",
+          "identidade": "Pessoa anfíbia de pele argilosa candidata, reparadora e mentora",
+          "voz": "Aponta primeiro o remendo, depois o objeto.",
+          "objetivo": "Ensinar sem apagar contribuições dos mais jovens.",
+          "contradicao": "Confunde preservação de cicatrizes com recusa de toda mudança.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:greda:2",
+          "nome": "Grel Margem-Nova",
+          "identidade": "Pessoa anfíbia de pele argilosa candidata, aprendiz e questionadora",
+          "voz": "Pede a versão de quem ficou calado.",
+          "objetivo": "Ser ouvido sem falar em nome de sua geração.",
+          "contradicao": "Às vezes rejeita saber antigo apenas para contrariar autoridade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:greda:1",
+        "nome": "Três versões da mesma peça",
+        "proposta": "Cada participante narra uma história inventada para um fragmento inerte; os demais distinguem observação e interpretação.",
+        "limite": "Sem usar corpo ou sedimento vivo como brinquedo.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:greda:1",
+          "nome": "O remendo que ninguém reconhece",
+          "situacao": "Grel propõe conserto não tradicional e um ancião o considera desrespeito.",
+          "escolhas": "Comparar finalidade, materiais e memórias sem homologar técnica.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:greda:2",
+          "nome": "A lição do coletor",
+          "situacao": "Um agente colonial oferece ensinar contabilidade em troca de listar corpos como patrimônio.",
+          "escolhas": "Ura pode questionar categorias, negociar recusa ou enfrentar pressão.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:conchas",
+      "nome": "Círculo das Conchas Sonoras",
+      "setor": "Foz",
+      "origem": null,
+      "continuidade": "ciclo52:comunidade:f-conchas",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "povos_propostos": "Colônia proposta de moluscos anfíbios sapientes, com visitantes de outros povos somente se a ecologia permitir",
+      "base_anterior": {
+        "modo_de_viver": "Comunidade em substrato úmido do setor da Foz ainda não localizado; depende de condições de água e alimentação não estudadas.",
+        "organizacao": "Ressonâncias coletivas representam acordos; interpretar um padrão acústico como consentimento requer intérpretes reconhecidos pelos próprios moradores.",
+        "cultura": "Memória é mantida em sequências de vibrações entre conchas vivas, sem declarar que isso traduza inscrições Yokai ou segredos da Biblioteca.",
+        "contradicao": "Mercadores querem vender conchas como instrumentos raros, sem reconhecer que cada concha pode ser parte do próprio corpo de alguém."
+      },
+      "eixo": "Memória não é um objeto colecionável",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:conchas:1",
+          "nome": "Escuta sem tradução automática",
+          "proposta": "Aprender a pedir interpretação de ressonância a participantes que a reconheçam.",
+          "dependencias": "Não inferir alcance, fisiologia ou semântica acústica.",
+          "contradicao": "Visitante anuncia que decifrou toda a linguagem.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:conchas:2",
+          "nome": "Repetição consentida",
+          "proposta": "Praticar uma sequência de expressão somente com autorização de quem a compartilha.",
+          "dependencias": "Não presumir reprodução fiel ou suporte fora do corpo.",
+          "contradicao": "Colecionador reivindica sequência como sua propriedade.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:conchas:3",
+          "nome": "Distinção de corpo e instrumento",
+          "proposta": "Investigar se um objeto é inerte, habitat ou parte de alguém antes de demonstrar uso.",
+          "dependencias": "Condição biológica e ambiente exigem verificação.",
+          "contradicao": "Instrutor usa concha viva como material didático sem consentimento.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:conchas:1",
+          "nome": "Viri Concha-de-Intervalo",
+          "identidade": "Molusco anfíbio sapiente candidato, mediador de memória",
+          "voz": "Interrompe a demonstração quando a compreensão não está estabelecida.",
+          "objetivo": "Preservar relatos sem se tornar sua única autoridade.",
+          "contradicao": "Evita toda repetição mesmo quando autorizada.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:conchas:2",
+          "nome": "Olo Ressonância-Primeira",
+          "identidade": "Molusco anfíbio sapiente candidato, aprendiz de interpretação",
+          "voz": "Solicita nova confirmação quando percebe divergência.",
+          "objetivo": "Criar uma história própria.",
+          "contradicao": "Confunde repetição familiar com entendimento de todos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:conchas:1",
+        "nome": "Eco de versões",
+        "proposta": "Participantes com meio de comunicação acordado repetem relatos inventados e identificam diferenças.",
+        "limite": "Sem atribuir valores a ressonâncias ou inventar código da espécie.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:conchas:1",
+          "nome": "A aula do colecionador",
+          "situacao": "Visitante oferece material em troca de uma demonstração usando concha possivelmente viva.",
+          "escolhas": "Viri e Olo podem exigir identificação e consulta, sem confirmar captura.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:conchas:2",
+          "nome": "O canto que não autorizou nada",
+          "situacao": "Instrutor visitante afirma que uma sequência de vibrações representa consentimento.",
+          "escolhas": "Solicitar interpretação dos envolvidos sem definir significado.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:pedra",
+      "nome": "A Vila da Pedra que Respira",
+      "setor": "Thargrid",
+      "origem": "povoamento:xlvi:thargrid-montanhas:06",
+      "continuidade": "povoamento:liii:04",
+      "fonte": "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+      "povos_propostos": "Elementais de pedra com organização própria e escultores gigantes propostos",
+      "base_anterior": {
+        "materialidade": "Restauração de rocha e escultura mineral; metabolismo dos habitantes hipotéticos não definido.",
+        "pratica_cultural_candidata": "Uma fissura pode ser memória de família, não simplesmente defeito de material.",
+        "conflito_material": "Uma obra defensiva pretende remover a parede que alguém reconhece como parente."
+      },
+      "eixo": "A fissura que ensina",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:pedra:1",
+          "nome": "Escultura sem apropriação",
+          "proposta": "Distinguir estudo de forma inerte e intervenção sobre corpo consciente candidato.",
+          "dependencias": "Confirmar natureza do material e consentimento.",
+          "contradicao": "Mestre considera toda pedra disponível.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:pedra:2",
+          "nome": "Memória da fissura",
+          "proposta": "Registrar histórias distintas associadas a uma fissura sem corrigi-la automaticamente.",
+          "dependencias": "Metabolismo, parentesco e percepção mineral não definidos.",
+          "contradicao": "Obra defensiva desqualifica memória como defeito.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:pedra:3",
+          "nome": "Modelo de reparo",
+          "proposta": "Experimentar representação não viva ou desenho antes de intervenção real.",
+          "dependencias": "Material, resistência e segurança não comprovados.",
+          "contradicao": "Patrono quer demonstração direta sobre habitante.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:pedra:1",
+          "nome": "Bruma Veio-de-Lembrança",
+          "identidade": "Elemental de pedra candidato, guardião de relatos",
+          "voz": "Convida interlocutor a descrever o que vê antes de contar a história.",
+          "objetivo": "Conservar memórias sem impedir todo reparo.",
+          "contradicao": "Pode tratar alterações consentidas como traição.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:pedra:2",
+          "nome": "Hrod Cinzel-de-Madeira",
+          "identidade": "Gigante escultor candidato, aprendiz de mediação",
+          "voz": "Prefere desenhar sua ideia antes de escolher matéria.",
+          "objetivo": "Criar obras que não dependam de apropriar corpos.",
+          "contradicao": "Sua busca por obra grandiosa supera cautela.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:pedra:1",
+        "nome": "Esculturas imaginadas",
+        "proposta": "Descrever formas em modelos inertes identificados ou apenas pela fala.",
+        "limite": "Nenhuma escultura em corpo consciente é autorizada.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:pedra:1",
+          "nome": "A parede que pediu uma aula",
+          "situacao": "Mestre quer demonstrar técnica em parede que alguém reconhece como parente.",
+          "escolhas": "Bruma pode pedir identificação, suspender trabalho e ouvir interessados.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:pedra:2",
+          "nome": "A escultura sem proprietário",
+          "situacao": "Hrod é pressionado a ensinar usando matéria cuja origem ninguém conhece.",
+          "escolhas": "Buscar material consentido ou reformular a atividade.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:relampagos",
+      "nome": "O Ninho dos Relâmpagos Mudos",
+      "setor": "Ironwood",
+      "origem": "povoamento:xlvi:ironwood:04",
+      "continuidade": "povoamento:liii:06",
+      "fonte": "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+      "povos_propostos": "Corvídeos inteligentes propostos e guardiões feéricos sem espécie fixada",
+      "base_anterior": {
+        "materialidade": "Ninhos propostos de corvídeos inteligentes; dieta, número de filhotes e migração ainda ignorados.",
+        "pratica_cultural_candidata": "Assembleias das aves priorizam cuidado com jovens e memória do território, sem subordinação a rangers.",
+        "conflito_material": "Batedores querem usar indivíduos como correio sem sua autorização."
+      },
+      "eixo": "Aprender sem virar mensageiro de ninguém",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:relampagos:1",
+          "nome": "Memória de território sem mapa obrigatório",
+          "proposta": "Contar experiências de ambiente sem revelar localização sensível.",
+          "dependencias": "Não presumir migração, voo, dieta ou rotas.",
+          "contradicao": "Batedor exige transformar ensino em reconhecimento militar.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:relampagos:2",
+          "nome": "Cuidado das crias",
+          "proposta": "Aprender a observar necessidades individuais com cuidadores consentidos.",
+          "dependencias": "Reprodução, idade e desenvolvimento não definidos.",
+          "contradicao": "Patrono quer usar jovens em serviço.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:relampagos:3",
+          "nome": "Aviso e ordem",
+          "proposta": "Distinguir comunicação de perigo, pedido e comando.",
+          "dependencias": "Nenhum idioma corvídeo ou alcance estabelecido.",
+          "contradicao": "Guardiões tratam cada alerta como obediência.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:relampagos:1",
+          "nome": "Karr Pena-de-Dúvida",
+          "identidade": "Corvídeo inteligente candidato, narrador de observações",
+          "voz": "Distingue o que percebeu do que lhe contaram.",
+          "objetivo": "Contar histórias sem dever serviço militar.",
+          "contradicao": "Seu medo de exploração dificulta cooperação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:relampagos:2",
+          "nome": "Vessa Folha-em-Voo",
+          "identidade": "Guardiã feérica candidata, mediadora de aprendizagem",
+          "voz": "Pede licença antes de atribuir significado a um gesto.",
+          "objetivo": "Aprender com aves sem se declarar sua tutora natural.",
+          "contradicao": "Por vezes fala em nome de quem deveria ouvir.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:relampagos:1",
+        "nome": "História de um lugar imaginado",
+        "proposta": "Inventar descrições de ambiente e distinguir lembrança de hipótese.",
+        "limite": "Sem mapa real, voo obrigatório ou código universal.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:relampagos:1",
+          "nome": "A lição que virou patrulha",
+          "situacao": "Batedor oferece ensinar orientação se jovens aceitarem carregar ordens.",
+          "escolhas": "Karr e Vessa podem discutir autonomia e finalidade.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:relampagos:2",
+          "nome": "A ave que não quer repetir",
+          "situacao": "Um guardião interpreta recusa de repetir um aviso como desobediência.",
+          "escolhas": "Investigar compreensão e preservar escolha individual.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:casulo",
+      "nome": "O Casulo das Sete Vigílias",
+      "setor": "Eldroth",
+      "origem": "povoamento:xlv:26",
+      "continuidade": "povoamento:liii:09",
+      "fonte": "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+      "povos_propostos": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+      "base_anterior": {
+        "materialidade": "Seda orgânica, caça a insetos e proteção de ovos; produção e ecologia ainda propostas.",
+        "pratica_cultural_candidata": "Fios necessários ao cuidado das crias não são mercadoria de quem simplesmente os encontra.",
+        "conflito_material": "Resistentes e patrulhas querem seda, mas a exploração pode destruir ninhos."
+      },
+      "eixo": "A teia não pertence à lição",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:casulo:1",
+          "nome": "Aprender com fio inerte",
+          "proposta": "Descrever formas de suporte em material cuja retirada seja consentida.",
+          "dependencias": "Não presumir produção de seda, disponibilidade ou técnica segura.",
+          "contradicao": "Comprador exige demonstração usando fio de cuidado das crias.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:casulo:2",
+          "nome": "Cuidado antes da encomenda",
+          "proposta": "Debater como necessidades de crias e habitantes afetam a distribuição de trabalho.",
+          "dependencias": "Ecologia, desenvolvimento e capacidade não definidos.",
+          "contradicao": "Visitante toma aprendizagem como produção gratuita.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:casulo:3",
+          "nome": "O visitante como aprendiz",
+          "proposta": "Estabelecer consulta e limites antes de compartilhar conhecimento.",
+          "dependencias": "Não supor idioma, percepção, visita ou rota confirmada.",
+          "contradicao": "Patrulha exige acesso a saber em troca de proteção.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:casulo:1",
+          "nome": "Sivra Fio-de-Pergunta",
+          "identidade": "Aranha inteligente candidata, mentora de cuidado",
+          "voz": "Interrompe demonstração para consultar quem depende do material.",
+          "objetivo": "Preservar tempo para criar formas por prazer.",
+          "contradicao": "Pode negar aprendizagem a visitantes antes de ouvi-los.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:casulo:2",
+          "nome": "Keth Trama-Inacabada",
+          "identidade": "Aranha inteligente candidata, aprendiz de representação",
+          "voz": "Prefere deixar uma forma incompleta para permitir outras interpretações.",
+          "objetivo": "Criar padrões próprios sem aceitar encomenda.",
+          "contradicao": "Confunde curiosidade com autorização para mexer em objetos alheios.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:casulo:1",
+        "nome": "Forma sem fio",
+        "proposta": "Criar padrões imaginários com descrições consentidas ou suportes inertes.",
+        "limite": "Não extrair seda, tocar ovos ou definir capacidade sensorial.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:casulo:1",
+          "nome": "O cordame da escola",
+          "situacao": "Um visitante pede que uma demonstração produza material para sua encomenda.",
+          "escolhas": "Sivra e Keth podem separar ensino, produção e consentimento.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:casulo:2",
+          "nome": "A lição em troca de proteção",
+          "situacao": "Uma patrulha promete proteção se tiver acesso a práticas locais.",
+          "escolhas": "Discutir risco, autoria e recusa sem estabelecer acordo.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:cascos",
+      "nome": "Canto dos Cascos Sem Rei",
+      "setor": "Caatinga",
+      "origem": "povoamento:xlvi:caatinga:02",
+      "continuidade": "povoamento:liv:02",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "povos_propostos": "Centauros viajantes propostos, orcs e criadores de animais ainda não identificados",
+      "base_anterior": {
+        "autoridade_proposta": "Pacto entre bandos sem chefe vitalício, negociado em assembleia sazonal",
+        "subsistencia_condicional": "Cuidado de animais e manutenção de arreios; água e forragem sem localização definida",
+        "conflito_documentado_na_proposta": "Um grupo deseja firmar trégua com agricultores costeiros; outro teme perder autonomia",
+        "pratica_cultural_nova_proposta": "Pactos de passagem poderiam ser renovados a cada encontro, sem chefia vitalícia.",
+        "contradicao_a_explorar": "Alguns viajantes desejam repouso em terras cultivadas; outros receiam tributo perpétuo."
+      },
+      "eixo": "Aprender a partir sem aprender a obedecer",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:cascos:1",
+          "nome": "Ajuste individual de arreio",
+          "proposta": "Discutir desenho, contato e finalidade de equipamento candidato sem impor ao corpo.",
+          "dependencias": "Não presumir anatomia funcional, animal identificado ou equipamento disponível.",
+          "contradicao": "Um criador trata centauro como animal de carga.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:cascos:2",
+          "nome": "Pacto explicado",
+          "proposta": "Simular assembleia de passagem com versões distintas e direito de revisão.",
+          "dependencias": "Não fixar território, pacto ou autoridade vitalícia.",
+          "contradicao": "Líder pretende converter ensino político em fidelidade.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:cascos:3",
+          "nome": "Leitura de necessidade",
+          "proposta": "Distinguir relato sobre água, repouso e forragem de recurso verificado.",
+          "dependencias": "Nenhuma fonte ou viagem confirmada.",
+          "contradicao": "Instrutor usa reputação para prometer abastecimento.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:cascos:1",
+          "nome": "Sera Casco-de-Vento",
+          "identidade": "Centaura candidata, tutora de acordos de passagem",
+          "voz": "Reformula toda ordem como pergunta.",
+          "objetivo": "Ensinar a negociar sem fundar chefia permanente.",
+          "contradicao": "Desconfia até de coordenação temporária necessária.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:cascos:2",
+          "nome": "Grom Couro-Torto",
+          "identidade": "Orc candidato, aprendiz adulto de arreios",
+          "voz": "Experimenta explicações em desenho antes de falar.",
+          "objetivo": "Fazer trabalho que respeite corpos diferentes.",
+          "contradicao": "Às vezes aceita encomenda sem verificar finalidade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:cascos:1",
+        "nome": "As três propostas de passagem",
+        "proposta": "Simular um encontro fictício, alternando posições de anfitrião, viajante e observador.",
+        "limite": "Sem definir rota, território ou capacidade de deslocamento.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:cascos:1",
+          "nome": "O mestre que pede fidelidade",
+          "situacao": "Instrutor oferece ensino em troca de obediência vitalícia.",
+          "escolhas": "Sera pode discutir pacto revisável e condições materiais.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:cascos:2",
+          "nome": "O arreio que não serve",
+          "situacao": "Grom recebe ordem de copiar modelo inadequado a um usuário.",
+          "escolhas": "Consultar a pessoa e reformular sem declarar teste real.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:praia",
+      "nome": "A Vigia da Praia Sem Sinos",
+      "setor": "Costa Sul",
+      "origem": "povoamento:xlix:costa:04",
+      "continuidade": "povoamento:liv:07",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "povos_propostos": "humanos veteranos, orcs de famílias aliadas e tortles marinheiros visitantes propostos",
+      "base_anterior": {
+        "autoridade_proposta": "comandante de vigia por serviço e disciplina, não soberano civil de vilas vizinhas",
+        "subsistencia_condicional": "vigilância e reparos de equipamento; rancho e abastecimento não localizados",
+        "conflito_documentado_na_proposta": "defensores exigem embarcações para resgate; responsáveis pela aldeia próxima preferem guardar mantimentos",
+        "pratica_cultural_nova_proposta": "O registro de resgatados pode proteger pessoas sem convertê-las em suspeitas permanentes.",
+        "contradicao_a_explorar": "Vigias desejam embarcações e provisões para buscar cativos; agricultores temem faltar alimento."
+      },
+      "eixo": "Disciplina não é silêncio",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:praia:1",
+          "nome": "Relato de observação",
+          "proposta": "Distinguir sinal visto, interpretação e ordem em exercício de vigília.",
+          "dependencias": "Sem posto, cobertura ou equipamento funcional confirmados.",
+          "contradicao": "Comandante pune quem contesta sua leitura.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:praia:2",
+          "nome": "Preparação de cuidado",
+          "proposta": "Discutir prioridades de assistência sem simular resgate real.",
+          "dependencias": "Recursos, embarcações e condições desconhecidos.",
+          "contradicao": "Treinamento presume que só combatentes importam.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:praia:3",
+          "nome": "Revisão de decisão",
+          "proposta": "Comparar versões de um exercício fictício sem transformar divergência em insubordinação.",
+          "dependencias": "Não inferir hierarquia civil ou operação realizada.",
+          "contradicao": "Veterano usa prestígio para encerrar discussão.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:praia:1",
+          "nome": "Roa Sal-de-Testemunho",
+          "identidade": "Humana candidata, veterana e tutora de vigia",
+          "voz": "Pede a observação antes de perguntar pela conclusão.",
+          "objetivo": "Ensinar sem repetir humilhações da própria formação.",
+          "contradicao": "Confunde urgência com necessidade de comando único.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:praia:2",
+          "nome": "Dargan Olho-de-Praia",
+          "identidade": "Orc candidato, aprendiz de observação",
+          "voz": "Admite em voz alta quando não viu algo.",
+          "objetivo": "Ser útil sem se tornar comandante.",
+          "contradicao": "Tem medo de parecer covarde ao pedir revisão.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:praia:1",
+        "nome": "Relatos de uma figura imaginária",
+        "proposta": "Participantes descrevem a mesma cena inventada e comparam divergências.",
+        "limite": "Nenhum aviso real, resgate ou patrulha é executado.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:praia:1",
+          "nome": "O alerta que o comandante prefere",
+          "situacao": "Dois relatos de exercício divergem e o instrutor exige concordância.",
+          "escolhas": "Roa e Dargan podem revisar fontes sem afirmar ameaça.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:praia:2",
+          "nome": "Quem aprende a cuidar?",
+          "situacao": "Um veterano reserva todo ensino a combatentes.",
+          "escolhas": "Discutir acesso de cuidadores e limites materiais, sem instituir escola.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:vento",
+      "nome": "Mosteiro dos Registros de Vento",
+      "setor": "Ilhas da Costa Sul",
+      "origem": "comunidade:xlvii:ilha:01",
+      "continuidade": "povoamento:liv:08",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "povos_propostos": "Tortles guardiões e peregrinos de outras espécies",
+      "base_anterior": {
+        "autoridade_proposta": "Círculo de monges responsável por decidir quem pode narrar uma memória",
+        "subsistencia_condicional": "Abrigo de viajantes, preservação oral e pequenos reparos; alimentos e água por verificar",
+        "conflito_documentado_na_proposta": "Registros sobre capturas no mar expõem famílias que preferem ocultar seu passado",
+        "pratica_cultural_nova_proposta": "Memórias confiadas a monges tortles podem exigir sigilo com prazo negociado.",
+        "contradicao_a_explorar": "Registros de captura podem salvar desaparecidos ou expor sobreviventes escondidos."
+      },
+      "eixo": "Ensinar memória sem vender testemunhas",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:vento:1",
+          "nome": "Canto com lacunas autorizadas",
+          "proposta": "Ensinar um relato inventado preservando omissões deliberadas.",
+          "dependencias": "Não divulgar sobreviventes, capturas ou nomes não consentidos.",
+          "contradicao": "Um peregrino exige versão completa como condição de confiança.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:vento:2",
+          "nome": "Guarda de versão",
+          "proposta": "Comparar relatos sem converter guardião em dono da memória.",
+          "dependencias": "Não presumir arquivo, escrita ou data de liberação.",
+          "contradicao": "Um monge exige que sua versão prevaleça.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:vento:3",
+          "nome": "Aprender a pedir silêncio",
+          "proposta": "Praticar consulta antes de compartilhar lembrança atribuída a alguém.",
+          "dependencias": "Não presumir acordo de sigilo vigente.",
+          "contradicao": "Patrono quer acesso por oferecer alimento.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:vento:1",
+          "nome": "Orua Casco-de-Pergaminho",
+          "identidade": "Tortle candidata, mentora de narradores",
+          "voz": "Pergunta primeiro se a história pode sair dali.",
+          "objetivo": "Ensinar sem transformar silêncio em culpa.",
+          "contradicao": "Pode reter relato que alguém deseja compartilhar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:vento:2",
+          "nome": "Nilo Vento-sem-Verso",
+          "identidade": "Peregrino humano candidato, aprendiz de tradição oral",
+          "voz": "Marca as partes que não conhece em sua própria fala.",
+          "objetivo": "Aprender a ouvir sem exigir uma história heroica.",
+          "contradicao": "Deseja tanto reconhecimento que às vezes dramatiza relatos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:vento:1",
+        "nome": "Verso reservado",
+        "proposta": "Criar história fictícia e decidir quais versos podem ser compartilhados.",
+        "limite": "Não usar testemunho de captura ou pessoa real da campanha.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:vento:1",
+          "nome": "A comida pelo nome",
+          "situacao": "Um benfeitor oferece suprimentos em troca da identidade por trás de um relato.",
+          "escolhas": "Orua e Nilo podem defender consentimento sem revelar testemunha.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:vento:2",
+          "nome": "O canto do aprendiz",
+          "situacao": "Uma versão criada por Nilo é tomada como testemunho antigo.",
+          "escolhas": "Separar ficção, memória e relato atribuído antes de divulgar.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "origem": "comunidade:xlvii:submersa:01",
+      "continuidade": "povoamento:liv:10",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "base_anterior": {
+        "autoridade_proposta": "Conselho teocrático cuja visão da vontade de Daegon é disputada",
+        "subsistencia_condicional": "Coleta nas cavernas e manutenção de abrigos; água e alimento sob estudo",
+        "conflito_documentado_na_proposta": "Uma facção acusa outra de produzir falsos sinais divinos",
+        "pratica_cultural_nova_proposta": "Sinais religiosos podem admitir interpretações rivais; a divergência não significa necessariamente abandono da fé.",
+        "contradicao_a_explorar": "Sacerdotes acusam opositores de fabricar prodígios para autorizar capturas sacrificiais."
+      },
+      "eixo": "Fé, interpretação e autoridade",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:pupilas:1",
+          "nome": "Duas leituras do sinal",
+          "proposta": "Comparar interpretações rivais de sinal fictício sem afirmar vontade divina.",
+          "dependencias": "Não inventar liturgia, prodígio, efeito mágico ou doutrina confirmada.",
+          "contradicao": "Sacerdote exige que sua leitura seja ensinada como única.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:pupilas:2",
+          "nome": "Pergunta sem apostasia automática",
+          "proposta": "Distinguir dúvida interpretativa, oposição política e abandono da fé.",
+          "dependencias": "Não presumir tolerância do conselho nem segurança de discordar.",
+          "contradicao": "Uma facção usa ensino para identificar adversários.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:pupilas:3",
+          "nome": "Testemunho e acusação",
+          "proposta": "Examinar quem viu algo e quem apenas ouviu relato, sem legitimar punição.",
+          "dependencias": "Não afirmar captura, sacrifício ou fabricação de sinal ocorridos.",
+          "contradicao": "Autoridade converte rumor em prova de heresia.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:pupilas:1",
+          "nome": "Gluk Olho-de-Questão",
+          "identidade": "Kuo-Toa candidato, tutor de interpretação religiosa",
+          "voz": "Repete a pergunta antes de oferecer a própria leitura.",
+          "objetivo": "Ser fiel sem renunciar à dúvida.",
+          "contradicao": "Teme contestar a facção que lhe dá sustento.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:pupilas:2",
+          "nome": "Shaa Pupila-Errante",
+          "identidade": "Kuo-Toa candidata, aprendiz de relatos",
+          "voz": "Conta versões incompatíveis sem uni-las à força.",
+          "objetivo": "Entender por que pessoas devotas divergem.",
+          "contradicao": "Sua curiosidade pode expor colegas a acusações.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:pupilas:1",
+        "nome": "Duas histórias para um sinal",
+        "proposta": "Inventar sinal puramente narrativo e discutir leituras possíveis.",
+        "limite": "Nenhuma vontade de Daegon, magia ou rito real é revelado.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:pupilas:1",
+          "nome": "A resposta proibida",
+          "situacao": "Shaa apresenta interpretação alternativa e um sacerdote exige retratação.",
+          "escolhas": "Gluk pode discutir distinção entre dúvida e oposição sem confirmar punição.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:pupilas:2",
+          "nome": "A lição que vira acusação",
+          "situacao": "Um relato de exercício é apresentado como prova de prodígio fraudulento.",
+          "escolhas": "Confrontar fontes e proteger envolvidos; nenhuma captura é decretada.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:espumas",
+      "nome": "Biblioteca das Espumas Silenciosas",
+      "setor": "Águas Azuis",
+      "origem": "comunidade:xlvii:submersa:08",
+      "continuidade": "povoamento:liv:14",
+      "fonte": "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+      "povos_propostos": "Sereias cantoras, Tritões visitantes e seres marinhos menores",
+      "base_anterior": {
+        "autoridade_proposta": "Guardiãs de genealogias e representantes das famílias, sem monarquia universal",
+        "subsistencia_condicional": "Tradição oral, proteção de cantos e coleta de sustento ainda a definir",
+        "conflito_documentado_na_proposta": "Uma canção contém informação que uma patrulha deseja censurar",
+        "pratica_cultural_nova_proposta": "Genealogias cantadas podem conservar versões discordantes sem um arquivo oficial único.",
+        "contradicao_a_explorar": "Um comandante quer censurar uma canção que relata erro militar antigo."
+      },
+      "eixo": "Canções que preservam divergências",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:espumas:1",
+          "nome": "Genealogia com variantes",
+          "proposta": "Aprender a distinguir versões de parentesco sem escolher uma por prestígio.",
+          "dependencias": "Não fixar genealogia, idade ou memória verdadeira.",
+          "contradicao": "Família quer apagar um verso inconveniente.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:espumas:2",
+          "nome": "O verso autorizado",
+          "proposta": "Consultar narrador antes de ensinar expressão que lhe foi confiada.",
+          "dependencias": "Sem língua, fisiologia ou alcance acústico universal.",
+          "contradicao": "Patrulha exige acesso a toda variante.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:espumas:3",
+          "nome": "O relato contra o canto oficial",
+          "proposta": "Comparar narrativa familiar e versão de autoridade sem confirmar evento.",
+          "dependencias": "Não estabelecer guerra, retirada ou erro militar ocorrido.",
+          "contradicao": "Comandante quer controlar o ensino em nome da unidade.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:espumas:1",
+          "nome": "Maelis Espuma-de-Versão",
+          "identidade": "Sereia candidata, tutora de genealogias cantadas",
+          "voz": "Apresenta primeiro as variantes que conhece menos.",
+          "objetivo": "Preservar divergências sem romper laços familiares.",
+          "contradicao": "Adia correções mesmo quando há erro reconhecido.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:espumas:2",
+          "nome": "Iren Canto-Interrompido",
+          "identidade": "Tritão candidato, aprendiz de relatos",
+          "voz": "Pede autorização antes de repetir um verso.",
+          "objetivo": "Compor uma canção que não seja propaganda.",
+          "contradicao": "Confunde anonimato com permissão para divulgar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:espumas:1",
+        "nome": "Canção de três finais",
+        "proposta": "Criar relato inteiramente fictício com desfechos alternativos no meio escolhido.",
+        "limite": "Sem inventar canto canônico, acústica ou parentesco.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:espumas:1",
+          "nome": "O verso que deve desaparecer",
+          "situacao": "Uma autoridade exige retirar uma versão de ensino por razões de prestígio.",
+          "escolhas": "Maelis e Iren podem discutir autoria, risco e preservação consentida.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:espumas:2",
+          "nome": "A genealogia sem prova",
+          "situacao": "Duas famílias apresentam narrativas incompatíveis como título de propriedade.",
+          "escolhas": "Distinguir parentesco alegado e direito sem definir herança.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "origem": "povoamento-proposto:salas-de-protocolo",
+      "continuidade": "povoamento:lv:01",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "base_anterior": {
+        "contradicao": "O cerimonial depende de trabalho subjugado. Concessões informais podem tornar-se dívidas impagáveis."
+      },
+      "eixo": "Aprender o protocolo ou aprender a recusá-lo",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:favor:1",
+          "nome": "Fala de requerimento",
+          "proposta": "Simular pedido com posições distintas de prestígio e dependência.",
+          "dependencias": "Não fixar etiqueta oficial, cargo ou procedimento da Corte.",
+          "contradicao": "Tutor ensina deferência como única forma de sobrevivência.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:favor:2",
+          "nome": "Contabilidade do favor",
+          "proposta": "Distinguir presente, promessa e obrigação em caso inventado.",
+          "dependencias": "Não homologar moeda, dívida ou título.",
+          "contradicao": "Patrono esconde contrapartida até depois da aula.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:favor:3",
+          "nome": "Escrever o não dito",
+          "proposta": "Comparar versão cerimonial e relato de quem trabalhou para prepará-la.",
+          "dependencias": "Não expor servidores nem garantir recusa segura.",
+          "contradicao": "Nobre exige elogio como condição de aprender escrita.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:favor:1",
+          "nome": "Sael Broche-de-Pergunta",
+          "identidade": "Shadow fey candidato, tutor de protocolo",
+          "voz": "Corrige a própria reverência quando percebe que ninguém a pediu.",
+          "objetivo": "Ensinar sem transformar cada gesto em obrigação.",
+          "contradicao": "Reproduz hierarquia para conservar acesso a patronos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:favor:2",
+          "nome": "Dina Bainha-de-Promessa",
+          "identidade": "Servidora humana candidata, aprendiz de redação",
+          "voz": "Lê duas vezes qualquer expressão que pareça favor.",
+          "objetivo": "Aprender a escrever pedidos para si mesma.",
+          "contradicao": "Aceita obrigações vagas por medo de perder proteção.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:favor:1",
+        "nome": "O pedido de três vozes",
+        "proposta": "Simular um requerimento fictício com versões de patrono, servidor e requerente.",
+        "limite": "Sem ensinar protocolo oficial nem estabelecer audiência real.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:favor:1",
+          "nome": "O favor da lição",
+          "situacao": "Tutor oferece aprendizado em troca de serviço futuro indeterminado.",
+          "escolhas": "Dina pode questionar limites e Sael enfrentar sua dependência.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:favor:2",
+          "nome": "O requerente sem título",
+          "situacao": "Uma pessoa apresenta promessa que contradiz regra alegada pelo tutor.",
+          "escolhas": "Comparar versões sem decidir direito ou decreto canônico.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:historias",
+      "nome": "Vila das Histórias Cruzadas",
+      "setor": "Grama-Cortada",
+      "origem": null,
+      "continuidade": "povoamento:lv:06",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "povos_propostos": "Hobbits narradores, jovens aprendizes e famílias antigas",
+      "base_anterior": {
+        "contradicao": "A memória oral protege costumes, mas pode também apagar as versões dos que partiram."
+      },
+      "eixo": "História de família também pode ser contestada",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:historias:1",
+          "nome": "Causo com testemunhas",
+          "proposta": "Ouvir versões distintas de história doméstica e registrar incertezas.",
+          "dependencias": "Não confirmar genealogia, data ou propriedade.",
+          "contradicao": "Narrador mais prestigiado pretende encerrar divergência.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:historias:2",
+          "nome": "Aprender fazendo brincadeira",
+          "proposta": "Criar jogos de narrativa sem vincular participação a linhagem.",
+          "dependencias": "Material, tempo e consentimento devem ser conhecidos.",
+          "contradicao": "Família exige que criança repita versão dos mais velhos.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:historias:3",
+          "nome": "Memória de quem partiu",
+          "proposta": "Consultar relatos atribuídos a ausentes sem inventar motivo de partida.",
+          "dependencias": "Nenhuma migração ou rota comprovada.",
+          "contradicao": "Ancião apaga versão que desafia prestígio familiar.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:historias:1",
+          "nome": "Mina Colher-de-Versos",
+          "identidade": "Hobbit candidata, narradora e tutora informal",
+          "voz": "Pergunta quem ainda não contou sua parte.",
+          "objetivo": "Criar histórias em que os jovens possam discordar.",
+          "contradicao": "Prefere conciliação mesmo quando há injustiça.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:historias:2",
+          "nome": "Tolo Pés-de-Página",
+          "identidade": "Hobbit candidato, aprendiz de narrador",
+          "voz": "Troca o final do causo para testar se alguém está atento.",
+          "objetivo": "Contar histórias próprias sem dever aprovação familiar.",
+          "contradicao": "Às vezes confunde invenção divertida com testemunho.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:historias:1",
+        "nome": "O causo que muda de dono",
+        "proposta": "Cada jogador altera uma história inventada e explica o que acrescentou.",
+        "limite": "Não atribuir evento histórico ou posse de terra.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:historias:1",
+          "nome": "A horta de dois versos",
+          "situacao": "Duas histórias reivindicam o mesmo terreno para herdeiros diferentes.",
+          "escolhas": "Mina e Tolo podem distinguir memória, prova e título.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:historias:2",
+          "nome": "O final que não se ensina",
+          "situacao": "Um familiar exige que um aprendiz omita uma versão que o desagrada.",
+          "escolhas": "Negociar escolha narrativa e proteger vozes divergentes.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxvii:costelas",
+      "nome": "A Oficina das Costelas Negadas",
+      "setor": "Cauda",
+      "origem": "comunidade:xlvii:cauda:02",
+      "continuidade": "povoamento:lv:08",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "povos_propostos": "Artesãos feéricos, gnomos e seres minerais propostos",
+      "base_anterior": {
+        "contradicao": "Uma ordem de extração ameaça material que alguns moradores consideram corpo ou patrimônio."
+      },
+      "eixo": "O material que o mestre não pode tomar",
+      "praticas_candidatas": [
+        {
+          "id": "aprendizagem:lxxvii:costelas:1",
+          "nome": "Modelo antes de intervenção",
+          "proposta": "Representar desmontagem em desenho ou suporte inerte consentido.",
+          "dependencias": "Não definir resistência, composição ou metabolismo mineral.",
+          "contradicao": "Patrono exige demonstração usando peça de origem disputada.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:costelas:2",
+          "nome": "Aprender procedência",
+          "proposta": "Distinguir material, corpo e patrimônio alegado em debate de oficina.",
+          "dependencias": "Não presumir extração, propriedade ou autorização.",
+          "contradicao": "Um mestre declara que saber técnico lhe dá posse.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        },
+        {
+          "id": "aprendizagem:lxxvii:costelas:3",
+          "nome": "Saber compartilhado sem patrono único",
+          "proposta": "Propor troca voluntária de explicações entre artesãos e aprendizes.",
+          "dependencias": "Não fundar guilda, instituição ou escola clandestina.",
+          "contradicao": "Quem detém ferramentas condiciona ensino a encomendas.",
+          "adotada": false,
+          "instituicao_confirmada": false,
+          "tecnica_comprovada": false
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxvii:costelas:1",
+          "nome": "Evrin Cinzel-sem-Selo",
+          "identidade": "Artífice feérico candidato, tutor de representação",
+          "voz": "Pede que cada material tenha sua história descrita.",
+          "objetivo": "Ensinar técnica sem confundir pessoa com matéria.",
+          "contradicao": "Seu prestígio depende de patronos extrativistas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "pessoa:lxxvii:costelas:2",
+          "nome": "Nima Pedra-de-Rascunho",
+          "identidade": "Gnomo candidato, aprendiz de desenho de peças",
+          "voz": "Desenha primeiro o objeto inteiro e depois suas partes imaginadas.",
+          "objetivo": "Aprender sem aceitar desmontagem não consentida.",
+          "contradicao": "Se entusiasma com soluções antes de verificar a origem.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "brincadeira": {
+        "id": "brincadeira:lxxvii:costelas:1",
+        "nome": "Peça que não se desmonta",
+        "proposta": "Imaginar um objeto em desenho e propor mudanças reversíveis no papel.",
+        "limite": "Sem tocar corpo, material disputado ou artefato confirmado.",
+        "praticada_confirmada": false
+      },
+      "cenas": [
+        {
+          "id": "cena:lxxvii:costelas:1",
+          "nome": "A lição da costela",
+          "situacao": "Um artífice quer demonstrar remoção de peça que outro reconhece como parente.",
+          "escolhas": "Evrin e Nima podem interromper, consultar e substituir o modelo.",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cena:lxxvii:costelas:2",
+          "nome": "O aprendiz sem ferramenta",
+          "situacao": "Um patrono promete acesso a instrumentos se Nima aceitar encomenda exclusiva.",
+          "escolhas": "Discutir empréstimo limitado, dependência e alternativas sem afirmar contrato.",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxvii:1",
+      "nome": "Ensino exige meios materiais",
+      "regra": "Tempo, sustento, instrumentos e disponibilidade de tutores não surgem por decreto."
+    },
+    {
+      "id": "principio:lxxvii:2",
+      "nome": "Aprendiz não é mão de obra gratuita",
+      "regra": "Distinguir demonstração, prática, produção e obrigação contratual."
+    },
+    {
+      "id": "principio:lxxvii:3",
+      "nome": "Autoridade não é verdade",
+      "regra": "Prestígio, idade, cargo e linhagem não comprovam uma afirmação."
+    },
+    {
+      "id": "principio:lxxvii:4",
+      "nome": "Conhecimento situado",
+      "regra": "Observar limites de ambiente, material, fisiologia e comunicação."
+    },
+    {
+      "id": "principio:lxxvii:5",
+      "nome": "Consentimento pedagógico",
+      "regra": "Participar de uma lição não autoriza uso do corpo, relato ou trabalho."
+    },
+    {
+      "id": "principio:lxxvii:6",
+      "nome": "Acesso desigual",
+      "regra": "Quem controla material, tempo ou patronato pode controlar o ensino."
+    },
+    {
+      "id": "principio:lxxvii:7",
+      "nome": "Brincadeira tem valor próprio",
+      "regra": "Não transformar todo jogo em treinamento produtivo ou militar."
+    },
+    {
+      "id": "principio:lxxvii:8",
+      "nome": "Direito à dúvida",
+      "regra": "Preservar lacunas, versões discordantes e perguntas sem resposta."
+    },
+    {
+      "id": "principio:lxxvii:9",
+      "nome": "Memória não é prova única",
+      "regra": "Separar testemunho, tradição, ficção e verificação independente."
+    },
+    {
+      "id": "principio:lxxvii:10",
+      "nome": "A fé não é homogênea",
+      "regra": "Divergências religiosas podem existir sem doutrina nova ou mudança de cânone."
+    },
+    {
+      "id": "principio:lxxvii:11",
+      "nome": "Segredo e autorização",
+      "regra": "Não distribuir saber oculto, identidade ou localização por conveniência narrativa."
+    },
+    {
+      "id": "principio:lxxvii:12",
+      "nome": "Aprender não é dominar",
+      "regra": "Não conceder perícia, magia, movimento ou proficiência mecanicamente sem regra aprovada."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxvii:1",
+      "pergunta": "Quem quer aprender e quem consente em ensinar?"
+    },
+    {
+      "id": "checagem:lxxvii:2",
+      "pergunta": "Que saber está realmente estabelecido e qual é conjectura?"
+    },
+    {
+      "id": "checagem:lxxvii:3",
+      "pergunta": "Que recurso, tempo e meio de expressão são necessários?"
+    },
+    {
+      "id": "checagem:lxxvii:4",
+      "pergunta": "Quem controla a oportunidade de aprendizagem?"
+    },
+    {
+      "id": "checagem:lxxvii:5",
+      "pergunta": "Que erro pode ser investigado sem punição automática?"
+    },
+    {
+      "id": "checagem:lxxvii:6",
+      "pergunta": "Quem fica excluído e que alternativa seria possível?"
+    },
+    {
+      "id": "checagem:lxxvii:7",
+      "pergunta": "O exercício preserva corpo, memória, habitat e segredo?"
+    },
+    {
+      "id": "checagem:lxxvii:8",
+      "pergunta": "Que resultado depende da sessão e não da preparação?"
+    }
+  ],
+  "interfaces_nao_comprovadas": [
+    {
+      "id": "comparacao:lxxvii:1",
+      "de": "comunidade:lxxvii:rasuras",
+      "para": "comunidade:lxxvii:vento",
+      "tema": "Lacunas de cópia e omissões consentidas protegem coisas diferentes.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:2",
+      "de": "comunidade:lxxvii:greda",
+      "para": "comunidade:lxxvii:historias",
+      "tema": "Gerações distintas podem disputar interpretação sem eliminar memória.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:3",
+      "de": "comunidade:lxxvii:conchas",
+      "para": "comunidade:lxxvii:espumas",
+      "tema": "Aprender expressão não implica idioma ou alcance compartilhado.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:4",
+      "de": "comunidade:lxxvii:pedra",
+      "para": "comunidade:lxxvii:costelas",
+      "tema": "A matéria didática pode ser corpo sapiente, não estoque.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:5",
+      "de": "comunidade:lxxvii:relampagos",
+      "para": "comunidade:lxxvii:praia",
+      "tema": "Vigília e formação não equivalem a subordinação militar.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:6",
+      "de": "comunidade:lxxvii:casulo",
+      "para": "comunidade:lxxvii:pedra",
+      "tema": "Consentimento para usar material não pode ser inferido da espécie.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:7",
+      "de": "comunidade:lxxvii:cascos",
+      "para": "comunidade:lxxvii:favor",
+      "tema": "Ensino de negociação pode reproduzir dependência em regimes distintos.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:8",
+      "de": "comunidade:lxxvii:praia",
+      "para": "comunidade:lxxvii:pupilas",
+      "tema": "Comando e interpretação não se confundem, sem analogia institucional automática.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:9",
+      "de": "comunidade:lxxvii:vento",
+      "para": "comunidade:lxxvii:espumas",
+      "tema": "Memória narrada requer autorização e admite variantes.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:10",
+      "de": "comunidade:lxxvii:pupilas",
+      "para": "comunidade:lxxvii:rasuras",
+      "tema": "Preservar dúvida em fé e arqueologia envolve autoridades diferentes.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:11",
+      "de": "comunidade:lxxvii:favor",
+      "para": "comunidade:lxxvii:costelas",
+      "tema": "Controle dos instrumentos pode restringir ensino.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    },
+    {
+      "id": "comparacao:lxxvii:12",
+      "de": "comunidade:lxxvii:historias",
+      "para": "comunidade:lxxvii:relampagos",
+      "tema": "Brincadeira e aprendizagem não precisam servir à produção ou patrulha.",
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "instituicao_compartilhada_confirmada": false
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXVIII sugerido: O tempo que nos pertence — aprofundar lazer, jogos, amizades, intimidade, descanso, hobbies, celebrações espontâneas e direito ao tempo livre em comunidades variadas, sem reduzir pessoas a funções produtivas nem canonizar eventos."
+}

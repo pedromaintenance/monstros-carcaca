@@ -120,6 +120,10 @@ O [dossiê de trabalho, transporte e deslocamento](docs/OS_QUE_CARREGAM_O_MUNDO_
 
 O [dossiê de comunicação, expressões e disputas pela informação](docs/A_PALAVRA_EM_TRANSITO_CICLO76.md) aprofunda **12 comunidades preexistentes**, com **36 práticas candidatas, 24 expressões populares, 24 personagens inéditos, 24 retomados, 24 cenas, 12 distinções analíticas e 12 comparações sem contato**. [Dados estruturados](data/propostas/a-palavra-em-transito-ciclo76.json). Nenhum idioma, tradução literal, rumor, acusação, transmissão ou evento foi homologado automaticamente.
 
+## Ciclo LXXVII — O que se aprende e o que se ensina
+
+O [dossiê de aprendizagem, transmissão e brincadeiras](docs/O_QUE_SE_APRENDE_E_ENSINA_CICLO77.md) retoma **14 comunidades dos ciclos LII–LV**, com **42 práticas candidatas, 28 personagens inéditos, 14 brincadeiras, 28 cenas, 12 princípios e 12 comparações sem contato**. [Dados estruturados](data/propostas/o-que-se-aprende-e-ensina-ciclo77.json). Nenhuma escola, técnica, proficiência, rito, idioma, aprendizagem ou acontecimento foi homologado automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
