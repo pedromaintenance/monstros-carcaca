@@ -140,6 +140,10 @@ O [dossiê de objetos pessoais e cotidianos](docs/INVENTARIO_PEQUENAS_MARAVILHAS
 
 O [dossiê de culinária e hospitalidade](docs/AS_MESAS_DA_CARCACA_CICLO81.md) retoma **17 comunidades**, com **51 propostas em 7 categorias, 17 personagens inéditos, 21 retomados e 51 ganchos**. [Dados estruturados](data/propostas/as-mesas-da-carcaca-ciclo81.json). Ingredientes, dietas, preparo, conservação e hospitalidade são condicionais; nenhuma receita ou acontecimento é homologado automaticamente.
 
+## Ciclo LXXXII — O estranho à porta
+
+O [dossiê de encontros e pequenas aventuras](docs/O_ESTRANHO_A_PORTA_CICLO82.md) retoma **18 comunidades**, com **36 encontros candidatos, 108 alternativas de ação, 18 visitantes inéditos e 20 anfitriões retomados**. [Dados estruturados](data/propostas/o-estranho-a-porta-ciclo82.json). Nenhum encontro, viagem, contato histórico, aliança ou desfecho foi confirmado automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

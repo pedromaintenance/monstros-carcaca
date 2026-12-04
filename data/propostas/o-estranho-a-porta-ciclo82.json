@@ -1,0 +1,2342 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo82:o-estranho-a-porta",
+  "titulo": "Ciclo LXXXII — O estranho à porta",
+  "data_registro": "2026-12-03",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Encontros autônomos com agência dos participantes, informação descobrível e alternativas de resolução; sem combate obrigatório ou cronologia nova.",
+  "fontes": [
+    "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+    "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+    "data/propostas/o-tempo-que-nos-pertence-ciclo78.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 18,
+    "assentamentos_novos": 0,
+    "personagens_ineditos": 18,
+    "personagens_retornados": 20,
+    "encontros_candidatos": 36,
+    "alternativas_de_acao": 108,
+    "tons": 6,
+    "principios": 12,
+    "perguntas_operacionais": 8,
+    "encontros_ocorridos": 0,
+    "rotas_confirmadas": 0,
+    "aliancas_confirmadas": 0
+  },
+  "tons": [
+    {
+      "id": "misterio",
+      "descricao": "Investigar discrepância sem transformar conjectura em fato."
+    },
+    {
+      "id": "convivencia",
+      "descricao": "Aproveitar companhia, arte ou repouso."
+    },
+    {
+      "id": "negociacao",
+      "descricao": "Conciliar interesses sem acordo predeterminado."
+    },
+    {
+      "id": "necessidade",
+      "descricao": "Decidir diante de recursos ou condições em aberto."
+    },
+    {
+      "id": "humor",
+      "descricao": "Brincadeira ou mal-entendido sem humilhação obrigatória."
+    },
+    {
+      "id": "contato",
+      "descricao": "Consultar intenção e meio de expressão entre pessoas diferentes."
+    }
+  ],
+  "contagem_por_tom": {
+    "misterio": 8,
+    "convivencia": 7,
+    "negociacao": 6,
+    "necessidade": 3,
+    "humor": 5,
+    "contato": 7
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxxii:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "continuidade": "comunidade:lxxxi:gemas",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:gemas:1",
+          "nome": "Evin Botão-de-Pedra",
+          "identidade": "Gnomo candidato, vendedor itinerante de curiosidades",
+          "objetivo": "Encontrar quem aprecie objetos foscos.",
+          "maneirismo": "Exibe a parte menos vistosa primeiro.",
+          "contradicao": "Confunde interesse artístico com convite para conhecer o enclave.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:gemas:1",
+          "nome": "Brena Crosta-de-Panela",
+          "referencia": "comunidade:lxxxi:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:gemas:1",
+          "nome": "O mapa que não leva a lugar algum",
+          "tom": "misterio",
+          "referencia": "mesa:lxxxi:gemas:3",
+          "referencia_nome": "Infusão da Gema Imaginária",
+          "visitante": "pessoa:lxxxii:gemas:1",
+          "anfitriao_referencia": "pessoa:lxxxi:gemas:1",
+          "abertura": "Evin propõe trocar um desenho de labirinto por uma infusão; um observador afirma reconhecer uma passagem.",
+          "informacao_descobrivel_condicional": "O labirinto é invenção do visitante nesta cena, sem correspondência demonstrada com galeria.",
+          "pressao_se_houver": "Perguntas ameaçam expor saídas protegidas.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:gemas:1:1",
+              "acao": "Comparar desenho e relato",
+              "consequencia_possivel": "identificar a invenção sem solicitar mapa verdadeiro.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:gemas:1:2",
+              "acao": "Propor jogo de labirintos imaginários",
+              "consequencia_possivel": "transformar suspeita em diversão.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:gemas:1:3",
+              "acao": "Recusar a troca",
+              "consequencia_possivel": "preservar privacidade, deixando a dúvida aberta.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "A visita pode terminar sem acesso a rotas.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:gemas:2",
+          "nome": "A degustação sem cogumelo",
+          "tom": "convivencia",
+          "referencia": "mesa:lxxxi:gemas:2",
+          "referencia_nome": "Crosta de Três Texturas",
+          "visitante": "pessoa:lxxxii:gemas:1",
+          "anfitriao_referencia": "pessoa:lxxxi:gemas:1",
+          "abertura": "Evin pede versão da Crosta de Três Texturas sem fungo; Brena se ofende.",
+          "informacao_descobrivel_condicional": "Evin deseja escolher preparação compatível, não depreciar a cozinheira.",
+          "pressao_se_houver": "A anfitriã reconsidera a oferta.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:gemas:2:1",
+              "acao": "Perguntar pela preferência",
+              "consequencia_possivel": "desfazer mal-entendido.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:gemas:2:2",
+              "acao": "Conceber alternativa juntos",
+              "consequencia_possivel": "conferir recursos antes de qualquer preparo.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:gemas:2:3",
+              "acao": "Trocar degustação por conversa",
+              "consequencia_possivel": "preservar convívio.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Podem apreciar nomes de pratos que talvez nunca sejam feitos.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:salao",
+      "nome": "Salão do Juramento de Cinza",
+      "setor": "Thargrid",
+      "continuidade": "comunidade:lxxxi:salao",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Clãs anões, draconatos mediadores e aprendizes gigantes propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:salao:1",
+          "nome": "Rudek Selo-de-Casca",
+          "identidade": "Draconato candidato, mediador viajante",
+          "objetivo": "Encontrar companhia sem juramento.",
+          "maneirismo": "Mantém mãos abertas ao falar.",
+          "contradicao": "Teme que favor vire compromisso.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:salao:1",
+          "nome": "Dagna Colher-sem-Selo",
+          "referencia": "comunidade:lxxxi:salao",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:salao:1",
+          "nome": "O juramento que ninguém pediu",
+          "tom": "negociacao",
+          "referencia": "mesa:lxxxi:salao:2",
+          "referencia_nome": "Pão da Testemunha",
+          "visitante": "pessoa:lxxxii:salao:1",
+          "anfitriao_referencia": "pessoa:lxxxi:salao:1",
+          "abertura": "Rudek oferece um conto por um pão, se houver; um chefe exige juramento.",
+          "informacao_descobrivel_condicional": "O visitante pretende troca voluntária, não ingressar em clã.",
+          "pressao_se_houver": "Dagna precisa decidir se contesta a exigência.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:salao:1:1",
+              "acao": "Separar oferta e obrigação",
+              "consequencia_possivel": "propor acolhimento sem juramento.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:salao:1:2",
+              "acao": "Consultar responsáveis",
+              "consequencia_possivel": "negociar apenas recurso disponível.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:salao:1:3",
+              "acao": "Acompanhar Rudek ao encerrar visita",
+              "consequencia_possivel": "evitar compromisso.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhum pacto precisa ser formado.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:salao:2",
+          "nome": "A promessa com fome",
+          "tom": "necessidade",
+          "referencia": "mesa:lxxxi:salao:1",
+          "referencia_nome": "Ensopado do Saco Aberto",
+          "visitante": "pessoa:lxxxii:salao:1",
+          "anfitriao_referencia": "pessoa:lxxxi:salao:1",
+          "abertura": "Uma pessoa solicita porção que lhe teria sido prometida.",
+          "informacao_descobrivel_condicional": "Promessa é relato, não estoque.",
+          "pressao_se_houver": "Outros convidados reclamam tratamento desigual.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:salao:2:1",
+              "acao": "Conferir disponibilidade",
+              "consequencia_possivel": "distinguir promessa e alimento.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:salao:2:2",
+              "acao": "Rever porções",
+              "consequencia_possivel": "negociar sem impor sacrifício.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:salao:2:3",
+              "acao": "Suspender oferta",
+              "consequencia_possivel": "admitir limite sem acusação.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Resultado depende de recursos estabelecidos em mesa.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:chama",
+      "nome": "O Refúgio da Chama Apagada",
+      "setor": "Garganta",
+      "continuidade": "comunidade:lxxxi:chama",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Humanos que abandonaram o culto de Yolskaariin, meio-demônios e famílias goblins propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:chama:1",
+          "nome": "Sabel Voto-de-Brisa",
+          "identidade": "Humana candidata, cantora viajante",
+          "objetivo": "Cantar sem liturgia obrigatória.",
+          "maneirismo": "Pergunta se pode cantar.",
+          "contradicao": "Usa versos antigos por hábito.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:chama:1",
+          "nome": "Vika Pavio-de-Sopa",
+          "referencia": "comunidade:lxxxi:chama",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:chama:1",
+          "nome": "Uma canção sem deus obrigatório",
+          "tom": "convivencia",
+          "referencia": "mesa:lxxxi:chama:2",
+          "referencia_nome": "Pão do Pavio Frio",
+          "visitante": "pessoa:lxxxii:chama:1",
+          "anfitriao_referencia": "pessoa:lxxxi:chama:1",
+          "abertura": "Sabel canta verso antigo; Vika responde com piada e ouvintes se calam.",
+          "informacao_descobrivel_condicional": "A cantora deseja companhia, não reconversão.",
+          "pressao_se_houver": "Humor pode ferir quem conserva lembranças.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:chama:1:1",
+              "acao": "Ouvir intenções",
+              "consequencia_possivel": "distinguir devoção de coerção.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:chama:1:2",
+              "acao": "Inventar verso novo",
+              "consequencia_possivel": "permitir colaboração voluntária.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:chama:1:3",
+              "acao": "Interromper apresentação",
+              "consequencia_possivel": "não interpretar silêncio como hostilidade.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Música pode ser apreciada ou abandonada sem criar rito.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:chama:2",
+          "nome": "O nome que ficou na caneca",
+          "tom": "misterio",
+          "referencia": "mesa:lxxxi:chama:3",
+          "referencia_nome": "Caneca do Novo Nome",
+          "visitante": "pessoa:lxxxii:chama:1",
+          "anfitriao_referencia": "pessoa:lxxxi:chama:1",
+          "abertura": "Sabel dá nome à caneca imaginada; alguém acredita reconhecer antigo conhecido.",
+          "informacao_descobrivel_condicional": "Coincidência de nome não comprova identidade.",
+          "pressao_se_houver": "Perguntas começam a pressionar moradores por biografia.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:chama:2:1",
+              "acao": "Distinguir coincidência de evidência",
+              "consequencia_possivel": "proteger nomes.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:chama:2:2",
+              "acao": "Oferecer outro nome",
+              "consequencia_possivel": "permitir escolha.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:chama:2:3",
+              "acao": "Encerrar jogo",
+              "consequencia_possivel": "dispensar explicação do passado.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma identidade protegida é revelada.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "continuidade": "comunidade:lxxxi:toldas",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:toldas:1",
+          "nome": "Jani Saco-de-Papel",
+          "identidade": "Humana candidata, ilustradora de cardápios",
+          "objetivo": "Desenhar menus mutáveis.",
+          "maneirismo": "Risca ingredientes antes do título.",
+          "contradicao": "Tem medo de parecer incompetente ao mudar.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:toldas:1",
+          "nome": "Teca Colher-de-Retalho",
+          "referencia": "comunidade:lxxxi:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:toldas:1",
+          "nome": "O cardápio de uma colheita inexistente",
+          "tom": "misterio",
+          "referencia": "mesa:lxxxi:toldas:1",
+          "referencia_nome": "Sopa dos Retalhos da Horta",
+          "visitante": "pessoa:lxxxii:toldas:1",
+          "anfitriao_referencia": "pessoa:lxxxi:toldas:1",
+          "abertura": "Fiscal interpreta menu ilustrado como inventário de safra.",
+          "informacao_descobrivel_condicional": "As imagens são ideias, não registros de produção.",
+          "pressao_se_houver": "Fiscal solicita dados familiares.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:toldas:1:1",
+              "acao": "Explicar diferença entre arte e estoque",
+              "consequencia_possivel": "contestar inferência.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:toldas:1:2",
+              "acao": "Revisar menu com Teca",
+              "consequencia_possivel": "assinalar opções condicionais.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:toldas:1:3",
+              "acao": "Consultar testemunha autorizada",
+              "consequencia_possivel": "limitar exposição.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma safra, cobrança ou dívida é fixada.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:toldas:2",
+          "nome": "O bolinho de três nomes",
+          "tom": "humor",
+          "referencia": "mesa:lxxxi:toldas:2",
+          "referencia_nome": "Bolinho da Semente Imaginária",
+          "visitante": "pessoa:lxxxii:toldas:1",
+          "anfitriao_referencia": "pessoa:lxxxi:toldas:1",
+          "abertura": "Jani e Teca discordam sobre nome de bolinho imaginado.",
+          "informacao_descobrivel_condicional": "As plantas desenhadas são fictícias.",
+          "pressao_se_houver": "Alguém quer impor a única versão correta.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:toldas:2:1",
+              "acao": "Inventar quarto nome",
+              "consequencia_possivel": "aceitar divergência.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:toldas:2:2",
+              "acao": "Nomear versões distintas",
+              "consequencia_possivel": "preservar criatividade.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:toldas:2:3",
+              "acao": "Dispensar vencedor",
+              "consequencia_possivel": "terminar com coleção de nomes.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Pode render uma piada recorrente se a mesa desejar.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:cumbucas",
+      "nome": "Conselho das Sete Cumbucas",
+      "setor": "Caatinga",
+      "continuidade": "comunidade:lxxxi:cumbucas",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Orcs de clãs distintos, goblins oleiros e famílias humanas exiladas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:cumbucas:1",
+          "nome": "Turgan Dente-de-Folga",
+          "identidade": "Orc candidato, reparador itinerante",
+          "objetivo": "Ser recebido sem responder pelos atos de clã.",
+          "maneirismo": "Pede explicação de cada costume.",
+          "contradicao": "Tem vergonha de preferir comida suave.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:cumbucas:1",
+          "nome": "Gorla Pimenta-de-Causo",
+          "referencia": "comunidade:lxxxi:cumbucas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:cumbucas:1",
+          "nome": "A primeira tigela do estranho",
+          "tom": "negociacao",
+          "referencia": "mesa:lxxxi:cumbucas:1",
+          "referencia_nome": "Primeira Cumbuca",
+          "visitante": "pessoa:lxxxii:cumbucas:1",
+          "anfitriao_referencia": "pessoa:lxxxi:cumbucas:1",
+          "abertura": "Turgan pede companhia e porção, se houver; alguém reconhece nome de clã rival.",
+          "informacao_descobrivel_condicional": "Ascendência não comprova participação em ataque.",
+          "pressao_se_houver": "Gorla quer acolher, outros discordam.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:cumbucas:1:1",
+              "acao": "Ouvir necessidades",
+              "consequencia_possivel": "separar pessoa de acusação.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:cumbucas:1:2",
+              "acao": "Consultar provisões",
+              "consequencia_possivel": "decidir com recursos reais.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:cumbucas:1:3",
+              "acao": "Oferecer companhia sem comida",
+              "consequencia_possivel": "acolher sem promessa.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "A visita não estabelece trégua entre clãs.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:cumbucas:2",
+          "nome": "O orc que não gosta de pimenta",
+          "tom": "humor",
+          "referencia": "mesa:lxxxi:cumbucas:3",
+          "referencia_nome": "Cumbucas de Temperos Separados",
+          "visitante": "pessoa:lxxxii:cumbucas:1",
+          "anfitriao_referencia": "pessoa:lxxxi:cumbucas:1",
+          "abertura": "Turgan admite preferência suave e Gorla brinca.",
+          "informacao_descobrivel_condicional": "Paladar não indica coragem.",
+          "pressao_se_houver": "A piada ameaça virar competição.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:cumbucas:2:1",
+              "acao": "Pedir versão suave",
+              "consequencia_possivel": "normalizar gosto.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:cumbucas:2:2",
+              "acao": "Inventar nomes cômicos de sabores",
+              "consequencia_possivel": "rir sem humilhar.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:cumbucas:2:3",
+              "acao": "Mudar assunto",
+              "consequencia_possivel": "proteger quem não deseja brincar.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "O visitante pode rir, recusar ou conversar.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:terracos",
+      "nome": "Os Terraços do Sal Cego",
+      "setor": "Costa Sul",
+      "continuidade": "comunidade:lxxxi:terracos",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "famílias humanas agricultoras e poucos parentes orcs",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:terracos:1",
+          "nome": "Lio Muro-de-Nuvem",
+          "identidade": "Humano candidato, miniaturista viajante",
+          "objetivo": "Desenhar construções imaginárias.",
+          "maneirismo": "Mostra esboços invertidos.",
+          "contradicao": "Não percebe quando desenho vira suposta prova.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:terracos:1",
+          "nome": "Lena Muro-de-Migalha",
+          "referencia": "comunidade:lxxxi:terracos",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:terracos:1",
+          "nome": "A bolacha que virou planta",
+          "tom": "misterio",
+          "referencia": "mesa:lxxxi:terracos:2",
+          "referencia_nome": "Bolacha do Muro Torto",
+          "visitante": "pessoa:lxxxii:terracos:1",
+          "anfitriao_referencia": "pessoa:lxxxi:terracos:1",
+          "abertura": "Lio desenha o formato irregular de uma bolacha; cobrador interpreta como divisa.",
+          "informacao_descobrivel_condicional": "Motivo decorativo não é levantamento.",
+          "pressao_se_houver": "Famílias podem ser citadas sem autorização.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:terracos:1:1",
+              "acao": "Explicar origem gráfica",
+              "consequencia_possivel": "separar arte e prova.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:terracos:1:2",
+              "acao": "Consultar autores",
+              "consequencia_possivel": "impedir apropriação.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:terracos:1:3",
+              "acao": "Retirar desenho da disputa",
+              "consequencia_possivel": "deixar terra sem decisão.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma divisa é fixada.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:terracos:2",
+          "nome": "Um banquete de sementes",
+          "tom": "necessidade",
+          "referencia": "mesa:lxxxi:terracos:3",
+          "referencia_nome": "Mesa da Semente Reservada",
+          "visitante": "pessoa:lxxxii:terracos:1",
+          "anfitriao_referencia": "pessoa:lxxxi:terracos:1",
+          "abertura": "Lio sugere celebração; alguém quer consumir reserva de replantio.",
+          "informacao_descobrivel_condicional": "Reserva e alimento disponível são categorias distintas.",
+          "pressao_se_houver": "Lena precisa rever menu.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:terracos:2:1",
+              "acao": "Conferir recursos",
+              "consequencia_possivel": "reformular festa.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:terracos:2:2",
+              "acao": "Celebrar sem refeição",
+              "consequencia_possivel": "preservar reserva.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:terracos:2:3",
+              "acao": "Adiar apenas prato",
+              "consequencia_possivel": "manter companhia.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Celebração não exige esgotar provisões.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "continuidade": "comunidade:lxxxi:panela",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:panela:1",
+          "nome": "Pimble Botão-de-Sossego",
+          "identidade": "Hobbit candidato, viajante reservado",
+          "objetivo": "Encontrar companhia sem obrigação de falar.",
+          "maneirismo": "Sorri quando prefere silêncio.",
+          "contradicao": "Aceita ofertas por educação mesmo cansado.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:panela:1",
+          "nome": "Dora Tampa-de-Causo",
+          "referencia": "comunidade:lxxxi:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:panela:1",
+          "nome": "O hóspede que não conta causos",
+          "tom": "convivencia",
+          "referencia": "mesa:lxxxi:panela:2",
+          "referencia_nome": "Pão de Causo Curto",
+          "visitante": "pessoa:lxxxii:panela:1",
+          "anfitriao_referencia": "pessoa:lxxxi:panela:1",
+          "abertura": "Dora oferece pão e pede história; Pimble pede silêncio.",
+          "informacao_descobrivel_condicional": "O visitante está cansado, não necessariamente esconde segredo.",
+          "pressao_se_houver": "Anfitriões divergem sobre descortesia.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:panela:1:1",
+              "acao": "Aceitar silêncio",
+              "consequencia_possivel": "proporcionar repouso.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:panela:1:2",
+              "acao": "Oferecer alternativa consentida",
+              "consequencia_possivel": "respeitar gosto.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:panela:1:3",
+              "acao": "Encerrar visita cordialmente",
+              "consequencia_possivel": "evitar dívida.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Repouso pode ser o desfecho.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:panela:2",
+          "nome": "A caneca sem chá",
+          "tom": "humor",
+          "referencia": "mesa:lxxxi:panela:3",
+          "referencia_nome": "Caneca de Companhia",
+          "visitante": "pessoa:lxxxii:panela:1",
+          "anfitriao_referencia": "pessoa:lxxxi:panela:1",
+          "abertura": "Pimble escolhe companhia mas não bebida.",
+          "informacao_descobrivel_condicional": "O nome da prática não garante ingrediente.",
+          "pressao_se_houver": "Dora tenta ampliar a oferta.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:panela:2:1",
+              "acao": "Explicar que basta companhia",
+              "consequencia_possivel": "aliviar trabalho.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:panela:2:2",
+              "acao": "Inventar brinde sem caneca",
+              "consequencia_possivel": "criar momento lúdico.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:panela:2:3",
+              "acao": "Perguntar o que Dora deseja",
+              "consequencia_possivel": "permitir descanso.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhum consumo ou presente obrigatório.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "continuidade": "comunidade:lxxxi:porto",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:porto:1",
+          "nome": "Sivan Casco-de-Papel",
+          "identidade": "Tabaxi candidato, contador de histórias marítimas",
+          "objetivo": "Narrar ficções sem credenciais.",
+          "maneirismo": "Começa avisando que a história é inventada.",
+          "contradicao": "Usa bandeiras imaginárias.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:porto:1",
+          "nome": "Tora Sal-de-Colher",
+          "referencia": "comunidade:lxxxi:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:porto:1",
+          "nome": "A bandeira que não existe",
+          "tom": "misterio",
+          "referencia": "mesa:lxxxi:porto:3",
+          "referencia_nome": "Copo sem Bandeira",
+          "visitante": "pessoa:lxxxii:porto:1",
+          "anfitriao_referencia": "pessoa:lxxxi:porto:1",
+          "abertura": "Sivan descreve bandeira fictícia; alguém a toma como identificação de barco.",
+          "informacao_descobrivel_condicional": "A bandeira pertence à fábula.",
+          "pressao_se_houver": "Discussão ameaça afastar visitantes.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:porto:1:1",
+              "acao": "Distinguir ficção e testemunho",
+              "consequencia_possivel": "evitar acusação.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:porto:1:2",
+              "acao": "Inventar outras bandeiras",
+              "consequencia_possivel": "manter jogo.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:porto:1:3",
+              "acao": "Suspender relato",
+              "consequencia_possivel": "buscar evidências pertinentes.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhum barco, facção ou viagem estabelecido.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:porto:2",
+          "nome": "A porção antes do depoimento",
+          "tom": "negociacao",
+          "referencia": "mesa:lxxxi:porto:1",
+          "referencia_nome": "Ensopado da Trégua",
+          "visitante": "pessoa:lxxxii:porto:1",
+          "anfitriao_referencia": "pessoa:lxxxi:porto:1",
+          "abertura": "Uma pessoa acompanhada por Sivan pede comida; morador exige depoimento.",
+          "informacao_descobrivel_condicional": "Pedido não prova culpa ou inocência.",
+          "pressao_se_houver": "Tora precisa separar ajuda e investigação.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:porto:2:1",
+              "acao": "Avaliar necessidade e provisões",
+              "consequencia_possivel": "oferecer ajuda possível.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:porto:2:2",
+              "acao": "Conversar voluntariamente depois",
+              "consequencia_possivel": "não comprar depoimento.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:porto:2:3",
+              "acao": "Respeitar recusa",
+              "consequencia_possivel": "buscar outro auxílio.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Ajuda não encerra investigação eventual.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "continuidade": "comunidade:lxxxi:mascaras",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:mascaras:1",
+          "nome": "Célia Leque-de-Riso",
+          "identidade": "Humana candidata, artista itinerante",
+          "objetivo": "Apresentar comédia sem impor trabalho.",
+          "maneirismo": "Consulta plateia antes de começar.",
+          "contradicao": "Subestima custo de apresentações.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:mascaras:1",
+          "nome": "Iria Colher-de-Veludo",
+          "referencia": "comunidade:lxxxi:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:mascaras:1",
+          "nome": "A convidada que trouxe trabalho",
+          "tom": "negociacao",
+          "referencia": "mesa:lxxxi:mascaras:3",
+          "referencia_nome": "Mesa sem Audiência",
+          "visitante": "pessoa:lxxxii:mascaras:1",
+          "anfitriao_referencia": "pessoa:lxxxi:mascaras:1",
+          "abertura": "Célia sugere refeição e apresentação; Iria percebe que prepararia tudo.",
+          "informacao_descobrivel_condicional": "Trabalho e recursos não foram acordados.",
+          "pressao_se_houver": "Diversão pode virar obrigação.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:mascaras:1:1",
+              "acao": "Consultar quem quer preparar",
+              "consequencia_possivel": "reduzir ou redistribuir escopo.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:mascaras:1:2",
+              "acao": "Trocar banquete por conto",
+              "consequencia_possivel": "dispensar comida.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:mascaras:1:3",
+              "acao": "Cancelar espetáculo",
+              "consequencia_possivel": "respeitar recusa sob coerção.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "A artista pode aprender a acolher sem sobrecarregar.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:mascaras:2",
+          "nome": "A torta que revelou as mãos",
+          "tom": "misterio",
+          "referencia": "mesa:lxxxi:mascaras:1",
+          "referencia_nome": "Tartelete das Duas Faces",
+          "visitante": "pessoa:lxxxii:mascaras:1",
+          "anfitriao_referencia": "pessoa:lxxxi:mascaras:1",
+          "abertura": "Célia elogia borda visível da tartelete candidata; patrono exige nome da autora.",
+          "informacao_descobrivel_condicional": "Divulgação de autoria não foi autorizada.",
+          "pressao_se_houver": "Elogio pode expor trabalhadora.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:mascaras:2:1",
+              "acao": "Consultar autora em condição apropriada",
+              "consequencia_possivel": "respeitar escolha.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:mascaras:2:2",
+              "acao": "Elogiar trabalho sem identificar",
+              "consequencia_possivel": "limitar exposição.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:mascaras:2:3",
+              "acao": "Falar de desenho imaginário",
+              "consequencia_possivel": "não afirmar produção.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Segurança prevalece sobre espetáculo.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:horta",
+      "nome": "Horta dos Anéis de Cinza",
+      "setor": "Eldroth",
+      "continuidade": "comunidade:lxxxi:horta",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Miconídeos propostos e viajantes que não compartilham sua linguagem química",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:horta:1",
+          "nome": "Ena Folha-de-Pergunta",
+          "identidade": "Elfa candidata, observadora de jardins",
+          "objetivo": "Conhecer hospitalidade sem colher.",
+          "maneirismo": "Pergunta antes de aproximar-se.",
+          "contradicao": "Confunde curiosidade com necessidade de catalogar.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:horta:1",
+          "nome": "Lumo Hifa-de-Pausa",
+          "referencia": "comunidade:lxxxi:horta",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:horta:1",
+          "nome": "O jardim que não é mercado",
+          "tom": "misterio",
+          "referencia": "mesa:lxxxi:horta:3",
+          "referencia_nome": "Lista do Que Não É Ingrediente",
+          "visitante": "pessoa:lxxxii:horta:1",
+          "anfitriao_referencia": "pessoa:lxxxi:horta:1",
+          "abertura": "Ena pergunta se formação fúngica é ingrediente; Lumo interrompe conversa.",
+          "informacao_descobrivel_condicional": "A matéria não foi identificada.",
+          "pressao_se_houver": "Resposta apressada pode converter pessoa ou memorial em recurso.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:horta:1:1",
+              "acao": "Pedir identificação consentida",
+              "consequencia_possivel": "manter matéria em aberto.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:horta:1:2",
+              "acao": "Afastar-se",
+              "consequencia_possivel": "preservar habitat.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:horta:1:3",
+              "acao": "Propor desenho imaginário",
+              "consequencia_possivel": "manter interesse sem coleta.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma comestibilidade ou espécie nova confirmada.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:horta:2",
+          "nome": "A visita sem refeição",
+          "tom": "contato",
+          "referencia": "mesa:lxxxi:horta:2",
+          "referencia_nome": "Mesa do Substrato Intacto",
+          "visitante": "pessoa:lxxxii:horta:1",
+          "anfitriao_referencia": "pessoa:lxxxi:horta:1",
+          "abertura": "Ena espera comida; Lumo propõe companhia em meio acordado.",
+          "informacao_descobrivel_condicional": "A prática não pressupõe nutrição comum.",
+          "pressao_se_houver": "Visitante pode interpretar ausência de comida como recusa.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:horta:2:1",
+              "acao": "Consultar intenção",
+              "consequencia_possivel": "esclarecer oferta.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:horta:2:2",
+              "acao": "Escolher meio compatível",
+              "consequencia_possivel": "não impor tradução.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:horta:2:3",
+              "acao": "Agradecer e recusar",
+              "consequencia_possivel": "preservar limites.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Reconhecimento mútuo pode bastar.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "continuidade": "comunidade:lxxxi:velorio",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:velorio:1",
+          "nome": "Nilo Laço-de-Lembrança",
+          "identidade": "Humano candidato, retratista viajante",
+          "objetivo": "Desenhar pessoas conforme escolha própria.",
+          "maneirismo": "Pergunta pelo gosto atual antes do passado.",
+          "contradicao": "Reluta em aceitar recusa de retrato.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:velorio:1",
+          "nome": "Darel Guardanapo-de-Outono",
+          "referencia": "comunidade:lxxxi:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:velorio:1",
+          "nome": "O convidado que não precisa provar vida",
+          "tom": "contato",
+          "referencia": "mesa:lxxxi:velorio:2",
+          "referencia_nome": "Lugar do Dia Seguinte",
+          "visitante": "pessoa:lxxxii:velorio:1",
+          "anfitriao_referencia": "pessoa:lxxxi:velorio:1",
+          "abertura": "Nilo oferece prato a Darel e pergunta sobre fisiologia.",
+          "informacao_descobrivel_condicional": "Darel deseja companhia, não investigação.",
+          "pressao_se_houver": "Reserva pode ser confundida com segredo perigoso.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:velorio:1:1",
+              "acao": "Pedir desculpas",
+              "consequencia_possivel": "conversar sobre gosto.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:velorio:1:2",
+              "acao": "Oferecer participação sem consumo",
+              "consequencia_possivel": "preservar escolha.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:velorio:1:3",
+              "acao": "Encerrar perguntas",
+              "consequencia_possivel": "não inferir metabolismo.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma necessidade vital é definida.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:velorio:2",
+          "nome": "O retrato que olha adiante",
+          "tom": "convivencia",
+          "referencia": "mesa:lxxxi:velorio:3",
+          "referencia_nome": "Receita que Não É Relíquia",
+          "visitante": "pessoa:lxxxii:velorio:1",
+          "anfitriao_referencia": "pessoa:lxxxi:velorio:1",
+          "abertura": "Nilo pede receita antiga para retrato; Darel prefere inventar uma.",
+          "informacao_descobrivel_condicional": "Ficção não prova memória anterior.",
+          "pressao_se_houver": "Retratista insiste em homenagem ao passado.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:velorio:2:1",
+              "acao": "Inventar receita juntos",
+              "consequencia_possivel": "criar sem biografia.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:velorio:2:2",
+              "acao": "Consultar desejo de retrato",
+              "consequencia_possivel": "preservar escolha.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:velorio:2:3",
+              "acao": "Desistir de retratar",
+              "consequencia_possivel": "aceitar companhia.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Obra candidata sem fato histórico novo.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:areia",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "Caatinga",
+      "continuidade": "comunidade:lxxxi:areia",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:areia:1",
+          "nome": "Bira Grão-de-Fábula",
+          "identidade": "Goblin candidata, desenhista de jogos",
+          "objetivo": "Compartilhar jogo sem exigir tradução.",
+          "maneirismo": "Mostra uma peça e espera confirmação.",
+          "contradicao": "Tem pressa de completar padrões.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:areia:1",
+          "nome": "Zekk Grão-de-Espera",
+          "referencia": "comunidade:lxxxi:areia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:areia:1",
+          "nome": "O tabuleiro que parece ordem",
+          "tom": "contato",
+          "referencia": "mesa:lxxxi:areia:2",
+          "referencia_nome": "Intervalo de Companhia",
+          "visitante": "pessoa:lxxxii:areia:1",
+          "anfitriao_referencia": "pessoa:lxxxi:areia:1",
+          "abertura": "Bira apresenta composição abstrata; Zekk pergunta sua finalidade.",
+          "informacao_descobrivel_condicional": "Padrão inventado para brincar não é código local.",
+          "pressao_se_houver": "Observador interpreta intervalos como comando.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:areia:1:1",
+              "acao": "Declarar finalidade e consultar meio",
+              "consequencia_possivel": "permitir participação.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:areia:1:2",
+              "acao": "Redesenhar em meio escolhido",
+              "consequencia_possivel": "não presumir sentidos.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:areia:1:3",
+              "acao": "Retirar jogo",
+              "consequencia_possivel": "respeitar limites.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhum código vibratório definido.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:areia:2",
+          "nome": "O prato que ninguém pediu",
+          "tom": "misterio",
+          "referencia": "mesa:lxxxi:areia:3",
+          "referencia_nome": "Matéria Não Classificada",
+          "visitante": "pessoa:lxxxii:areia:1",
+          "anfitriao_referencia": "pessoa:lxxxi:areia:1",
+          "abertura": "Visitante oferece matéria orgânica alegando servir a qualquer insetoide.",
+          "informacao_descobrivel_condicional": "Alegação não prova comestibilidade.",
+          "pressao_se_houver": "Aparência começa a substituir consulta.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:areia:2:1",
+              "acao": "Questionar origem",
+              "consequencia_possivel": "não oferecer matéria desconhecida.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:areia:2:2",
+              "acao": "Propor companhia",
+              "consequencia_possivel": "manter contato sem alimento.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:areia:2:3",
+              "acao": "Recusar oferta",
+              "consequencia_possivel": "proteger sem acusar intenção.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma dieta ou comércio confirmado.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "continuidade": "comunidade:lxxxi:limo",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:limo:1",
+          "nome": "Rhen Contorno-de-Fora",
+          "identidade": "Descendente anfíbio candidato, apreciador de arte",
+          "objetivo": "Encontrar companhia sem declarar morada.",
+          "maneirismo": "Pergunta se convite é reversível.",
+          "contradicao": "Suspeita de símbolos devocionais.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:limo:1",
+          "nome": "Vorr Espiral-de-Recusa",
+          "referencia": "comunidade:lxxxi:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:limo:1",
+          "nome": "A cadeira de dois mundos",
+          "tom": "negociacao",
+          "referencia": "mesa:lxxxi:limo:1",
+          "referencia_nome": "Porção de Dois Ambientes",
+          "visitante": "pessoa:lxxxii:limo:1",
+          "anfitriao_referencia": "pessoa:lxxxi:limo:1",
+          "abertura": "Rhen quer participar de encontro; autoridade interpreta presença como retorno obrigatório.",
+          "informacao_descobrivel_condicional": "Participar não escolhe habitat.",
+          "pressao_se_houver": "Vorr teme disputa religiosa.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:limo:1:1",
+              "acao": "Separar convite de obrigação",
+              "consequencia_possivel": "consultar pessoa.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:limo:1:2",
+              "acao": "Propor encontro sem rito ou consumo",
+              "consequencia_possivel": "reduzir exigências.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:limo:1:3",
+              "acao": "Respeitar retirada",
+              "consequencia_possivel": "não declarar migração ou ruptura.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma morada, transformação ou voto homologado.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:limo:2",
+          "nome": "A espiral oferecida sem altar",
+          "tom": "contato",
+          "referencia": "mesa:lxxxi:limo:2",
+          "referencia_nome": "Encontro sem Tributo",
+          "visitante": "pessoa:lxxxii:limo:1",
+          "anfitriao_referencia": "pessoa:lxxxi:limo:1",
+          "abertura": "Rhen descreve adorno imaginado; alguém exige consagração.",
+          "informacao_descobrivel_condicional": "Descrição não comprova doutrina ou magia.",
+          "pressao_se_houver": "Discordância compromete convivência.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:limo:2:1",
+              "acao": "Consultar intenção do autor",
+              "consequencia_possivel": "manter sentido aberto.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:limo:2:2",
+              "acao": "Propor outra forma",
+              "consequencia_possivel": "permitir gosto divergente.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:limo:2:3",
+              "acao": "Não apresentar obra",
+              "consequencia_possivel": "respeitar risco.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma fé é decidida pela cena.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "continuidade": "comunidade:lxxxi:corais",
+      "fonte": "data/propostas/as-mesas-da-carcaca-ciclo81.json",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:corais:1",
+          "nome": "Ari Ramo-de-Fábula",
+          "identidade": "Tritão candidato, criador de composições",
+          "objetivo": "Visitar sem fazer de toda obra insígnia.",
+          "maneirismo": "Deixa parte do desenho vazia.",
+          "contradicao": "Reluta em aceitar composições densas.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxi:corais:1",
+          "nome": "Seli Ramo-de-Tigela",
+          "referencia": "comunidade:lxxxi:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:corais:1",
+          "nome": "O recife de brinquedo",
+          "tom": "convivencia",
+          "referencia": "mesa:lxxxi:corais:2",
+          "referencia_nome": "Mesa de Ramos Abertos",
+          "visitante": "pessoa:lxxxii:corais:1",
+          "anfitriao_referencia": "pessoa:lxxxi:corais:1",
+          "abertura": "Ari convida Seli a imaginar ramificação sem coral vivo.",
+          "informacao_descobrivel_condicional": "É ficção visual, não mapa.",
+          "pressao_se_houver": "Visitante quer projeto defensivo.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:corais:1:1",
+              "acao": "Continuar como arte",
+              "consequencia_possivel": "evitar função militar.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:corais:1:2",
+              "acao": "Consultar participantes",
+              "consequencia_possivel": "permitir variantes.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:corais:1:3",
+              "acao": "Encerrar atividade",
+              "consequencia_possivel": "preservar autonomia.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma fortificação criada.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:corais:2",
+          "nome": "A decoração que vive",
+          "tom": "necessidade",
+          "referencia": "mesa:lxxxi:corais:3",
+          "referencia_nome": "Recife Não É Despensa",
+          "visitante": "pessoa:lxxxii:corais:1",
+          "anfitriao_referencia": "pessoa:lxxxi:corais:1",
+          "abertura": "Patrono quer enfeitar refeição com matéria incerta.",
+          "informacao_descobrivel_condicional": "Natureza e origem não identificadas.",
+          "pressao_se_houver": "Oferta precisa ser suspensa até esclarecer.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:corais:2:1",
+              "acao": "Identificar e consultar",
+              "consequencia_possivel": "evitar coleta por aparência.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:corais:2:2",
+              "acao": "Substituir por desenho",
+              "consequencia_possivel": "preservar estética.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:corais:2:3",
+              "acao": "Dispensar decoração",
+              "consequencia_possivel": "manter encontro.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma captura ou refeição confirmada.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "continuidade": "comunidade:lxxx:corujas",
+      "fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:corujas:1",
+          "nome": "Doro Bico-de-Papel",
+          "identidade": "Gnomo candidato, autor de fábulas",
+          "objetivo": "Contar história de máquina que não trabalha.",
+          "maneirismo": "Fala com brinquedos por brincadeira.",
+          "contradicao": "Esquece de dizer quando finge.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:corujas:1",
+          "nome": "Nix Arruela-de-Festa",
+          "referencia": "comunidade:lxxx:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:corujas:1",
+          "nome": "A coruja que pediu demissão",
+          "tom": "humor",
+          "referencia": "objeto:lxxx:corujas:2",
+          "referencia_nome": "Corujinha de Pálpebras Tortas",
+          "visitante": "pessoa:lxxxii:corujas:1",
+          "anfitriao_referencia": "pessoa:lxxx:corujas:1",
+          "abertura": "Doro narra que a corujinha ornamental se demitiu de emprego fictício; Nix participa.",
+          "informacao_descobrivel_condicional": "A fala é atuação, não consciência da peça.",
+          "pressao_se_houver": "Ouvinte toma conto como demonstração.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:corujas:1:1",
+              "acao": "Esclarecer ficção",
+              "consequencia_possivel": "continuar conto.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:corujas:1:2",
+              "acao": "Inventar emprego absurdo",
+              "consequencia_possivel": "manter brincadeira.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:corujas:1:3",
+              "acao": "Deixar objeto sem história",
+              "consequencia_possivel": "respeitar gosto.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhum mecanismo ou senciência confirmado.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:corujas:2",
+          "nome": "O bolso do tamanho errado",
+          "tom": "convivencia",
+          "referencia": "objeto:lxxx:corujas:3",
+          "referencia_nome": "Avental dos Bolsos Errados",
+          "visitante": "pessoa:lxxxii:corujas:1",
+          "anfitriao_referencia": "pessoa:lxxx:corujas:1",
+          "abertura": "Doro oferece botão imaginado pelo avental.",
+          "informacao_descobrivel_condicional": "Nenhuma troca acordada; Nix pode não gostar.",
+          "pressao_se_houver": "Visitante espera receber algo imediatamente.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:corujas:2:1",
+              "acao": "Consultar interesse",
+              "consequencia_possivel": "permitir recusa.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:corujas:2:2",
+              "acao": "Comparar histórias sem troca",
+              "consequencia_possivel": "valorizar conversa.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:corujas:2:3",
+              "acao": "Retirar oferta",
+              "consequencia_possivel": "não criar dívida.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Posse permanece indefinida.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:tintas",
+      "nome": "A Vila das Tintas de Polvo",
+      "setor": "Águas Azuis",
+      "continuidade": "comunidade:lxxx:tintas",
+      "fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+      "povos_propostos": "Polvos inteligentes de sociedade própria, espécie proposta",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:tintas:1",
+          "nome": "Uli Forma-de-Intervalo",
+          "identidade": "Polvo sapiente candidato, apreciador de variantes",
+          "objetivo": "Conhecer obras sem traduzi-las.",
+          "maneirismo": "Solicita autorização antes de reproduzir.",
+          "contradicao": "Interpreta insistência como tentativa de controle.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:tintas:1",
+          "nome": "Ilo Borda-de-Sol",
+          "referencia": "comunidade:lxxx:tintas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:tintas:1",
+          "nome": "A cor que não diz sim",
+          "tom": "contato",
+          "referencia": "objeto:lxxx:tintas:1",
+          "referencia_nome": "Quadro de Contrastes Livres",
+          "visitante": "pessoa:lxxxii:tintas:1",
+          "anfitriao_referencia": "pessoa:lxxx:tintas:1",
+          "abertura": "Uli apresenta composição candidata; Ilo percebe que visitante lê uma cor como consentimento.",
+          "informacao_descobrivel_condicional": "Nenhuma semântica cromática foi estabelecida.",
+          "pressao_se_houver": "Interpretação vira alegação de autorização.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:tintas:1:1",
+              "acao": "Consultar em meio acordado",
+              "consequencia_possivel": "separar forma e consentimento.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:tintas:1:2",
+              "acao": "Retirar interpretação",
+              "consequencia_possivel": "apreciar arte.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:tintas:1:3",
+              "acao": "Encerrar apresentação",
+              "consequencia_possivel": "respeitar autoria.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhum idioma ou sentido universal definido.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:tintas:2",
+          "nome": "A versão que quer ir embora",
+          "tom": "negociacao",
+          "referencia": "objeto:lxxx:tintas:3",
+          "referencia_nome": "Álbum das Versões Discordantes",
+          "visitante": "pessoa:lxxxii:tintas:1",
+          "anfitriao_referencia": "pessoa:lxxx:tintas:1",
+          "abertura": "Uli pede retirar variante de coleção imaginada.",
+          "informacao_descobrivel_condicional": "Pedido não prova direito sobre versões de outros.",
+          "pressao_se_houver": "Ilo deseja preservar coleção completa.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:tintas:2:1",
+              "acao": "Consultar autores",
+              "consequencia_possivel": "negociar retirada.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:tintas:2:2",
+              "acao": "Substituir por descrição autorizada",
+              "consequencia_possivel": "preservar distinção.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:tintas:2:3",
+              "acao": "Deixar lacuna",
+              "consequencia_possivel": "respeitar limite.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhum acervo ou direito confirmado.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:casulo",
+      "nome": "O Casulo das Sete Vigílias",
+      "setor": "Eldroth",
+      "continuidade": "comunidade:lxxviii:casulo",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "povos_propostos": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:casulo:1",
+          "nome": "Fenn Fio-de-Causo",
+          "identidade": "Gnomo candidato, narrador de formas",
+          "objetivo": "Encontrar arte sem função comercial.",
+          "maneirismo": "Descreve desenhos como personagens.",
+          "contradicao": "Quer nomear obras alheias.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:casulo:1",
+          "nome": "Setha Fio-de-Festa",
+          "referencia": "comunidade:lxxviii:casulo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:casulo:2",
+          "nome": "Kirr Trama-de-Lua",
+          "referencia": "comunidade:lxxviii:casulo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:casulo:1",
+          "nome": "A trama que não sustenta nada",
+          "tom": "convivencia",
+          "referencia": "pessoa:lxxviii:casulo:1",
+          "referencia_nome": "Setha Fio-de-Festa",
+          "visitante": "pessoa:lxxxii:casulo:1",
+          "anfitriao_referencia": "pessoa:lxxviii:casulo:1",
+          "abertura": "Fenn admira forma imaginada por Setha e pergunta para que serve.",
+          "informacao_descobrivel_condicional": "É arte, não estrutura; não requer fio real.",
+          "pressao_se_houver": "Comprador tenta transformar apreciação em encomenda.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:casulo:1:1",
+              "acao": "Apreciar sem função",
+              "consequencia_possivel": "reconhecer gosto.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:casulo:1:2",
+              "acao": "Nomear se autorizado",
+              "consequencia_possivel": "colaborar.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:casulo:1:3",
+              "acao": "Recusar encomenda",
+              "consequencia_possivel": "separar arte de produção.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma seda, ninho ou equipamento confirmado.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:casulo:2",
+          "nome": "Uma história que pode parar",
+          "tom": "contato",
+          "referencia": "pessoa:lxxviii:casulo:2",
+          "referencia_nome": "Kirr Trama-de-Lua",
+          "visitante": "pessoa:lxxxii:casulo:1",
+          "anfitriao_referencia": "pessoa:lxxviii:casulo:2",
+          "abertura": "Fenn pede que Kirr continue fábula; outro participante prefere parar.",
+          "informacao_descobrivel_condicional": "Participação não é compromisso.",
+          "pressao_se_houver": "Narrador exige final único.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:casulo:2:1",
+              "acao": "Aceitar pausa",
+              "consequencia_possivel": "manter autonomia.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:casulo:2:2",
+              "acao": "Criar final próprio marcado como ficção",
+              "consequencia_possivel": "não impor versão.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:casulo:2:3",
+              "acao": "Escolher companhia silenciosa",
+              "consequencia_possivel": "encerrar.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhum consenso ou aprendizagem obrigatória.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxii:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "continuidade": "comunidade:lxxviii:pupilas",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxii:pupilas:1",
+          "nome": "Grik Bolha-de-Pergunta",
+          "identidade": "Kuo-Toa candidato, contador de anedotas",
+          "objetivo": "Encontrar quem ria sem discutir facção.",
+          "maneirismo": "Anuncia quando inventa história.",
+          "contradicao": "Provoca mesmo sem audiência interessada.",
+          "idade": null,
+          "origem": null,
+          "rota_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:pupilas:1",
+          "nome": "Klu Bolha-de-Causo",
+          "referencia": "comunidade:lxxviii:pupilas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:pupilas:2",
+          "nome": "Vesha Olho-de-Riso",
+          "referencia": "comunidade:lxxviii:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "encontros": [
+        {
+          "id": "encontro:lxxxii:pupilas:1",
+          "nome": "O milagre do chapéu perdido",
+          "tom": "humor",
+          "referencia": "pessoa:lxxviii:pupilas:1",
+          "referencia_nome": "Klu Bolha-de-Causo",
+          "visitante": "pessoa:lxxxii:pupilas:1",
+          "anfitriao_referencia": "pessoa:lxxviii:pupilas:1",
+          "abertura": "Grik e Klu inventam fábula de concha que quer chapéu; ouvinte declara revelação.",
+          "informacao_descobrivel_condicional": "História é ficção, não prodígio.",
+          "pressao_se_houver": "Humor ameaça virar acusação.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:pupilas:1:1",
+              "acao": "Esclarecer ficção",
+              "consequencia_possivel": "não validar revelação.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:pupilas:1:2",
+              "acao": "Consultar plateia",
+              "consequencia_possivel": "respeitar crença e risco.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:pupilas:1:3",
+              "acao": "Encerrar anedota",
+              "consequencia_possivel": "evitar disputa compulsória.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma vontade de Daegon estabelecida.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "encontro:lxxxii:pupilas:2",
+          "nome": "A pergunta com três respostas",
+          "tom": "contato",
+          "referencia": "pessoa:lxxviii:pupilas:2",
+          "referencia_nome": "Vesha Olho-de-Riso",
+          "visitante": "pessoa:lxxxii:pupilas:1",
+          "anfitriao_referencia": "pessoa:lxxviii:pupilas:2",
+          "abertura": "Grik pede resposta absurda a Vesha; alguém tenta classificar respostas por facção.",
+          "informacao_descobrivel_condicional": "Respostas são brincadeira, não confissão.",
+          "pressao_se_houver": "Participante teme denúncia.",
+          "alternativas": [
+            {
+              "id": "escolha:lxxxii:pupilas:2:1",
+              "acao": "Separar jogo e testemunho",
+              "consequencia_possivel": "proteger silêncio.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:pupilas:2:2",
+              "acao": "Inventar pergunta neutra",
+              "consequencia_possivel": "manter humor.",
+              "ocorreu": false
+            },
+            {
+              "id": "escolha:lxxxii:pupilas:2:3",
+              "acao": "Terminar encontro",
+              "consequencia_possivel": "dispensar identificação religiosa.",
+              "ocorreu": false
+            }
+          ],
+          "fecho_possivel": "Nenhuma denúncia ou captura confirmada.",
+          "ocorreu": false,
+          "desfecho": null,
+          "local_exato": null,
+          "rota_confirmada": false,
+          "primeiro_contato_historico_confirmado": false,
+          "recompensa_mecanica": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxxii:1",
+      "regra": "Começar pela intenção de quem chega, não pela raça."
+    },
+    {
+      "id": "principio:lxxxii:2",
+      "regra": "Dar aos anfitriões desejos próprios e direito de recusa."
+    },
+    {
+      "id": "principio:lxxxii:3",
+      "regra": "Não confundir desconhecimento do visitante com primeiro contato histórico."
+    },
+    {
+      "id": "principio:lxxxii:4",
+      "regra": "Oferecer informação descobrível sem entregar segredos do mestre."
+    },
+    {
+      "id": "principio:lxxxii:5",
+      "regra": "Manter a consequência vinculada à ação escolhida, sem desfecho obrigatório."
+    },
+    {
+      "id": "principio:lxxxii:6",
+      "regra": "Aceitar silêncio, repouso e humor como resolução completa."
+    },
+    {
+      "id": "principio:lxxxii:7",
+      "regra": "Não exigir luta, teste, pagamento, loot ou recompensa."
+    },
+    {
+      "id": "principio:lxxxii:8",
+      "regra": "Não converter semelhança visual em língua, mapa, culpa ou consentimento."
+    },
+    {
+      "id": "principio:lxxxii:9",
+      "regra": "Verificar ambiente e compatibilidade antes de presumir alimento, objeto ou encontro físico."
+    },
+    {
+      "id": "principio:lxxxii:10",
+      "regra": "Separar acolhimento de lealdade, dívida e absolvição."
+    },
+    {
+      "id": "principio:lxxxii:11",
+      "regra": "Não instituir rotas, alianças, cultos ou mercados por uma visita."
+    },
+    {
+      "id": "principio:lxxxii:12",
+      "regra": "Registrar ocorrido somente quando uma campanha decidir."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxxii:1",
+      "pergunta": "Quem chega e o que realmente deseja?"
+    },
+    {
+      "id": "checagem:lxxxii:2",
+      "pergunta": "Por que os anfitriões querem ou não receber a pessoa?"
+    },
+    {
+      "id": "checagem:lxxxii:3",
+      "pergunta": "Que circunstância precisa ser estabelecida para o encontro começar?"
+    },
+    {
+      "id": "checagem:lxxxii:4",
+      "pergunta": "O que é observável, e o que é interpretação?"
+    },
+    {
+      "id": "checagem:lxxxii:5",
+      "pergunta": "Qual informação pode ser revelada com segurança?"
+    },
+    {
+      "id": "checagem:lxxxii:6",
+      "pergunta": "Que alternativa permite simplesmente recusar ou sair?"
+    },
+    {
+      "id": "checagem:lxxxii:7",
+      "pergunta": "Qual mudança resulta de cada escolha, se realizada?"
+    },
+    {
+      "id": "checagem:lxxxii:8",
+      "pergunta": "Que fatos devem ficar para a campanha decidir?"
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente.",
+    "Preparações, ingredientes e costumes são ficcionais e condicionais, não receitas executáveis nem orientação de segurança alimentar.",
+    "Não confirmar cultivo, pesca, coleta, água, estoque, cozinha, combustível, forno, fermentação, conservação, validade ou comércio.",
+    "Não atribuir metabolismo, paladar, digestão, fome, tolerância, nutrição ou comestibilidade a povos pela aparência.",
+    "Não consumir ou coletar seres sapientes, partes de corpos, possíveis descendentes, substratos ou organismos desconhecidos; consulta não substitui verificação de adequação.",
+    "Nenhuma refeição, preparo, ingestão, doença, festa, colheita ou transação ocorreu retroativamente; nenhum ingrediente ou efeito homologado.",
+    "Os encontros são módulos condicionais, não cronologia, primeiro contato histórico, viagem ou visita confirmada.",
+    "Visitantes inéditos não têm local de origem, itinerário, distância, autorização de entrada ou destino confirmados.",
+    "As informações descobríveis são premissas internas de cada cena se selecionada, não fatos anteriores de campanha.",
+    "Nenhuma alternativa, consequência, troca, refeição, confronto, recompensa, pacto ou relação ocorreu retroativamente.",
+    "Não presumir ambiente acessível, capacidade sensorial, idioma, respiração, dieta ou compatibilidade física entre povos."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXXIII sugerido: O que o povo teme — aprofundar superstições, lendas locais, medos cotidianos, assombrações alegadas, explicações conflitantes e investigações jogáveis, distinguindo rumor, criatura proposta, crença e fato confirmado."
+}
