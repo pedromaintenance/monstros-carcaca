@@ -1,0 +1,4372 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo97:o-que-o-povo-transporta",
+  "titulo": "Ciclo XCVII — O que o povo transporta",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "fontes": [
+    "data/propostas/o-que-o-povo-reaproveita-ciclo96.json",
+    "data/propostas/o-que-o-povo-transforma-ciclo95.json",
+    "data/propostas/o-que-o-povo-precisa-ciclo94.json"
+  ],
+  "criterio": "Fluxos logísticos funcionais com unidades candidatas, preparação, consolidação, transferência, recebimento e retorno ou revisão; sem rotas ou operações confirmadas.",
+  "totais": {
+    "comunidades": 16,
+    "fluxos": 32,
+    "fluxos_materiais": 25,
+    "fluxos_informacionais": 7,
+    "unidades_candidatas": 32,
+    "etapas": 128,
+    "retornos_materiais": 25,
+    "revisoes_informacionais": 7,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 32,
+    "comparacoes": 8,
+    "ganchos": 32,
+    "alternativas_narrativas": 96,
+    "testes": 10,
+    "entregas_confirmadas": 0,
+    "rotas_confirmadas": 0
+  },
+  "modelo_logistico_experimental": {
+    "versao": "0.1",
+    "regras": [
+      "Sem autorização, não preparar.",
+      "Identidade e condição ou validade desconhecidas: manter pendente.",
+      "Meio não avaliado: avaliar alternativa local.",
+      "Sem aceite de guarda: aguardar responsável.",
+      "Condições avaliadas sem transferência ocorrida: apenas candidata.",
+      "Transferida sem recebimento: confirmar recebimento.",
+      "Recebimento não conforme: segregar material ou restringir informação e avaliar.",
+      "Recebimento conforme não satisfaz automaticamente a demanda.",
+      "Atendimento apenas com critério original verificado em cena."
+    ],
+    "casos_de_teste": [
+      {
+        "nome": "Sem autorização",
+        "entrada": {
+          "autorizacao": false,
+          "identidade": true,
+          "condicao": true,
+          "meio": true,
+          "recebedor": true,
+          "transferida": true,
+          "recebida": true,
+          "conforme": true,
+          "demanda": true
+        },
+        "esperado": "nao_preparar",
+        "resultado": "nao_preparar",
+        "passou": true
+      },
+      {
+        "nome": "Identidade desconhecida",
+        "entrada": {
+          "autorizacao": true,
+          "identidade": false,
+          "condicao": true,
+          "meio": true,
+          "recebedor": true,
+          "transferida": true,
+          "recebida": true,
+          "conforme": true,
+          "demanda": true
+        },
+        "esperado": "manter_pendente",
+        "resultado": "manter_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Condição pendente",
+        "entrada": {
+          "autorizacao": true,
+          "identidade": true,
+          "condicao": false,
+          "meio": true,
+          "recebedor": true,
+          "transferida": true,
+          "recebida": true,
+          "conforme": true,
+          "demanda": true
+        },
+        "esperado": "manter_pendente",
+        "resultado": "manter_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Meio indefinido",
+        "entrada": {
+          "autorizacao": true,
+          "identidade": true,
+          "condicao": true,
+          "meio": false,
+          "recebedor": true,
+          "transferida": true,
+          "recebida": true,
+          "conforme": true,
+          "demanda": true
+        },
+        "esperado": "avaliar_alternativa_local",
+        "resultado": "avaliar_alternativa_local",
+        "passou": true
+      },
+      {
+        "nome": "Sem aceite de guarda",
+        "entrada": {
+          "autorizacao": true,
+          "identidade": true,
+          "condicao": true,
+          "meio": true,
+          "recebedor": false,
+          "transferida": true,
+          "recebida": true,
+          "conforme": true,
+          "demanda": true
+        },
+        "esperado": "aguardar_aceite_de_guarda",
+        "resultado": "aguardar_aceite_de_guarda",
+        "passou": true
+      },
+      {
+        "nome": "Preparado não é enviado",
+        "entrada": {
+          "autorizacao": true,
+          "identidade": true,
+          "condicao": true,
+          "meio": true,
+          "recebedor": true,
+          "transferida": false,
+          "recebida": false,
+          "conforme": true,
+          "demanda": true
+        },
+        "esperado": "transferencia_candidata",
+        "resultado": "transferencia_candidata",
+        "passou": true
+      },
+      {
+        "nome": "Enviado não é recebido",
+        "entrada": {
+          "autorizacao": true,
+          "identidade": true,
+          "condicao": true,
+          "meio": true,
+          "recebedor": true,
+          "transferida": true,
+          "recebida": false,
+          "conforme": true,
+          "demanda": true
+        },
+        "esperado": "confirmar_recebimento",
+        "resultado": "confirmar_recebimento",
+        "passou": true
+      },
+      {
+        "nome": "Recebimento não conforme",
+        "entrada": {
+          "autorizacao": true,
+          "identidade": true,
+          "condicao": true,
+          "meio": true,
+          "recebedor": true,
+          "transferida": true,
+          "recebida": true,
+          "conforme": false,
+          "demanda": true
+        },
+        "esperado": "segregar_ou_restringir_e_avaliar",
+        "resultado": "segregar_ou_restringir_e_avaliar",
+        "passou": true
+      },
+      {
+        "nome": "Recebido sem satisfazer demanda",
+        "entrada": {
+          "autorizacao": true,
+          "identidade": true,
+          "condicao": true,
+          "meio": true,
+          "recebedor": true,
+          "transferida": true,
+          "recebida": true,
+          "conforme": true,
+          "demanda": false
+        },
+        "esperado": "recebida_demanda_aberta",
+        "resultado": "recebida_demanda_aberta",
+        "passou": true
+      },
+      {
+        "nome": "Atendimento verificado em cenário sintético",
+        "entrada": {
+          "autorizacao": true,
+          "identidade": true,
+          "condicao": true,
+          "meio": true,
+          "recebedor": true,
+          "transferida": true,
+          "recebida": true,
+          "conforme": true,
+          "demanda": true
+        },
+        "esperado": "atendimento_verificado_no_cenario",
+        "resultado": "atendimento_verificado_no_cenario",
+        "passou": true
+      }
+    ]
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:xcvii:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "continuidade": "comunidade:xcvi:corujas",
+      "referencia_producao": "comunidade:xcv:corujas",
+      "referencia_demandas": "comunidade:xciv:corujas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:corujas:1",
+          "nome": "Deni Asa-de-Carga",
+          "identidade": "Gnoma das rochas, organizadora de remessas (proposta)",
+          "maneirismo": "Desenha asas nas etiquetas.",
+          "objetivo": "Priorizar peças de aprendizes.",
+          "contradicao": "Adora caixas complexas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:corujas:1",
+          "nome": "Nix Asa-de-Retalho",
+          "referencia": "comunidade:xcvi:corujas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:corujas:1",
+          "nome": "Nero Bico-de-Gabarito",
+          "referencia": "comunidade:xcv:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:corujas:1",
+          "nome": "As caixas das asas partidas",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:corujas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:corujas:1",
+            "circuito_nome": "Asas de segunda montagem",
+            "cadeia_id": "cadeia:xcv:corujas:1",
+            "saida_id": "resultado:xcv:corujas:1:3",
+            "demanda_id": "demanda:xciv:corujas:1",
+            "demanda_nome": "Uma bancada para mãos pequenas",
+            "oferta_id": "oferta:xciii:corujas:1",
+            "modelo_id": "objeto:xcii:corujas:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:corujas:1",
+            "nome": "Caixa de aparas com divisórias candidatas",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:corujas:1",
+            "conteudo_candidato": "Aparas candidatas de bancada e ferragens retiradas",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Preparador de bancada",
+          "destino_funcional": "Artífice de maquetes",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:corujas:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Preparador de bancada",
+              "acao": "Separar madeira e ferragens por condição.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corujas:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Deni Asa-de-Carga",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corujas:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Deni Asa-de-Carga",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corujas:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Artífice de maquetes",
+              "acao": "Conferir origem e finalidade de cada grupo.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Patrono quer misturar aparas avaliadas e pendentes.",
+          "alternativa_sem_transferencia": "Preparar maquete no local autorizado.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:corujas:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar sobras à guarda responsável por condição.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:corujas:1",
+            "situacao": "Uma caixa contém desenho de bancada que ninguém encomendou.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuário e artífice aceitam solução efetivamente avaliada.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:corujas:2",
+          "nome": "O puxador que volta sozinho",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:corujas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:corujas:2",
+            "circuito_nome": "O puxador sem gaveta",
+            "cadeia_id": "cadeia:xcv:corujas:2",
+            "saida_id": "resultado:xcv:corujas:2:3",
+            "demanda_id": "demanda:xciv:corujas:2",
+            "demanda_nome": "O gaveteiro que não fecha",
+            "oferta_id": "oferta:xciii:corujas:2",
+            "modelo_id": "objeto:xcii:corujas:1:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:corujas:2",
+            "nome": "Estojo de componentes identificado",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:corujas:2",
+            "conteudo_candidato": "Puxadores e componentes de gaveteiro autorizado",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Responsável pelo gaveteiro",
+          "destino_funcional": "Reparador autorizado",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:corujas:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Responsável pelo gaveteiro",
+              "acao": "Identificar componente sem registrar conteúdo privado.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corujas:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Deni Asa-de-Carga",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corujas:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Deni Asa-de-Carga",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corujas:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Reparador autorizado",
+              "acao": "Conferir identidade e manter pendência até avaliação.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Etiqueta de pronta contradiz condição registrada.",
+          "alternativa_sem_transferencia": "Avaliar no local sem movimentar guarda.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:corujas:2",
+            "tipo": "logistica_reversa",
+            "acao": "Devolver componente avaliado ou segregar rejeitado.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:corujas:2",
+            "situacao": "Dois puxadores iguais têm etiquetas trocadas.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Responsável confirma reparo ou alternativa que conserva função.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "continuidade": "comunidade:xcvi:toldas",
+      "referencia_producao": "comunidade:xcv:toldas",
+      "referencia_demandas": "comunidade:xciv:toldas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:toldas:1",
+          "nome": "Luma Trama-de-Fardo",
+          "identidade": "Goblin organizadora de volumes têxteis (proposta)",
+          "maneirismo": "Dobra amostras antes de anotar.",
+          "objetivo": "Fazer materiais de partilha chegarem a quem necessita.",
+          "contradicao": "Confunde beleza e adequação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:toldas:1",
+          "nome": "Tana Trama-de-Retorno",
+          "referencia": "comunidade:xcvi:toldas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:toldas:1",
+          "nome": "Lena Retalho-de-Trama",
+          "referencia": "comunidade:xcv:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:toldas:1",
+          "nome": "Cestos de fibras separadas",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:toldas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:toldas:1",
+            "circuito_nome": "O cesto que ganha outra borda",
+            "cadeia_id": "cadeia:xcv:toldas:1",
+            "saida_id": "resultado:xcv:toldas:1:3",
+            "demanda_id": "demanda:xciv:toldas:1",
+            "demanda_nome": "Um cesto para cada escolha",
+            "oferta_id": "oferta:xciii:toldas:1",
+            "modelo_id": "objeto:xcii:toldas:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:toldas:1",
+            "nome": "Feixe de fibras ou cesto candidato",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:toldas:1",
+            "conteudo_candidato": "Fibras remanescentes e borda de cesto autorizado",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Trançadeira",
+          "destino_funcional": "Organizador de partilha",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:toldas:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Trançadeira",
+              "acao": "Agrupar fibras por origem e finalidade, separar rejeitadas.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:toldas:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Luma Trama-de-Fardo",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:toldas:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Luma Trama-de-Fardo",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:toldas:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Organizador de partilha",
+              "acao": "Conferir integridade e destino não alimentar quando aplicável.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Doador reserva volume aos parentes.",
+          "alternativa_sem_transferencia": "Preparar trama no local do material autorizado.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:toldas:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar recipiente e sobras avaliadas por acordo.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:toldas:1",
+            "situacao": "Etiqueta de doação disputa espaço com etiqueta de propriedade.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuários aceitam separação e recursos verificados.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:toldas:2",
+          "nome": "O fardo sem genealogia",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:toldas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:toldas:2",
+            "circuito_nome": "Retalho sem sobrenome",
+            "cadeia_id": "cadeia:xcv:toldas:2",
+            "saida_id": "resultado:xcv:toldas:2:3",
+            "demanda_id": "demanda:xciv:toldas:2",
+            "demanda_nome": "O remendo que ninguém reconhece",
+            "oferta_id": "oferta:xciii:toldas:2",
+            "modelo_id": "objeto:xcii:toldas:1:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:toldas:2",
+            "nome": "Invólucro têxtil de remendos",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:toldas:2",
+            "conteudo_candidato": "Retalhos de reparo autorizado",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Remendadora",
+          "destino_funcional": "Usuária autorizada",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:toldas:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Remendadora",
+              "acao": "Identificar por código de trabalho sem sobrenome obrigatório.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:toldas:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Luma Trama-de-Fardo",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:toldas:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Luma Trama-de-Fardo",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:toldas:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Usuária autorizada",
+              "acao": "Confirmar autorização e compatibilidade.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Comprador exige história dos tecidos.",
+          "alternativa_sem_transferencia": "Levar apenas amostra autorizada ou reparar localmente.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:toldas:2",
+            "tipo": "logistica_reversa",
+            "acao": "Devolver retalhos ao titular ou segregar.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:toldas:2",
+            "situacao": "Motivo do tecido identifica alguém que prefere não ser exposto.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Reparo avaliado e aceito, sem identidade divulgada.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "continuidade": "comunidade:xcvi:no",
+      "referencia_producao": "comunidade:xcv:no",
+      "referencia_demandas": "comunidade:xciv:no",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:no:1",
+          "nome": "Davi Nó-de-Caixa",
+          "identidade": "Humano organizador de módulos (proposta)",
+          "maneirismo": "Prefere etiquetas substituíveis.",
+          "objetivo": "Consolidar remessas sem criar dívida.",
+          "contradicao": "Agrupa volumes incompatíveis.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:no:1",
+          "nome": "Jari Ponta-de-Retorno",
+          "referencia": "comunidade:xcvi:no",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:no:1",
+          "nome": "Pera Nó-de-Medida",
+          "referencia": "comunidade:xcv:no",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:no:1",
+          "nome": "Módulos sem dono de passagem",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:no:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:no:1",
+            "circuito_nome": "Mostruário que muda de forma",
+            "cadeia_id": "cadeia:xcv:no:1",
+            "saida_id": "resultado:xcv:no:1:3",
+            "demanda_id": "demanda:xciv:no:1",
+            "demanda_nome": "Espaço para as mãos anônimas",
+            "oferta_id": "oferta:xciii:no:1",
+            "modelo_id": "objeto:xcii:no:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:no:1",
+            "nome": "Conjunto de painéis independentes",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:no:1",
+            "conteudo_candidato": "Módulos de exposição desocupados com autorização",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Responsável pela exposição",
+          "destino_funcional": "Montador autorizado",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:no:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Responsável pela exposição",
+              "acao": "Separar painéis por montagem, condição e autorização.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:no:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Davi Nó-de-Caixa",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:no:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Davi Nó-de-Caixa",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:no:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Montador autorizado",
+              "acao": "Conferir painéis e usos aceitos pelos autores.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Credor tenta reter módulo comum como garantia.",
+          "alternativa_sem_transferencia": "Reconfigurar exposição no local.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:no:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar módulos desocupados à guarda acordada.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:no:1",
+            "situacao": "Credor apresenta lista de caixas como título de propriedade.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autores controlam exposição e suporte é avaliado.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:no:2",
+          "nome": "A ordem que acompanha a bancada",
+          "tipo": "informacao",
+          "organizador_candidato": "pessoa:xcvii:no:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:no:2",
+            "circuito_nome": "A fila que se reescreve",
+            "cadeia_id": "cadeia:xcv:no:2",
+            "saida_id": "resultado:xcv:no:2:3",
+            "demanda_id": "demanda:xciv:no:2",
+            "demanda_nome": "A oficina sem fila infinita",
+            "oferta_id": "oferta:xciii:no:3",
+            "modelo_id": "objeto:xcii:no:2:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:no:2",
+            "nome": "Registro de versão em meio indefinido",
+            "tipo": "unidade_informacional_candidata",
+            "referencia_recurso": "recurso:xcvi:no:2",
+            "conteudo_candidato": "Plano autorizado de uso de bancada",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Organizador de trabalho",
+          "destino_funcional": "Trabalhadores participantes",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:no:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Organizador de trabalho",
+              "acao": "Transmitir versão autorizada sem cadastro de devedores.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:no:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Davi Nó-de-Caixa",
+              "acao": "Agrupar somente versões e permissões compatíveis.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:no:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Davi Nó-de-Caixa",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:no:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Trabalhadores participantes",
+              "acao": "Confirmar versão, destinatário e recebimento.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Fornecedor exige solicitações privadas integrais.",
+          "alternativa_sem_transferencia": "Discutir plano diretamente em meio consentido.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:no:2",
+            "tipo": "controle_de_versao",
+            "acao": "Restringir versão desatualizada conforme autorização.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:no:2",
+            "situacao": "Dois grupos recebem versões incompatíveis da ordem de uso.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Acordo aceito; conflitos remanescentes explícitos.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "continuidade": "comunidade:xcvi:gemas",
+      "referencia_producao": "comunidade:xcv:gemas",
+      "referencia_demandas": "comunidade:xciv:gemas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:gemas:1",
+          "nome": "Oru Faceta-de-Volume",
+          "identidade": "Svirfneblin organizador de materiais (proposta)",
+          "maneirismo": "Desenha cada face do recipiente.",
+          "objetivo": "Distinguir ornamento e minério.",
+          "contradicao": "Insiste em embalagens poligonais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:gemas:1",
+          "nome": "Vira Faceta-de-Resto",
+          "referencia": "comunidade:xcvi:gemas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:gemas:1",
+          "nome": "Dera Faceta-de-Gabarito",
+          "referencia": "comunidade:xcv:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:gemas:1",
+          "nome": "As facetas em compartimentos",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:gemas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:gemas:1",
+            "circuito_nome": "Faceta de uma segunda mesa",
+            "cadeia_id": "cadeia:xcv:gemas:1",
+            "saida_id": "resultado:xcv:gemas:1:3",
+            "demanda_id": "demanda:xciv:gemas:1",
+            "demanda_nome": "A mesa que cabe no desenho",
+            "oferta_id": "oferta:xciii:gemas:1",
+            "modelo_id": "objeto:xcii:gemas:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:gemas:1",
+            "nome": "Bandeja compartimentada candidata",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:gemas:1",
+            "conteudo_candidato": "Fragmentos inertes de superfícies e acabamentos candidatos",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Preparador de superfícies",
+          "destino_funcional": "Modelador",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:gemas:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Preparador de superfícies",
+              "acao": "Separar fragmentos inertes por condição e finalidade.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:gemas:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Oru Faceta-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:gemas:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Oru Faceta-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:gemas:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Modelador",
+              "acao": "Conferir origem e integridade, avaliar novo uso.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Negociante mistura fragmentos e supostas gemas.",
+          "alternativa_sem_transferencia": "Usar desenho ou amostra local autorizada.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:gemas:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar fragmentos não aceitos à triagem.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:gemas:1",
+            "situacao": "Amostra comum recebe marca de gema preciosa.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuário e responsável aprovam solução avaliada.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:gemas:2",
+          "nome": "A escultura sem promessa de luz",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:gemas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:gemas:2",
+            "circuito_nome": "A lanterna que vira escultura",
+            "cadeia_id": "cadeia:xcv:gemas:2",
+            "saida_id": "resultado:xcv:gemas:2:3",
+            "demanda_id": "demanda:xciv:gemas:2",
+            "demanda_nome": "O brilho que não se compra",
+            "oferta_id": "oferta:xciii:gemas:3",
+            "modelo_id": "objeto:xcii:gemas:2:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:gemas:2",
+            "nome": "Invólucro rígido conceitual",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:gemas:2",
+            "conteudo_candidato": "Corpo ornamental da faceta pálida, caso existente",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Ornamentista",
+          "destino_funcional": "Responsável pela mostra",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:gemas:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Ornamentista",
+              "acao": "Avaliar suporte para acabamento, sem prometer proteção.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:gemas:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Oru Faceta-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:gemas:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Oru Faceta-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:gemas:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Responsável pela mostra",
+              "acao": "Confirmar condição e descrição ornamental.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Cliente exige equipamento luminoso funcional.",
+          "alternativa_sem_transferencia": "Apresentar maquete ou desenho autorizado.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:gemas:2",
+            "tipo": "logistica_reversa",
+            "acao": "Devolver corpo ornamental não aceito para avaliação.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:gemas:2",
+            "situacao": "Destinatário preparou exposição dependente de luz inexistente.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autores e público apreciam obra em meio verificado, sem brilho inventado.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:raizes",
+      "nome": "Oratório das Raízes Sem Nome",
+      "setor": "Ironwood",
+      "povos_propostos": "Elfos, fadas, gnomos e criaturas vegetais sapientes propostas",
+      "continuidade": "comunidade:xcvi:raizes",
+      "referencia_producao": "comunidade:xcv:raizes",
+      "referencia_demandas": "comunidade:xciv:raizes",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:raizes:1",
+          "nome": "Fara Folha-de-Feixe",
+          "identidade": "Elfa coordenadora de materiais inertes (proposta)",
+          "maneirismo": "Pergunta a origem antes do volume.",
+          "objetivo": "Evitar extração para suprir remessas.",
+          "contradicao": "Prefere recusar a investigar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:raizes:1",
+          "nome": "Neri Folha-de-Reparo",
+          "referencia": "comunidade:xcvi:raizes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:raizes:1",
+          "nome": "Eri Raiz-de-Molde",
+          "referencia": "comunidade:xcv:raizes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:raizes:1",
+          "nome": "O feixe que não corta raízes",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:raizes:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:raizes:1",
+            "circuito_nome": "A madeira que já teve uma vida",
+            "cadeia_id": "cadeia:xcv:raizes:1",
+            "saida_id": "resultado:xcv:raizes:1:3",
+            "demanda_id": "demanda:xciv:raizes:1",
+            "demanda_nome": "A raiz que não precisa morrer",
+            "oferta_id": "oferta:xciii:raizes:1",
+            "modelo_id": "objeto:xcii:raizes:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:raizes:1",
+            "nome": "Feixe de madeira inerte avaliada",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:raizes:1",
+            "conteudo_candidato": "Aparas de madeira de origem verificada, se houver",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Responsável pela origem",
+          "destino_funcional": "Artesã de suportes",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:raizes:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Responsável pela origem",
+              "acao": "Identificar origem e segregar material desconhecido.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:raizes:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Fara Folha-de-Feixe",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:raizes:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Fara Folha-de-Feixe",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:raizes:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Artesã de suportes",
+              "acao": "Confirmar origem verificável e adequação.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Patrono oferece matéria viva.",
+          "alternativa_sem_transferencia": "Reusar suporte autorizado ou redesenhar.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:raizes:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar aparas não usadas à guarda avaliada.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:raizes:1",
+            "situacao": "Proposta inclui ramo de origem obscura.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Solução compatível e origem verificadas, nenhum organismo incorporado.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:raizes:2",
+          "nome": "O apoio que viaja por escolha",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:raizes:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:raizes:2",
+            "circuito_nome": "A almofada de outra forma",
+            "cadeia_id": "cadeia:xcv:raizes:2",
+            "saida_id": "resultado:xcv:raizes:2:3",
+            "demanda_id": "demanda:xciv:raizes:2",
+            "demanda_nome": "Descanso em outra forma",
+            "oferta_id": "oferta:xciii:raizes:3",
+            "modelo_id": "objeto:xcii:raizes:2:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:raizes:2",
+            "nome": "Invólucro de tecido e enchimento",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:raizes:2",
+            "conteudo_candidato": "Tecido ou enchimento autorizado de apoio de repouso",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Responsável pelo apoio",
+          "destino_funcional": "Pessoa interessada e adaptador",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:raizes:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Responsável pelo apoio",
+              "acao": "Separar material avaliado e pendente, sem presumir higiene.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:raizes:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Fara Folha-de-Feixe",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:raizes:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Fara Folha-de-Feixe",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:raizes:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Pessoa interessada e adaptador",
+              "acao": "Confirmar preferência, condição e compatibilidade.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Anfitrião exige aceitação sem consulta.",
+          "alternativa_sem_transferencia": "Avaliar apoio local ou optar por nenhum.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:raizes:2",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar material recusado sem impor uso.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:raizes:2",
+            "situacao": "Destinatário prefere outra forma de repouso.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Pessoa aceita opção adequada após verificação.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "continuidade": "comunidade:xcvi:velorio",
+      "referencia_producao": "comunidade:xcv:velorio",
+      "referencia_demandas": "comunidade:xciv:velorio",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:velorio:1",
+          "nome": "Tera Fivela-de-Caixa",
+          "identidade": "Morta-viva consciente, organizadora de exposições (proposta)",
+          "maneirismo": "Reserva espaço para título futuro.",
+          "objetivo": "Circular obras sem aprisionar autores a biografias.",
+          "contradicao": "Protege molduras demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:velorio:1",
+          "nome": "Ivo Fivela-de-Retorno",
+          "referencia": "comunidade:xcvi:velorio",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:velorio:1",
+          "nome": "Maro Fivela-de-Molde",
+          "referencia": "comunidade:xcv:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:velorio:1",
+          "nome": "As molduras dos dias seguintes",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:velorio:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:velorio:1",
+            "circuito_nome": "Moldura de um novo amanhã",
+            "cadeia_id": "cadeia:xcv:velorio:1",
+            "saida_id": "resultado:xcv:velorio:1:3",
+            "demanda_id": "demanda:xciv:velorio:1",
+            "demanda_nome": "Uma moldura para depois",
+            "oferta_id": "oferta:xciii:velorio:2",
+            "modelo_id": "objeto:xcii:velorio:2:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:velorio:1",
+            "nome": "Suporte de bordas independentes",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:velorio:1",
+            "conteudo_candidato": "Bordas de molduras autorizadas",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Restaurador",
+          "destino_funcional": "Autor ou montador autorizado",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:velorio:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Restaurador",
+              "acao": "Separar bordas de imagem e preservar autorização.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:velorio:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Tera Fivela-de-Caixa",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:velorio:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Tera Fivela-de-Caixa",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:velorio:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Autor ou montador autorizado",
+              "acao": "Conferir encaixe, condição e autorização de exposição.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Colecionador exige retrato privado.",
+          "alternativa_sem_transferencia": "Enviar desenho autorizado ou exibir sem moldura.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:velorio:1",
+            "tipo": "logistica_reversa",
+            "acao": "Devolver moldura sem reter obra.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:velorio:1",
+            "situacao": "Moldura vazia é interpretada como evidência de furto.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Reno escolhe meio compatível e mantém controle da obra.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:velorio:2",
+          "nome": "A mostra que muda de lista",
+          "tipo": "informacao",
+          "organizador_candidato": "pessoa:xcvii:velorio:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:velorio:2",
+            "circuito_nome": "O programa que pode esquecer",
+            "cadeia_id": "cadeia:xcv:velorio:2",
+            "saida_id": "resultado:xcv:velorio:2:3",
+            "demanda_id": "demanda:xciv:velorio:2",
+            "demanda_nome": "A mostra de quem mudou de ideia",
+            "oferta_id": "oferta:xciii:velorio:3",
+            "modelo_id": "objeto:xcii:velorio:2:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:velorio:2",
+            "nome": "Lista autorizada em meio indefinido",
+            "tipo": "unidade_informacional_candidata",
+            "referencia_recurso": "recurso:xcvi:velorio:2",
+            "conteudo_candidato": "Seleção consentida de uma mostra",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Curador",
+          "destino_funcional": "Responsável pela apresentação",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:velorio:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Curador",
+              "acao": "Compartilhar versão vigente, retirar obras revogadas.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:velorio:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Tera Fivela-de-Caixa",
+              "acao": "Agrupar somente versões e permissões compatíveis.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:velorio:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Tera Fivela-de-Caixa",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:velorio:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Responsável pela apresentação",
+              "acao": "Confirmar lista e autorização por obra.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Patrono insiste em obra retirada.",
+          "alternativa_sem_transferencia": "Reconfirmar seleção diretamente com autores.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:velorio:2",
+            "tipo": "controle_de_versao",
+            "acao": "Restringir circulação de versão antiga.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:velorio:2",
+            "situacao": "Obra retirada aparece em lista desatualizada.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autores aprovam seleção e meio; retiradas respeitadas.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "Costa Sul",
+      "povos_propostos": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+      "continuidade": "comunidade:xcvi:sobrenomes",
+      "referencia_producao": "comunidade:xcv:sobrenomes",
+      "referencia_demandas": "comunidade:xciv:sobrenomes",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:sobrenomes:1",
+          "nome": "Dora Dois-Fardos",
+          "identidade": "Orc organizadora de pertences (proposta)",
+          "maneirismo": "Separa as duas bordas de cada encomenda.",
+          "objetivo": "Preservar bens comuns.",
+          "contradicao": "Organiza por simetria demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:sobrenomes:1",
+          "nome": "Bara Dois-Remendos",
+          "referencia": "comunidade:xcvi:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:sobrenomes:1",
+          "nome": "Daro Dois-Gabaritos",
+          "referencia": "comunidade:xcv:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:sobrenomes:1",
+          "nome": "Duas bordas em volumes distintos",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:sobrenomes:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:sobrenomes:1",
+            "circuito_nome": "Bordas que sobrevivem à mesa",
+            "cadeia_id": "cadeia:xcv:sobrenomes:1",
+            "saida_id": "resultado:xcv:sobrenomes:1:3",
+            "demanda_id": "demanda:xciv:sobrenomes:1",
+            "demanda_nome": "Duas bordas, uma mesa",
+            "oferta_id": "oferta:xciii:sobrenomes:1",
+            "modelo_id": "objeto:xcii:sobrenomes:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:sobrenomes:1",
+            "nome": "Conjunto de acabamentos identificados",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:sobrenomes:1",
+            "conteudo_candidato": "Acabamentos e encaixes retirados de mesa autorizada",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Artesão de mesa",
+          "destino_funcional": "Responsáveis pelo uso comum",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:sobrenomes:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Artesão de mesa",
+              "acao": "Separar por função e acabamento, não genealogia.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:sobrenomes:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Dora Dois-Fardos",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:sobrenomes:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Dora Dois-Fardos",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:sobrenomes:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Responsáveis pelo uso comum",
+              "acao": "Conferir autorização e compatibilidade.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Família reivindica toda remessa pela contribuição.",
+          "alternativa_sem_transferencia": "Acabamento local sem transferir bens comuns.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:sobrenomes:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar recusados segundo acordo.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:sobrenomes:1",
+            "situacao": "Marca da borda é confundida com título sobre a mesa.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuários aceitam uso e solução avaliada sem definir titularidade.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:sobrenomes:2",
+          "nome": "O estojo que não leva o baú",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:sobrenomes:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:sobrenomes:2",
+            "circuito_nome": "Baú com passado preservado",
+            "cadeia_id": "cadeia:xcv:sobrenomes:2",
+            "saida_id": "resultado:xcv:sobrenomes:2:3",
+            "demanda_id": "demanda:xciv:sobrenomes:2",
+            "demanda_nome": "O brasão que não entrou",
+            "oferta_id": "oferta:xciii:sobrenomes:2",
+            "modelo_id": "objeto:xcii:sobrenomes:1:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:sobrenomes:2",
+            "nome": "Estojo de amostras de acabamento",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:sobrenomes:2",
+            "conteudo_candidato": "Amostras de acabamento de baú particular",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Titular autorizado",
+          "destino_funcional": "Restaurador",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:sobrenomes:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Titular autorizado",
+              "acao": "Levar apenas amostras consentidas, sem abrir baú.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:sobrenomes:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Dora Dois-Fardos",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:sobrenomes:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Dora Dois-Fardos",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:sobrenomes:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Restaurador",
+              "acao": "Confirmar limites e privacidade.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Parente exige incluir pertences privados.",
+          "alternativa_sem_transferencia": "Avaliar exterior no local.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:sobrenomes:2",
+            "tipo": "logistica_reversa",
+            "acao": "Devolver amostras e restringir dados privados.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:sobrenomes:2",
+            "situacao": "Familiar tenta inserir brasão não autorizado.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Titular aprova intervenção ou alternativa; conteúdo privado.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "continuidade": "comunidade:xcvi:limo",
+      "referencia_producao": "comunidade:xcv:limo",
+      "referencia_demandas": "comunidade:xciv:limo",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:limo:1",
+          "nome": "Vrel Voluta-de-Guarda",
+          "identidade": "Abissal marinho organizador de apresentações (proposta)",
+          "maneirismo": "Desenha espirais separadas.",
+          "objetivo": "Circular representações sem prometer travessia.",
+          "contradicao": "Subestima diferenças entre meios.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:limo:1",
+          "nome": "Vorr Voluta-de-Retorno",
+          "referencia": "comunidade:xcvi:limo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:limo:1",
+          "nome": "Aven Voluta-de-Gabarito",
+          "referencia": "comunidade:xcv:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:limo:1",
+          "nome": "A voluta em suporte independente",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:limo:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:limo:1",
+            "circuito_nome": "A espiral que muda de suporte",
+            "cadeia_id": "cadeia:xcv:limo:1",
+            "saida_id": "resultado:xcv:limo:1:3",
+            "demanda_id": "demanda:xciv:limo:1",
+            "demanda_nome": "Uma espiral para a assembleia",
+            "oferta_id": "oferta:xciii:limo:1",
+            "modelo_id": "objeto:xcii:limo:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:limo:1",
+            "nome": "Suporte de representação candidato",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:limo:1",
+            "conteudo_candidato": "Placa inerte autorizada ou maquete de voluta",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Artista de voluta",
+          "destino_funcional": "Organizador de assembleia",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:limo:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Artista de voluta",
+              "acao": "Avaliar meio e manuseio sem presumir vedação ou flutuabilidade.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:limo:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Vrel Voluta-de-Guarda",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:limo:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Vrel Voluta-de-Guarda",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:limo:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Organizador de assembleia",
+              "acao": "Conferir condição e compatibilidade no destino.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Mudança de meio não avaliada.",
+          "alternativa_sem_transferencia": "Apresentar em meio já compatível ou dispensar peça.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:limo:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar suporte sem descarte no mar.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:limo:1",
+            "situacao": "Devoto exige que transporte seja rito.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Participantes aceitam apresentação sem adesão compulsória.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:limo:2",
+          "nome": "A segunda face em outra voz",
+          "tipo": "informacao",
+          "organizador_candidato": "pessoa:xcvii:limo:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:limo:2",
+            "circuito_nome": "A face que pode voltar",
+            "cadeia_id": "cadeia:xcv:limo:2",
+            "saida_id": "resultado:xcv:limo:2:3",
+            "demanda_id": "demanda:xciv:limo:2",
+            "demanda_nome": "A segunda face que falta",
+            "oferta_id": "oferta:xciii:limo:2",
+            "modelo_id": "objeto:xcii:limo:1:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:limo:2",
+            "nome": "Versão em meio expressivo autorizado",
+            "tipo": "unidade_informacional_candidata",
+            "referencia_recurso": "recurso:xcvi:limo:2",
+            "conteudo_candidato": "Versões consentidas de interpretação",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Autor da interpretação",
+          "destino_funcional": "Organizador de apresentação",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:limo:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Autor da interpretação",
+              "acao": "Transmitir versões separadas com atribuição consentida.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:limo:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Vrel Voluta-de-Guarda",
+              "acao": "Agrupar somente versões e permissões compatíveis.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:limo:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Vrel Voluta-de-Guarda",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:limo:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Organizador de apresentação",
+              "acao": "Confirmar vigência das autorizações.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Patrono exige suprimir versão rival.",
+          "alternativa_sem_transferencia": "Apresentações independentes.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:limo:2",
+            "tipo": "controle_de_versao",
+            "acao": "Atualizar versão ou restringir cópia revogada.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:limo:2",
+            "situacao": "Pedem ao mensageiro que invente a versão ausente.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Versões autorizadas apresentadas sem validar verdade sobrenatural.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "continuidade": "comunidade:xcvi:corais",
+      "referencia_producao": "comunidade:xcv:corais",
+      "referencia_demandas": "comunidade:xciv:corais",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:corais:1",
+          "nome": "Sira Ramo-de-Volume",
+          "identidade": "Tritã organizadora de obras inertes (proposta)",
+          "maneirismo": "Deixa centro vazio nas maquetes.",
+          "objetivo": "Evitar extração viva.",
+          "contradicao": "Confunde beleza e estabilidade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:corais:1",
+          "nome": "Neri Ramo-de-Retorno",
+          "referencia": "comunidade:xcvi:corais",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:corais:1",
+          "nome": "Lera Ramo-de-Gabarito",
+          "referencia": "comunidade:xcv:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:corais:1",
+          "nome": "Os ramos que não se quebram por decreto",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:corais:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:corais:1",
+            "circuito_nome": "Ramos inertes de outra mostra",
+            "cadeia_id": "cadeia:xcv:corais:1",
+            "saida_id": "resultado:xcv:corais:1:3",
+            "demanda_id": "demanda:xciv:corais:1",
+            "demanda_nome": "O ramo que basta em desenho",
+            "oferta_id": "oferta:xciii:corais:1",
+            "modelo_id": "objeto:xcii:corais:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:corais:1",
+            "nome": "Conjunto de módulos inertes",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:corais:1",
+            "conteudo_candidato": "Componentes não vivos de composição radial",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Modelador",
+          "destino_funcional": "Montador de mostra",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:corais:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Modelador",
+              "acao": "Separar módulos, avaliar meio e suporte.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corais:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Sira Ramo-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corais:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Sira Ramo-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corais:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Montador de mostra",
+              "acao": "Conferir origem não viva e condição.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Patrono exige coral vivo.",
+          "alternativa_sem_transferencia": "Usar desenho radial sem mover peça.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:corais:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar não aceitos à guarda autorizada.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:corais:1",
+            "situacao": "Oferta de remessa substitui maquete por coral verdadeiro.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Artistas aceitam meio e origem verificados, sem coral vivo.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:corais:2",
+          "nome": "O contorno de volta ao autor",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:corais:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:corais:2",
+            "circuito_nome": "O contorno emprestado",
+            "cadeia_id": "cadeia:xcv:corais:2",
+            "saida_id": "resultado:xcv:corais:2:3",
+            "demanda_id": "demanda:xciv:corais:2",
+            "demanda_nome": "A moldura sem dono de mentira",
+            "oferta_id": "oferta:xciii:corais:3",
+            "modelo_id": "objeto:xcii:corais:2:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:corais:2",
+            "nome": "Invólucro de moldura independente",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:corais:2",
+            "conteudo_candidato": "Moldura independente autorizada para reprodução",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Autor da reprodução",
+          "destino_funcional": "Intermediário autorizado",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:corais:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Autor da reprodução",
+              "acao": "Delimitar guarda temporária e exibição.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corais:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Sira Ramo-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corais:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Sira Ramo-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:corais:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Intermediário autorizado",
+              "acao": "Conferir condição e autorização.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Consignação recusada, intermediário retém suporte.",
+          "alternativa_sem_transferencia": "Exibir diretamente ou cancelar envio.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:corais:2",
+            "tipo": "logistica_reversa",
+            "acao": "Devolver ao responsável se permanência não autorizada.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:corais:2",
+            "situacao": "Moldura recusada aparece como propriedade do vendedor.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autor aceita condições explícitas; eventual entrega só vale se ocorrer.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "continuidade": "comunidade:xcvi:mascaras",
+      "referencia_producao": "comunidade:xcv:mascaras",
+      "referencia_demandas": "comunidade:xciv:mascaras",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:mascaras:1",
+          "nome": "Mera Avesso-de-Fardo",
+          "identidade": "Humana subjugada organizadora de encomendas (proposta)",
+          "maneirismo": "Marca o avesso das amostras.",
+          "objetivo": "Preservar autoria e remuneração.",
+          "contradicao": "Subestima vigilância.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:mascaras:1",
+          "nome": "Ema Avesso-de-Retorno",
+          "referencia": "comunidade:xcvi:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:mascaras:1",
+          "nome": "Nara Avesso-de-Gabarito",
+          "referencia": "comunidade:xcv:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:mascaras:1",
+          "nome": "O fardo que não apaga as mãos",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:mascaras:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:mascaras:1",
+            "circuito_nome": "O luxo feito de retalhos",
+            "cadeia_id": "cadeia:xcv:mascaras:1",
+            "saida_id": "resultado:xcv:mascaras:1:3",
+            "demanda_id": "demanda:xciv:mascaras:1",
+            "demanda_nome": "Um assento que paga as mãos",
+            "oferta_id": "oferta:xciii:mascaras:1",
+            "modelo_id": "objeto:xcii:mascaras:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:mascaras:1",
+            "nome": "Invólucro de painéis têxteis",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:mascaras:1",
+            "conteudo_candidato": "Retalhos de revestimento e acabamento autorizado",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Costureiras autorizadas",
+          "destino_funcional": "Responsável pela aplicação",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:mascaras:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Costureiras autorizadas",
+              "acao": "Separar painéis e amostras privadas, preservar créditos autorizados.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:mascaras:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Mera Avesso-de-Fardo",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:mascaras:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Mera Avesso-de-Fardo",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:mascaras:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Responsável pela aplicação",
+              "acao": "Conferir condição e condições de trabalho.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Patrono reivindica sobras e preparação gratuita.",
+          "alternativa_sem_transferencia": "Reduzir escopo ou adiar sem expor amostra privada.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:mascaras:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar retalhos conforme acordo.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:mascaras:1",
+            "situacao": "Destinatário exige retirar todas as marcas de autoria.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Condições aceitas livremente pelas trabalhadoras; execução verificada se iniciada.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:mascaras:2",
+          "nome": "O bastidor de retorno pendente",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:mascaras:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:mascaras:2",
+            "circuito_nome": "O bastidor de segunda tentativa",
+            "cadeia_id": "cadeia:xcv:mascaras:2",
+            "saida_id": "resultado:xcv:mascaras:2:3",
+            "demanda_id": "demanda:xciv:mascaras:2",
+            "demanda_nome": "O bastidor antes do baile",
+            "oferta_id": "oferta:xciii:mascaras:3",
+            "modelo_id": "objeto:xcii:mascaras:2:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:mascaras:2",
+            "nome": "Estojo de componente candidato",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:mascaras:2",
+            "conteudo_candidato": "Componente retirado de bastidor autorizado",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Responsável pelo bastidor",
+          "destino_funcional": "Avaliador",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:mascaras:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Responsável pelo bastidor",
+              "acao": "Identificar pendência, separar de peças liberadas.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:mascaras:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Mera Avesso-de-Fardo",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:mascaras:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Mera Avesso-de-Fardo",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:mascaras:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Avaliador",
+              "acao": "Conferir peça e escopo; receber não libera uso.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Fornecedor condiciona devolução a favor.",
+          "alternativa_sem_transferencia": "Avaliar no local ou replanejar.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:mascaras:2",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar com decisão registrada ou segregar rejeitado.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:mascaras:2",
+            "situacao": "Componente chega sem registro de condição.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Responsáveis confirmam reparo avaliado ou alternativa compatível.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "Thargrid",
+      "povos_propostos": "Gigantes do fogo e anões metalúrgicos propostos, trabalhadores de outras linhagens",
+      "continuidade": "comunidade:xcvi:forjas",
+      "referencia_producao": "comunidade:xcv:forjas",
+      "referencia_demandas": "comunidade:xciv:forjas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:forjas:1",
+          "nome": "Dorn Cinza-de-Guarda",
+          "identidade": "Anão organizador de movimentação de oficina (proposta)",
+          "maneirismo": "Escreve condição antes do destino.",
+          "objetivo": "Separar aptos e pendentes.",
+          "contradicao": "Exige detalhes irrelevantes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:forjas:1",
+          "nome": "Borin Cinza-de-Triagem",
+          "referencia": "comunidade:xcvi:forjas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:forjas:1",
+          "nome": "Harn Cinza-de-Gabarito",
+          "referencia": "comunidade:xcv:forjas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:forjas:1",
+          "nome": "O suporte em espera de avaliação",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:forjas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:forjas:1",
+            "circuito_nome": "O suporte não é sucata por decreto",
+            "cadeia_id": "cadeia:xcv:forjas:1",
+            "saida_id": "resultado:xcv:forjas:1:3",
+            "demanda_id": "demanda:xciv:forjas:1",
+            "demanda_nome": "O suporte que espera",
+            "oferta_id": "oferta:xciii:forjas:2",
+            "modelo_id": "objeto:xcii:forjas:1:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:forjas:1",
+            "nome": "Unidade de manuseio a definir",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:forjas:1",
+            "conteudo_candidato": "Suporte autorizado de condição indefinida",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Responsável pelo suporte",
+          "destino_funcional": "Avaliador competente",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:forjas:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Responsável pelo suporte",
+              "acao": "Avaliar meio, condição e segregação, sem definir içamento ou carga.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:forjas:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Dorn Cinza-de-Guarda",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:forjas:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Dorn Cinza-de-Guarda",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:forjas:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Avaliador competente",
+              "acao": "Conferir identificação e decisão de condição.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Mestre quer despachar pendente direto ao trabalho.",
+          "alternativa_sem_transferencia": "Avaliar no local ou usar alternativa validada.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:forjas:1",
+            "tipo": "logistica_reversa",
+            "acao": "Segregar rejeitado até destino avaliado e autorizado.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:forjas:1",
+            "situacao": "Suporte pendente aparece como pronto para uso.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Responsável competente registra decisão verificável.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:forjas:2",
+          "nome": "O quadro que chega sem aprovação falsa",
+          "tipo": "informacao",
+          "organizador_candidato": "pessoa:xcvii:forjas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:forjas:2",
+            "circuito_nome": "O quadro de outra revisão",
+            "cadeia_id": "cadeia:xcv:forjas:2",
+            "saida_id": "resultado:xcv:forjas:2:3",
+            "demanda_id": "demanda:xciv:forjas:2",
+            "demanda_nome": "O quadro que diz ainda não",
+            "oferta_id": "oferta:xciii:forjas:1",
+            "modelo_id": "objeto:xcii:forjas:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:forjas:2",
+            "nome": "Registro de estado em versão autorizada",
+            "tipo": "unidade_informacional_candidata",
+            "referencia_recurso": "recurso:xcvi:forjas:2",
+            "conteudo_candidato": "Quadro ou registro autorizado de estados",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Registrador",
+          "destino_funcional": "Equipe interessada",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:forjas:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Registrador",
+              "acao": "Transmitir estado e evidência no escopo autorizado.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:forjas:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Dorn Cinza-de-Guarda",
+              "acao": "Agrupar somente versões e permissões compatíveis.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:forjas:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Dorn Cinza-de-Guarda",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:forjas:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Equipe interessada",
+              "acao": "Confirmar versão e autoria, sem aprovação inventada.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Patrono exige alterar status durante transmissão.",
+          "alternativa_sem_transferencia": "Consultar registro na origem.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:forjas:2",
+            "tipo": "controle_de_versao",
+            "acao": "Restringir ou arquivar versão anterior.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:forjas:2",
+            "situacao": "Quadro recebido diz aprovado, parecer permanece pendente.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Equipe distingue estado de evidência; quadro não aprova componentes.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "continuidade": "comunidade:xcvi:panela",
+      "referencia_producao": "comunidade:xcv:panela",
+      "referencia_demandas": "comunidade:xciv:panela",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:panela:1",
+          "nome": "Polo Tacho-de-Volume",
+          "identidade": "Hobbit organizador de utensílios (proposta)",
+          "maneirismo": "Conta histórias sobre embrulhos.",
+          "objetivo": "Acolher sem enviar peças inadequadas.",
+          "contradicao": "Embrulha até o desnecessário.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:panela:1",
+          "nome": "Bela Tacho-de-Reparo",
+          "referencia": "comunidade:xcvi:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:panela:1",
+          "nome": "Timo Tacho-de-Molde",
+          "referencia": "comunidade:xcv:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:panela:1",
+          "nome": "O banco que chega por partes",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:panela:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:panela:1",
+            "circuito_nome": "O banco de mais um causo",
+            "cadeia_id": "cadeia:xcv:panela:1",
+            "saida_id": "resultado:xcv:panela:1:3",
+            "demanda_id": "demanda:xciv:panela:1",
+            "demanda_nome": "O banco para uma visita diferente",
+            "oferta_id": "oferta:xciii:panela:1",
+            "modelo_id": "objeto:xcii:panela:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:panela:1",
+            "nome": "Conjunto de componentes de banco",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:panela:1",
+            "conteudo_candidato": "Componentes de banco autorizado",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Marceneiro",
+          "destino_funcional": "Anfitrião",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:panela:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Marceneiro",
+              "acao": "Separar componentes por desenho e avaliação.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:panela:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Polo Tacho-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:panela:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Polo Tacho-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:panela:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Anfitrião",
+              "acao": "Conferir compatibilidade e condição antes de uso.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Solicitação não corresponde à peça preparada.",
+          "alternativa_sem_transferencia": "Usar apoio existente avaliado ou encontro sem assento.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:panela:1",
+            "tipo": "logistica_reversa",
+            "acao": "Devolver componente não aceito à avaliação.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:panela:1",
+            "situacao": "Banco chega com peças de modelos diferentes.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Visitantes e anfitriões aceitam solução compatível verificada.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:panela:2",
+          "nome": "A tigela que não volta à sopa",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:panela:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:panela:2",
+            "circuito_nome": "A tigela depois da sopa",
+            "cadeia_id": "cadeia:xcv:panela:2",
+            "saida_id": "resultado:xcv:panela:2:3",
+            "demanda_id": "demanda:xciv:panela:2",
+            "demanda_nome": "A tigela que voltou rachada",
+            "oferta_id": "oferta:xciii:panela:2",
+            "modelo_id": "objeto:xcii:panela:2:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:panela:2",
+            "nome": "Estojo segregado de cerâmica rejeitada",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:panela:2",
+            "conteudo_candidato": "Recipiente rejeitado para uso pretendido",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Responsável pelo utensílio",
+          "destino_funcional": "Avaliador de novo uso",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:panela:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Responsável pelo utensílio",
+              "acao": "Separar rejeitado de utensílios alimentares.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:panela:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Polo Tacho-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:panela:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Polo Tacho-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:panela:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Avaliador de novo uso",
+              "acao": "Conferir condição e finalidade; sem reuso alimentar automático.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Mercador mistura rejeitados e aptos.",
+          "alternativa_sem_transferencia": "Substituir por recipiente avaliado ou suspender uso.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:panela:2",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar à guarda ou destino autorizado.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:panela:2",
+            "situacao": "Tigela rachada recebe embalagem de mercadoria nova.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Objeto compatível disponibilizado por acordo e avaliação.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "continuidade": "comunidade:xcvi:porto",
+      "referencia_producao": "comunidade:xcv:porto",
+      "referencia_demandas": "comunidade:xciv:porto",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:porto:1",
+          "nome": "Mira Casco-de-Volume",
+          "identidade": "Tortle organizadora de remessas marítimas candidatas (proposta)",
+          "maneirismo": "Desenha velas sem traçar rota.",
+          "objetivo": "Distinguir deslocamento e procedência.",
+          "contradicao": "Confia demais em etiquetas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:porto:1",
+          "nome": "Talo Casco-de-Retorno",
+          "referencia": "comunidade:xcvi:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:porto:1",
+          "nome": "Rami Casco-de-Gabarito",
+          "referencia": "comunidade:xcv:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:porto:1",
+          "nome": "A balança sem certificado de viagem",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:porto:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:porto:1",
+            "circuito_nome": "A balança que espera evidência",
+            "cadeia_id": "cadeia:xcv:porto:1",
+            "saida_id": "resultado:xcv:porto:1:3",
+            "demanda_id": "demanda:xciv:porto:1",
+            "demanda_nome": "A balança de duas versões",
+            "oferta_id": "oferta:xciii:porto:2",
+            "modelo_id": "objeto:xcii:porto:2:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:porto:1",
+            "nome": "Estojo de instrumento candidato",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:porto:1",
+            "conteudo_candidato": "Instrumento de comparação autorizado",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Responsável pelo instrumento",
+          "destino_funcional": "Avaliador competente",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:porto:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Responsável pelo instrumento",
+              "acao": "Avaliar manuseio e preservar identificação sem prometer navegação ou calibração.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:porto:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Mira Casco-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:porto:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Mira Casco-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:porto:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Avaliador competente",
+              "acao": "Conferir instrumento, condição e escopo.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Mercador usa recebimento como selo de calibração.",
+          "alternativa_sem_transferencia": "Avaliar no local ou suspender troca.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:porto:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar instrumento com estado e restrições.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:porto:1",
+            "situacao": "Balança chega sem referência de avaliação.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Método e medida verificados ou negociação independe deles.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:porto:2",
+          "nome": "O relato que não vira mapa",
+          "tipo": "informacao",
+          "organizador_candidato": "pessoa:xcvii:porto:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:porto:2",
+            "circuito_nome": "Uma origem que admite correção",
+            "cadeia_id": "cadeia:xcv:porto:2",
+            "saida_id": "resultado:xcv:porto:2:3",
+            "demanda_id": "demanda:xciv:porto:2",
+            "demanda_nome": "A vela de origem incerta",
+            "oferta_id": "oferta:xciii:porto:3",
+            "modelo_id": "objeto:xcii:porto:2:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:porto:2",
+            "nome": "Registro de procedência autorizado",
+            "tipo": "unidade_informacional_candidata",
+            "referencia_recurso": "recurso:xcvi:porto:2",
+            "conteudo_candidato": "Registro autorizado de procedência",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Responsável pela alegação",
+          "destino_funcional": "Avaliador de origem",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:porto:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Responsável pela alegação",
+              "acao": "Separar afirmação, evidência e conteúdo reservado.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:porto:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Mira Casco-de-Volume",
+              "acao": "Agrupar somente versões e permissões compatíveis.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:porto:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Mira Casco-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:porto:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Avaliador de origem",
+              "acao": "Confirmar versão e lacunas, sem deduzir rota.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Intermediário acrescenta origem fictícia.",
+          "alternativa_sem_transferencia": "Consultar evidência na origem.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:porto:2",
+            "tipo": "controle_de_versao",
+            "acao": "Corrigir versão com evidência e restringir anterior.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:porto:2",
+            "situacao": "Etiqueta promete naufrágio sem comprovação.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Declaração distingue alegação, evidência e lacuna, sem revelar rota.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "continuidade": "comunidade:xcvi:pupilas",
+      "referencia_producao": "comunidade:xcv:pupilas",
+      "referencia_demandas": "comunidade:xciv:pupilas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:pupilas:1",
+          "nome": "Grak Olho-de-Volume",
+          "identidade": "Kuo-Toa organizador de ornamentos (proposta)",
+          "maneirismo": "Vira desenhos antes de classificar.",
+          "objetivo": "Preservar liberdade de interpretação.",
+          "contradicao": "Debate posições de etiquetas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:pupilas:1",
+          "nome": "Kirr Olho-de-Retorno",
+          "referencia": "comunidade:xcvi:pupilas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:pupilas:1",
+          "nome": "Krel Olho-de-Gabarito",
+          "referencia": "comunidade:xcv:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:pupilas:1",
+          "nome": "A mesa que chega sem lado sagrado",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:pupilas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:pupilas:1",
+            "circuito_nome": "A mesa sem pupila central",
+            "cadeia_id": "cadeia:xcv:pupilas:1",
+            "saida_id": "resultado:xcv:pupilas:1:3",
+            "demanda_id": "demanda:xciv:pupilas:1",
+            "demanda_nome": "Uma mesa sem lado certo",
+            "oferta_id": "oferta:xciii:pupilas:1",
+            "modelo_id": "objeto:xcii:pupilas:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:pupilas:1",
+            "nome": "Conjunto de superfícies e motivos",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:pupilas:1",
+            "conteudo_candidato": "Superfícies e motivos de mesa autorizada",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Modelador",
+          "destino_funcional": "Participantes do encontro",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:pupilas:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Modelador",
+              "acao": "Avaliar meio e suporte sem hierarquia religiosa.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:pupilas:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Grak Olho-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:pupilas:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Grak Olho-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:pupilas:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Participantes do encontro",
+              "acao": "Conferir motivos, condição e disposição acordada.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Facção impõe hierarquia pela ordem de volumes.",
+          "alternativa_sem_transferencia": "Organizar encontro sem móvel.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:pupilas:1",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar recusados sem atribuir impureza.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:pupilas:1",
+            "situacao": "Etiqueta de esquerda e direita vira suposta confissão.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Participantes aceitam meio avaliado, posição não implica fé.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:pupilas:2",
+          "nome": "O chapéu de muitas caixas",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:pupilas:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:pupilas:2",
+            "circuito_nome": "O chapéu que virou outra história",
+            "cadeia_id": "cadeia:xcv:pupilas:2",
+            "saida_id": "resultado:xcv:pupilas:2:3",
+            "demanda_id": "demanda:xciv:pupilas:2",
+            "demanda_nome": "O chapéu que não responde",
+            "oferta_id": "oferta:xciii:pupilas:3",
+            "modelo_id": "objeto:xcii:pupilas:2:2"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:pupilas:2",
+            "nome": "Invólucro de ornamento ou maquete",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:pupilas:2",
+            "conteudo_candidato": "Vaso ornamental ou maquete autorizada",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Artista de fábula",
+          "destino_funcional": "Responsável pela apresentação",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:pupilas:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Artista de fábula",
+              "acao": "Escolher suporte conforme forma e meio, sem prometer vedação.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:pupilas:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Grak Olho-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:pupilas:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Grak Olho-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:pupilas:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Responsável pela apresentação",
+              "acao": "Conferir motivo cômico e condição.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Comprador exige relíquia profética.",
+          "alternativa_sem_transferencia": "Narrar fábula ou transmitir desenho.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:pupilas:2",
+            "tipo": "logistica_reversa",
+            "acao": "Devolver ornamento não aceito.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:pupilas:2",
+            "situacao": "Destinatário espera profecia e recebe só representação.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autor aceita representação cômica sem efeito sobrenatural confirmado.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "Garganta",
+      "povos_propostos": "Gnomos arqueólogos, humanos copistas e guardiões espirituais propostos",
+      "continuidade": "comunidade:xcvi:rasuras",
+      "referencia_producao": "comunidade:xcv:rasuras",
+      "referencia_demandas": "comunidade:xciv:rasuras",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:rasuras:1",
+          "nome": "Vena Margem-de-Volume",
+          "identidade": "Gnoma organizadora de registros (proposta)",
+          "maneirismo": "Deixa margem para dúvidas.",
+          "objetivo": "Transmitir versões sem apagar lacunas.",
+          "contradicao": "Duplica registros demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:rasuras:1",
+          "nome": "Dori Margem-de-Retorno",
+          "referencia": "comunidade:xcvi:rasuras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:rasuras:1",
+          "nome": "Iren Margem-de-Gabarito",
+          "referencia": "comunidade:xcv:rasuras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:rasuras:1",
+          "nome": "A rasura que chega inteira",
+          "tipo": "informacao",
+          "organizador_candidato": "pessoa:xcvii:rasuras:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:rasuras:1",
+            "circuito_nome": "A rasura que não se perde",
+            "cadeia_id": "cadeia:xcv:rasuras:1",
+            "saida_id": "resultado:xcv:rasuras:1:3",
+            "demanda_id": "demanda:xciv:rasuras:1",
+            "demanda_nome": "A palavra entre duas margens",
+            "oferta_id": "oferta:xciii:rasuras:2",
+            "modelo_id": "objeto:xcii:rasuras:2:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:rasuras:1",
+            "nome": "Conjunto de versões autorizadas",
+            "tipo": "unidade_informacional_candidata",
+            "referencia_recurso": "recurso:xcvi:rasuras:1",
+            "conteudo_candidato": "Quadro comparativo autorizado de versões",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Comparador",
+          "destino_funcional": "Leitor autorizado",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:rasuras:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Comparador",
+              "acao": "Identificar versão e escopo sem copiar fonte reservada.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:rasuras:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Vena Margem-de-Volume",
+              "acao": "Agrupar somente versões e permissões compatíveis.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:rasuras:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Vena Margem-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:rasuras:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Leitor autorizado",
+              "acao": "Confirmar origem, versão e permissão.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Patrono exige preencher lacuna durante envio.",
+          "alternativa_sem_transferencia": "Consultar trechos no local autorizado.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:rasuras:1",
+            "tipo": "controle_de_versao",
+            "acao": "Restringir cópias revogadas e atualizar com evidência.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:rasuras:1",
+            "situacao": "Versão recebida perdeu a marca de incerteza.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Comparação distingue versões, hipóteses e lacunas sem divulgar fonte privada.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:rasuras:2",
+          "nome": "Atril sem página escondida",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:rasuras:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:rasuras:2",
+            "circuito_nome": "Atril de segunda inclinação",
+            "cadeia_id": "cadeia:xcv:rasuras:2",
+            "saida_id": "resultado:xcv:rasuras:2:3",
+            "demanda_id": "demanda:xciv:rasuras:2",
+            "demanda_nome": "Um atril para outra leitura",
+            "oferta_id": "oferta:xciii:rasuras:1",
+            "modelo_id": "objeto:xcii:rasuras:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:rasuras:2",
+            "nome": "Conjunto de componentes de apoio",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:rasuras:2",
+            "conteudo_candidato": "Componentes autorizados de atril",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Fabricante de atril",
+          "destino_funcional": "Leitor e responsável pelo ajuste",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:rasuras:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Fabricante de atril",
+              "acao": "Separar apoio de conteúdo textual.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:rasuras:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Vena Margem-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:rasuras:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Vena Margem-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:rasuras:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Leitor e responsável pelo ajuste",
+              "acao": "Conferir condição e compatibilidade.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Curioso exige manuscrito junto ao suporte.",
+          "alternativa_sem_transferencia": "Apresentação independente sem mover atril.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:rasuras:2",
+            "tipo": "logistica_reversa",
+            "acao": "Retornar recusado sem copiar anotações.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:rasuras:2",
+            "situacao": "Atril chega com espaço reservado a texto não autorizado.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Leitor confirma meio compatível avaliado.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvii:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "continuidade": "comunidade:xcvi:favor",
+      "referencia_producao": "comunidade:xcv:favor",
+      "referencia_demandas": "comunidade:xciv:favor",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvii:favor:1",
+          "nome": "Neral Broche-de-Volume",
+          "identidade": "Shadow fey organizador de encomendas (proposta)",
+          "maneirismo": "Compara caixas simples e ornamentadas.",
+          "objetivo": "Separar entrega de reverência.",
+          "contradicao": "Prefere volumes luxuosos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvi:favor:1",
+          "nome": "Vael Broche-de-Retorno",
+          "referencia": "comunidade:xcvi:favor",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcv:favor:1",
+          "nome": "Aryn Broche-de-Gabarito",
+          "referencia": "comunidade:xcv:favor",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "fluxos": [
+        {
+          "id": "fluxo:xcvii:favor:1",
+          "nome": "Os assentos sem cortejo",
+          "tipo": "material",
+          "organizador_candidato": "pessoa:xcvii:favor:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:favor:1",
+            "circuito_nome": "O assento que não precisa de brasão",
+            "cadeia_id": "cadeia:xcv:favor:1",
+            "saida_id": "resultado:xcv:favor:1:3",
+            "demanda_id": "demanda:xciv:favor:1",
+            "demanda_nome": "Dois bancos para uma conversa",
+            "oferta_id": "oferta:xciii:favor:1",
+            "modelo_id": "objeto:xcii:favor:1:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:favor:1",
+            "nome": "Conjunto de revestimentos e componentes",
+            "tipo": "unidade_de_manuseio_candidata",
+            "referencia_recurso": "recurso:xcvi:favor:1",
+            "conteudo_candidato": "Acabamentos e componentes autorizados de assento",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Artífice",
+          "destino_funcional": "Responsável pelo encontro",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:favor:1:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Artífice",
+              "acao": "Separar por finalidade e condição, não cargo.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:favor:1:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Neral Broche-de-Volume",
+              "acao": "Agrupar apenas unidades compatíveis e autorizadas; separar pendentes e rejeitadas.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:favor:1:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Neral Broche-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:favor:1:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Responsável pelo encontro",
+              "acao": "Conferir adequação e acesso acordado.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Nobre exige prioridade como favor obrigatório.",
+          "alternativa_sem_transferencia": "Usar apoio avaliado ou redefinir encontro.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:favor:1",
+            "tipo": "logistica_reversa",
+            "acao": "Devolver recusados sem criar dívida.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:favor:1",
+            "situacao": "Patrono quer identificar aliados como destinatários privilegiados.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Condições aceitas e adequação verificada sem cargo inferido.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "fluxo:xcvii:favor:2",
+          "nome": "A proposta que não viaja como dívida",
+          "tipo": "informacao",
+          "organizador_candidato": "pessoa:xcvii:favor:1",
+          "referencias": {
+            "circuito_id": "circuito:xcvi:favor:2",
+            "circuito_nome": "A promessa que nunca existiu",
+            "cadeia_id": "cadeia:xcv:favor:2",
+            "saida_id": "resultado:xcv:favor:2:3",
+            "demanda_id": "demanda:xciv:favor:2",
+            "demanda_nome": "A proposta que pode ser recusada",
+            "oferta_id": "oferta:xciii:favor:3",
+            "modelo_id": "objeto:xcii:favor:2:1"
+          },
+          "unidade": {
+            "id": "unidade:xcvii:favor:2",
+            "nome": "Registro de proposta autorizado",
+            "tipo": "unidade_informacional_candidata",
+            "referencia_recurso": "recurso:xcvi:favor:2",
+            "conteudo_candidato": "Quadro autorizado de propostas",
+            "condicao": "desconhecida",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "peso": null,
+            "dimensoes": null,
+            "capacidade": null,
+            "embalagem_validada": false
+          },
+          "origem_funcional": "Intermediário",
+          "destino_funcional": "Requerente autorizado",
+          "etapas": [
+            {
+              "id": "etapa_logistica:xcvii:favor:2:1",
+              "ordem": 1,
+              "tipo": "preparacao",
+              "responsavel_candidato": "Intermediário",
+              "acao": "Transmitir consulta com estado explícito.",
+              "criterio": "Autorização, existência, condição e escopo verificados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:favor:2:2",
+              "ordem": 2,
+              "tipo": "consolidacao",
+              "responsavel_candidato": "Neral Broche-de-Volume",
+              "acao": "Agrupar somente versões e permissões compatíveis.",
+              "criterio": "Identificação, compatibilidade e meio avaliados.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:favor:2:3",
+              "ordem": 3,
+              "tipo": "transferencia",
+              "responsavel_candidato": "Neral Broche-de-Volume",
+              "acao": "Escolher meio compatível ou manter na origem; nenhuma rota definida.",
+              "criterio": "Meio avaliado e aceite de guarda temporária sem transferência de propriedade.",
+              "executada": false
+            },
+            {
+              "id": "etapa_logistica:xcvii:favor:2:4",
+              "ordem": 4,
+              "tipo": "recebimento",
+              "responsavel_candidato": "Requerente autorizado",
+              "acao": "Confirmar destinatário, versão e recusa possível.",
+              "criterio": "Recebedor confirma recebimento e condição ou validade; não presume atendimento.",
+              "executada": false
+            }
+          ],
+          "impedimento_candidato": "Mensageiro anuncia recusa como compromisso.",
+          "alternativa_sem_transferencia": "Conversar diretamente sem registro enviado.",
+          "retorno_ou_revisao": {
+            "id": "retorno:xcvii:favor:2",
+            "tipo": "controle_de_versao",
+            "acao": "Retirar versão recusada conforme autorização.",
+            "executado": false,
+            "destino_fisico": null
+          },
+          "gancho": {
+            "id": "cena:xcvii:favor:2",
+            "situacao": "Cópia antiga usada para cobrar favor nunca aceito.",
+            "alternativas": [
+              "Conferir origem, identidade e condição com responsáveis.",
+              "Propor alternativa do fluxo e manter pendência explícita.",
+              "Recusar transferência ou devolver mediante autorização."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Requerente compreende alternativas e escolhe livremente.",
+          "rota": null,
+          "distancia": null,
+          "veiculo": null,
+          "tempo": null,
+          "custo": null,
+          "capacidade": null,
+          "deslocamento_confirmado": false,
+          "entrega_confirmada": false,
+          "propriedade_transferida": false,
+          "seguranca_confirmada": false,
+          "demanda_atendida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "comparacoes": [
+    {
+      "id": "comparacao:xcvii:1",
+      "referencia_anterior": "comparacao:xcvi:1",
+      "fluxo_origem": "fluxo:xcvii:corujas:1",
+      "fluxo_destino": "fluxo:xcvii:no:1",
+      "recurso_candidato": "Aparas de madeira avaliadas",
+      "uso_candidato": "Madeira candidata para componentes de mostruário",
+      "condicao": "Verificar dimensões, integridade, origem e consentimento; não assumir intercambialidade.",
+      "verificacao_adicional": "Verificar autorização de ambas as partes, compatibilidade do meio, capacidade e responsabilidade; considerar alternativa local.",
+      "rota": null,
+      "contato_confirmado": false,
+      "transferencia_confirmada": false
+    },
+    {
+      "id": "comparacao:xcvii:2",
+      "referencia_anterior": "comparacao:xcvi:2",
+      "fluxo_origem": "fluxo:xcvii:toldas:2",
+      "fluxo_destino": "fluxo:xcvii:mascaras:1",
+      "recurso_candidato": "Retalhos têxteis avaliados",
+      "uso_candidato": "Amostras de acabamento",
+      "condicao": "Verificar compatibilidade e autoria; não revelar identidade.",
+      "verificacao_adicional": "Verificar autorização de ambas as partes, compatibilidade do meio, capacidade e responsabilidade; considerar alternativa local.",
+      "rota": null,
+      "contato_confirmado": false,
+      "transferencia_confirmada": false
+    },
+    {
+      "id": "comparacao:xcvii:3",
+      "referencia_anterior": "comparacao:xcvi:3",
+      "fluxo_origem": "fluxo:xcvii:gemas:1",
+      "fluxo_destino": "fluxo:xcvii:corais:1",
+      "recurso_candidato": "Fragmentos minerais não vivos avaliados",
+      "uso_candidato": "Maquetes de composição radial",
+      "condicao": "Verificar adequação ao meio; não assumir transporte ou uso subaquático.",
+      "verificacao_adicional": "Verificar autorização de ambas as partes, compatibilidade do meio, capacidade e responsabilidade; considerar alternativa local.",
+      "rota": null,
+      "contato_confirmado": false,
+      "transferencia_confirmada": false
+    },
+    {
+      "id": "comparacao:xcvii:4",
+      "referencia_anterior": "comparacao:xcvi:4",
+      "fluxo_origem": "fluxo:xcvii:raizes:1",
+      "fluxo_destino": "fluxo:xcvii:rasuras:2",
+      "recurso_candidato": "Aparas de madeira de origem verificável",
+      "uso_candidato": "Maquetes de atril",
+      "condicao": "Conferir origem, encaixe e finalidade.",
+      "verificacao_adicional": "Verificar autorização de ambas as partes, compatibilidade do meio, capacidade e responsabilidade; considerar alternativa local.",
+      "rota": null,
+      "contato_confirmado": false,
+      "transferencia_confirmada": false
+    },
+    {
+      "id": "comparacao:xcvii:5",
+      "referencia_anterior": "comparacao:xcvi:5",
+      "fluxo_origem": "fluxo:xcvii:velorio:1",
+      "fluxo_destino": "fluxo:xcvii:corais:2",
+      "recurso_candidato": "Bordas de moldura avaliadas",
+      "uso_candidato": "Desenho de suporte de reprodução",
+      "condicao": "Verificar autorização de titular e compatibilidade.",
+      "verificacao_adicional": "Verificar autorização de ambas as partes, compatibilidade do meio, capacidade e responsabilidade; considerar alternativa local.",
+      "rota": null,
+      "contato_confirmado": false,
+      "transferencia_confirmada": false
+    },
+    {
+      "id": "comparacao:xcvii:6",
+      "referencia_anterior": "comparacao:xcvi:6",
+      "fluxo_origem": "fluxo:xcvii:sobrenomes:1",
+      "fluxo_destino": "fluxo:xcvii:favor:1",
+      "recurso_candidato": "Componentes de acabamento avaliados",
+      "uso_candidato": "Amostras de acabamento de assento",
+      "condicao": "Não presumir capacidade de carga ou propriedade.",
+      "verificacao_adicional": "Verificar autorização de ambas as partes, compatibilidade do meio, capacidade e responsabilidade; considerar alternativa local.",
+      "rota": null,
+      "contato_confirmado": false,
+      "transferencia_confirmada": false
+    },
+    {
+      "id": "comparacao:xcvii:7",
+      "referencia_anterior": "comparacao:xcvi:7",
+      "fluxo_origem": "fluxo:xcvii:forjas:2",
+      "fluxo_destino": "fluxo:xcvii:porto:2",
+      "recurso_candidato": "Estrutura de registro de estados",
+      "uso_candidato": "Modelo de registro de procedência",
+      "condicao": "Transferir somente estrutura abstrata autorizada, não registros privados.",
+      "verificacao_adicional": "Verificar autorização de ambas as partes, compatibilidade do meio, capacidade e responsabilidade; considerar alternativa local.",
+      "rota": null,
+      "contato_confirmado": false,
+      "transferencia_confirmada": false
+    },
+    {
+      "id": "comparacao:xcvii:8",
+      "referencia_anterior": "comparacao:xcvi:8",
+      "fluxo_origem": "fluxo:xcvii:limo:2",
+      "fluxo_destino": "fluxo:xcvii:rasuras:1",
+      "recurso_candidato": "Estrutura de comparação de versões",
+      "uso_candidato": "Método de comparação autorizado",
+      "condicao": "Não transmitir conteúdo religioso ou textual sem autorização.",
+      "verificacao_adicional": "Verificar autorização de ambas as partes, compatibilidade do meio, capacidade e responsabilidade; considerar alternativa local.",
+      "rota": null,
+      "contato_confirmado": false,
+      "transferencia_confirmada": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:xcvii:1",
+      "regra": "Unidade de manuseio é conceito, não embalagem fabricada ou capacidade conhecida."
+    },
+    {
+      "id": "principio:xcvii:2",
+      "regra": "Origem e destino são funções, não coordenadas ou rotas."
+    },
+    {
+      "id": "principio:xcvii:3",
+      "regra": "Consolidar apenas unidades compatíveis e autorizadas; separar pendentes e aptos."
+    },
+    {
+      "id": "principio:xcvii:4",
+      "regra": "Separar envio, guarda, recebimento, condição e satisfação da demanda."
+    },
+    {
+      "id": "principio:xcvii:5",
+      "regra": "Guarda temporária não transfere propriedade, autoria, dívida ou licença."
+    },
+    {
+      "id": "principio:xcvii:6",
+      "regra": "Não presumir navegação, flutuabilidade, pressão, vedação, resistência ou acesso entre meios."
+    },
+    {
+      "id": "principio:xcvii:7",
+      "regra": "Não presumir anatomia, capacidade física, animais de carga ou veículos."
+    },
+    {
+      "id": "principio:xcvii:8",
+      "regra": "Informação requer validade, versão, atribuição e autorização; não presumir língua comum."
+    },
+    {
+      "id": "principio:xcvii:9",
+      "regra": "Logística reversa não implica sucata, descarte ambiental, venda ou retorno realizado."
+    },
+    {
+      "id": "principio:xcvii:10",
+      "regra": "Preservar privacidade, refúgios, registros e segredos de mestre."
+    },
+    {
+      "id": "principio:xcvii:11",
+      "regra": "Comparações regionais não são conexões logísticas estabelecidas."
+    },
+    {
+      "id": "principio:xcvii:12",
+      "regra": "Não exportar capacidade, custos, estoque ou efeitos automaticamente."
+    }
+  ],
+  "limites": [
+    "Propostas não homologadas; nenhum recipiente, veículo, rota, ponto físico de consolidação, frota, estoque ou entrega confirmado.",
+    "Consolidação, transferência e retorno são etapas funcionais abstratas, não instruções de movimentação de carga, navegação, embalagem ou engenharia.",
+    "Nenhum peso, distância, quantidade, capacidade, custo, tempo, resistência, meio respiratório, segurança ou infraestrutura definido.",
+    "Não presumir comunicação entre povos, circulação de segredos, relações comerciais ou propriedade; abissais marinhos distintos de demônios.",
+    "Salvaguardas de XCIV, XCV e XCVI continuam aplicáveis. Não há integração com motor de jogo."
+  ],
+  "proximo_recorte_sugerido": "Ciclo XCVIII sugerido: O que o povo registra — rastreabilidade de objetos, registros de condição, proveniência, recibos, inventários e memória de trabalho; conectar os fluxos de XCVII à produção e às demandas, com versões, campos e exemplos sintéticos, sem confirmar estoques, contratos, identidades privadas ou transações."
+}

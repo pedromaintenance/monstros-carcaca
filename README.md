@@ -200,6 +200,10 @@ O [catálogo de cadeias produtivas](docs/O_QUE_O_POVO_TRANSFORMA_CICLO95.md) re�
 
 O [catálogo de conservação e recuperação](docs/O_QUE_O_POVO_REAPROVEITA_CICLO96.md) reúne **32 circuitos, 128 decisões, 8 comparações entre comunidades, 16 novos especialistas e 32 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-reaproveita-ciclo96.json). Modelo experimental de condição material com 11 testes sintéticos; revisão informacional em trilha própria. Sem intervenções, estoques, rotas, vida útil, segurança ou descartes confirmados.
 
+## Ciclo XCVII — O que o povo transporta
+
+O [catálogo de fluxos logísticos](docs/O_QUE_O_POVO_TRANSPORTA_CICLO97.md) reúne **32 fluxos, 128 etapas, 25 retornos materiais, 7 revisões de informação, 16 novos organizadores e 32 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-transporta-ciclo97.json). 10 testes sintéticos de lógica editorial; sem rotas, capacidade, veículos, estoques, entregas ou operações confirmadas.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
