@@ -160,6 +160,10 @@ O [cancioneiro de letras originais e direção musical](docs/O_QUE_O_POVO_CANTA_
 
 O [repertório dramático de pequenas peças e performances](docs/O_QUE_O_POVO_ENCENA_CICLO86.md) retoma **16 comunidades**, com **32 peças, 60 papéis ficcionais distintos, 128 intervenções de roteiro, 64 finais alternativos, 16 artistas inéditos e 16 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-encena-ciclo86.json). Papéis de palco não são NPCs confirmados; nenhuma apresentação, tradição, efeito ou acontecimento foi homologado automaticamente.
 
+## Ciclo LXXXVII — O que o povo lê
+
+A [biblioteca de literatura interna](docs/O_QUE_O_POVO_LE_CICLO87.md) retoma **16 comunidades**, com **32 obras candidatas, 32 excertos originais em 9 gêneros, 16 novos autores, 24 personagens retomados e 32 ganchos**. [Dados estruturados](data/propostas/o-que-o-povo-le-ciclo87.json). Excertos não são obras integrais; nenhuma autoria, circulação, língua, exemplar, efeito ou evento é homologado automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

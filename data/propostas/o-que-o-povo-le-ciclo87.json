@@ -1,0 +1,2023 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo87:o-que-o-povo-le",
+  "titulo": "Ciclo LXXXVII — O que o povo lê",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Biblioteca de literatura interna com autores candidatos, excertos originais e ganchos de leitura, preservando diferenças entre texto ficcional, suporte material e conhecimento verdadeiro.",
+  "fontes": [
+    "data/propostas/o-que-o-povo-encena-ciclo86.json",
+    "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+    "data/propostas/o-que-o-povo-teme-ciclo83.json",
+    "data/propostas/a-palavra-em-transito-ciclo76.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "assentamentos_novos": 0,
+    "obras_candidatas": 32,
+    "excertos_originais": 32,
+    "generos": 9,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 24,
+    "cenas_nao_ocorridas": 32,
+    "alternativas_de_acao": 96,
+    "principios": 12,
+    "perguntas_operacionais": 8,
+    "obras_integrais_produzidas": 0,
+    "exemplares_confirmados": 0,
+    "efeitos_magicos_homologados": 0
+  },
+  "generos": [
+    {
+      "id": "romance_aventura",
+      "descricao": "Novela ou romance episódico de aventura; excerto, não obra integral."
+    },
+    {
+      "id": "horror",
+      "descricao": "Conto ou fragmento inquietante; fenômeno ficcional."
+    },
+    {
+      "id": "fabula",
+      "descricao": "Conto breve, de animais, objetos ou personagens imaginários."
+    },
+    {
+      "id": "satira",
+      "descricao": "Paródia ou livreto crítico com personagens fictícios."
+    },
+    {
+      "id": "tratado",
+      "descricao": "Ensaio filosófico ou artístico proposto, não lei ou doutrina."
+    },
+    {
+      "id": "almanaque",
+      "descricao": "Miscelânea temática de perguntas e curiosidades, sem calendário estabelecido."
+    },
+    {
+      "id": "correspondencia",
+      "descricao": "Cartas literárias fictícias, sem destinatário real presumido."
+    },
+    {
+      "id": "poesia",
+      "descricao": "Poema ou fragmento original em português editorial."
+    },
+    {
+      "id": "coletanea",
+      "descricao": "Antologia proposta de contos ou variantes."
+    }
+  ],
+  "contagem_por_genero": {
+    "romance_aventura": 5,
+    "horror": 4,
+    "fabula": 5,
+    "satira": 3,
+    "tratado": 4,
+    "almanaque": 2,
+    "correspondencia": 3,
+    "poesia": 3,
+    "coletanea": 3
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxxvii:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/o-que-o-povo-encena-ciclo86.json",
+      "continuidade": "comunidade:lxxxvi:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:panela:1",
+          "nome": "Pipa Página-de-Tacho",
+          "identidade": "Hobbit candidata, autora de comédias domésticas",
+          "maneirismo": "Lê títulos com solenidade exagerada.",
+          "objetivo": "Escrever um livro que faça leitores rirem sozinhos.",
+          "contradicao": "Reutiliza a mesma piada até estragá-la.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvi:panela:1",
+          "nome": "Bina Tacho-de-Riso",
+          "referencia": "comunidade:lxxxvi:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:panela:1",
+          "nome": "As Desventuras do Duque da Colher",
+          "genero": "satira",
+          "autor_candidato": "pessoa:lxxxvii:panela:1",
+          "referencia_anterior": "peca:lxxxvi:panela:1",
+          "referencia_nome": "O Duque da Colher e o Trono de Sopa",
+          "formato_candidato": "Caderno ilustrado ou relato seriado",
+          "sinopse": "O Duque tenta governar uma cozinha; Tampa Prudente administra o caos.",
+          "excerto_original": "O Duque promulgou que toda colher teria brasão. Ao jantar, descobriu que os brasões não cabiam na boca. Tampa Prudente consultou o decreto e, com grande respeito pela lei, serviu-lhe um prato vazio.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Anfitriões e amantes de farsas",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:panela:1",
+            "abertura": "Bina pede ao grupo que invente o próximo decreto absurdo.",
+            "tensao": "Um leitor confunde a caricatura com ataque a um nobre específico.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:panela:2",
+          "nome": "O Dragão que Perdeu a Última Página",
+          "genero": "fabula",
+          "autor_candidato": "pessoa:lxxxvii:panela:1",
+          "referencia_anterior": "peca:lxxxvi:panela:2",
+          "referencia_nome": "O Hóspede que Tinha Três Finais",
+          "formato_candidato": "Conto curto ilustrável",
+          "sinopse": "Um dragão fictício procura o fim de sua própria história e encontra outras histórias pelo caminho.",
+          "excerto_original": "O dragão abriu o livro e viu que a última página estava em branco. Chorou três lágrimas de tinta. Na terceira, descobriu que podia escrever um fim diferente, ou simplesmente fechar o livro e dormir.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Leitores jovens ou adultos que apreciem causos",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:panela:2",
+            "abertura": "Pipa oferece três finais imaginários para escolher.",
+            "tensao": "Um narrador insiste que só um deles é verdadeiro.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "fonte": "data/propostas/o-que-o-povo-encena-ciclo86.json",
+      "continuidade": "comunidade:lxxxvi:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:porto:1",
+          "nome": "Lora Farol-de-Tinta",
+          "identidade": "Tortle candidata, autora de novelas de viagem",
+          "maneirismo": "Desenha horizontes sem marcar destinos.",
+          "objetivo": "Escrever sobre saudade sem prometer reencontro.",
+          "contradicao": "Prefere tragédias mesmo quando leitores pedem alívio.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvi:porto:1",
+          "nome": "Cora Vela-de-Cena",
+          "referencia": "comunidade:lxxxvi:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:porto:1",
+          "nome": "O Farol de Giz",
+          "genero": "romance_aventura",
+          "autor_candidato": "pessoa:lxxxvii:porto:1",
+          "referencia_anterior": "peca:lxxxvi:porto:1",
+          "referencia_nome": "A Vela Sem Porto",
+          "formato_candidato": "Novela episódica proposta",
+          "sinopse": "Uma navegadora de ficção encontra portos que existem somente em desenhos e aprende a distinguir carta de desejo.",
+          "excerto_original": "No terceiro horizonte, o farol era uma linha branca no escuro. A navegadora abriu sua carta e descobriu que o porto havia sido desenhado depois de sua partida. Não havia caminho a seguir, apenas uma promessa que alguém desenhara com saudade.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Apreciadores de aventuras marítimas",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:porto:1",
+            "abertura": "Cora pergunta se o farol deve desaparecer no próximo capítulo.",
+            "tensao": "Um colecionador tenta usar a novela como roteiro marítimo.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:porto:2",
+          "nome": "Cartas para um Banco Vazio",
+          "genero": "correspondencia",
+          "autor_candidato": "pessoa:lxxxvii:porto:1",
+          "referencia_anterior": "peca:lxxxvi:porto:2",
+          "referencia_nome": "Os Dois Bancos do Horizonte",
+          "formato_candidato": "Coleção de cartas ficcionais",
+          "sinopse": "Duas pessoas adultas escrevem a destinatários que talvez jamais recebam os textos.",
+          "excerto_original": "Não te escrevo para que esperes. Escrevo porque hoje inventei uma história que te faria rir, e achei bom guardá-la. Se um dia a leres, espero que já tenhas muitas histórias próprias para me contar.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Pessoas interessadas em despedidas e afeto",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:porto:2",
+            "abertura": "Lora convida alguém a compor uma resposta ficcional.",
+            "tensao": "Um leitor procura destinatário real e interpreta o texto como compromisso.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "fonte": "data/propostas/o-que-o-povo-encena-ciclo86.json",
+      "continuidade": "comunidade:lxxxvi:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:mascaras:1",
+          "nome": "Seli Bainha-de-Página",
+          "identidade": "Humana candidata, costureira subjugada e autora satírica",
+          "maneirismo": "Esconde rascunhos sob desenhos de figurinos quando precisa preservar privacidade.",
+          "objetivo": "Criar uma personagem que faça perguntas impossíveis à aristocracia.",
+          "contradicao": "Confia demais que uma metáfora basta para proteger a autoria.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvi:mascaras:1",
+          "nome": "Yara Ponto-de-Sombra",
+          "referencia": "comunidade:lxxxvi:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:mascaras:1",
+          "nome": "Manual dos Chapéus que Governam",
+          "genero": "satira",
+          "autor_candidato": "pessoa:lxxxvii:mascaras:1",
+          "referencia_anterior": "peca:lxxxvi:mascaras:1",
+          "referencia_nome": "O Conde de Três Chapéus",
+          "formato_candidato": "Livreto ficcional de falsas instruções",
+          "sinopse": "Uma paródia apresenta chapéus que assumem atribuições políticas imaginárias.",
+          "excerto_original": "Capítulo primeiro: jamais responda antes de consultar seu chapéu de resposta. Capítulo segundo: se alguém perguntar quem o costurou, consulte o chapéu de esquecimento. Capítulo terceiro: caso ambos estejam vazios, proclame que o silêncio é tradição.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Leitores que apreciam sátira, se acesso seguro",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:mascaras:1",
+            "abertura": "Yara sugere acrescentar um capítulo sem nomes.",
+            "tensao": "Um patrono exige descobrir quem escreveu o texto.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:mascaras:2",
+          "nome": "O Avesso da Beleza",
+          "genero": "tratado",
+          "autor_candidato": "pessoa:lxxxvii:mascaras:1",
+          "referencia_anterior": "peca:lxxxvi:mascaras:2",
+          "referencia_nome": "A Máscara de Dois Rostos",
+          "formato_candidato": "Ensaio curto sobre estética",
+          "sinopse": "Uma voz ficcional discute o trabalho ocultado pela aparência aristocrática.",
+          "excerto_original": "Chamam de perfeito o rosto que não mostra a costura. Mas se retirarmos todas as linhas, onde ficará a perfeição? O avesso não é inimigo da beleza. É o lugar onde a beleza admite que precisou de alguém.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Artífices e leitores interessados em estética",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:mascaras:2",
+            "abertura": "Seli quer discutir um parágrafo sem divulgar autoria.",
+            "tensao": "Apropriação do texto por um patrono que apaga a crítica.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:teatro",
+      "nome": "O Teatro das Duas Águas",
+      "setor": "Rio Ancestral",
+      "fonte": "data/propostas/o-que-o-povo-encena-ciclo86.json",
+      "continuidade": "comunidade:lxxxvi:teatro",
+      "povos_propostos": "Artistas gnômicos, músicos humanos e fadas de máscara proposta",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:teatro:1",
+          "nome": "Miro Bolso-de-Letra",
+          "identidade": "Gnomo candidato, compilador de farsas",
+          "maneirismo": "Inclui notas de rodapé em histórias absurdas.",
+          "objetivo": "Dar ao Bolso Revoltado uma série de aventuras.",
+          "contradicao": "Quer explicar piadas que funcionariam melhor sem explicação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvi:teatro:1",
+          "nome": "Pina Dois-Palcos",
+          "referencia": "comunidade:lxxxvi:teatro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:teatro:1",
+          "nome": "Memórias de um Bolso Desempregado",
+          "genero": "romance_aventura",
+          "autor_candidato": "pessoa:lxxxvii:teatro:1",
+          "referencia_anterior": "peca:lxxxvi:teatro:1",
+          "referencia_nome": "O Tributador e o Bolso Revoltado",
+          "formato_candidato": "Novela cômica em episódios",
+          "sinopse": "Bolso Revoltado foge de um guarda-roupa imaginário e procura uma profissão que não envolva recibos.",
+          "excerto_original": "Pela primeira vez na vida, o Bolso amanheceu sem calção. Sentiu-se extraordinariamente leve. A caminho de sua primeira entrevista, percebeu que não podia guardar o próprio currículo. Considerou o inconveniente uma vitória filosófica.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Público das farsas de Pina",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:teatro:1",
+            "abertura": "Pina convida o grupo a escolher a próxima profissão do Bolso.",
+            "tensao": "Um leitor toma a fuga ficcional por relato político real.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:teatro:2",
+          "nome": "O Pequeno Livro dos Personagens Esquecidos",
+          "genero": "coletanea",
+          "autor_candidato": "pessoa:lxxxvii:teatro:1",
+          "referencia_anterior": "peca:lxxxvi:teatro:2",
+          "referencia_nome": "A Estrela que Esqueceu os Bastidores",
+          "formato_candidato": "Antologia de retratos ficcionais",
+          "sinopse": "Reúne personagens secundários que desejam narrar uma aventura própria.",
+          "excerto_original": "A pessoa que abriu a cortina não aparece no retrato final. O escritor decidiu então começar outra história: aquela pessoa abriu a cortina, viu o mundo esperando e perguntou por que não podia ser sua vez.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Artistas e leitores de contos",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:teatro:2",
+            "abertura": "Miro pede uma descrição de um novo personagem secundário.",
+            "tensao": "Um diretor reivindica exclusividade sobre personagens criados por outros.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "Garganta",
+      "fonte": "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+      "continuidade": "comunidade:lxxvii:rasuras",
+      "povos_propostos": "Gnomos arqueólogos, humanos copistas e guardiões espirituais propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:rasuras:1",
+          "nome": "Vira Margem-de-Lua",
+          "identidade": "Gnoma candidata, autora de contos de manuscritos",
+          "maneirismo": "Desenha colchetes vazios nas margens.",
+          "objetivo": "Escrever mistérios que preservem lacunas.",
+          "contradicao": "Desconfia de reconstruções mesmo quando marcadas como hipóteses.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:rasuras:1",
+          "nome": "Tressa Margem-Vazia",
+          "referencia": "comunidade:lxxvii:rasuras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:rasuras:2",
+          "nome": "Ivo Tinta-Torta",
+          "referencia": "comunidade:lxxvii:rasuras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:rasuras:1",
+          "nome": "O Manuscrito da Terceira Mão",
+          "genero": "horror",
+          "autor_candidato": "pessoa:lxxxvii:rasuras:1",
+          "referencia_anterior": "aprendizagem:lxxvii:rasuras:1",
+          "referencia_nome": "A lacuna visível",
+          "formato_candidato": "Novela de mistério textual",
+          "sinopse": "Dois copistas ficcionais descobrem uma nota que não reconhecem em uma cópia.",
+          "excerto_original": "A primeira mão escrevera o começo. A segunda deixara um espaço para a palavra perdida. Na manhã seguinte, a terceira mão escrevera naquele espaço: ainda não. Os dois copistas compararam os dedos e nenhum encontrou tinta.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Copistas e apreciadores de enigmas",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:rasuras:1",
+            "abertura": "Tressa apresenta uma lacuna fictícia para o grupo completar ou preservar.",
+            "tensao": "O leitor confunde a história com documento arqueológico real.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:rasuras:2",
+          "nome": "Pequeno Tratado da Palavra Ausente",
+          "genero": "tratado",
+          "autor_candidato": "pessoa:lxxxvii:rasuras:1",
+          "referencia_anterior": "aprendizagem:lxxvii:rasuras:3",
+          "referencia_nome": "O direito de dizer não sei",
+          "formato_candidato": "Ensaio dialogado",
+          "sinopse": "Uma autora fictícia defende a diferença entre lacuna e mentira.",
+          "excerto_original": "Não saber uma palavra não é o mesmo que encontrar uma palavra vazia. A ausência tem contorno, mas não tem obrigação de nos agradar. Quem inventa uma solução deve escrever também que a inventou.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Aprendizes de cópia e leitores críticos",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:rasuras:2",
+            "abertura": "Ivo propõe uma reconstrução explicitamente hipotética.",
+            "tensao": "Um patrocinador quer eliminar as marcas de dúvida.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:historias",
+      "nome": "Vila das Histórias Cruzadas",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+      "continuidade": "comunidade:lxxvii:historias",
+      "povos_propostos": "Hobbits narradores, jovens aprendizes e famílias antigas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:historias:1",
+          "nome": "Neli Colher-de-Página",
+          "identidade": "Hobbit candidata, escritora de causos",
+          "maneirismo": "Dá dois títulos a cada conto.",
+          "objetivo": "Criar uma coletânea sem versão definitiva.",
+          "contradicao": "Tem dificuldade de distinguir gosto por uma versão e sua confiabilidade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:historias:1",
+          "nome": "Mina Colher-de-Versos",
+          "referencia": "comunidade:lxxvii:historias",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:historias:2",
+          "nome": "Tolo Pés-de-Página",
+          "referencia": "comunidade:lxxvii:historias",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:historias:1",
+          "nome": "Os Sete Finais do Pote de Ouro",
+          "genero": "coletanea",
+          "autor_candidato": "pessoa:lxxxvii:historias:1",
+          "referencia_anterior": "aprendizagem:lxxvii:historias:1",
+          "referencia_nome": "Causo com testemunhas",
+          "formato_candidato": "Sete variantes imaginadas; excerto inicial",
+          "sinopse": "Um pote promete riqueza diferente a cada narrador; a coleção compara os finais.",
+          "excerto_original": "No primeiro causo, o pote estava cheio de ouro. No segundo, de sopa. No terceiro, estava vazio e o herói era feliz por finalmente ter onde guardar seus botões. O quarto narrador pediu a palavra e trouxe um pote que não existia.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Narradores de roda e famílias",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:historias:1",
+            "abertura": "Mina pede um quarto final ao grupo.",
+            "tensao": "Uma pessoa exige o final original sem ter fonte.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:historias:2",
+          "nome": "A Lesma que Comprou uma Lua",
+          "genero": "fabula",
+          "autor_candidato": "pessoa:lxxxvii:historias:1",
+          "referencia_anterior": "aprendizagem:lxxvii:historias:2",
+          "referencia_nome": "Aprender fazendo brincadeira",
+          "formato_candidato": "Conto oral ou representação ilustrada",
+          "sinopse": "Uma lesma fictícia aprende que adquirir uma imagem não é adquirir o céu.",
+          "excerto_original": "A lesma pagou três histórias por uma lua desenhada. Quando anoiteceu, percebeu que havia outra no céu da fábula. Pediu devolução ao artista. Ele respondeu: comprei de ti três histórias, não o direito de apagar a noite.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Leitores jovens e adultos",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:historias:2",
+            "abertura": "Tolo inventa uma moeda absurda que só existe na fábula.",
+            "tensao": "Alguém interpreta a compra ficcional como regra comercial.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:vento",
+      "nome": "Mosteiro dos Registros de Vento",
+      "setor": "Ilhas da Costa Sul",
+      "fonte": "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+      "continuidade": "comunidade:lxxvii:vento",
+      "povos_propostos": "Tortles guardiões e peregrinos de outras espécies",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:vento:1",
+          "nome": "Sora Casco-de-Página",
+          "identidade": "Tortle candidata, compiladora de poemas",
+          "maneirismo": "Deixa os versos finais em folhas separadas na concepção dos textos.",
+          "objetivo": "Preservar poemas que possam ser retomados sem expor destinatários.",
+          "contradicao": "Retém versões que talvez seus autores queiram retirar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:vento:1",
+          "nome": "Orua Casco-de-Pergaminho",
+          "referencia": "comunidade:lxxvii:vento",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:vento:2",
+          "nome": "Nilo Vento-sem-Verso",
+          "referencia": "comunidade:lxxvii:vento",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:vento:1",
+          "nome": "Versos para os Lugares que Não Nomeio",
+          "genero": "poesia",
+          "autor_candidato": "pessoa:lxxxvii:vento:1",
+          "referencia_anterior": "aprendizagem:lxxvii:vento:1",
+          "referencia_nome": "Canto com lacunas autorizadas",
+          "formato_candidato": "Conjunto de poemas curtos",
+          "sinopse": "Uma voz lírica imagina lugares amados sem indicar sua localização.",
+          "excerto_original": "Não desenho tua porta / nem a pedra do caminho. / Guardo somente uma palavra / que escolheste entre as demais: / companhia.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Narradores e peregrinos interessados",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:vento:1",
+            "abertura": "Orua pede a escolha de uma palavra sem nome pessoal.",
+            "tensao": "Um visitante exige coordenadas a partir do poema.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:vento:2",
+          "nome": "Almanaque das Perguntas sem Estação",
+          "genero": "almanaque",
+          "autor_candidato": "pessoa:lxxxvii:vento:1",
+          "referencia_anterior": "aprendizagem:lxxvii:vento:2",
+          "referencia_nome": "Guarda de versão",
+          "formato_candidato": "Coleção temática sem datas fixas",
+          "sinopse": "Perguntas e curiosidades inventadas para estimular conversas, não prever clima.",
+          "excerto_original": "Pergunta de hoje, seja hoje quando for: quantos nomes pode ter a mesma alegria? Resposta provisória: tantos quantos os presentes desejarem, e mais um lugar vazio para quem não chegou.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Peregrinos e ouvintes que apreciem jogos de pensamento",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:vento:2",
+            "abertura": "Nilo sugere uma pergunta nova.",
+            "tensao": "Um leitor tenta convertê-lo em calendário ou previsão.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:relampagos",
+      "nome": "O Ninho dos Relâmpagos Mudos",
+      "setor": "Ironwood",
+      "fonte": "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+      "continuidade": "comunidade:lxxvii:relampagos",
+      "povos_propostos": "Corvídeos inteligentes propostos e guardiões feéricos sem espécie fixada",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:relampagos:1",
+          "nome": "Rell Pena-de-Livro",
+          "identidade": "Corvídeo inteligente candidato, narrador de ficções",
+          "maneirismo": "Anuncia a diferença entre observação e invenção.",
+          "objetivo": "Escrever uma aventura aérea imaginária sem revelar território.",
+          "contradicao": "Enfeita demais seus relatos quando há audiência.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:relampagos:1",
+          "nome": "Karr Pena-de-Dúvida",
+          "referencia": "comunidade:lxxvii:relampagos",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:relampagos:2",
+          "nome": "Vessa Folha-em-Voo",
+          "referencia": "comunidade:lxxvii:relampagos",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:relampagos:1",
+          "nome": "O Mapa do Céu que Não Existe",
+          "genero": "romance_aventura",
+          "autor_candidato": "pessoa:lxxxvii:relampagos:1",
+          "referencia_anterior": "aprendizagem:lxxvii:relampagos:1",
+          "referencia_nome": "Memória de território sem mapa obrigatório",
+          "formato_candidato": "História seriada em meio escolhido",
+          "sinopse": "Uma ave de ficção procura um céu desenhado no verso de um mapa imaginário.",
+          "excerto_original": "No mapa, o céu tinha sete esquinas. O viajante escolheu a oitava, que ninguém havia desenhado. Lá encontrou uma cidade feita de perguntas; a primeira delas era se o mapa desejava continuar sendo mapa.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Apreciadores de ficção e paisagens imaginadas",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:relampagos:1",
+            "abertura": "Karr quer distinguir o mapa inventado de observações reais.",
+            "tensao": "Um visitante procura extrair localização de ninhos.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:relampagos:2",
+          "nome": "O Aviso do Rei Desatento",
+          "genero": "fabula",
+          "autor_candidato": "pessoa:lxxxvii:relampagos:1",
+          "referencia_anterior": "aprendizagem:lxxvii:relampagos:3",
+          "referencia_nome": "Aviso e ordem",
+          "formato_candidato": "Fábula curta narrável",
+          "sinopse": "Um rei fictício ouve um aviso e o transforma em ordem absurda.",
+          "excerto_original": "Disseram ao rei que uma nuvem cobria o sol. O rei ordenou que todos fossem nuvens. Quando lhe perguntaram por quê, respondeu que um bom aviso jamais deveria escapar sem virar decreto.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Pessoas interessadas em humor político",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:relampagos:2",
+            "abertura": "Vessa convida alguém a inventar um aviso que não seja ordem.",
+            "tensao": "Um personagem insiste que todo aviso exige obediência.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "fonte": "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+      "continuidade": "comunidade:lxxvii:favor",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:favor:1",
+          "nome": "Ema Bainha-de-Letra",
+          "identidade": "Humana candidata, redatora subjugada de ficções epistolares",
+          "maneirismo": "Escreve pedidos imaginários com alternativas de recusa.",
+          "objetivo": "Criar uma carta que não precise suplicar benevolência.",
+          "contradicao": "Subestima a capacidade de autoridades de se apropriar de textos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:favor:1",
+          "nome": "Sael Broche-de-Pergunta",
+          "referencia": "comunidade:lxxvii:favor",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:favor:2",
+          "nome": "Dina Bainha-de-Promessa",
+          "referencia": "comunidade:lxxvii:favor",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:favor:1",
+          "nome": "Carta a um Senhor que Nunca Responde",
+          "genero": "correspondencia",
+          "autor_candidato": "pessoa:lxxxvii:favor:1",
+          "referencia_anterior": "aprendizagem:lxxvii:favor:1",
+          "referencia_nome": "Fala de requerimento",
+          "formato_candidato": "Epístola literária fictícia",
+          "sinopse": "Uma narradora escreve a um aristocrata imaginário que exige agradecimentos antes de responder.",
+          "excerto_original": "Senhor, se cada pedido começa com a descrição de vossa grandeza, receio que não sobre tinta para descrever minha necessidade. Permiti, ao menos neste papel imaginário, que a primeira linha seja minha.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Requerentes e leitores de sátira, sob acesso consentido",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:favor:1",
+            "abertura": "Dina sugere uma versão que não identifique ninguém.",
+            "tensao": "A leitura pública pode criar risco para quem é subjugado.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:favor:2",
+          "nome": "A Aritmética da Gratidão",
+          "genero": "tratado",
+          "autor_candidato": "pessoa:lxxxvii:favor:1",
+          "referencia_anterior": "aprendizagem:lxxvii:favor:2",
+          "referencia_nome": "Contabilidade do favor",
+          "formato_candidato": "Ensaio filosófico ficcional",
+          "sinopse": "Examina a diferença entre cuidado, favor e coerção por meio de situações inventadas.",
+          "excerto_original": "Um homem oferece uma maçã e exige duas reverências. Outro oferece a mesma maçã e pergunta se temos fome. O primeiro conta reverências; o segundo, pessoas. A diferença não está na aritmética, mas no que cada um decidiu contar.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Leitores interessados em poder e reciprocidade",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:favor:2",
+            "abertura": "Sael discorda de uma passagem e propõe debate privado.",
+            "tensao": "O ensaio é usado como se fosse lei vigente.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/o-que-o-povo-teme-ciclo83.json",
+      "continuidade": "comunidade:lxxxiii:gemas",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:gemas:1",
+          "nome": "Ossa Faceta-de-Letra",
+          "identidade": "Svirfneblin candidata, autora de horror cavernícola",
+          "maneirismo": "Reescreve a primeira frase depois de concluir o conto.",
+          "objetivo": "Inventar uma voz que não pertença a criatura alguma definida.",
+          "contradicao": "Insiste em mistérios mesmo quando leitores querem respostas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:gemas:1",
+          "nome": "Vessi Conta-de-Eco",
+          "referencia": "comunidade:lxxxiii:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:gemas:1",
+          "nome": "A Pergunta que Chegou Depois",
+          "genero": "horror",
+          "autor_candidato": "pessoa:lxxxvii:gemas:1",
+          "referencia_anterior": "lenda:lxxxiii:gemas:1",
+          "referencia_nome": "O eco que chega primeiro",
+          "formato_candidato": "Conto de suspense em três cenas propostas",
+          "sinopse": "Uma personagem recebe resposta para uma pergunta que nunca formulou.",
+          "excerto_original": "O eco disse: não. A exploradora não havia perguntado nada. Guardou a resposta para mais tarde. Quando finalmente abriu a boca, todas as perguntas que sabia pareciam já ter sido respondidas, menos aquela sobre quem estava falando.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Leitores de horror e enigmas",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:gemas:1",
+            "abertura": "Vessi pede que o grupo invente uma pergunta inédita para a personagem.",
+            "tensao": "Alguém quer tratar a história como aviso de rota real.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:gemas:2",
+          "nome": "A Lapidadora e a Noite Emprestada",
+          "genero": "poesia",
+          "autor_candidato": "pessoa:lxxxvii:gemas:1",
+          "referencia_anterior": "lenda:lxxxiii:gemas:2",
+          "referencia_nome": "A gema que guarda uma noite",
+          "formato_candidato": "Poema narrativo breve",
+          "sinopse": "Uma artesã ficcional contempla uma imagem impossível numa faceta.",
+          "excerto_original": "Uma noite cabe na pedra? / Perguntou a mão ao olhar. / Se couber, deixa-a quieta. / Nem toda estrela foi feita / para alguém a lapidar.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Apreciadores de estética mineral",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:gemas:2",
+            "abertura": "Ossa pergunta qual verso deveria ser o título.",
+            "tensao": "Um comprador atribui valor mágico à peça descrita.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "fonte": "data/propostas/o-que-o-povo-teme-ciclo83.json",
+      "continuidade": "comunidade:lxxxiii:limo",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:limo:1",
+          "nome": "Norr Maré-de-Página",
+          "identidade": "Abissal marinho candidato, autor de ficção inquietante",
+          "maneirismo": "Começa cada texto com uma pergunta sem destinatário.",
+          "objetivo": "Escrever sobre profundidade sem transformar a narrativa em mandamento.",
+          "contradicao": "Interpreta crítica religiosa voluntária como censura.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:limo:1",
+          "nome": "Ulven Fenda-de-Maré",
+          "referencia": "comunidade:lxxxiii:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:limo:1",
+          "nome": "O Horizonte Dentro da Boca",
+          "genero": "horror",
+          "autor_candidato": "pessoa:lxxxvii:limo:1",
+          "referencia_anterior": "lenda:lxxxiii:limo:1",
+          "referencia_nome": "O Convite da Boca Fechada",
+          "formato_candidato": "Fragmento de novela onírica",
+          "sinopse": "Um sonhador fictício encontra uma profundidade que parece conter outra profundidade.",
+          "excerto_original": "A boca não se abriu. O horizonte, porém, estava dentro dela, e no horizonte havia outra boca, menor que o pensamento. Ele tentou perguntar aonde o convidavam. A única resposta foi o espaço que sua pergunta deixou.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Apreciadores de horror abissal em meio escolhido",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:limo:1",
+            "abertura": "Ulven oferece dois finais possíveis, ambos sem revelar a origem da imagem.",
+            "tensao": "Uma autoridade exige interpretar o fragmento como ordem de retorno.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:limo:2",
+          "nome": "A Espiral e o Limite",
+          "genero": "tratado",
+          "autor_candidato": "pessoa:lxxxvii:limo:1",
+          "referencia_anterior": "lenda:lxxxiii:limo:2",
+          "referencia_nome": "A Espiral que Não Termina",
+          "formato_candidato": "Ensaio de estética e interpretação",
+          "sinopse": "Uma voz ficcional contrapõe repetição artística e autoridade.",
+          "excerto_original": "Uma espiral pode lembrar uma promessa sem ser uma promessa. Pode lembrar uma morada sem determinar quem deve morar nela. O observador que exige uma única resposta talvez esteja mais interessado na obediência do que na forma.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Artistas e intérpretes interessados",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:limo:2",
+            "abertura": "Norr propõe comparar duas leituras de um ornamento imaginado.",
+            "tensao": "Um leitor transforma a reflexão em doutrina oficial.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "fonte": "data/propostas/o-que-o-povo-teme-ciclo83.json",
+      "continuidade": "comunidade:lxxxiii:pupilas",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:pupilas:1",
+          "nome": "Grell Olho-de-Página",
+          "identidade": "Kuo-Toa candidato, autor de fábulas teológicas",
+          "maneirismo": "Oferece uma interpretação absurda antes da séria.",
+          "objetivo": "Fazer leitores rirem de uma pergunta sem decidir sua fé.",
+          "contradicao": "Provoca adversários mesmo quando o debate é indesejado.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:pupilas:1",
+          "nome": "Skrul Olho-de-Avesso",
+          "referencia": "comunidade:lxxxiii:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:pupilas:1",
+          "nome": "O Olho que Processou o Próprio Reflexo",
+          "genero": "satira",
+          "autor_candidato": "pessoa:lxxxvii:pupilas:1",
+          "referencia_anterior": "lenda:lxxxiii:pupilas:1",
+          "referencia_nome": "A Pupila que Olha o Ouvinte",
+          "formato_candidato": "Farsa narrada em episódios",
+          "sinopse": "Um olho fictício tenta julgar seu reflexo por olhá-lo de volta.",
+          "excerto_original": "O juiz perguntou ao reflexo quem o autorizara a mirar o tribunal. O reflexo repetiu a pergunta. Depois de três audiências imaginárias, o juiz condenou o espelho a ficar de costas para a parede. O espelho não apresentou recurso.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Leitores de sátiras religiosas e judiciais ficcionais",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:pupilas:1",
+            "abertura": "Skrul quer criar um argumento do advogado do espelho.",
+            "tensao": "Uma facção interpreta o juiz como pessoa real.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:pupilas:2",
+          "nome": "O Chapéu das Mil Respostas",
+          "genero": "fabula",
+          "autor_candidato": "pessoa:lxxxvii:pupilas:1",
+          "referencia_anterior": "lenda:lxxxiii:pupilas:2",
+          "referencia_nome": "O Deus do Chapéu Vazio",
+          "formato_candidato": "Conto de advertência humorístico",
+          "sinopse": "Um chapéu de ficção recebe perguntas e ninguém concorda se responde.",
+          "excerto_original": "O primeiro ouvinte jurou que o chapéu dissera sim. O segundo ouviu não. O terceiro percebeu que o chapéu estava sendo usado ao contrário. Viraram-no, e o chapéu continuou sendo chapéu. Quanto às respostas, ficaram com seus donos.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Narradores e ouvintes interessados",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:pupilas:2",
+            "abertura": "Grell oferece três variantes do fim, sem definir milagre.",
+            "tensao": "Um leitor deseja estabelecer novo culto com base na fábula.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/o-que-o-povo-teme-ciclo83.json",
+      "continuidade": "comunidade:lxxxiii:velorio",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:velorio:1",
+          "nome": "Iria Fivela-de-Página",
+          "identidade": "Morta-viva consciente candidata, romancista",
+          "maneirismo": "Escreve personagens com interesses sem relação com sua condição vital.",
+          "objetivo": "Criar um romance cujo protagonista deseje conhecer arte nova.",
+          "contradicao": "Rejeita com facilidade personagens que preferem recordar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:velorio:1",
+          "nome": "Tavia Véu-de-Intervalo",
+          "referencia": "comunidade:lxxxiii:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:velorio:1",
+          "nome": "O Colecionador de Amanhãs",
+          "genero": "romance_aventura",
+          "autor_candidato": "pessoa:lxxxvii:velorio:1",
+          "referencia_anterior": "lenda:lxxxiii:velorio:1",
+          "referencia_nome": "O Retrato que Envelhece ao Contrário",
+          "formato_candidato": "Novela de descobertas imaginárias",
+          "sinopse": "Um protagonista ficcional reúne projetos futuros em vez de relíquias do passado.",
+          "excerto_original": "O colecionador recusou a última antiguidade. Pediu uma moldura vazia e um título para uma obra ainda não feita. Quando lhe perguntaram o que procurava, respondeu que passara a vida colecionando coisas que tinham acontecido e agora desejava colecionar possibilidades.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Leitores interessados em arte e futuro",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:velorio:1",
+            "abertura": "Tavia quer inventar o próximo objeto imaginário da coleção.",
+            "tensao": "Um visitante lê o protagonista como biografia de um morto consciente real.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:velorio:2",
+          "nome": "A Margem que Não se Recordava",
+          "genero": "horror",
+          "autor_candidato": "pessoa:lxxxvii:velorio:1",
+          "referencia_anterior": "lenda:lxxxiii:velorio:2",
+          "referencia_nome": "A Voz do Quarto Sem Nome",
+          "formato_candidato": "Conto curto de identidade e memória",
+          "sinopse": "Um narrador encontra uma anotação à margem escrita em primeira pessoa, mas não sabe por quem.",
+          "excerto_original": "A nota dizia: eu estava aqui antes de mim. Ele leu a frase até que a palavra eu parecesse pertencer a outra pessoa. Fechou o caderno. Na capa, o espaço reservado ao nome do autor continuava vazio.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Apreciadores de horror psicológico",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:velorio:2",
+            "abertura": "Iria pede duas interpretações sem examinar corpos ou memórias reais.",
+            "tensao": "Um leitor tenta usar o conto para determinar a identidade anterior de moradores.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/a-palavra-em-transito-ciclo76.json",
+      "continuidade": "comunidade:lxxvi:forjas",
+      "povos_propostos": "Gigantes do fogo e anões metalúrgicos propostos, trabalhadores de outras linhagens",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:forjas:1",
+          "nome": "Dagna Rebite-de-Página",
+          "identidade": "Anã candidata, autora de histórias de oficina",
+          "maneirismo": "Desenha um ponto de interrogação junto a toda especificação duvidosa.",
+          "objetivo": "Escrever sobre trabalho sem romantizar a exaustão.",
+          "contradicao": "Às vezes trata metáforas como desenhos técnicos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:forjas:1",
+          "nome": "Elda Voz-de-Rebite",
+          "referencia": "comunidade:lxxvi:forjas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:forjas:2",
+          "nome": "Gorvann Eco-de-Bancada",
+          "referencia": "comunidade:lxxvi:forjas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:forjas:1",
+          "nome": "As Máquinas que Pediram um Intervalo",
+          "genero": "fabula",
+          "autor_candidato": "pessoa:lxxxvii:forjas:1",
+          "referencia_anterior": "comunicacao:lxxvi:forjas:1",
+          "referencia_nome": "Desenho de encomenda",
+          "formato_candidato": "Contos de engenhocas impossíveis",
+          "sinopse": "Uma oficina ficcional encontra máquinas que desejam descansar; nenhuma é equipamento real.",
+          "excerto_original": "O martelo pediu férias, a roda pediu um banco e o sino pediu silêncio. O mestre ordenou que todos voltassem ao trabalho. A única máquina que obedeceu foi o relógio imaginário, que começou a contar os minutos até a próxima reclamação.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Trabalhadores e apreciadores de humor",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:forjas:1",
+            "abertura": "Elda sugere uma máquina absurda para outro conto.",
+            "tensao": "Um patrão interpreta a fábula como procedimento de operação.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:forjas:2",
+          "nome": "Caderno das Coisas que Não se Medem com Régua",
+          "genero": "almanaque",
+          "autor_candidato": "pessoa:lxxxvii:forjas:1",
+          "referencia_anterior": "comunicacao:lxxvi:forjas:3",
+          "referencia_nome": "Palavra de parada",
+          "formato_candidato": "Miscelânea temática sem calendário",
+          "sinopse": "Perguntas sobre qualidade, cuidado, trabalho e tempo em forma de máximas e casos fictícios.",
+          "excerto_original": "Uma régua mede a peça. Não mede quem a segurou, quantas dúvidas foram resolvidas ou por que alguém pediu uma pausa. Para essas perguntas, o instrumento mais útil talvez seja uma conversa que possa mudar de rumo.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Artífices e aprendizes",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:forjas:2",
+            "abertura": "Gorvann convida alguém a acrescentar uma pergunta ao caderno.",
+            "tensao": "Um leitor quer usar máximas literárias como norma técnica.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:tintas",
+      "nome": "A Vila das Tintas de Polvo",
+      "setor": "Águas Azuis",
+      "fonte": "data/propostas/a-palavra-em-transito-ciclo76.json",
+      "continuidade": "comunidade:lxxvi:tintas",
+      "povos_propostos": "Polvos inteligentes de sociedade própria, espécie proposta",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:tintas:1",
+          "nome": "Elo Mancha-de-Página",
+          "identidade": "Polvo sapiente candidato, criador de narrativas visuais",
+          "maneirismo": "Pergunta se duas versões devem ser mantidas juntas.",
+          "objetivo": "Criar um livro que não seja dicionário cromático.",
+          "contradicao": "Confunde por vezes crítica de composição com pedido de tradução.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:tintas:1",
+          "nome": "Nuro Mancha-de-Pergunta",
+          "referencia": "comunidade:lxxvi:tintas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:tintas:2",
+          "nome": "Ena Contorno-Inacabado",
+          "referencia": "comunidade:lxxvi:tintas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:tintas:1",
+          "nome": "O Livro das Três Capas Discordantes",
+          "genero": "coletanea",
+          "autor_candidato": "pessoa:lxxxvii:tintas:1",
+          "referencia_anterior": "comunicacao:lxxvi:tintas:1",
+          "referencia_nome": "Apresentação de desenho",
+          "formato_candidato": "Sequência de composições ou descrições em meio escolhido",
+          "sinopse": "Três versões da mesma fábula começam com imagens diferentes; texto português apenas editorial.",
+          "excerto_original": "Primeira capa: uma forma procura outra. Segunda capa: duas formas se recusam a virar uma só. Terceira capa: o espaço entre elas conta uma história que nenhuma das duas conhecia. Escolha uma abertura, não uma tradução.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Apreciadores de arte de diferentes povos",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:tintas:1",
+            "abertura": "Ena pede que um visitante proponha uma quarta capa sem atribuir código.",
+            "tensao": "Um colecionador interpreta cores como mensagens obrigatórias.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:tintas:2",
+          "nome": "Inventário do Vazio Bonito",
+          "genero": "poesia",
+          "autor_candidato": "pessoa:lxxxvii:tintas:1",
+          "referencia_anterior": "comunicacao:lxxvi:tintas:3",
+          "referencia_nome": "Descrição de matéria",
+          "formato_candidato": "Poema de formas e intervalos adaptável",
+          "sinopse": "Celebra espaços que não precisam receber significado fixo.",
+          "excerto_original": "Uma forma fica. / Outra escolhe mudar. / Entre as duas, não escrevo uma ordem. / Deixo o espaço bonito / porque ainda pode ser espaço.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Artistas e observadores voluntários",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:tintas:2",
+            "abertura": "Nuro propõe expressar o trecho por outro meio consentido.",
+            "tensao": "Alguém exige que a obra seja reproduzida usando pigmento corporal.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvii:terreiro",
+      "nome": "O Terreiro dos Panos Virados",
+      "setor": "Costa Sul",
+      "fonte": "data/propostas/a-palavra-em-transito-ciclo76.json",
+      "continuidade": "comunidade:lxxvi:terreiro",
+      "povos_propostos": "famílias orcs e humanas deslocadas, com alguns elfos de Eldroth propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvii:terreiro:1",
+          "nome": "Ravi Pano-de-Letra",
+          "identidade": "Humano candidato, escritor de cartas e relatos ficcionais",
+          "maneirismo": "Separa a descrição do objeto da história que lhe atribuem.",
+          "objetivo": "Escrever narrativas de pertencimento sem expor famílias.",
+          "contradicao": "Tem dificuldade de abandonar histórias com origens desconhecidas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvi:terreiro:1",
+          "nome": "Rasha Linha-de-Relato",
+          "referencia": "comunidade:lxxvi:terreiro",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvi:terreiro:2",
+          "nome": "Davi Selo-de-Pano",
+          "referencia": "comunidade:lxxvi:terreiro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "obras": [
+        {
+          "id": "obra:lxxxvii:terreiro:1",
+          "nome": "Cartas de uma Casa que Ainda Não Tenho",
+          "genero": "correspondencia",
+          "autor_candidato": "pessoa:lxxxvii:terreiro:1",
+          "referencia_anterior": "comunicacao:lxxvi:terreiro:1",
+          "referencia_nome": "Etiqueta de finalidade",
+          "formato_candidato": "Cartas imaginárias sem endereço",
+          "sinopse": "Uma personagem descreve a casa que gostaria de habitar, sem registrar lugar real.",
+          "excerto_original": "Minha casa terá uma janela que ninguém precise defender com um relato de parentesco. Não sei de que será feita, nem onde ficará. Hoje só consegui escrever a janela. Amanhã talvez escreva a cadeira para quem vier conversar.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Leitores interessados em deslocamento e futuro",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:terreiro:1",
+            "abertura": "Rasha pede um detalhe doméstico inventado.",
+            "tensao": "Um cobrador tenta extrair localização a partir das cartas.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "obra:lxxxvii:terreiro:2",
+          "nome": "O Pano, o Nome e a Estrada",
+          "genero": "romance_aventura",
+          "autor_candidato": "pessoa:lxxxvii:terreiro:1",
+          "referencia_anterior": "comunicacao:lxxvi:terreiro:3",
+          "referencia_nome": "Testemunho de pertencimento",
+          "formato_candidato": "Novela de aventura episódica",
+          "sinopse": "Uma viajante ficcional leva um pano com histórias contraditórias e decide quais deseja contar.",
+          "excerto_original": "No primeiro povoado da história, perguntaram de quem era o pano. No segundo, perguntaram por que tinha duas bordas. No terceiro, alguém perguntou se ela queria sentar-se. Foi a primeira pergunta à qual pôde responder sem abrir a trouxa.",
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "obra_integral_produzida": false,
+          "publico_candidato": "Apreciadores de relatos de viagem",
+          "suporte_material_confirmado": false,
+          "exemplares_confirmados": false,
+          "circulacao_confirmada": false,
+          "autoria_confirmada": false,
+          "gancho": {
+            "id": "cena:lxxxvii:terreiro:2",
+            "abertura": "Davi sugere distinguir a história do pano de um recibo real.",
+            "tensao": "Um leitor tenta tratar a novela como prova de posse ou deslocamento.",
+            "alternativas": [
+              "Ler ou ouvir o excerto e conversar sobre sua ficção.",
+              "Contribuir com uma variante autorizada ou discutir a interpretação.",
+              "Recusar a divulgação, a aquisição ou a continuação da leitura."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "quantidade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxxvii:1",
+      "regra": "Separar autoria proposta, obra ficcional e história comprovada."
+    },
+    {
+      "id": "principio:lxxxvii:2",
+      "regra": "Excerto original não equivale a livro completo ou exemplar existente."
+    },
+    {
+      "id": "principio:lxxxvii:3",
+      "regra": "Português editorial não estabelece idioma ou tradução literal."
+    },
+    {
+      "id": "principio:lxxxvii:4",
+      "regra": "Não presumir alfabetização, imprensa, papel, pergaminho, encadernação ou comércio livreiro."
+    },
+    {
+      "id": "principio:lxxxvii:5",
+      "regra": "Permitir transmissão oral, gráfica ou em meio acordado sem presumir sentidos."
+    },
+    {
+      "id": "principio:lxxxvii:6",
+      "regra": "Não confundir mapas literários, profecias ou cartas fictícias com conhecimento geográfico."
+    },
+    {
+      "id": "principio:lxxxvii:7",
+      "regra": "Preservar nomes, refúgios e autoria de pessoas sob coerção."
+    },
+    {
+      "id": "principio:lxxxvii:8",
+      "regra": "Não tratar tratados fictícios como lei, doutrina ou cosmologia autoral."
+    },
+    {
+      "id": "principio:lxxxvii:9",
+      "regra": "Não converter contos de horror em criaturas ou poderes homologados."
+    },
+    {
+      "id": "principio:lxxxvii:10",
+      "regra": "Preservar variantes e possibilidade de recusar leitura, cópia ou exposição."
+    },
+    {
+      "id": "principio:lxxxvii:11",
+      "regra": "Não confundir abissais marinhos com demônios, nem mortos conscientes com exército de Damaris."
+    },
+    {
+      "id": "principio:lxxxvii:12",
+      "regra": "Não exportar textos como loot, itens, efeitos ou missões automaticamente."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxxvii:1",
+      "pergunta": "Quem escreveu ou narra a obra na proposta?"
+    },
+    {
+      "id": "checagem:lxxxvii:2",
+      "pergunta": "O trecho é ficção, ensaio, memória ou relato alegado?"
+    },
+    {
+      "id": "checagem:lxxxvii:3",
+      "pergunta": "Qual meio de acesso é possível neste encontro?"
+    },
+    {
+      "id": "checagem:lxxxvii:4",
+      "pergunta": "Quem pode autorizar cópia, leitura ou exposição?"
+    },
+    {
+      "id": "checagem:lxxxvii:5",
+      "pergunta": "Que parte o leitor pode confundir com fato?"
+    },
+    {
+      "id": "checagem:lxxxvii:6",
+      "pergunta": "O exemplar, suporte e circulação foram estabelecidos?"
+    },
+    {
+      "id": "checagem:lxxxvii:7",
+      "pergunta": "Que interpretação ou variante o grupo deseja explorar?"
+    },
+    {
+      "id": "checagem:lxxxvii:8",
+      "pergunta": "Que campos devem permanecer indefinidos para integração futura?"
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente.",
+    "Preparações, ingredientes e costumes são ficcionais e condicionais, não receitas executáveis nem orientação de segurança alimentar.",
+    "Não confirmar cultivo, pesca, coleta, água, estoque, cozinha, combustível, forno, fermentação, conservação, validade ou comércio.",
+    "Não atribuir metabolismo, paladar, digestão, fome, tolerância, nutrição ou comestibilidade a povos pela aparência.",
+    "Não consumir ou coletar seres sapientes, partes de corpos, possíveis descendentes, substratos ou organismos desconhecidos; consulta não substitui verificação de adequação.",
+    "Nenhuma refeição, preparo, ingestão, doença, festa, colheita ou transação ocorreu retroativamente; nenhum ingrediente ou efeito homologado.",
+    "Os encontros são módulos condicionais, não cronologia, primeiro contato histórico, viagem ou visita confirmada.",
+    "Visitantes inéditos não têm local de origem, itinerário, distância, autorização de entrada ou destino confirmados.",
+    "As informações descobríveis são premissas internas de cada cena se selecionada, não fatos anteriores de campanha.",
+    "Nenhuma alternativa, consequência, troca, refeição, confronto, recompensa, pacto ou relação ocorreu retroativamente.",
+    "Não presumir ambiente acessível, capacidade sensorial, idioma, respiração, dieta ou compatibilidade física entre povos.",
+    "Ditos, lendas, presságios, sonhos e tabus são ficções internas candidatas, não tradições já comprovadas nem fatos cronológicos.",
+    "As três hipóteses de cada investigação são alternativas de preparação; nenhuma é escolhida como verdadeira.",
+    "Nenhuma entidade, criatura, magia, milagre, culto, profecia, maldição, capacidade sensorial ou alteração temporal foi homologada.",
+    "A cosmologia v0.3.1 é fonte de controle editorial reservada ao mestre; nenhuma verdade cosmológica é transmitida a narradores por este ciclo.",
+    "Não confundir origem de Golzdov, Kindau, Ubiaca, Corau e Dialel com crenças populares; a identidade autoral e questões abertas permanecem intactas.",
+    "Não registrar ocorrência, prova, punição, acusação, desaparecimento, desastre ou desfecho retroativamente.",
+    "Nenhuma tradição, promessa, peregrinação, festa, criação, presente, encontro ou projeto ocorreu retroativamente.",
+    "Amuletos e motivos são concepções culturais; nenhuma proteção, benção, maldição, bônus, preço ou propriedade confirmados.",
+    "Os quatro eixos são classificação editorial; não implicam que os habitantes conheçam a cosmologia primordial, nem estabelecem forças personificadas, doutrinas ou novas divindades.",
+    "Não transformar promessa de cuidado em obrigação ou exposição a perigo, nem projeto em estoque, obra, infraestrutura, calendário ou rota confirmada.",
+    "Letras originais em português são propostas editoriais, não transcrições ou traduções de idiomas da Carcaça.",
+    "Compassos, andamentos, timbres e texturas são referências externas de composição; instrumentos mencionados como referência não são itens locais confirmados.",
+    "Nenhuma apresentação, gravação, instrumento, partitura, dança, rito, tradição, relação amorosa, viagem ou memória foi confirmada.",
+    "Não modificar movimentos de Bardo, efeitos de Arte Arcana, poderes ou sistema de regras.",
+    "Não pressupor emissão sonora, audição, respiração, sentidos, capacidade de manipulação, habitat ou compatibilidade física. Não usar seres sapientes como instrumentos ou fonte de matéria.",
+    "Peças e papéis são ficções dentro da ficção: personagens de palco não são NPCs reais, criaturas ou entidades da Carcaça.",
+    "Nenhuma apresentação, ensaio, festival, palco, marionete, máscara, adereço, instrumento, dança, relação afetiva ou cenário construído foi confirmado.",
+    "Diálogos em português editorial não são transcrições de língua local. Rubricas de forma e pausa são instruções curatoriais adaptáveis, não gramática ou percepção universal.",
+    "Nenhum final aconteceu retroativamente; não exportar falas, scripts, efeitos, cenas ou assets para jogos sem decisão de integração.",
+    "As obras são propostas de literatura interna com excertos originais, não livros completos, manuscritos encontrados, bibliotecas construídas ou exemplares confirmados.",
+    "Não presumir alfabetização, imprensa, suporte, preço, tiragem, rotas de circulação, gênero literário universal ou escrita de todos os povos.",
+    "Atribuição autoral é candidata e não autoriza divulgar identidades ou textos sob coerção.",
+    "Cartas, personagens, viagens, criaturas, tratados e acontecimentos das obras são internos à ficção; não revelam segredos de mestre nem estabelecem fatos canônicos."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXXVIII sugerido: O que o povo joga — desenvolver jogos de tabuleiro, dados, cartas, quebra-cabeças, competições recreativas e brincadeiras narrativas, com regras experimentais jogáveis, componentes candidatos, variantes culturais e situações de encontro; sem estabelecer apostas, objetos, capacidades físicas, resultados ou regras do sistema principal automaticamente."
+}
