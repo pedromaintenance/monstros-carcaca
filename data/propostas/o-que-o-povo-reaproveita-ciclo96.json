@@ -1,0 +1,3750 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo96:o-que-o-povo-reaproveita",
+  "titulo": "Ciclo XCVI — O que o povo reaproveita",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "fontes": [
+    "data/propostas/o-que-o-povo-transforma-ciclo95.json",
+    "data/propostas/o-que-o-povo-precisa-ciclo94.json"
+  ],
+  "criterio": "Circuitos condicionais de conservação e recuperação, com distinção de estado, autorização, avaliação e destino; revisão informacional em trilha separada.",
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "circuitos_candidatos": 32,
+    "decisoes_candidatas": 128,
+    "recursos_candidatos": 32,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 32,
+    "cenas_candidatas": 32,
+    "alternativas_narrativas": 96,
+    "comparacoes_entre_comunidades": 8,
+    "casos_de_teste": 11,
+    "cadeias_referenciadas": 32,
+    "recuperacoes_confirmadas": 0,
+    "descartes_confirmados": 0
+  },
+  "contagem_por_tipo": {
+    "material": 25,
+    "informacao": 7
+  },
+  "modelo_de_condicao_experimental": {
+    "aplicacao": "Somente recursos materiais em simulação editorial. Para informação, usar validade, autorização e controle de versões, não condição física.",
+    "estados": [
+      "desconhecido",
+      "apto_ao_uso_avaliado",
+      "degradado_avaliado",
+      "rejeitado_para_uso_avaliado"
+    ],
+    "prioridade_das_regras": [
+      "Sem autorização, não intervir.",
+      "Sem avaliação ou condição desconhecida, avaliar ou manter pendência.",
+      "Apto ao uso avaliado: manter exclusivamente esse uso.",
+      "Degradado com reparo viável: reparar e reavaliar; não retornar automaticamente ao uso.",
+      "Uso alternativo especificamente validado: reaproveitar dentro dos limites.",
+      "Substituto validado: substituir e segregar o original até decisão própria.",
+      "Rejeitado para uso avaliado com destino autorizado e avaliado: destinar conforme decisão.",
+      "Nos demais casos, segregar e manter pendência."
+    ],
+    "reavaliacao_obrigatoria_apos_reparo": true,
+    "regras_principais_alteradas": false,
+    "casos_de_teste": [
+      {
+        "nome": "Sem autorização",
+        "entrada": {
+          "autorizacao": false,
+          "avaliacao": true,
+          "condicao": "degradado_avaliado",
+          "reparo_viavel": true,
+          "reuso_validado": false,
+          "substituto_validado": false,
+          "destino_autorizado": false
+        },
+        "esperado": "nao_intervir",
+        "resultado": "nao_intervir",
+        "passou": true
+      },
+      {
+        "nome": "Sem avaliação",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": false,
+          "condicao": "degradado_avaliado",
+          "reparo_viavel": false,
+          "reuso_validado": true,
+          "substituto_validado": false,
+          "destino_autorizado": false
+        },
+        "esperado": "avaliar_ou_manter_pendente",
+        "resultado": "avaliar_ou_manter_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Condição desconhecida",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": true,
+          "condicao": "desconhecido",
+          "reparo_viavel": false,
+          "reuso_validado": false,
+          "substituto_validado": true,
+          "destino_autorizado": false
+        },
+        "esperado": "avaliar_ou_manter_pendente",
+        "resultado": "avaliar_ou_manter_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Apto ao uso delimitado",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": true,
+          "condicao": "apto_ao_uso_avaliado",
+          "reparo_viavel": false,
+          "reuso_validado": false,
+          "substituto_validado": false,
+          "destino_autorizado": false
+        },
+        "esperado": "manter_uso_delimitado",
+        "resultado": "manter_uso_delimitado",
+        "passou": true
+      },
+      {
+        "nome": "Reparo viável",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": true,
+          "condicao": "degradado_avaliado",
+          "reparo_viavel": true,
+          "reuso_validado": false,
+          "substituto_validado": false,
+          "destino_autorizado": false
+        },
+        "esperado": "reparar_e_reavaliar",
+        "resultado": "reparar_e_reavaliar",
+        "passou": true
+      },
+      {
+        "nome": "Uso alternativo avaliado",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": true,
+          "condicao": "degradado_avaliado",
+          "reparo_viavel": false,
+          "reuso_validado": true,
+          "substituto_validado": false,
+          "destino_autorizado": false
+        },
+        "esperado": "reaproveitar_em_uso_delimitado",
+        "resultado": "reaproveitar_em_uso_delimitado",
+        "passou": true
+      },
+      {
+        "nome": "Substituto validado",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": true,
+          "condicao": "rejeitado_para_uso_avaliado",
+          "reparo_viavel": false,
+          "reuso_validado": false,
+          "substituto_validado": true,
+          "destino_autorizado": false
+        },
+        "esperado": "substituir_e_segregar_original",
+        "resultado": "substituir_e_segregar_original",
+        "passou": true
+      },
+      {
+        "nome": "Destino autorizado e avaliado",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": true,
+          "condicao": "rejeitado_para_uso_avaliado",
+          "reparo_viavel": false,
+          "reuso_validado": false,
+          "substituto_validado": false,
+          "destino_autorizado": true
+        },
+        "esperado": "destinar_conforme_avaliacao",
+        "resultado": "destinar_conforme_avaliacao",
+        "passou": true
+      },
+      {
+        "nome": "Rejeição sem destino",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": true,
+          "condicao": "rejeitado_para_uso_avaliado",
+          "reparo_viavel": false,
+          "reuso_validado": false,
+          "substituto_validado": false,
+          "destino_autorizado": false
+        },
+        "esperado": "segregar_e_manter_pendente",
+        "resultado": "segregar_e_manter_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Degradado não é descarte automático",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": true,
+          "condicao": "degradado_avaliado",
+          "reparo_viavel": false,
+          "reuso_validado": false,
+          "substituto_validado": false,
+          "destino_autorizado": true
+        },
+        "esperado": "segregar_e_manter_pendente",
+        "resultado": "segregar_e_manter_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Rejeitado não volta por reparo genérico",
+        "entrada": {
+          "autorizacao": true,
+          "avaliacao": true,
+          "condicao": "rejeitado_para_uso_avaliado",
+          "reparo_viavel": true,
+          "reuso_validado": false,
+          "substituto_validado": false,
+          "destino_autorizado": false
+        },
+        "esperado": "segregar_e_manter_pendente",
+        "resultado": "segregar_e_manter_pendente",
+        "passou": true
+      }
+    ]
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:xcvi:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "continuidade": "comunidade:xcv:corujas",
+      "referencia_demandas": "comunidade:xciv:corujas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:corujas:1",
+          "nome": "Nix Asa-de-Retalho",
+          "identidade": "Goblin recuperador de componentes e visitante de oficinas (proposta)",
+          "maneirismo": "Dá apelidos às sobras de madeira.",
+          "objetivo": "Fazer aprendizes construírem sem depender de aparato caro.",
+          "contradicao": "Acumula peças que ainda não avaliou.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:corujas:1",
+          "nome": "Nero Bico-de-Gabarito",
+          "referencia": "comunidade:xcv:corujas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:corujas:1",
+          "nome": "Teli Bico-de-Lima",
+          "referencia": "comunidade:xciv:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:corujas:1",
+          "nome": "Asas de segunda montagem",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:corujas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:corujas:1",
+            "cadeia_nome": "Bancada de montagem ajustável",
+            "saida_id": "resultado:xcv:corujas:1:3",
+            "saida_nome": "proposta de bancada avaliada",
+            "demanda_id": "demanda:xciv:corujas:1",
+            "demanda_nome": "Uma bancada para mãos pequenas",
+            "oferta_id": "oferta:xciii:corujas:1",
+            "modelo_id": "objeto:xcii:corujas:1:1",
+            "reaproveitamento_anterior": "Separar aparas aptas para outros ensaios, sem declarar aproveitamento garantido."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:corujas:1",
+            "nome": "Aparas candidatas de bancada e ferragens retiradas",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Sobra de preparação ou ajuste de dimensão",
+          "avaliacao_candidata": "Conferir origem, condição e compatibilidade com o uso pretendido.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:corujas:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Ajustar peça existente mediante avaliação.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corujas:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Separar material adequado para maquetes ou componentes independentes.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corujas:1:3",
+              "tipo": "substituir",
+              "descricao": "Encomendar componente simples sem ornamento dispensável.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corujas:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar sobras rejeitadas até definir destino autorizado.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:corujas:1",
+            "situacao": "Colecionador exige que toda sobra seja reservada ao aparato.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuário e artífice aceitam solução efetivamente avaliada.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:corujas:2",
+          "nome": "O puxador sem gaveta",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:corujas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:corujas:2",
+            "cadeia_nome": "Revisão do gaveteiro",
+            "saida_id": "resultado:xcv:corujas:2:3",
+            "saida_nome": "parecer de recuperação",
+            "demanda_id": "demanda:xciv:corujas:2",
+            "demanda_nome": "O gaveteiro que não fecha",
+            "oferta_id": "oferta:xciii:corujas:2",
+            "modelo_id": "objeto:xcii:corujas:1:2",
+            "reaproveitamento_anterior": "Guardar peças retiradas apenas por autorização e avaliar reaproveitamento."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:corujas:2",
+            "nome": "Puxadores e componentes de gaveteiro autorizado",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Dificuldade de abertura relatada",
+          "avaliacao_candidata": "Identificar qual componente perdeu função, sem abrir conteúdo privado.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:corujas:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar somente componente avaliado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corujas:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Recuperar puxador removido se apto a outro uso.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corujas:2:3",
+              "tipo": "substituir",
+              "descricao": "Substituir componente incompatível e reavaliar conjunto.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corujas:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Guardar peça rejeitada separada de peças aptas.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:corujas:2",
+            "situacao": "Uma etiqueta de pronta pode ocultar peça pendente.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Responsável confirma reparo ou alternativa que conserva função.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "continuidade": "comunidade:xcv:toldas",
+      "referencia_demandas": "comunidade:xciv:toldas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:toldas:1",
+          "nome": "Tana Trama-de-Retorno",
+          "identidade": "Goblin trançadeira de cestaria e remendos (proposta)",
+          "maneirismo": "Distingue fibra pelo uso anterior relatado.",
+          "objetivo": "Preservar objetos de partilha.",
+          "contradicao": "Às vezes conserva trama além do razoável.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:toldas:1",
+          "nome": "Lena Retalho-de-Trama",
+          "referencia": "comunidade:xcv:toldas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:toldas:1",
+          "nome": "Rina Retalho-de-Cesto",
+          "referencia": "comunidade:xciv:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:toldas:1",
+          "nome": "O cesto que ganha outra borda",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:toldas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:toldas:1",
+            "cadeia_nome": "Cestaria de faixas",
+            "saida_id": "resultado:xcv:toldas:1:3",
+            "saida_nome": "cesto candidato avaliado",
+            "demanda_id": "demanda:xciv:toldas:1",
+            "demanda_nome": "Um cesto para cada escolha",
+            "oferta_id": "oferta:xciii:toldas:1",
+            "modelo_id": "objeto:xcii:toldas:1:1",
+            "reaproveitamento_anterior": "Reservar sobras de fibra avaliadas para amostras."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:toldas:1",
+            "nome": "Fibras remanescentes e borda de cesto autorizado",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Trama frouxa ou sobra de fabricação",
+          "avaliacao_candidata": "Conferir origem da fibra e condição do trecho; avaliar adequação ao uso.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:toldas:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Revisar borda ou trama localizada quando viável.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:toldas:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reservar fibras aptas para amostras e pequenos objetos não alimentares.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:toldas:1:3",
+              "tipo": "substituir",
+              "descricao": "Usar recipiente independente compatível.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:toldas:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar fibra imprópria sem pressupor compostagem.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:toldas:1",
+            "situacao": "Doador exige posse das sobras de um cesto coletivo.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuários aceitam separação e recursos verificados.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:toldas:2",
+          "nome": "Retalho sem sobrenome",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:toldas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:toldas:2",
+            "cadeia_nome": "Remendo de borda discreta",
+            "saida_id": "resultado:xcv:toldas:2:3",
+            "saida_nome": "veste reparada candidata",
+            "demanda_id": "demanda:xciv:toldas:2",
+            "demanda_nome": "O remendo que ninguém reconhece",
+            "oferta_id": "oferta:xciii:toldas:2",
+            "modelo_id": "objeto:xcii:toldas:1:2",
+            "reaproveitamento_anterior": "Retalhos podem virar amostras sem identificar o dono da veste."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:toldas:2",
+            "nome": "Retalhos de reparo autorizado",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Sobra de tecido ou desgaste localizado",
+          "avaliacao_candidata": "Comparar compatibilidade, condição e autorização para reproduzir padrão.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:toldas:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar desgaste preservando escolha de aparência.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:toldas:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Usar retalho aprovado em amostra ou remendo de outra peça consentida.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:toldas:2:3",
+              "tipo": "substituir",
+              "descricao": "Escolher tecido alternativo ou adiar.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:toldas:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Separar material inadequado sem revelar identidade do usuário.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:toldas:2",
+            "situacao": "Um comprador quer usar o retalho para identificar uma família.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Reparo avaliado e aceito, sem identidade divulgada.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "continuidade": "comunidade:xcv:no",
+      "referencia_demandas": "comunidade:xciv:no",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:no:1",
+          "nome": "Jari Ponta-de-Retorno",
+          "identidade": "Humano restaurador de módulos (proposta)",
+          "maneirismo": "Desenha encaixes que possam ser desfeitos.",
+          "objetivo": "Evitar que mobiliário comum se torne refém de credores.",
+          "contradicao": "Insiste em módulos onde uma peça simples bastaria.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:no:1",
+          "nome": "Pera Nó-de-Medida",
+          "referencia": "comunidade:xcv:no",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:no:1",
+          "nome": "Bela Ponta-de-Mesa",
+          "referencia": "comunidade:xciv:no",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:no:1",
+          "nome": "Mostruário que muda de forma",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:no:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:no:1",
+            "cadeia_nome": "Mostruário de módulos independentes",
+            "saida_id": "resultado:xcv:no:1:3",
+            "saida_nome": "mostruário candidato",
+            "demanda_id": "demanda:xciv:no:1",
+            "demanda_nome": "Espaço para as mãos anônimas",
+            "oferta_id": "oferta:xciii:no:1",
+            "modelo_id": "objeto:xcii:no:1:1",
+            "reaproveitamento_anterior": "Reusar módulos desocupados se houver autorização e avaliação."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:no:1",
+            "nome": "Módulos de exposição desocupados com autorização",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Mudança de amostras ou perda de função de painel",
+          "avaliacao_candidata": "Conferir integridade, encaixe e disponibilidade consentida.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:no:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar módulo em vez de refazer todo mostruário, se viável.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:no:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reconfigurar painel aprovado para outra exposição.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:no:1:3",
+              "tipo": "substituir",
+              "descricao": "Produzir novo módulo independente quando necessário.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:no:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar componente rejeitado sem vender bens comuns.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:no:1",
+            "situacao": "Credor quer receber módulo como pagamento não acordado.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autores controlam exposição e suporte é avaliado.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:no:2",
+          "nome": "A fila que se reescreve",
+          "tipo": "informacao",
+          "especialista_candidato": "pessoa:xcvi:no:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:no:2",
+            "cadeia_nome": "Distribuição de uso de bancada",
+            "saida_id": "resultado:xcv:no:2:3",
+            "saida_nome": "plano de uso candidato",
+            "demanda_id": "demanda:xciv:no:2",
+            "demanda_nome": "A oficina sem fila infinita",
+            "oferta_id": "oferta:xciii:no:3",
+            "modelo_id": "objeto:xcii:no:2:2",
+            "reaproveitamento_anterior": "Revisar plano quando mudarem necessidades; não gerar dívida por tarefa."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:no:2",
+            "nome": "Plano autorizado de uso de bancada",
+            "tipo": "informacao",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Mudança de prioridades ou conflito de solicitações",
+          "avaliacao_candidata": "Conferir se dados ainda correspondem à necessidade e se autorização permanece.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:no:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Revisar ordem com trabalhadores.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:no:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reaplicar estrutura do plano a novas solicitações sem copiar dados privados.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:no:2:3",
+              "tipo": "substituir",
+              "descricao": "Elaborar outro plano com participantes.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:no:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Arquivar versão autorizada ou restringir acesso conforme decisão dos envolvidos.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:no:2",
+            "situacao": "Fornecedor quer transformar prioridade antiga em direito permanente.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Acordo aceito; conflitos remanescentes explícitos.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "continuidade": "comunidade:xcv:gemas",
+      "referencia_demandas": "comunidade:xciv:gemas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:gemas:1",
+          "nome": "Vira Faceta-de-Resto",
+          "identidade": "Svirfneblin escultora de fragmentos (proposta)",
+          "maneirismo": "Faz pequenas maquetes de cada sobra.",
+          "objetivo": "Encontrar usos que não dependam de gemas.",
+          "contradicao": "Confunde brilho com condição.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:gemas:1",
+          "nome": "Dera Faceta-de-Gabarito",
+          "referencia": "comunidade:xcv:gemas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:gemas:1",
+          "nome": "Tovi Faceta-de-Giz",
+          "referencia": "comunidade:xciv:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:gemas:1",
+          "nome": "Faceta de uma segunda mesa",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:gemas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:gemas:1",
+            "cadeia_nome": "Mesa de facetas sem gemas",
+            "saida_id": "resultado:xcv:gemas:1:3",
+            "saida_nome": "mesa candidata",
+            "demanda_id": "demanda:xciv:gemas:1",
+            "demanda_nome": "A mesa que cabe no desenho",
+            "oferta_id": "oferta:xciii:gemas:1",
+            "modelo_id": "objeto:xcii:gemas:1:1",
+            "reaproveitamento_anterior": "Sobras de material inerte podem servir a modelos depois de avaliação."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:gemas:1",
+            "nome": "Fragmentos inertes de superfícies e acabamentos candidatos",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Apara ou dano em painel poligonal",
+          "avaliacao_candidata": "Verificar se material não sapiente está íntegro e se o novo uso é compatível.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:gemas:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Recuperar acabamento sem supor resistência estrutural.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:gemas:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Usar fragmento avaliado em amostra ornamental.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:gemas:1:3",
+              "tipo": "substituir",
+              "descricao": "Substituir painel ou escolher suporte de madeira avaliado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:gemas:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Separar fragmento rejeitado para destinação a definir.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:gemas:1",
+            "situacao": "Cliente tenta vender uma sobra ornamental como gema.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuário e responsável aprovam solução avaliada.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:gemas:2",
+          "nome": "A lanterna que vira escultura",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:gemas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:gemas:2",
+            "cadeia_nome": "Acabamento ornamental da faceta pálida",
+            "saida_id": "resultado:xcv:gemas:2:3",
+            "saida_nome": "lanterna ornamental candidata",
+            "demanda_id": "demanda:xciv:gemas:2",
+            "demanda_nome": "O brilho que não se compra",
+            "oferta_id": "oferta:xciii:gemas:3",
+            "modelo_id": "objeto:xcii:gemas:2:2",
+            "reaproveitamento_anterior": "Reutilizar desenho e maquete, não presumir reciclagem física."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:gemas:2",
+            "nome": "Corpo ornamental da faceta pálida, caso existente",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Incompatibilidade com necessidade de iluminação",
+          "avaliacao_candidata": "Avaliar condição e separar função decorativa de emissão luminosa.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:gemas:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Recuperar acabamento, não prometer luz.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:gemas:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reclassificar corpo apto como escultura voluntariamente.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:gemas:2:3",
+              "tipo": "substituir",
+              "descricao": "Buscar meio de iluminação verificado ou outro meio expressivo.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:gemas:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar material que não possa ser usado com segurança.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:gemas:2",
+            "situacao": "Vendedor deseja anunciar a escultura como luminária mágica.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autores e público apreciam obra em meio verificado, sem brilho inventado.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:raizes",
+      "nome": "Oratório das Raízes Sem Nome",
+      "setor": "Ironwood",
+      "povos_propostos": "Elfos, fadas, gnomos e criaturas vegetais sapientes propostas",
+      "continuidade": "comunidade:xcv:raizes",
+      "referencia_demandas": "comunidade:xciv:raizes",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:raizes:1",
+          "nome": "Neri Folha-de-Reparo",
+          "identidade": "Elfa reparadora de suportes independentes (proposta)",
+          "maneirismo": "Desenha o vazio em torno de cada peça.",
+          "objetivo": "Poupar árvores e habitantes vegetais.",
+          "contradicao": "Recusa até alternativas inertes bem avaliadas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:raizes:1",
+          "nome": "Eri Raiz-de-Molde",
+          "referencia": "comunidade:xcv:raizes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:raizes:1",
+          "nome": "Ari Folha-de-Recanto",
+          "referencia": "comunidade:xciv:raizes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:raizes:1",
+          "nome": "A madeira que já teve uma vida",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:raizes:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:raizes:1",
+            "cadeia_nome": "Mesa de raiz estilizada",
+            "saida_id": "resultado:xcv:raizes:1:3",
+            "saida_nome": "mesa candidata",
+            "demanda_id": "demanda:xciv:raizes:1",
+            "demanda_nome": "A raiz que não precisa morrer",
+            "oferta_id": "oferta:xciii:raizes:1",
+            "modelo_id": "objeto:xcii:raizes:1:1",
+            "reaproveitamento_anterior": "Aparas avaliadas podem servir de amostra, nunca colher corpo vivo."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:raizes:1",
+            "nome": "Aparas de madeira de origem verificada, se houver",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Sobra de fabricação ou módulo substituído",
+          "avaliacao_candidata": "Conferir origem e aptidão para novo uso sem incorporar organismo vivo.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:raizes:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Recuperar acabamento ou componente autorizado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:raizes:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Usar apara aprovada como amostra ou suporte pequeno.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:raizes:1:3",
+              "tipo": "substituir",
+              "descricao": "Escolher outro material inerte independente.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:raizes:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Separar fragmentos rejeitados sem inventar destinação ambiental.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:raizes:1",
+            "situacao": "Patrono insiste em matéria viva em vez de reaproveitamento.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Solução compatível e origem verificadas, nenhum organismo incorporado.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:raizes:2",
+          "nome": "A almofada de outra forma",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:raizes:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:raizes:2",
+            "cadeia_nome": "Ajuste de apoio de repouso",
+            "saida_id": "resultado:xcv:raizes:2:3",
+            "saida_nome": "parecer de adequação individual",
+            "demanda_id": "demanda:xciv:raizes:2",
+            "demanda_nome": "Descanso em outra forma",
+            "oferta_id": "oferta:xciii:raizes:3",
+            "modelo_id": "objeto:xcii:raizes:2:2",
+            "reaproveitamento_anterior": "Reutilizar material apenas após avaliação e consentimento."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:raizes:2",
+            "nome": "Tecido ou enchimento autorizado de apoio de repouso",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Mudança de preferência ou perda de adequação",
+          "avaliacao_candidata": "Avaliar individualmente condição, higiene e compatibilidade, sem presumir validação.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:raizes:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Ajustar forma mediante decisão da pessoa interessada.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:raizes:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Separar tecido apto para outro uso autorizado não corporal, se apropriado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:raizes:2:3",
+              "tipo": "substituir",
+              "descricao": "Escolher outro apoio avaliado ou nenhum.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:raizes:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar material rejeitado até destino apropriado.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:raizes:2",
+            "situacao": "Um anfitrião trata a adaptação como obrigação de usar.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Pessoa aceita opção adequada após verificação.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "continuidade": "comunidade:xcv:velorio",
+      "referencia_demandas": "comunidade:xciv:velorio",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:velorio:1",
+          "nome": "Ivo Fivela-de-Retorno",
+          "identidade": "Morto-vivo consciente restaurador de molduras (proposta)",
+          "maneirismo": "Pergunta qual obra virá a seguir.",
+          "objetivo": "Conservar objetos sem prender pessoas ao passado.",
+          "contradicao": "Restaura demais acabamentos que o dono queria mudar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:velorio:1",
+          "nome": "Maro Fivela-de-Molde",
+          "referencia": "comunidade:xcv:velorio",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:velorio:1",
+          "nome": "Reno Fivela-de-Esboço",
+          "referencia": "comunidade:xciv:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:velorio:1",
+          "nome": "Moldura de um novo amanhã",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:velorio:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:velorio:1",
+            "cadeia_nome": "Moldura do próximo projeto",
+            "saida_id": "resultado:xcv:velorio:1:3",
+            "saida_nome": "moldura candidata",
+            "demanda_id": "demanda:xciv:velorio:1",
+            "demanda_nome": "Uma moldura para depois",
+            "oferta_id": "oferta:xciii:velorio:2",
+            "modelo_id": "objeto:xcii:velorio:2:1",
+            "reaproveitamento_anterior": "Reusar bordas avaliadas em futuras molduras."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:velorio:1",
+            "nome": "Bordas de molduras autorizadas",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Obra retirada ou mudança de formato",
+          "avaliacao_candidata": "Conferir encaixe, origem e escolha do autor.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:velorio:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar junção ou acabamento quando viável.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:velorio:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Recompor bordas avaliadas em nova moldura independente.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:velorio:1:3",
+              "tipo": "substituir",
+              "descricao": "Apresentar obra sem moldura ou fabricar novo suporte.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:velorio:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar componente rejeitado sem preservar imagem privada junto dele.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:velorio:1",
+            "situacao": "Colecionador exige manter retrato anterior como condição de compra.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Reno escolhe meio compatível e mantém controle da obra.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:velorio:2",
+          "nome": "O programa que pode esquecer",
+          "tipo": "informacao",
+          "especialista_candidato": "pessoa:xcvi:velorio:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:velorio:2",
+            "cadeia_nome": "Curadoria de obras reversíveis",
+            "saida_id": "resultado:xcv:velorio:2:3",
+            "saida_nome": "programa candidato",
+            "demanda_id": "demanda:xciv:velorio:2",
+            "demanda_nome": "A mostra de quem mudou de ideia",
+            "oferta_id": "oferta:xciii:velorio:3",
+            "modelo_id": "objeto:xcii:velorio:2:2",
+            "reaproveitamento_anterior": "Reutilizar suportes autorizados sem conservar informações privadas indevidas."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:velorio:2",
+            "nome": "Seleção consentida de uma mostra",
+            "tipo": "informacao",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Retirada de obra ou revogação de exposição",
+          "avaliacao_candidata": "Conferir autorização vigente por obra e por meio.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:velorio:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Atualizar programa retirando o que deixou de ser autorizado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:velorio:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar estrutura de seleção sem biografias ou obras retiradas.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:velorio:2:3",
+              "tipo": "substituir",
+              "descricao": "Planejar mostra menor ou cancelar.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:velorio:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Restringir ou eliminar cópia de trabalho conforme autorização e necessidade de preservação legítima.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:velorio:2",
+            "situacao": "Patrono insiste que autorização antiga é irrevogável.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autores aprovam seleção e meio; retiradas respeitadas.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "Costa Sul",
+      "povos_propostos": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+      "continuidade": "comunidade:xcv:sobrenomes",
+      "referencia_demandas": "comunidade:xciv:sobrenomes",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:sobrenomes:1",
+          "nome": "Bara Dois-Remendos",
+          "identidade": "Orc restauradora de móveis domésticos (proposta)",
+          "maneirismo": "Faz duas amostras de cada acabamento.",
+          "objetivo": "Preservar escolhas familiares distintas.",
+          "contradicao": "Tenta solucionar conflitos só pela aparência.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:sobrenomes:1",
+          "nome": "Daro Dois-Gabaritos",
+          "referencia": "comunidade:xcv:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:sobrenomes:1",
+          "nome": "Tara Dois-Entalhes",
+          "referencia": "comunidade:xciv:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:sobrenomes:1",
+          "nome": "Bordas que sobrevivem à mesa",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:sobrenomes:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:sobrenomes:1",
+            "cadeia_nome": "Mesa de bordas independentes",
+            "saida_id": "resultado:xcv:sobrenomes:1:3",
+            "saida_nome": "modelo funcional candidato",
+            "demanda_id": "demanda:xciv:sobrenomes:1",
+            "demanda_nome": "Duas bordas, uma mesa",
+            "oferta_id": "oferta:xciii:sobrenomes:1",
+            "modelo_id": "objeto:xcii:sobrenomes:1:1",
+            "reaproveitamento_anterior": "Guardar peças de acabamento para substituição futura avaliada."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:sobrenomes:1",
+            "nome": "Acabamentos e encaixes retirados de mesa autorizada",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Desgaste localizado ou mudança estética",
+          "avaliacao_candidata": "Distinguir função da peça, condição e direito de intervenção.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:sobrenomes:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar borda avaliada sem alterar outra parte.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:sobrenomes:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar acabamento apto em peça independente consentida.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:sobrenomes:1:3",
+              "tipo": "substituir",
+              "descricao": "Substituir apenas componente inadequado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:sobrenomes:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Separar peça rejeitada sem decidir herança.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:sobrenomes:1",
+            "situacao": "Parente atribui propriedade da mesa inteira a quem forneceu a borda.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuários aceitam uso e solução avaliada sem definir titularidade.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:sobrenomes:2",
+          "nome": "Baú com passado preservado",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:sobrenomes:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:sobrenomes:2",
+            "cadeia_nome": "Reacabamento de baú particular",
+            "saida_id": "resultado:xcv:sobrenomes:2:3",
+            "saida_nome": "acabamento candidato concluído",
+            "demanda_id": "demanda:xciv:sobrenomes:2",
+            "demanda_nome": "O brasão que não entrou",
+            "oferta_id": "oferta:xciii:sobrenomes:2",
+            "modelo_id": "objeto:xcii:sobrenomes:1:2",
+            "reaproveitamento_anterior": "Sobras de acabamento somente se adequadas e autorizadas."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:sobrenomes:2",
+            "nome": "Amostras de acabamento de baú particular",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Superfície desgastada ou motivo indesejado",
+          "avaliacao_candidata": "Inspecionar apenas exterior autorizado e compatibilidade do acabamento.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:sobrenomes:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Recuperar superfície com aprovação do titular.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:sobrenomes:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar amostra autorizada em outro acabamento sem copiar insígnia privada.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:sobrenomes:2:3",
+              "tipo": "substituir",
+              "descricao": "Manter acabamento anterior ou escolher alternativa.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:sobrenomes:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar sobras inadequadas sem abrir o baú.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:sobrenomes:2",
+            "situacao": "Parente exige acesso ao conteúdo antes de liberar reparo.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Titular aprova intervenção ou alternativa; conteúdo privado.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "continuidade": "comunidade:xcv:limo",
+      "referencia_demandas": "comunidade:xciv:limo",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:limo:1",
+          "nome": "Vorr Voluta-de-Retorno",
+          "identidade": "Abissal marinho, restaurador de representações (proposta)",
+          "maneirismo": "Preserva lacunas em espirais.",
+          "objetivo": "Reusar motivos sem aprisionar interpretações.",
+          "contradicao": "Discute a teologia de cada desenho.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:limo:1",
+          "nome": "Aven Voluta-de-Gabarito",
+          "referencia": "comunidade:xcv:limo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:limo:1",
+          "nome": "Vesh Voluta-de-Esboço",
+          "referencia": "comunidade:xciv:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:limo:1",
+          "nome": "A espiral que muda de suporte",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:limo:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:limo:1",
+            "cadeia_nome": "Placa de voluta independente",
+            "saida_id": "resultado:xcv:limo:1:3",
+            "saida_nome": "placa ou representação candidata",
+            "demanda_id": "demanda:xciv:limo:1",
+            "demanda_nome": "Uma espiral para a assembleia",
+            "oferta_id": "oferta:xciii:limo:1",
+            "modelo_id": "objeto:xcii:limo:1:1",
+            "reaproveitamento_anterior": "Reusar desenho autorizado, não pressupor reaproveitamento subaquático."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:limo:1",
+            "nome": "Placa inerte autorizada ou maquete de voluta",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Mudança de meio de apresentação ou dano no suporte",
+          "avaliacao_candidata": "Conferir origem, condição e compatibilidade no meio escolhido.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:limo:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Restaurar superfície apenas se o meio e a intervenção forem avaliados.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:limo:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar suporte inerte apto com novo motivo autorizado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:limo:1:3",
+              "tipo": "substituir",
+              "descricao": "Apresentar desenho em outro meio ou dispensar ornamento.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:limo:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar suporte rejeitado sem presumir descarte no mar.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:limo:1",
+            "situacao": "Facção quer que restauração exija renovação de voto.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Participantes aceitam apresentação sem adesão compulsória.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:limo:2",
+          "nome": "A face que pode voltar",
+          "tipo": "informacao",
+          "especialista_candidato": "pessoa:xcvi:limo:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:limo:2",
+            "cadeia_nome": "Composição de interpretações paralelas",
+            "saida_id": "resultado:xcv:limo:2:3",
+            "saida_nome": "composição candidata",
+            "demanda_id": "demanda:xciv:limo:2",
+            "demanda_nome": "A segunda face que falta",
+            "oferta_id": "oferta:xciii:limo:2",
+            "modelo_id": "objeto:xcii:limo:1:2",
+            "reaproveitamento_anterior": "Revisar versões mediante nova autorização."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:limo:2",
+            "nome": "Versões consentidas de interpretação",
+            "tipo": "informacao",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Revisão autoral ou retirada de uma versão",
+          "avaliacao_candidata": "Conferir autoria, autorização e distinção entre versões.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:limo:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Atualizar composição preservando divergência autorizada.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:limo:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar esquema de duas faces sem copiar interpretação revogada.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:limo:2:3",
+              "tipo": "substituir",
+              "descricao": "Apresentar versões separadas ou nenhuma.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:limo:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Restringir cópia não autorizada, mantendo história editorial apenas se consentida.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:limo:2",
+            "situacao": "Patrono exige apagar a versão rival.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Versões autorizadas apresentadas sem validar verdade sobrenatural.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "continuidade": "comunidade:xcv:corais",
+      "referencia_demandas": "comunidade:xciv:corais",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:corais:1",
+          "nome": "Neri Ramo-de-Retorno",
+          "identidade": "Tritão recuperador de suportes artísticos (proposta)",
+          "maneirismo": "Compara os espaços entre ramos.",
+          "objetivo": "Evitar extração de coral por ornamentação.",
+          "contradicao": "Descarta peças cedo demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:corais:1",
+          "nome": "Lera Ramo-de-Gabarito",
+          "referencia": "comunidade:xcv:corais",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:corais:1",
+          "nome": "Taren Ramo-de-Esboço",
+          "referencia": "comunidade:xciv:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:corais:1",
+          "nome": "Ramos inertes de outra mostra",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:corais:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:corais:1",
+            "cadeia_nome": "Composição radial de mesa inerte",
+            "saida_id": "resultado:xcv:corais:1:3",
+            "saida_nome": "mesa ou representação candidata",
+            "demanda_id": "demanda:xciv:corais:1",
+            "demanda_nome": "O ramo que basta em desenho",
+            "oferta_id": "oferta:xciii:corais:1",
+            "modelo_id": "objeto:xcii:corais:1:1",
+            "reaproveitamento_anterior": "Reutilizar maquetes, não recolher coral."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:corais:1",
+            "nome": "Componentes não vivos de composição radial",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Desmontagem autorizada ou mudança de exposição",
+          "avaliacao_candidata": "Avaliar origem, integridade e compatibilidade do suporte.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:corais:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar componente viável, sem assumir estabilidade.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corais:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar peças aprovadas em maquete ou composição independente.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corais:1:3",
+              "tipo": "substituir",
+              "descricao": "Escolher representação em meio adequado sem nova mesa.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corais:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar material rejeitado, sem descarte em recife presumido.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:corais:1",
+            "situacao": "Colecionador oferece prêmio por incorporar coral vivo.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Artistas aceitam meio e origem verificados, sem coral vivo.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:corais:2",
+          "nome": "O contorno emprestado",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:corais:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:corais:2",
+            "cadeia_nome": "Reprodução de moldura para consignação",
+            "saida_id": "resultado:xcv:corais:2:3",
+            "saida_nome": "exemplar candidato e proposta de circulação",
+            "demanda_id": "demanda:xciv:corais:2",
+            "demanda_nome": "A moldura sem dono de mentira",
+            "oferta_id": "oferta:xciii:corais:3",
+            "modelo_id": "objeto:xcii:corais:2:1",
+            "reaproveitamento_anterior": "Reusar suporte mediante decisão do responsável."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:corais:2",
+            "nome": "Moldura independente autorizada para reprodução",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Consignação recusada ou alteração de obra",
+          "avaliacao_candidata": "Confirmar titularidade e consentimento de reprodução e condição física.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:corais:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar suporte sem alterar obra alheia.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corais:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar moldura apta apenas sob nova autorização.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corais:2:3",
+              "tipo": "substituir",
+              "descricao": "Criar suporte independente ou retirar oferta.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:corais:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Devolver ao responsável ou segregar com autorização.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:corais:2",
+            "situacao": "Intermediário reivindica a peça após recusa de venda.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autor aceita condições explícitas; eventual entrega só vale se ocorrer.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "continuidade": "comunidade:xcv:mascaras",
+      "referencia_demandas": "comunidade:xciv:mascaras",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:mascaras:1",
+          "nome": "Ema Avesso-de-Retorno",
+          "identidade": "Humana subjugada, remendadora e restauradora (proposta)",
+          "maneirismo": "Mostra emendas escondidas antes da face dourada.",
+          "objetivo": "Fazer reparos remunerados sem apagar autoria.",
+          "contradicao": "Subestima retaliação dos patronos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:mascaras:1",
+          "nome": "Nara Avesso-de-Gabarito",
+          "referencia": "comunidade:xcv:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:mascaras:1",
+          "nome": "Mira Avesso-de-Linha",
+          "referencia": "comunidade:xciv:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:mascaras:1",
+          "nome": "O luxo feito de retalhos",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:mascaras:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:mascaras:1",
+            "cadeia_nome": "Revestimento de aparato sob medida",
+            "saida_id": "resultado:xcv:mascaras:1:3",
+            "saida_nome": "revestimento avaliado candidato",
+            "demanda_id": "demanda:xciv:mascaras:1",
+            "demanda_nome": "Um assento que paga as mãos",
+            "oferta_id": "oferta:xciii:mascaras:1",
+            "modelo_id": "objeto:xcii:mascaras:1:1",
+            "reaproveitamento_anterior": "Retalhos avaliados para amostras sem marcas autorais expostas."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:mascaras:1",
+            "nome": "Retalhos de revestimento e acabamento autorizado",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Sobra de corte ou desgaste de revestimento",
+          "avaliacao_candidata": "Conferir tecido, compatibilidade e autorização de uso do motivo.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:mascaras:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Recuperar trecho de revestimento mediante acordo das trabalhadoras.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:mascaras:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar retalho apto como amostra ou ornamento independente.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:mascaras:1:3",
+              "tipo": "substituir",
+              "descricao": "Simplificar acabamento com remuneração pactuada.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:mascaras:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar tecido rejeitado sem expor assinatura privada.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:mascaras:1",
+            "situacao": "Patrono reivindica sobras e trabalho gratuito.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Condições aceitas livremente pelas trabalhadoras; execução verificada se iniciada.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:mascaras:2",
+          "nome": "O bastidor de segunda tentativa",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:mascaras:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:mascaras:2",
+            "cadeia_nome": "Revisão do bastidor têxtil",
+            "saida_id": "resultado:xcv:mascaras:2:3",
+            "saida_nome": "decisão de condição",
+            "demanda_id": "demanda:xciv:mascaras:2",
+            "demanda_nome": "O bastidor antes do baile",
+            "oferta_id": "oferta:xciii:mascaras:3",
+            "modelo_id": "objeto:xcii:mascaras:2:1",
+            "reaproveitamento_anterior": "Guardar componentes retirados para avaliação autorizada."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:mascaras:2",
+            "nome": "Componente retirado de bastidor autorizado",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Perda de função ou avaliação inconclusiva",
+          "avaliacao_candidata": "Registrar condição e competência necessária antes de intervenção.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:mascaras:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar componente se avaliado viável.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:mascaras:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reaproveitar componente retirado apenas para uso aprovado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:mascaras:2:3",
+              "tipo": "substituir",
+              "descricao": "Substituir componente incompatível ou replanejar trabalho.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:mascaras:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Isolar rejeitado de peças liberadas.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:mascaras:2",
+            "situacao": "Fornecedor exige favor para devolver uma peça.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Responsáveis confirmam reparo avaliado ou alternativa compatível.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "Thargrid",
+      "povos_propostos": "Gigantes do fogo e anões metalúrgicos propostos, trabalhadores de outras linhagens",
+      "continuidade": "comunidade:xcv:forjas",
+      "referencia_demandas": "comunidade:xciv:forjas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:forjas:1",
+          "nome": "Borin Cinza-de-Triagem",
+          "identidade": "Anão avaliador itinerante candidato (proposta)",
+          "maneirismo": "Marca incógnitas antes de escrever decisões.",
+          "objetivo": "Evitar que peças pendentes retornem ao trabalho.",
+          "contradicao": "Conserva registros demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:forjas:1",
+          "nome": "Harn Cinza-de-Gabarito",
+          "referencia": "comunidade:xcv:forjas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:forjas:1",
+          "nome": "Dagna Rebite-de-Giz",
+          "referencia": "comunidade:xciv:forjas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:forjas:1",
+          "nome": "O suporte não é sucata por decreto",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:forjas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:forjas:1",
+            "cadeia_nome": "Avaliação delimitada de suporte de peça",
+            "saida_id": "resultado:xcv:forjas:1:3",
+            "saida_nome": "parecer de condição candidato",
+            "demanda_id": "demanda:xciv:forjas:1",
+            "demanda_nome": "O suporte que espera",
+            "oferta_id": "oferta:xciii:forjas:2",
+            "modelo_id": "objeto:xcii:forjas:1:2",
+            "reaproveitamento_anterior": "Preservar achados autorizados para nova avaliação; não presumir sucata."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:forjas:1",
+            "nome": "Suporte autorizado de condição indefinida",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Dano relatado ou decisão de condição pendente",
+          "avaliacao_candidata": "Responsável competente verifica condição e finalidade, mantendo incerteza explícita.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:forjas:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar somente mediante solução avaliada e posterior verificação.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:forjas:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Recuperar componente apenas para uso especificamente avaliado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:forjas:1:3",
+              "tipo": "substituir",
+              "descricao": "Usar alternativa validada ou replanejar tarefa.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:forjas:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar rejeitado e definir destinação autorizada; não assumir sucata vendável.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:forjas:1",
+            "situacao": "Mestre exige liberação porque já pagou orçamento.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Responsável competente registra decisão verificável.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:forjas:2",
+          "nome": "O quadro de outra revisão",
+          "tipo": "informacao",
+          "especialista_candidato": "pessoa:xcvi:forjas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:forjas:2",
+            "cadeia_nome": "Quadro de estados de avaliação",
+            "saida_id": "resultado:xcv:forjas:2:3",
+            "saida_nome": "quadro de acompanhamento avaliado",
+            "demanda_id": "demanda:xciv:forjas:2",
+            "demanda_nome": "O quadro que diz ainda não",
+            "oferta_id": "oferta:xciii:forjas:1",
+            "modelo_id": "objeto:xcii:forjas:1:1",
+            "reaproveitamento_anterior": "Revisar campos sem alterar decisões técnicas."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:forjas:2",
+            "nome": "Quadro ou registro autorizado de estados",
+            "tipo": "informacao",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Nova avaliação ou mudança de necessidade de registro",
+          "avaliacao_candidata": "Conferir autoria, versão, evidência e acesso.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:forjas:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Atualizar campos sem alterar decisão técnica indevidamente.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:forjas:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar estrutura de registro com novo contexto identificado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:forjas:2:3",
+              "tipo": "substituir",
+              "descricao": "Adotar suporte alternativo autorizado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:forjas:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Arquivar versão anterior com controle de acesso.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:forjas:2",
+            "situacao": "Patrono exige apagar pendência sem avaliação.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Equipe distingue estado de evidência; quadro não aprova componentes.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "continuidade": "comunidade:xcv:panela",
+      "referencia_demandas": "comunidade:xciv:panela",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:panela:1",
+          "nome": "Bela Tacho-de-Reparo",
+          "identidade": "Hobbit restauradora de bancos e cerâmica decorativa (proposta)",
+          "maneirismo": "Dá nome a cada marca de uso.",
+          "objetivo": "Preservar acolhimento com objetos apropriados.",
+          "contradicao": "Acha toda peça antiga bonita.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:panela:1",
+          "nome": "Timo Tacho-de-Molde",
+          "referencia": "comunidade:xcv:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:panela:1",
+          "nome": "Bela Tacho-de-Colher",
+          "referencia": "comunidade:xciv:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:panela:1",
+          "nome": "O banco de mais um causo",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:panela:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:panela:1",
+            "cadeia_nome": "Banco arredondado individualizado",
+            "saida_id": "resultado:xcv:panela:1:3",
+            "saida_nome": "proposta de banco avaliada",
+            "demanda_id": "demanda:xciv:panela:1",
+            "demanda_nome": "O banco para uma visita diferente",
+            "oferta_id": "oferta:xciii:panela:1",
+            "modelo_id": "objeto:xcii:panela:1:1",
+            "reaproveitamento_anterior": "Separar sobras adequadas a futuras maquetes."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:panela:1",
+            "nome": "Componentes de banco autorizado",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Desgaste, mudança de uso ou dano relatado",
+          "avaliacao_candidata": "Avaliar condição e necessidades do usuário; sem estimar carga por aparência.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:panela:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Recuperar componente avaliado e reavaliar conjunto.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:panela:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar peça apta em maquete ou uso independente avaliado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:panela:1:3",
+              "tipo": "substituir",
+              "descricao": "Escolher outro apoio compatível.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:panela:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar componente rejeitado.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:panela:1",
+            "situacao": "Anfitrião quer conservar banco a qualquer custo por nostalgia.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Visitantes e anfitriões aceitam solução compatível verificada.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:panela:2",
+          "nome": "A tigela depois da sopa",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:panela:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:panela:2",
+            "cadeia_nome": "Triagem de tigela para substituição",
+            "saida_id": "resultado:xcv:panela:2:3",
+            "saida_nome": "decisão de substituição candidata",
+            "demanda_id": "demanda:xciv:panela:2",
+            "demanda_nome": "A tigela que voltou rachada",
+            "oferta_id": "oferta:xciii:panela:2",
+            "modelo_id": "objeto:xcii:panela:2:1",
+            "reaproveitamento_anterior": "Separar peça rejeitada para avaliação de outro uso, sem reaproveitamento alimentar presumido."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:panela:2",
+            "nome": "Recipiente rejeitado para uso pretendido",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Rachadura ou condição desconhecida",
+          "avaliacao_candidata": "Avaliar material e risco do novo uso, sem presumir higiene ou estabilidade.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:panela:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar apenas se intervenção apropriada e função reavaliada.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:panela:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Considerar uso exclusivamente ornamental se avaliado adequado.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:panela:2:3",
+              "tipo": "substituir",
+              "descricao": "Substituir por recipiente de condição verificada.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:panela:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar recipiente rejeitado sem prometer reciclagem.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:panela:2",
+            "situacao": "Comerciante tenta revender tigela rejeitada como apta para alimento.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Objeto compatível disponibilizado por acordo e avaliação.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "continuidade": "comunidade:xcv:porto",
+      "referencia_demandas": "comunidade:xciv:porto",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:porto:1",
+          "nome": "Talo Casco-de-Retorno",
+          "identidade": "Tortle reparador itinerante candidato de instrumentos (proposta)",
+          "maneirismo": "Guarda versões antigas de cada anotação.",
+          "objetivo": "Evitar medidas e procedências inventadas.",
+          "contradicao": "Confia demais em marcas de oficinas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:porto:1",
+          "nome": "Rami Casco-de-Gabarito",
+          "referencia": "comunidade:xcv:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:porto:1",
+          "nome": "Tera Casco-de-Acordo",
+          "referencia": "comunidade:xciv:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:porto:1",
+          "nome": "A balança que espera evidência",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:porto:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:porto:1",
+            "cadeia_nome": "Avaliação de instrumento de comparação",
+            "saida_id": "resultado:xcv:porto:1:3",
+            "saida_nome": "parecer candidato",
+            "demanda_id": "demanda:xciv:porto:1",
+            "demanda_nome": "A balança de duas versões",
+            "oferta_id": "oferta:xciii:porto:2",
+            "modelo_id": "objeto:xcii:porto:2:1",
+            "reaproveitamento_anterior": "Guardar registro autorizado para reavaliação."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:porto:1",
+            "nome": "Instrumento de comparação autorizado",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Medida inconsistente ou referência indisponível",
+          "avaliacao_candidata": "Conferir condição, finalidade, método e competência necessários.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:porto:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar apenas mediante avaliação e nova verificação metrológica.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:porto:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar componente somente em finalidade avaliada, não como padrão.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:porto:1:3",
+              "tipo": "substituir",
+              "descricao": "Usar instrumento validado ou suspender troca dependente de medida.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:porto:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar instrumento rejeitado sem certificado fictício.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:porto:1",
+            "situacao": "Mercador quer comprar uma marca de calibração.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Método e medida verificados ou negociação independe deles.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:porto:2",
+          "nome": "Uma origem que admite correção",
+          "tipo": "informacao",
+          "especialista_candidato": "pessoa:xcvi:porto:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:porto:2",
+            "cadeia_nome": "Produção de placa de procedência",
+            "saida_id": "resultado:xcv:porto:2:3",
+            "saida_nome": "placa de procedência candidata",
+            "demanda_id": "demanda:xciv:porto:2",
+            "demanda_nome": "A vela de origem incerta",
+            "oferta_id": "oferta:xciii:porto:3",
+            "modelo_id": "objeto:xcii:porto:2:2",
+            "reaproveitamento_anterior": "Reusar suporte e corrigir afirmação somente com evidência."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:porto:2",
+            "nome": "Registro autorizado de procedência",
+            "tipo": "informacao",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Nova evidência ou inconsistência entre relatos",
+          "avaliacao_candidata": "Separar afirmações, evidências e lacunas; proteger rotas privadas.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:porto:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Corrigir versão com evidência e atribuição.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:porto:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reutilizar estrutura de registro sem copiar alegação de origem.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:porto:2:3",
+              "tipo": "substituir",
+              "descricao": "Adotar outro meio de registro consentido.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:porto:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Arquivar versão anterior conforme autorização; não apagar incerteza histórica.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:porto:2",
+            "situacao": "Intermediário quer preservar naufrágio inventado para valorizar oferta.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Declaração distingue alegação, evidência e lacuna, sem revelar rota.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "continuidade": "comunidade:xcv:pupilas",
+      "referencia_demandas": "comunidade:xciv:pupilas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:pupilas:1",
+          "nome": "Kirr Olho-de-Retorno",
+          "identidade": "Kuo-Toa restaurador de ornamentos (proposta)",
+          "maneirismo": "Vira figuras ao examinar desgastes.",
+          "objetivo": "Criar novos usos para motivos antigos.",
+          "contradicao": "Transforma reparo em debate de doutrina.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:pupilas:1",
+          "nome": "Krel Olho-de-Gabarito",
+          "referencia": "comunidade:xcv:pupilas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:pupilas:1",
+          "nome": "Skrik Olho-de-Esboço",
+          "referencia": "comunidade:xciv:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:pupilas:1",
+          "nome": "A mesa sem pupila central",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:pupilas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:pupilas:1",
+            "cadeia_nome": "Mesa de pupilas divergentes",
+            "saida_id": "resultado:xcv:pupilas:1:3",
+            "saida_nome": "mesa ou modelo candidato",
+            "demanda_id": "demanda:xciv:pupilas:1",
+            "demanda_nome": "Uma mesa sem lado certo",
+            "oferta_id": "oferta:xciii:pupilas:1",
+            "modelo_id": "objeto:xcii:pupilas:1:1",
+            "reaproveitamento_anterior": "Reusar desenho em outra composição consentida."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:pupilas:1",
+            "nome": "Superfícies e motivos de mesa autorizada",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Mudança de disposição ou desgaste de acabamento",
+          "avaliacao_candidata": "Conferir integridade, meio e escolha de participantes.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:pupilas:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Reparar superfície compatível sem impor posição religiosa.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:pupilas:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar motivo ou componente avaliado em composição independente.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:pupilas:1:3",
+              "tipo": "substituir",
+              "descricao": "Organizar encontro sem móvel ou produzir outro suporte.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:pupilas:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar material inadequado sem atribuir impureza religiosa.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:pupilas:1",
+            "situacao": "Facção exige que peça rejeitada seja condenada como herética.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Participantes aceitam meio avaliado, posição não implica fé.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:pupilas:2",
+          "nome": "O chapéu que virou outra história",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:pupilas:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:pupilas:2",
+            "cadeia_nome": "Vaso do chapéu cômico",
+            "saida_id": "resultado:xcv:pupilas:2:3",
+            "saida_nome": "vaso ou desenho candidato",
+            "demanda_id": "demanda:xciv:pupilas:2",
+            "demanda_nome": "O chapéu que não responde",
+            "oferta_id": "oferta:xciii:pupilas:3",
+            "modelo_id": "objeto:xcii:pupilas:2:2",
+            "reaproveitamento_anterior": "Reutilizar maquete para outra história autorizada."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:pupilas:2",
+            "nome": "Vaso ornamental ou maquete autorizada",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Mudança de narrativa ou dano decorativo",
+          "avaliacao_candidata": "Conferir condição e adequação do novo uso; não supor vedação.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:pupilas:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Restaurar apenas acabamento viável.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:pupilas:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reaproveitar forma apta em outra fábula, sem efeito mágico.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:pupilas:2:3",
+              "tipo": "substituir",
+              "descricao": "Contar história sem objeto ou produzir representação.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:pupilas:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Separar rejeitado sem pressupor descarte subaquático.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:pupilas:2",
+            "situacao": "Pregador quer vender fragmentos como relíquias proféticas.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autor aceita representação cômica sem efeito sobrenatural confirmado.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "Garganta",
+      "povos_propostos": "Gnomos arqueólogos, humanos copistas e guardiões espirituais propostos",
+      "continuidade": "comunidade:xcv:rasuras",
+      "referencia_demandas": "comunidade:xciv:rasuras",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:rasuras:1",
+          "nome": "Dori Margem-de-Retorno",
+          "identidade": "Gnoma restauradora de suportes e registros (proposta)",
+          "maneirismo": "Mantém lado a lado original e revisão.",
+          "objetivo": "Preservar dúvida e facilitar consulta.",
+          "contradicao": "Conserva versões mesmo quando o acesso foi revogado.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:rasuras:1",
+          "nome": "Iren Margem-de-Gabarito",
+          "referencia": "comunidade:xcv:rasuras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:rasuras:1",
+          "nome": "Nima Margem-de-Giz",
+          "referencia": "comunidade:xciv:rasuras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:rasuras:1",
+          "nome": "A rasura que não se perde",
+          "tipo": "informacao",
+          "especialista_candidato": "pessoa:xcvi:rasuras:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:rasuras:1",
+            "cadeia_nome": "Comparação de versões autorizadas",
+            "saida_id": "resultado:xcv:rasuras:1:3",
+            "saida_nome": "comparação candidata",
+            "demanda_id": "demanda:xciv:rasuras:1",
+            "demanda_nome": "A palavra entre duas margens",
+            "oferta_id": "oferta:xciii:rasuras:2",
+            "modelo_id": "objeto:xcii:rasuras:2:1",
+            "reaproveitamento_anterior": "Guardar registros autorizados e revisar sem apagar versões."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:rasuras:1",
+            "nome": "Quadro comparativo autorizado de versões",
+            "tipo": "informacao",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Nova interpretação ou correção documentada",
+          "avaliacao_candidata": "Conferir fonte, permissão e diferença entre hipótese e evidência.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:rasuras:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Revisar comparação sem substituir silenciosamente a versão anterior.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:rasuras:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar método em textos autorizados novos.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:rasuras:1:3",
+              "tipo": "substituir",
+              "descricao": "Elaborar comparação independente sem fonte reservada.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:rasuras:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Restringir material não autorizado; preservar somente o permitido.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:rasuras:1",
+            "situacao": "Patrono exige converter versão antiga em prova falsa.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Comparação distingue versões, hipóteses e lacunas sem divulgar fonte privada.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:rasuras:2",
+          "nome": "Atril de segunda inclinação",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:rasuras:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:rasuras:2",
+            "cadeia_nome": "Atril de bordas desiguais",
+            "saida_id": "resultado:xcv:rasuras:2:3",
+            "saida_nome": "atril candidato",
+            "demanda_id": "demanda:xciv:rasuras:2",
+            "demanda_nome": "Um atril para outra leitura",
+            "oferta_id": "oferta:xciii:rasuras:1",
+            "modelo_id": "objeto:xcii:rasuras:1:1",
+            "reaproveitamento_anterior": "Reusar componentes avaliados em novo desenho."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:rasuras:2",
+            "nome": "Componentes autorizados de atril",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Mudança do meio de leitura ou desgaste",
+          "avaliacao_candidata": "Avaliar apoio, encaixe, material e preferência individual.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:rasuras:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Adaptar inclinação conceitual mediante avaliação.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:rasuras:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reutilizar componente apto em suporte compatível.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:rasuras:2:3",
+              "tipo": "substituir",
+              "descricao": "Usar apresentação independente ou outro apoio.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:rasuras:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar peça rejeitada sem pressupor venda.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:rasuras:2",
+            "situacao": "Cliente quer declarar adaptação universal sem consultar usuários.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Leitor confirma meio compatível avaliado.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcvi:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "continuidade": "comunidade:xcv:favor",
+      "referencia_demandas": "comunidade:xciv:favor",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcvi:favor:1",
+          "nome": "Vael Broche-de-Retorno",
+          "identidade": "Shadow fey restaurador de mobiliário de aparato (proposta)",
+          "maneirismo": "Oferece amostras antes de elogios.",
+          "objetivo": "Separar conservação de prestígio compulsório.",
+          "contradicao": "Gosta demais de acabamentos caros.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcv:favor:1",
+          "nome": "Aryn Broche-de-Gabarito",
+          "referencia": "comunidade:xcv:favor",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xciv:favor:1",
+          "nome": "Elar Broche-de-Giz",
+          "referencia": "comunidade:xciv:favor",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "circuitos": [
+        {
+          "id": "circuito:xcvi:favor:1",
+          "nome": "O assento que não precisa de brasão",
+          "tipo": "material",
+          "especialista_candidato": "pessoa:xcvi:favor:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:favor:1",
+            "cadeia_nome": "Assento de acabamento equivalente",
+            "saida_id": "resultado:xcv:favor:1:3",
+            "saida_nome": "assento candidato",
+            "demanda_id": "demanda:xciv:favor:1",
+            "demanda_nome": "Dois bancos para uma conversa",
+            "oferta_id": "oferta:xciii:favor:1",
+            "modelo_id": "objeto:xcii:favor:1:1",
+            "reaproveitamento_anterior": "Reusar acabamento avaliado em outro exemplar."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:favor:1",
+            "nome": "Acabamentos e componentes autorizados de assento",
+            "tipo": "material",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Desgaste ou mudança de disposição social",
+          "avaliacao_candidata": "Conferir condição, material e escolha dos usuários.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:favor:1:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Recuperar acabamento sem validar carga por aparência.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:favor:1:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar revestimento apto em outro modelo consentido.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:favor:1:3",
+              "tipo": "substituir",
+              "descricao": "Escolher apoio avaliado independente de status.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:favor:1:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Segregar material rejeitado sem converter em favor.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:favor:1",
+            "situacao": "Nobre reserva peças recuperadas a aliados.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Condições aceitas e adequação verificada sem cargo inferido.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "circuito:xcvi:favor:2",
+          "nome": "A promessa que nunca existiu",
+          "tipo": "informacao",
+          "especialista_candidato": "pessoa:xcvi:favor:1",
+          "referencias": {
+            "cadeia_id": "cadeia:xcv:favor:2",
+            "cadeia_nome": "Desenho de propostas recusáveis",
+            "saida_id": "resultado:xcv:favor:2:3",
+            "saida_nome": "proposta esclarecida candidata",
+            "demanda_id": "demanda:xciv:favor:2",
+            "demanda_nome": "A proposta que pode ser recusada",
+            "oferta_id": "oferta:xciii:favor:3",
+            "modelo_id": "objeto:xcii:favor:2:1",
+            "reaproveitamento_anterior": "Revisar registro autorizado sem criar obrigação retroativa."
+          },
+          "recurso_candidato": {
+            "id": "recurso:xcvi:favor:2",
+            "nome": "Quadro autorizado de propostas",
+            "tipo": "informacao",
+            "existencia_confirmada": false,
+            "quantidade": null,
+            "condicao": "desconhecido",
+            "origem_confirmada": false,
+            "titularidade_confirmada": false
+          },
+          "indicacao_condicional": "Recusa, mudança de interesse ou condição",
+          "avaliacao_candidata": "Conferir consentimento, estado da negociação e informação necessária.",
+          "decisoes": [
+            {
+              "id": "decisao:xcvi:favor:2:1",
+              "tipo": "manter_ou_reparar",
+              "descricao": "Atualizar proposta como recusada, aberta ou aceita apenas conforme fato ocorrido.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:favor:2:2",
+              "tipo": "reaproveitar",
+              "descricao": "Reusar modelo de comparação sem dados pessoais nem obrigações anteriores.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:favor:2:3",
+              "tipo": "substituir",
+              "descricao": "Redigir proposta nova ou encerrar consulta.",
+              "executada": false,
+              "resultado": null
+            },
+            {
+              "id": "decisao:xcvi:favor:2:4",
+              "tipo": "segregar_ou_restringir",
+              "descricao": "Restringir registros privados e preservar somente o autorizado.",
+              "executada": false,
+              "resultado": null
+            }
+          ],
+          "gancho": {
+            "id": "cena:xcvi:favor:2",
+            "situacao": "Intermediário tenta cobrar por proposta antiga recusada.",
+            "alternativas": [
+              "Consultar responsáveis e avaliar a condição ou validade.",
+              "Propor recuperação, substituição ou revisão conforme alternativas do circuito.",
+              "Manter pendência ou recusar intervenção não autorizada."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Requerente compreende alternativas e escolhe livremente.",
+          "condicao_inicial_editorial": "desconhecido",
+          "reparo_confirmado": false,
+          "reaproveitamento_confirmado": false,
+          "desmontagem_confirmada": false,
+          "descarte_confirmado": false,
+          "transferencia_confirmada": false,
+          "seguranca_confirmada": false,
+          "vida_util": null,
+          "intervalo_manutencao": null,
+          "taxa_recuperacao": null,
+          "preco": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "comparacoes": [
+    {
+      "id": "comparacao:xcvi:1",
+      "origem_circuito": "circuito:xcvi:corujas:1",
+      "destino_circuito": "circuito:xcvi:no:1",
+      "recurso_candidato": "Aparas de madeira avaliadas",
+      "uso_candidato": "Madeira candidata para componentes de mostruário",
+      "condicao": "Verificar dimensões, integridade, origem e consentimento; não assumir intercambialidade.",
+      "comparacao_editorial": true,
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "transferencia_confirmada": false,
+      "quantidade": null
+    },
+    {
+      "id": "comparacao:xcvi:2",
+      "origem_circuito": "circuito:xcvi:toldas:2",
+      "destino_circuito": "circuito:xcvi:mascaras:1",
+      "recurso_candidato": "Retalhos têxteis avaliados",
+      "uso_candidato": "Amostras de acabamento",
+      "condicao": "Verificar compatibilidade e autoria; não revelar identidade.",
+      "comparacao_editorial": true,
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "transferencia_confirmada": false,
+      "quantidade": null
+    },
+    {
+      "id": "comparacao:xcvi:3",
+      "origem_circuito": "circuito:xcvi:gemas:1",
+      "destino_circuito": "circuito:xcvi:corais:1",
+      "recurso_candidato": "Fragmentos minerais não vivos avaliados",
+      "uso_candidato": "Maquetes de composição radial",
+      "condicao": "Verificar adequação ao meio; não assumir transporte ou uso subaquático.",
+      "comparacao_editorial": true,
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "transferencia_confirmada": false,
+      "quantidade": null
+    },
+    {
+      "id": "comparacao:xcvi:4",
+      "origem_circuito": "circuito:xcvi:raizes:1",
+      "destino_circuito": "circuito:xcvi:rasuras:2",
+      "recurso_candidato": "Aparas de madeira de origem verificável",
+      "uso_candidato": "Maquetes de atril",
+      "condicao": "Conferir origem, encaixe e finalidade.",
+      "comparacao_editorial": true,
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "transferencia_confirmada": false,
+      "quantidade": null
+    },
+    {
+      "id": "comparacao:xcvi:5",
+      "origem_circuito": "circuito:xcvi:velorio:1",
+      "destino_circuito": "circuito:xcvi:corais:2",
+      "recurso_candidato": "Bordas de moldura avaliadas",
+      "uso_candidato": "Desenho de suporte de reprodução",
+      "condicao": "Verificar autorização de titular e compatibilidade.",
+      "comparacao_editorial": true,
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "transferencia_confirmada": false,
+      "quantidade": null
+    },
+    {
+      "id": "comparacao:xcvi:6",
+      "origem_circuito": "circuito:xcvi:sobrenomes:1",
+      "destino_circuito": "circuito:xcvi:favor:1",
+      "recurso_candidato": "Componentes de acabamento avaliados",
+      "uso_candidato": "Amostras de acabamento de assento",
+      "condicao": "Não presumir capacidade de carga ou propriedade.",
+      "comparacao_editorial": true,
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "transferencia_confirmada": false,
+      "quantidade": null
+    },
+    {
+      "id": "comparacao:xcvi:7",
+      "origem_circuito": "circuito:xcvi:forjas:2",
+      "destino_circuito": "circuito:xcvi:porto:2",
+      "recurso_candidato": "Estrutura de registro de estados",
+      "uso_candidato": "Modelo de registro de procedência",
+      "condicao": "Transferir somente estrutura abstrata autorizada, não registros privados.",
+      "comparacao_editorial": true,
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "transferencia_confirmada": false,
+      "quantidade": null
+    },
+    {
+      "id": "comparacao:xcvi:8",
+      "origem_circuito": "circuito:xcvi:limo:2",
+      "destino_circuito": "circuito:xcvi:rasuras:1",
+      "recurso_candidato": "Estrutura de comparação de versões",
+      "uso_candidato": "Método de comparação autorizado",
+      "condicao": "Não transmitir conteúdo religioso ou textual sem autorização.",
+      "comparacao_editorial": true,
+      "contato_confirmado": false,
+      "rota_confirmada": false,
+      "transferencia_confirmada": false,
+      "quantidade": null
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:xcvi:1",
+      "regra": "Condição de um exemplar não se transfere para todo modelo."
+    },
+    {
+      "id": "principio:xcvi:2",
+      "regra": "Separar indicação, avaliação, decisão e execução."
+    },
+    {
+      "id": "principio:xcvi:3",
+      "regra": "Desconhecido não é apto nem sucata."
+    },
+    {
+      "id": "principio:xcvi:4",
+      "regra": "Reparo não é liberação; reavaliar função e contexto."
+    },
+    {
+      "id": "principio:xcvi:5",
+      "regra": "Reaproveitamento não comprova disponibilidade nem segurança de uso alternativo."
+    },
+    {
+      "id": "principio:xcvi:6",
+      "regra": "Desmontagem somente mediante autorização e avaliação apropriada."
+    },
+    {
+      "id": "principio:xcvi:7",
+      "regra": "Destinação não é sinônimo de venda, reciclagem, descarte no ambiente ou destruição automática."
+    },
+    {
+      "id": "principio:xcvi:8",
+      "regra": "Informação tem validade e acesso, não desgaste físico; revisão não comprova veracidade."
+    },
+    {
+      "id": "principio:xcvi:9",
+      "regra": "Não expor conteúdo privado, autoria ou identidade para recuperar objetos."
+    },
+    {
+      "id": "principio:xcvi:10",
+      "regra": "Não incorporar seres sapientes, coral vivo ou organismos vivos como materiais."
+    },
+    {
+      "id": "principio:xcvi:11",
+      "regra": "Comparações entre comunidades não constituem rotas, contatos ou cadeia logística."
+    },
+    {
+      "id": "principio:xcvi:12",
+      "regra": "Sem vida útil, probabilidade de falha, intervalo, rendimento, preço ou efeitos do RPG definidos."
+    }
+  ],
+  "limites": [
+    "Propostas não homologadas: nenhuma peça, oficina, estoque, resíduo, intervenção ou evento confirmado.",
+    "Modelo de condição experimental para jogos, sem critérios físicos universais ou instruções de manutenção reais; destino autorizado pressupõe avaliação específica.",
+    "Nenhum intervalo, vida útil, rendimento, quantidade, capacidade, segurança, preço, transação ou deslocamento estabelecido.",
+    "Preservar acesso original, privacidade, autoria, distinção entre abissais marinhos e demônios, e segredos de mestre. As salvaguardas dos ciclos XCV e XCIV permanecem aplicáveis.",
+    "Nenhuma exportação para motor de jogo, crafting, inventário ou regras DW/D&D."
+  ],
+  "proximo_recorte_sugerido": "Ciclo XCVII sugerido: O que o povo transporta — logística material de curta distância, embalagens, unidades de manuseio conceituais, responsáveis, pontos de consolidação, impedimentos e alternativas; relacionar demandas, produção e recuperação sem criar rotas, frotas, capacidades, distâncias ou entregas confirmadas."
+}

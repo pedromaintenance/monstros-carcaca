@@ -196,6 +196,10 @@ O [manual de demandas e missões](docs/O_QUE_O_POVO_PRECISA_CICLO94.md) reúne *
 
 O [catálogo de cadeias produtivas](docs/O_QUE_O_POVO_TRANSFORMA_CICLO95.md) reúne **32 cadeias, 96 etapas, 64 dependências, 64 intermediários, 16 novos especialistas e 48 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-transforma-ciclo95.json). Vincula demandas de XCIV, ofertas de XCIII e modelos de XCII; inclui gargalos, substituições e reaproveitamento. Sem receitas executáveis, produção, estoque ou liberação técnica confirmados.
 
+## Ciclo XCVI — O que o povo reaproveita
+
+O [catálogo de conservação e recuperação](docs/O_QUE_O_POVO_REAPROVEITA_CICLO96.md) reúne **32 circuitos, 128 decisões, 8 comparações entre comunidades, 16 novos especialistas e 32 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-reaproveita-ciclo96.json). Modelo experimental de condição material com 11 testes sintéticos; revisão informacional em trilha própria. Sem intervenções, estoques, rotas, vida útil, segurança ou descartes confirmados.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
