@@ -1,0 +1,1578 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo88:o-que-o-povo-joga",
+  "titulo": "Ciclo LXXXVIII — O que o povo joga",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Minijogos experimentais com preparação, turnos, fim, pontuação, exemplos e variantes; distintos do cânone e regras principais.",
+  "fontes": [
+    "data/propostas/o-que-o-povo-le-ciclo87.json",
+    "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+    "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+    "data/propostas/inventario-pequenas-maravilhas-ciclo80.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "assentamentos_novos": 0,
+    "jogos_experimentais": 16,
+    "variantes": 16,
+    "generos": 11,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 22,
+    "cenas_nao_ocorridas": 16,
+    "alternativas_de_acao": 48,
+    "checagens_automaticas_de_exemplos": 10,
+    "partidas_humanas_testadas": 0,
+    "partidas_canonicas": 0,
+    "integracoes_implementadas": 0
+  },
+  "generos": [
+    {
+      "id": "quebra_cabeca",
+      "descricao": "Solução verificável"
+    },
+    {
+      "id": "tabuleiro",
+      "descricao": "Posicionamento espacial"
+    },
+    {
+      "id": "cartas",
+      "descricao": "Gestão de mão"
+    },
+    {
+      "id": "abstrato",
+      "descricao": "Padrões e estratégia abstrata"
+    },
+    {
+      "id": "cooperativo",
+      "descricao": "Meta comum"
+    },
+    {
+      "id": "economia",
+      "descricao": "Recursos abstratos"
+    },
+    {
+      "id": "blefe",
+      "descricao": "Informação privada"
+    },
+    {
+      "id": "deducao",
+      "descricao": "Inferência"
+    },
+    {
+      "id": "dados",
+      "descricao": "Sorte e risco"
+    },
+    {
+      "id": "narrativo",
+      "descricao": "Criação de ficção"
+    },
+    {
+      "id": "estrategia",
+      "descricao": "Disputa tática"
+    }
+  ],
+  "contagem_por_genero": {
+    "quebra_cabeca": 2,
+    "tabuleiro": 2,
+    "cartas": 1,
+    "abstrato": 2,
+    "cooperativo": 1,
+    "economia": 1,
+    "blefe": 1,
+    "deducao": 1,
+    "dados": 2,
+    "narrativo": 2,
+    "estrategia": 1
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxxviii:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+      "continuidade": "comunidade:lxxx:corujas",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:corujas:1",
+          "nome": "Zuri Bico-de-Enigma",
+          "identidade": "Gnoma das rochas, inventora candidata",
+          "maneirismo": "Vira a peça antes de explicar.",
+          "objetivo": "Criar brinquedos que não exijam mecanismos.",
+          "contradicao": "Entrega pistas cedo demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:corujas:1",
+          "nome": "Nix Arruela-de-Festa",
+          "referencia": "comunidade:lxxx:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:corujas:1",
+          "nome": "Os Nove Olhos da Coruja",
+          "genero": "quebra_cabeca",
+          "autor_candidato": "pessoa:lxxxviii:corujas:1",
+          "referencia_anterior": "objeto:lxxx:corujas:2",
+          "referencia_nome": "Corujinha de Pálpebras Tortas",
+          "contexto_candidato": "Corujinha ornamental como inspiração, não autômato comprovado.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "1–4 cooperativos",
+            "minutos_estimados": 5,
+            "componentes": "Grade 3×3 e nove fichas reversíveis claras/escuras.",
+            "preparacao": "Todas claras; inverta o centro e seus quatro vizinhos ortogonais. Para outro desafio, gere a partir do estado claro com até cinco movimentos legais.",
+            "turnos": [
+              "Escolha uma casa e inverta sua ficha e as vizinhas ortogonais existentes. Diagonais não mudam.",
+              "Alterne jogadores se houver equipe; cada escolha custa um movimento."
+            ],
+            "termino": "Todas claras ou seis movimentos.",
+            "pontuacao": "Vitória coletiva se todas claras; compare movimentos somente no mesmo desafio.",
+            "exemplo": "Inverter o centro novamente resolve o desafio inicial em uma ação.",
+            "variante": "Grade 4×4: gere com até seis movimentos e permita oito."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:corujas:1",
+            "abertura": "Nix quer um desafio que não se resolva imediatamente.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+      "continuidade": "comunidade:lxxx:no",
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:no:1",
+          "nome": "Mira Trama-de-Jogo",
+          "identidade": "Goblin candidata, criadora de tabuleiros",
+          "maneirismo": "Deixa um espaço aberto entre peças.",
+          "objetivo": "Inventar um jogo de bloqueios elegantes.",
+          "contradicao": "Fica frustrada com derrotas simples.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:no:1",
+          "nome": "Tess Ponta-de-Riso",
+          "referencia": "comunidade:lxxx:no",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:no:1",
+          "nome": "O Jogo dos Vazios",
+          "genero": "tabuleiro",
+          "autor_candidato": "pessoa:lxxxviii:no:1",
+          "referencia_anterior": "objeto:lxxx:no:3",
+          "referencia_nome": "Jogo dos Vazios",
+          "contexto_candidato": "Formalização do Jogo dos Vazios; não comprova exemplares.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2",
+            "minutos_estimados": 10,
+            "componentes": "Grade 4×4 e oito fichas de cada símbolo.",
+            "preparacao": "Grade vazia; cada jogador recebe oito fichas. Sorteie primeiro.",
+            "turnos": [
+              "Alterne turnos colocando uma ficha própria em casa vazia.",
+              "Não mova nem retire fichas.",
+              "Após colocar, verifique linha própria de quatro na horizontal, vertical ou diagonal longa."
+            ],
+            "termino": "Primeira linha de quatro ou grade cheia.",
+            "pontuacao": "Quem completa linha vence; grade cheia sem linha é empate.",
+            "exemplo": "A ocupa A1, B1, C1; D1 completa a linha se livre. O rival pode bloquear D1.",
+            "variante": "Variante cooperativa: preencher a grade sem formar linha de quatro de nenhum símbolo."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:no:1",
+            "abertura": "Tess desafia visitantes a jogar sem comprar peças.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+      "continuidade": "comunidade:lxxx:gemas",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:gemas:1",
+          "nome": "Vorn Faceta-de-Dado",
+          "identidade": "Svirfneblin candidato, desenhista de labirintos",
+          "maneirismo": "Numera cada curva.",
+          "objetivo": "Criar saídas que dependam de planejamento.",
+          "contradicao": "Complica demais os desenhos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:gemas:1",
+          "nome": "Olin Faceta-de-Bolso",
+          "referencia": "comunidade:lxxx:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:gemas:1",
+          "nome": "Labirinto das Três Chaves",
+          "genero": "tabuleiro",
+          "autor_candidato": "pessoa:lxxxviii:gemas:1",
+          "referencia_anterior": "objeto:lxxx:gemas:2",
+          "referencia_nome": "Tabuleta dos Caminhos Inventados",
+          "contexto_candidato": "Labirinto fictício; não representa galeria real.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "1–2 cooperativos",
+            "minutos_estimados": 10,
+            "componentes": "Grade 5×5, marcador, três chaves e quatro bloqueios; colunas A–E, linhas 1–5.",
+            "preparacao": "Começo A1, saída E5; chaves C1,A4,D4; bloqueios B2,C2,C3,E4. Limite 14 movimentos.",
+            "turnos": [
+              "Mova uma casa ortogonal sem sair da grade nem entrar em bloqueio.",
+              "Recolha chaves ao entrar; revisitas permitidas.",
+              "Com dois jogadores, alternem controle do marcador."
+            ],
+            "termino": "Chegar à saída com três chaves ou completar 14 movimentos. Visitar saída antes disso não encerra.",
+            "pontuacao": "Vitória coletiva se chegar com três chaves no limite.",
+            "exemplo": "A1→B1→C1→B1→A1→A2→A3→A4→B4→C4→D4→D5→E5: 12 movimentos.",
+            "variante": "Rearranje obstáculos e chaves somente após verificar solução no limite."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:gemas:1",
+            "abertura": "Olin quer desenhar percurso sem copiar mapas protegidos.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:sombras",
+      "nome": "A Horta das Sombras Curtas",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+      "continuidade": "comunidade:lxxx:sombras",
+      "povos_propostos": "Cactáceas sencientes propostas e cuidadores goblins temporários",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:sombras:1",
+          "nome": "Beka Contorno-de-Jogo",
+          "identidade": "Goblin candidata, desenhista de cartas",
+          "maneirismo": "Testa regras com desenhos tortos.",
+          "objetivo": "Criar cartas distinguíveis por símbolo.",
+          "contradicao": "Acrescenta regras durante partidas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:sombras:1",
+          "nome": "Tiko Contorno-de-Sol",
+          "referencia": "comunidade:lxxx:sombras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:sombras:1",
+          "nome": "Cartas de Contornos Vazados",
+          "genero": "cartas",
+          "autor_candidato": "pessoa:lxxxviii:sombras:1",
+          "referencia_anterior": "objeto:lxxx:sombras:3",
+          "referencia_nome": "Cartas de Contornos Vazados",
+          "contexto_candidato": "Símbolos inertes; sem partes de habitantes vegetais.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2–4",
+            "minutos_estimados": 10,
+            "componentes": "12 cartas: círculo, triângulo e quadrado, cada símbolo com valores 1–4.",
+            "preparacao": "Embaralhe e distribua todas igualmente; sorteie primeiro. Zero pontos.",
+            "turnos": [
+              "Cada pessoa joga uma carta em ordem.",
+              "Símbolo da primeira carta é o da rodada; pode jogar outro símbolo.",
+              "Maior valor no símbolo inicial vence, recolhe as cartas e inicia próxima rodada."
+            ],
+            "termino": "Mãos vazias.",
+            "pontuacao": "Um ponto por rodada vencida; maior total vence; empate compartilhado.",
+            "exemplo": "Círculo 2, quadrado 4 e círculo 3: círculo 3 vence.",
+            "variante": "Mãos abertas para enfatizar planejamento."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:sombras:1",
+            "abertura": "Tiko pede cartas que não dependam de pigmentos.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:areia",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+      "continuidade": "comunidade:lxxx:areia",
+      "povos_propostos": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:areia:1",
+          "nome": "Kerr Intervalo-de-Jogo",
+          "identidade": "Insetoide sapiente candidato, criador de sequências",
+          "maneirismo": "Confirma a configuração antes de começar.",
+          "objetivo": "Criar estratégia sem gestos rápidos.",
+          "contradicao": "Discute desempates por muito tempo.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:areia:1",
+          "nome": "Krik Pausa-de-Grão",
+          "referencia": "comunidade:lxxx:areia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:areia:1",
+          "nome": "Disco dos Intervalos",
+          "genero": "abstrato",
+          "autor_candidato": "pessoa:lxxxviii:areia:1",
+          "referencia_anterior": "objeto:lxxx:areia:1",
+          "referencia_nome": "Disco dos Intervalos",
+          "contexto_candidato": "Disposição abstrata; sem código vibratório ou casta presumidos.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2",
+            "minutos_estimados": 5,
+            "componentes": "15 marcadores ou representação numérica.",
+            "preparacao": "Comece com 15 unidades; sorteie primeiro.",
+            "turnos": [
+              "Alterne retirando exatamente 1, 2 ou 3 unidades, sem exceder o restante.",
+              "Retiradas são definitivas."
+            ],
+            "termino": "Zero unidades restantes.",
+            "pontuacao": "Quem retirar a última vence.",
+            "exemplo": "Com 5 restantes, retirar 1 deixa 4; qualquer retirada rival permite retirar o complemento até zero.",
+            "variante": "Retirar a última unidade perde."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:areia:1",
+            "abertura": "Krik propõe testar a regra por números.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+      "continuidade": "comunidade:lxxx:corais",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:corais:1",
+          "nome": "Meri Ramo-de-Jogo",
+          "identidade": "Sereia candidata, criadora de desafios cooperativos",
+          "maneirismo": "Consulta quem deseja coordenar.",
+          "objetivo": "Criar um jogo sem domínio do recife.",
+          "contradicao": "Propõe cooperação até em disputas competitivas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:corais:1",
+          "nome": "Tir Ramo-de-Sossego",
+          "referencia": "comunidade:lxxx:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:corais:1",
+          "nome": "Recife de Ramos Separados",
+          "genero": "cooperativo",
+          "autor_candidato": "pessoa:lxxxviii:corais:1",
+          "referencia_anterior": "objeto:lxxx:corais:3",
+          "referencia_nome": "Conjunto dos Ramos Separados",
+          "contexto_candidato": "Composição inerte; não retira coral.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "1–4 cooperativos",
+            "minutos_estimados": 10,
+            "componentes": "Grade 4×4, 12 fichas, marcas de início e três alvos.",
+            "preparacao": "Início A1; obstáculos B2,C2,C3; alvos D1,A4,D4.",
+            "turnos": [
+              "Coloque uma ficha em casa vazia não bloqueada, ortogonalmente adjacente ao início ou ficha colocada.",
+              "Fichas não se movem; não ocupe A1.",
+              "Alterne participantes; alvos só contam quando ocupados."
+            ],
+            "termino": "Todos alvos ocupados ou fichas esgotadas.",
+            "pontuacao": "Vitória coletiva com três alvos.",
+            "exemplo": "B1,C1,D1,A2,A3,A4,B4,C4,D4: nove fichas.",
+            "variante": "Vencer usando no máximo nove fichas."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:corais:1",
+            "abertura": "Tir quer criar a figura sem reivindicar o recife.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:cercas",
+      "nome": "Campos das Cercas Relutantes",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+      "continuidade": "comunidade:lxxx:cercas",
+      "povos_propostos": "Hobbits herdeiros, agricultores e reparadores de cercas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:cercas:1",
+          "nome": "Timo Cerca-de-Conta",
+          "identidade": "Hobbit candidato, inventor de jogos econômicos",
+          "maneirismo": "Conta recursos antes da história.",
+          "objetivo": "Criar decisões difíceis sobre reservas.",
+          "contradicao": "Acumula fichas em vez de construir.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxx:cercas:1",
+          "nome": "Bela Tábua-de-Riso",
+          "referencia": "comunidade:lxxx:cercas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:cercas:1",
+          "nome": "Os Campos de Bolso",
+          "genero": "economia",
+          "autor_candidato": "pessoa:lxxxviii:cercas:1",
+          "referencia_anterior": "objeto:lxxx:cercas:3",
+          "referencia_nome": "Cercadinho de Bolso",
+          "contexto_candidato": "Economia fictícia; não produtividade agrícola ou propriedade real.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2–4",
+            "minutos_estimados": 15,
+            "componentes": "Por jogador, fichas de semente e três de trabalho; registro de celeiros.",
+            "preparacao": "Quatro sementes, zero celeiros por pessoa. Quatro rodadas; alternem quem inicia.",
+            "turnos": [
+              "Por turno, gaste até três trabalhos: cada trabalho permite cultivar (gastar 1 semente, receber 3) ou construir (gastar 3 sementes, ganhar 1 celeiro). Pode parar.",
+              "No fim, descarte sementes acima de 5 + 2 por celeiro.",
+              "Reponha três trabalhos no próximo turno."
+            ],
+            "termino": "Quatro rodadas completas.",
+            "pontuacao": "3 pontos por celeiro + 1 por semente restante; maior vence; empate compartilhado.",
+            "exemplo": "Com 4 sementes, cultivar→6, construir→3, cultivar→5: 1 celeiro e 5 sementes, 8 pontos provisórios.",
+            "variante": "Cooperação: ao fim, pelo menos cinco celeiros no grupo e média de quatro sementes por jogador."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:cercas:1",
+            "abertura": "Bela quer uma partida sem discutir heranças.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json",
+      "continuidade": "comunidade:lxxxvii:favor",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:favor:1",
+          "nome": "Velar Broche-de-Dado",
+          "identidade": "Shadow fey candidato, jogador de corte",
+          "maneirismo": "Faz reverência até quando perde.",
+          "objetivo": "Criar blefes mais fortes que títulos.",
+          "contradicao": "Detesta perder para alguém sem título.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvii:favor:1",
+          "nome": "Ema Bainha-de-Letra",
+          "referencia": "comunidade:lxxxvii:favor",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:favor:1",
+          "nome": "As Máscaras do Favor",
+          "genero": "blefe",
+          "autor_candidato": "pessoa:lxxxviii:favor:1",
+          "referencia_anterior": "obra:lxxxvii:favor:2",
+          "referencia_nome": "A Aritmética da Gratidão",
+          "contexto_candidato": "Passatempo de corte candidato; pontos não são favores reais.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2",
+            "minutos_estimados": 10,
+            "componentes": "Cada jogador tem cartas 1,2,3,4 e registro de pontos.",
+            "preparacao": "Quatro rodadas; mãos idênticas; zero pontos.",
+            "turnos": [
+              "Cada um escolhe carta oculta e anuncia um valor 1–4, verdadeiro ou falso.",
+              "Simultaneamente escolham desafiar ou aceitar o anúncio rival. Revelem tudo.",
+              "Desafiar anúncio falso vale +2; verdadeiro vale -1. Aceitar vale zero. Maior carta real ganha +1; empate zero.",
+              "Descartem cartas usadas."
+            ],
+            "termino": "Quatro rodadas.",
+            "pontuacao": "Maior pontuação vence; empate compartilhado.",
+            "exemplo": "A joga 1 e anuncia 4; B joga 3 e anuncia 3. Ambos desafiam: A -1, B +3.",
+            "variante": "Sem blefe: anunciem valores somente depois de ambos preverem se sua carta será maior; previsão correta +1, empate não conta; mantenha +1 pela carta maior."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:favor:1",
+            "abertura": "Ema propõe nomes satíricos para cartas.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "fonte": "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+      "continuidade": "comunidade:lxxvii:pupilas",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:pupilas:1",
+          "nome": "Vruk Pupila-de-Jogo",
+          "identidade": "Kuo-Toa candidato, criador de enigmas",
+          "maneirismo": "Reformula pistas ambíguas.",
+          "objetivo": "Criar mistério sem prova de fé.",
+          "contradicao": "Transforma derrota em debate.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:pupilas:1",
+          "nome": "Gluk Olho-de-Questão",
+          "referencia": "comunidade:lxxvii:pupilas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:pupilas:2",
+          "nome": "Shaa Pupila-Errante",
+          "referencia": "comunidade:lxxvii:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:pupilas:1",
+          "nome": "O Olho Oculto",
+          "genero": "deducao",
+          "autor_candidato": "pessoa:lxxxviii:pupilas:1",
+          "referencia_anterior": "aprendizagem:lxxvii:pupilas:1",
+          "referencia_nome": "Duas leituras do sinal",
+          "contexto_candidato": "Enigma sem divinação ou revelação.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2",
+            "minutos_estimados": 10,
+            "componentes": "Papel; símbolos 1,2,3,4.",
+            "preparacao": "Um guardião registra secretamente três símbolos distintos em ordem.",
+            "turnos": [
+              "Investigador anuncia três símbolos distintos em ordem.",
+              "Guardião informa quantos estão na posição correta e quantos presentes em posição errada, sem identificá-los.",
+              "Anote pistas; até cinco palpites. Inverta papéis com novo segredo."
+            ],
+            "termino": "Após duas rodadas, cada uma até acerto ou cinco palpites.",
+            "pontuacao": "Se acertar, 6 menos palpites; se falhar, zero. Maior vence; empate compartilhado.",
+            "exemplo": "Segredo 2,4,1; palpite 2,1,3: um correto e um deslocado.",
+            "variante": "Cinco símbolos, quatro distintos por sequência, sete palpites; pontuação 8 menos palpites."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:pupilas:1",
+            "abertura": "Gluk e Shaa pedem que o grupo confira uma pista.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json",
+      "continuidade": "comunidade:lxxxvii:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:panela:1",
+          "nome": "Tibo Tampa-de-Dado",
+          "identidade": "Hobbit candidato, inventor de jogos de taverna",
+          "maneirismo": "Discursa antes de rolar.",
+          "objetivo": "Criar passatempo rápido.",
+          "contradicao": "Arrisca demais quando perde.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvii:panela:1",
+          "nome": "Pipa Página-de-Tacho",
+          "referencia": "comunidade:lxxxvii:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:panela:1",
+          "nome": "O Duque e as Seis Colheres",
+          "genero": "dados",
+          "autor_candidato": "pessoa:lxxxviii:panela:1",
+          "referencia_anterior": "obra:lxxxvii:panela:1",
+          "referencia_nome": "As Desventuras do Duque da Colher",
+          "contexto_candidato": "Farsa do Duque; sem aposta ou moeda.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2–4",
+            "minutos_estimados": 10,
+            "componentes": "Um d6 e registro de pontos.",
+            "preparacao": "Zero pontos; cinco rodadas, alternando o primeiro.",
+            "turnos": [
+              "Role até três vezes no turno; resultados 2–6 somam ao subtotal.",
+              "Um 1 zera o subtotal e encerra o turno.",
+              "Pode parar depois de 2–6; ao parar ou completar três rolagens sem 1, some o subtotal aos pontos acumulados."
+            ],
+            "termino": "Cinco turnos por pessoa.",
+            "pontuacao": "Maior total vence; empate compartilhado.",
+            "exemplo": "A rola 4,5 e para: 9. B rola 6,1: zero.",
+            "variante": "Versão infantil: uma rolagem por turno; todos resultados valem seu número."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:panela:1",
+            "abertura": "Pipa pede um título absurdo para quem rolar 1.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:historias",
+      "nome": "Vila das Histórias Cruzadas",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+      "continuidade": "comunidade:lxxvii:historias",
+      "povos_propostos": "Hobbits narradores, jovens aprendizes e famílias antigas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:historias:1",
+          "nome": "Peli Pote-de-Rimas",
+          "identidade": "Hobbit candidata, criadora de jogos narrativos",
+          "maneirismo": "Anota palavras improváveis.",
+          "objetivo": "Permitir que todos inventem finais.",
+          "contradicao": "Vota sempre na história mais longa.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:historias:1",
+          "nome": "Mina Colher-de-Versos",
+          "referencia": "comunidade:lxxvii:historias",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:historias:2",
+          "nome": "Tolo Pés-de-Página",
+          "referencia": "comunidade:lxxvii:historias",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:historias:1",
+          "nome": "Sete Finais, Três Palavras",
+          "genero": "narrativo",
+          "autor_candidato": "pessoa:lxxxviii:historias:1",
+          "referencia_anterior": "aprendizagem:lxxvii:historias:2",
+          "referencia_nome": "Aprender fazendo brincadeira",
+          "contexto_candidato": "Causos fictícios, não testemunhos.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "3–6",
+            "minutos_estimados": 15,
+            "componentes": "12 palavras: lua,pote,bota,vento,colher,porta,sombra,gato,pedra,sino,pão,nuvem.",
+            "preparacao": "Sorteiem três palavras distintas; cada pessoa prepara ficção de até cinco frases usando as três.",
+            "turnos": [
+              "Em ordem sorteada, apresentem histórias válidas; quem preferir passa.",
+              "Depois, cada participante vota secretamente em uma história alheia válida ou se abstém.",
+              "Repitam com novo sorteio do conjunto completo e nova ordem."
+            ],
+            "termino": "Duas rodadas.",
+            "pontuacao": "Um ponto por voto recebido; maior vence; empate compartilhado; sem votos, sem vencedor.",
+            "exemplo": "Lua,pote,bota: 'A lua comprou uma bota. Guardou-a no pote.'",
+            "variante": "Cooperativo: uma frase por interessado até incluir três palavras; sem voto."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:historias:1",
+            "abertura": "Mina convida aventureiros a inventar uma fábula.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:praia",
+      "nome": "A Vigia da Praia Sem Sinos",
+      "setor": "Costa Sul",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "continuidade": "comunidade:lxxviii:praia",
+      "povos_propostos": "humanos veteranos, orcs de famílias aliadas e tortles marinheiros visitantes propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:praia:1",
+          "nome": "Rugo Sal-de-Tabuleiro",
+          "identidade": "Orc candidato, jogador de estratégia",
+          "maneirismo": "Narra cada movimento como comandante fictício.",
+          "objetivo": "Criar tática sem guerra real.",
+          "contradicao": "Confunde diversão e rivalidade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:praia:1",
+          "nome": "Mara Sal-de-Gargalhada",
+          "referencia": "comunidade:lxxviii:praia",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:praia:2",
+          "nome": "Garek Areia-de-Verso",
+          "referencia": "comunidade:lxxviii:praia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:praia:1",
+          "nome": "As Três Torres de Marfim Fictício",
+          "genero": "estrategia",
+          "autor_candidato": "pessoa:lxxxviii:praia:1",
+          "referencia_anterior": "lazer:lxxviii:praia:2",
+          "referencia_nome": "Disputa de pontaria imaginária",
+          "contexto_candidato": "Estratégia espacial abstrata, não fortificação ou treinamento real.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2",
+            "minutos_estimados": 15,
+            "componentes": "Grade 5×5; três marcadores por jogador, alvos B3,C3,D3; nenhum marfim real.",
+            "preparacao": "A em B1,C1,D1; B em B5,C5,D5. Sorteie primeiro. Dez turnos por jogador.",
+            "turnos": [
+              "Mova uma peça própria exatamente uma casa ortogonal vazia; não capture, salte ou empilhe.",
+              "Se não houver movimento, passe.",
+              "Após seu turno, ocupar três alvos vence imediatamente."
+            ],
+            "termino": "Controle dos três alvos ou dez turnos por jogador.",
+            "pontuacao": "Se limite atingido, quem ocupa mais alvos vence; empate compartilhado.",
+            "exemplo": "A move B1→B2→B3 em dois turnos; controla um alvo.",
+            "variante": "Cooperativo: ambos ocupam pelo menos um alvo e juntos os três em até 12 movimentos, alternando lados."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:praia:1",
+            "abertura": "Mara desafia Rugo a explicar a vantagem de bloquear.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:costelas",
+      "nome": "A Oficina das Costelas Negadas",
+      "setor": "Cauda",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "continuidade": "comunidade:lxxviii:costelas",
+      "povos_propostos": "Artesãos feéricos, gnomos e seres minerais propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:costelas:1",
+          "nome": "Feni Roda-de-Enigma",
+          "identidade": "Gnoma candidata, inventora de puzzles",
+          "maneirismo": "Marca peças com símbolos grandes.",
+          "objetivo": "Projetar enigmas sem fabricar máquinas.",
+          "contradicao": "Complica soluções quando alguém acerta.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:costelas:1",
+          "nome": "Elior Roda-de-Nuvem",
+          "referencia": "comunidade:lxxviii:costelas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:costelas:2",
+          "nome": "Noro Veio-de-Brincadeira",
+          "referencia": "comunidade:lxxviii:costelas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:costelas:1",
+          "nome": "A Engenhoca dos Três Discos",
+          "genero": "quebra_cabeca",
+          "autor_candidato": "pessoa:lxxxviii:costelas:1",
+          "referencia_anterior": "lazer:lxxviii:costelas:1",
+          "referencia_nome": "Engenhocas impossíveis",
+          "contexto_candidato": "Engenhoca matemática, sem máquina ou extração de matéria.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "1–4 cooperativos",
+            "minutos_estimados": 10,
+            "componentes": "Três discos numéricos 0–3; botões A,B,C representados no papel.",
+            "preparacao": "Estado (0,0,0); alvo (2,1,3); sete ações.",
+            "turnos": [
+              "A incrementa discos 1 e 2; B incrementa 2 e 3; C incrementa 1 e 3.",
+              "Cada incremento de 3 volta a 0. Um botão por ação; não há decremento.",
+              "Alterne jogadores se equipe."
+            ],
+            "termino": "Alvo ou sete ações.",
+            "pontuacao": "Vitória coletiva ao atingir alvo.",
+            "exemplo": "B,C,C: (0,1,1)→(1,1,2)→(2,1,3).",
+            "variante": "Gere alvo com até cinco ações legais e permita cinco."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:costelas:1",
+            "abertura": "Elior solicita uma configuração nova.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:casulo",
+      "nome": "O Casulo das Sete Vigílias",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "continuidade": "comunidade:lxxviii:casulo",
+      "povos_propostos": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:casulo:1",
+          "nome": "Kethra Trama-de-Jogo",
+          "identidade": "Aranha sapiente candidata, criadora de padrões",
+          "maneirismo": "Confirma posições antes de continuar.",
+          "objetivo": "Criar jogo sem tecer.",
+          "contradicao": "Quer tornar toda composição simétrica.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:casulo:1",
+          "nome": "Setha Fio-de-Festa",
+          "referencia": "comunidade:lxxviii:casulo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:casulo:2",
+          "nome": "Kirr Trama-de-Lua",
+          "referencia": "comunidade:lxxviii:casulo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:casulo:1",
+          "nome": "A Trama das Cinco Casas",
+          "genero": "abstrato",
+          "autor_candidato": "pessoa:lxxxviii:casulo:1",
+          "referencia_anterior": "lazer:lxxviii:casulo:1",
+          "referencia_nome": "Tramas de imaginação",
+          "contexto_candidato": "Padrões em meio acordado; sem seda ou anatomia presumida.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2",
+            "minutos_estimados": 10,
+            "componentes": "Grade 3×3 e três fichas por jogador.",
+            "preparacao": "Grade vazia. Sorteie primeiro. Cada lado tem três fichas.",
+            "turnos": [
+              "Alternem colocando uma ficha em casa vazia até ambos usarem as três.",
+              "Em qualquer fase, linha própria de três na horizontal, vertical ou diagonal vence.",
+              "Depois das seis colocações, mova uma ficha própria por turno para uma casa vazia ortogonal adjacente; passe se não puder."
+            ],
+            "termino": "Primeira linha ou 12 turnos de movimento totais após a colocação.",
+            "pontuacao": "Linha de três vence; limite sem linha é empate.",
+            "exemplo": "Com A1,B1,B2 ocupadas pelo mesmo lado, mover B2→C2 não vence; mover uma peça B2→C2 e depois C2→C1 só seria possível em turnos distintos se livres.",
+            "variante": "Versão reversa: formar linha própria perde; mantenha limite."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:casulo:1",
+            "abertura": "Setha sugere uma representação distinguível por todos.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:espumas",
+      "nome": "Biblioteca das Espumas Silenciosas",
+      "setor": "Águas Azuis",
+      "fonte": "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+      "continuidade": "comunidade:lxxvii:espumas",
+      "povos_propostos": "Sereias cantoras, Tritões visitantes e seres marinhos menores",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:espumas:1",
+          "nome": "Neris Espuma-de-Jogo",
+          "identidade": "Tritão candidato, criador de jogos narrativos",
+          "maneirismo": "Guarda versões de finais.",
+          "objetivo": "Criar história sem voz única.",
+          "contradicao": "Corrige finais que não compreende.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxvii:espumas:1",
+          "nome": "Maelis Espuma-de-Versão",
+          "referencia": "comunidade:lxxvii:espumas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxvii:espumas:2",
+          "nome": "Iren Canto-Interrompido",
+          "referencia": "comunidade:lxxvii:espumas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:espumas:1",
+          "nome": "A Cidade dos Três Refrões",
+          "genero": "narrativo",
+          "autor_candidato": "pessoa:lxxxviii:espumas:1",
+          "referencia_anterior": "aprendizagem:lxxvii:espumas:2",
+          "referencia_nome": "O verso autorizado",
+          "contexto_candidato": "Sem pressupor voz, acústica ou cidade real.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "2–5 cooperativos",
+            "minutos_estimados": 15,
+            "componentes": "Seis motivos: janela,rua,pergunta,silêncio,onda,retorno.",
+            "preparacao": "Motivos visíveis; escolham protagonista fictício; sorteiem primeiro.",
+            "turnos": [
+              "Escolha um motivo não usado e acrescente uma ou duas frases que o incluam; marque só o motivo escolhido.",
+              "Mantenha protagonista; anuncie mudanças de outros detalhes.",
+              "Quem não quiser contribuir passa; se todos passarem consecutivamente, encerre."
+            ],
+            "termino": "Seis motivos usados ou todos passam consecutivamente.",
+            "pontuacao": "Vitória coletiva se seis motivos usados, final aberto permitido.",
+            "exemplo": "Janela: 'A personagem encontrou uma janela que dava para uma pergunta.' Só janela é consumida.",
+            "variante": "Cada pessoa inventa seu próprio final sem voto."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:espumas:1",
+            "abertura": "Maelis propõe versões em meios acordados.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxviii:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json",
+      "continuidade": "comunidade:lxxxvii:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxviii:porto:1",
+          "nome": "Ralo Casco-de-Sorte",
+          "identidade": "Tortle candidato, inventor de jogos marítimos",
+          "maneirismo": "Explica que tabuleiro não é carta náutica.",
+          "objetivo": "Criar risco cooperativo sem apostas.",
+          "contradicao": "Gasta reservas demais contra perdas pequenas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvii:porto:1",
+          "nome": "Lora Farol-de-Tinta",
+          "referencia": "comunidade:lxxxvii:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "jogos": [
+        {
+          "id": "jogo:lxxxviii:porto:1",
+          "nome": "A Vela e o Farol",
+          "genero": "dados",
+          "autor_candidato": "pessoa:lxxxviii:porto:1",
+          "referencia_anterior": "obra:lxxxvii:porto:1",
+          "referencia_nome": "O Farol de Giz",
+          "contexto_candidato": "Travessia ficcional; não determina maré ou rota.",
+          "regras_experimentais": {
+            "versao": "0.1",
+            "jogadores": "1–4 cooperativos",
+            "minutos_estimados": 10,
+            "componentes": "Um d6; marcadores de progresso, provisão e dano.",
+            "preparacao": "Progresso 0, provisão 8, dano 0; objetivo 10 progresso, máximo oito turnos.",
+            "turnos": [
+              "Gaste uma provisão antes de rolar; sem provisão, derrota.",
+              "Role: 1 causa um dano, 2–3 dão um progresso, 4–5 dão dois, 6 dá três.",
+              "Após 1, pode gastar uma provisão adicional para cancelar o dano recém-recebido.",
+              "Confira primeiro dano 3 (derrota), depois progresso ≥10 (vitória). Alterne responsável."
+            ],
+            "termino": "Vitória, dano 3, falta de provisão antes da rolagem ou oito turnos sem vitória.",
+            "pontuacao": "Equipe vence ou perde em conjunto.",
+            "exemplo": "6,5,4,3,5 dão 3+2+2+1+2=10; vitória no quinto turno com três provisões restantes.",
+            "variante": "Comece com sete provisões."
+          },
+          "gancho": {
+            "id": "cena:lxxxviii:porto:1",
+            "abertura": "Lora pede que farol permaneça desenho, não garantia.",
+            "alternativas": [
+              "Experimentar a versão proposta.",
+              "Combinar uma variante antes da partida.",
+              "Recusar ou apenas observar."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "pratica_confirmada": false,
+          "componentes_confirmados": false,
+          "partida_ocorrida": false,
+          "aposta_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "checagens_automaticas": [
+    {
+      "nome": "Nove Olhos: preparação",
+      "resultado": "passou",
+      "detalhe": "Cinco casas escuras."
+    },
+    {
+      "nome": "Nove Olhos: solução",
+      "resultado": "passou",
+      "detalhe": "Centro resolve em uma ação."
+    },
+    {
+      "nome": "Labirinto: solução",
+      "resultado": "passou",
+      "detalhe": "12 movimentos, três chaves."
+    },
+    {
+      "nome": "Recife: solução",
+      "resultado": "passou",
+      "detalhe": "Nove fichas."
+    },
+    {
+      "nome": "Engenhoca: solução",
+      "resultado": "passou",
+      "detalhe": "B,C,C resolvem em três ações."
+    },
+    {
+      "nome": "Olho Oculto: pista",
+      "resultado": "passou",
+      "detalhe": "Um símbolo certo e um deslocado."
+    },
+    {
+      "nome": "Campos: pontuação",
+      "resultado": "passou",
+      "detalhe": "Um celeiro, cinco sementes, oito pontos."
+    },
+    {
+      "nome": "Vela: progresso",
+      "resultado": "passou",
+      "detalhe": "Vitória no quinto turno."
+    },
+    {
+      "nome": "Contornos: rodada",
+      "resultado": "passou",
+      "detalhe": "Círculo 3 vence."
+    },
+    {
+      "nome": "Máscaras: desafio",
+      "resultado": "passou",
+      "detalhe": "A -1, B +3 no exemplo de blefe."
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxxviii:1",
+      "regra": "Regras de minijogo não são regras do RPG principal."
+    },
+    {
+      "id": "principio:lxxxviii:2",
+      "regra": "Números são abstratos, não capacidades ou economias reais."
+    },
+    {
+      "id": "principio:lxxxviii:3",
+      "regra": "Componentes representáveis em papel não confirmam fabricação local."
+    },
+    {
+      "id": "principio:lxxxviii:4",
+      "regra": "Nenhuma aposta, dívida ou penalidade social é necessária."
+    },
+    {
+      "id": "principio:lxxxviii:5",
+      "regra": "Meio de participação escolhido sem pressupor sentidos ou anatomia."
+    },
+    {
+      "id": "principio:lxxxviii:6",
+      "regra": "Não usar corpos sapientes ou habitats como peças."
+    },
+    {
+      "id": "principio:lxxxviii:7",
+      "regra": "Tabuleiros não são mapas reais."
+    },
+    {
+      "id": "principio:lxxxviii:8",
+      "regra": "Combinar regras e variantes antes de começar."
+    },
+    {
+      "id": "principio:lxxxviii:9",
+      "regra": "Checagens de exemplos não equivalem a playtest ou balanceamento."
+    },
+    {
+      "id": "principio:lxxxviii:10",
+      "regra": "Participação voluntária, inclusive observação."
+    },
+    {
+      "id": "principio:lxxxviii:11",
+      "regra": "Não homologar partidas ou instituições."
+    },
+    {
+      "id": "principio:lxxxviii:12",
+      "regra": "Não alterar regras ou exportações automaticamente."
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente.",
+    "Preparações, ingredientes e costumes são ficcionais e condicionais, não receitas executáveis nem orientação de segurança alimentar.",
+    "Não confirmar cultivo, pesca, coleta, água, estoque, cozinha, combustível, forno, fermentação, conservação, validade ou comércio.",
+    "Não atribuir metabolismo, paladar, digestão, fome, tolerância, nutrição ou comestibilidade a povos pela aparência.",
+    "Não consumir ou coletar seres sapientes, partes de corpos, possíveis descendentes, substratos ou organismos desconhecidos; consulta não substitui verificação de adequação.",
+    "Nenhuma refeição, preparo, ingestão, doença, festa, colheita ou transação ocorreu retroativamente; nenhum ingrediente ou efeito homologado.",
+    "Os encontros são módulos condicionais, não cronologia, primeiro contato histórico, viagem ou visita confirmada.",
+    "Visitantes inéditos não têm local de origem, itinerário, distância, autorização de entrada ou destino confirmados.",
+    "As informações descobríveis são premissas internas de cada cena se selecionada, não fatos anteriores de campanha.",
+    "Nenhuma alternativa, consequência, troca, refeição, confronto, recompensa, pacto ou relação ocorreu retroativamente.",
+    "Não presumir ambiente acessível, capacidade sensorial, idioma, respiração, dieta ou compatibilidade física entre povos.",
+    "Ditos, lendas, presságios, sonhos e tabus são ficções internas candidatas, não tradições já comprovadas nem fatos cronológicos.",
+    "As três hipóteses de cada investigação são alternativas de preparação; nenhuma é escolhida como verdadeira.",
+    "Nenhuma entidade, criatura, magia, milagre, culto, profecia, maldição, capacidade sensorial ou alteração temporal foi homologada.",
+    "A cosmologia v0.3.1 é fonte de controle editorial reservada ao mestre; nenhuma verdade cosmológica é transmitida a narradores por este ciclo.",
+    "Não confundir origem de Golzdov, Kindau, Ubiaca, Corau e Dialel com crenças populares; a identidade autoral e questões abertas permanecem intactas.",
+    "Não registrar ocorrência, prova, punição, acusação, desaparecimento, desastre ou desfecho retroativamente.",
+    "Nenhuma tradição, promessa, peregrinação, festa, criação, presente, encontro ou projeto ocorreu retroativamente.",
+    "Amuletos e motivos são concepções culturais; nenhuma proteção, benção, maldição, bônus, preço ou propriedade confirmados.",
+    "Os quatro eixos são classificação editorial; não implicam que os habitantes conheçam a cosmologia primordial, nem estabelecem forças personificadas, doutrinas ou novas divindades.",
+    "Não transformar promessa de cuidado em obrigação ou exposição a perigo, nem projeto em estoque, obra, infraestrutura, calendário ou rota confirmada.",
+    "Letras originais em português são propostas editoriais, não transcrições ou traduções de idiomas da Carcaça.",
+    "Compassos, andamentos, timbres e texturas são referências externas de composição; instrumentos mencionados como referência não são itens locais confirmados.",
+    "Nenhuma apresentação, gravação, instrumento, partitura, dança, rito, tradição, relação amorosa, viagem ou memória foi confirmada.",
+    "Não modificar movimentos de Bardo, efeitos de Arte Arcana, poderes ou sistema de regras.",
+    "Não pressupor emissão sonora, audição, respiração, sentidos, capacidade de manipulação, habitat ou compatibilidade física. Não usar seres sapientes como instrumentos ou fonte de matéria.",
+    "Peças e papéis são ficções dentro da ficção: personagens de palco não são NPCs reais, criaturas ou entidades da Carcaça.",
+    "Nenhuma apresentação, ensaio, festival, palco, marionete, máscara, adereço, instrumento, dança, relação afetiva ou cenário construído foi confirmado.",
+    "Diálogos em português editorial não são transcrições de língua local. Rubricas de forma e pausa são instruções curatoriais adaptáveis, não gramática ou percepção universal.",
+    "Nenhum final aconteceu retroativamente; não exportar falas, scripts, efeitos, cenas ou assets para jogos sem decisão de integração.",
+    "As obras são propostas de literatura interna com excertos originais, não livros completos, manuscritos encontrados, bibliotecas construídas ou exemplares confirmados.",
+    "Não presumir alfabetização, imprensa, suporte, preço, tiragem, rotas de circulação, gênero literário universal ou escrita de todos os povos.",
+    "Atribuição autoral é candidata e não autoriza divulgar identidades ou textos sob coerção.",
+    "Cartas, personagens, viagens, criaturas, tratados e acontecimentos das obras são internos à ficção; não revelam segredos de mestre nem estabelecem fatos canônicos.",
+    "Regras experimentais v0.1 para mesa real, não regras canônicas ou implementação digital.",
+    "Tempos estimados são editoriais; exemplos são ilustrativos ou checados por algoritmo.",
+    "Não confirmar componentes, fabricação, tradição, partida, aposta, recompensa ou campeonato.",
+    "Checagens limitadas a exemplos; sem teste humano, auditoria de equilíbrio ou integração."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXXIX sugerido: O que o povo disputa — rivalidades recreativas, torneios, festivais competitivos, equipes e campeões candidatos, conflitos de competição e regras de convivência, sem confirmar resultados, instituições, apostas, calendários ou eventos."
+}
