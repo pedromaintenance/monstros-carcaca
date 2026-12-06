@@ -208,6 +208,10 @@ O [catálogo de fluxos logísticos](docs/O_QUE_O_POVO_TRANSPORTA_CICLO97.md) re�
 
 O [catálogo de modelos documentais](docs/O_QUE_O_POVO_REGISTRA_CICLO98.md) reúne **32 modelos, 64 versões sintéticas, 32 investigações, 16 novos registradores e 32 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-registra-ciclo98.json). 16 testes de lógica de conferência e revisão; sem documentos históricos, estoques, transações, entregas ou eventos confirmados.
 
+## Ciclo XCIX — O que o povo contesta
+
+O [catálogo de contendas e mediação](docs/O_QUE_O_POVO_CONTESTA_CICLO99.md) reúne **32 casos, 96 hipóteses, 64 pistas, 96 desfechos condicionais, 16 novos mediadores e 32 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-contesta-ciclo99.json). 10 testes sintéticos; referências a XCVIII e XCIV validadas, sem culpa, lei, punição, conflito ocorrido ou reparação confirmados.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
