@@ -1,0 +1,3574 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo86:o-que-o-povo-encena",
+  "titulo": "Ciclo LXXXVI — O que o povo encena",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Criar repertório dramático original, com papéis fictícios recorrentes, diálogos ou rubricas, duas alternativas de final e participação opcional; separar ficção interna, habitantes e cânone.",
+  "fontes": [
+    "data/propostas/o-que-o-povo-canta-ciclo85.json",
+    "data/propostas/cultura-popular-festas-satira-ciclo70.json",
+    "data/propostas/a-beleza-do-estranho-ciclo79.json",
+    "data/propostas/o-que-o-povo-teme-ciclo83.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "assentamentos_novos": 0,
+    "pecas_candidatas": 32,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 16,
+    "personagens_ficcionais_de_palco": 60,
+    "papeis_em_pecas": 64,
+    "intervencoes_de_roteiro": 128,
+    "falas": 108,
+    "indicacoes_de_cena": 20,
+    "desfechos_alternativos": 64,
+    "cenas_nao_ocorridas": 32,
+    "formas_dramaticas": 10,
+    "principios": 12,
+    "perguntas_operacionais": 8,
+    "apresentacoes_confirmadas": 0,
+    "assets_produzidos": 0
+  },
+  "formas_dramaticas": [
+    {
+      "id": "farsa",
+      "descricao": "Exagero cômico e crítica social."
+    },
+    {
+      "id": "comedia",
+      "descricao": "Conflito cotidiano resolvido por humor."
+    },
+    {
+      "id": "tragedia",
+      "descricao": "Drama de perda, ausência ou impossibilidade, sem exigir morte."
+    },
+    {
+      "id": "drama",
+      "descricao": "Conflito de desejos e relações."
+    },
+    {
+      "id": "horror",
+      "descricao": "Suspense ficcional com origem aberta."
+    },
+    {
+      "id": "marionetes",
+      "descricao": "Figuras inertes ou representações equivalentes."
+    },
+    {
+      "id": "sombras",
+      "descricao": "Silhuetas ou contrastes gráficos, sem iluminação real presumida."
+    },
+    {
+      "id": "danca_narrativa",
+      "descricao": "Gestos, posições ou representação de movimento."
+    },
+    {
+      "id": "performance_abstrata",
+      "descricao": "Formas, intervalos e motivos em meio acordado."
+    },
+    {
+      "id": "jogo_dramatico",
+      "descricao": "Improvisação com participação opcional do público."
+    }
+  ],
+  "contagem_por_forma": {
+    "farsa": 5,
+    "comedia": 4,
+    "tragedia": 1,
+    "drama": 4,
+    "horror": 3,
+    "marionetes": 4,
+    "sombras": 2,
+    "danca_narrativa": 2,
+    "performance_abstrata": 3,
+    "jogo_dramatico": 4
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxxvi:chama",
+      "nome": "O Refúgio da Chama Apagada",
+      "setor": "Garganta",
+      "continuidade": "comunidade:lxxxv:chama",
+      "povos_propostos": "Humanos que abandonaram o culto de Yolskaariin, meio-demônios e famílias goblins propostos",
+      "referencias_artisticas": [],
+      "referencia_visual": null,
+      "referencias_folcloricas": [
+        {
+          "id": "lenda:lxxxiii:chama:1",
+          "nome": "O Pavio que Reza Sozinho"
+        },
+        {
+          "id": "lenda:lxxxiii:chama:2",
+          "nome": "O Nome de Dentro da Cinza"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:chama:1",
+          "nome": "Fela Pavio-de-Papel",
+          "identidade": "Goblin candidata, manipuladora de bonecos",
+          "maneirismo": "Faz a reverência de seus bonecos antes da própria.",
+          "objetivo": "Inventar um personagem que muda de ideia sem ser vilão.",
+          "contradicao": "Gosta tanto de improvisar que esquece as entradas dos colegas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:chama:1",
+          "nome": "Brel Pavio-de-Rima",
+          "referencia": "comunidade:lxxxv:chama",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:chama:1",
+          "nome": "Profeta Palito",
+          "descricao": "Pregador fictício que confunde a própria sombra com audiência.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:chama:2",
+          "nome": "Pavio",
+          "descricao": "Aprendiz que deseja tornar-se contador de piadas.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:chama:3",
+          "nome": "Lua de Pano",
+          "descricao": "Figura noturna que coleciona sonhos inventados.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:chama:1",
+          "nome": "O Profeta de Papel",
+          "forma": "farsa",
+          "referencia_cancao": "cancao:lxxxv:chama:1",
+          "referencia_cancao_nome": "Minha Voz é Minha",
+          "artista_candidato": "pessoa:lxxxvi:chama:1",
+          "papeis": [
+            "papel:lxxxvi:chama:1",
+            "papel:lxxxvi:chama:2"
+          ],
+          "cenografia_candidata": "Duas figuras inertes e um círculo imaginado; nenhuma chama real necessária.",
+          "abertura": "Palito anuncia que toda sombra deve ouvi-lo.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:chama:1",
+              "texto_editorial": "Eu tenho tantos seguidores que nem consigo contá-los!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:chama:2",
+              "texto_editorial": "São sombras, mestre. Se mudar de lugar, muda a congregação.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:chama:1",
+              "texto_editorial": "Então ordeno que o sol fique parado!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:chama:2",
+              "texto_editorial": "Que tal aprender uma piada antes de ordenar o céu?",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "Palito percebe que Pavio sabe fazer a plateia rir.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:chama:1:1",
+              "descricao": "Palito abandona a pose e aprende a piada.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:chama:1:2",
+              "descricao": "Palito proclama a própria sombra sua sucessora e sai solenemente.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "O público inventa uma profecia evidentemente absurda, sem associá-la a culto real.",
+          "gancho": {
+            "id": "cena:lxxxvi:chama:1",
+            "situacao": "Fela Pavio-de-Papel propõe ensaiar \"O Profeta de Papel\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:chama:2",
+          "nome": "O Pavio que Queria Dormir",
+          "forma": "marionetes",
+          "referencia_cancao": "cancao:lxxxv:chama:2",
+          "referencia_cancao_nome": "O Pavio e a Lua",
+          "artista_candidato": "pessoa:lxxxvi:chama:1",
+          "papeis": [
+            "papel:lxxxvi:chama:2",
+            "papel:lxxxvi:chama:3"
+          ],
+          "cenografia_candidata": "Fundo escuro e figuras de papel ou tecido candidato, sem fogo.",
+          "abertura": "Pavio tenta esconder-se atrás da Lua.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:chama:2",
+              "texto_editorial": "Se eu dormir, quem ilumina a história?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:chama:3",
+              "texto_editorial": "A história pode aprender a andar no escuro.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:chama:2",
+              "texto_editorial": "E se esquecerem meu nome?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:chama:3",
+              "texto_editorial": "Amanhã você escolhe se quer contá-lo outra vez.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "A Lua oferece um final sem nenhuma luz representada.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:chama:2:1",
+              "descricao": "Pavio descansa e a história termina.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:chama:2:2",
+              "descricao": "Pavio inventa um sonho e deixa a Lua narrá-lo.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Uma pessoa escolhe um objeto imaginário que aparece no sonho.",
+          "gancho": {
+            "id": "cena:lxxxvi:chama:2",
+            "situacao": "Fela Pavio-de-Papel propõe ensaiar \"O Pavio que Queria Dormir\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "continuidade": "comunidade:lxxxv:toldas",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "referencias_artisticas": [],
+      "referencia_visual": {
+        "id": "direcao:lxxix:toldas",
+        "paleta_editorial": [
+          "#5D5841",
+          "#BA784F",
+          "#E2CB9A"
+        ]
+      },
+      "referencias_folcloricas": [
+        {
+          "id": "lenda:lxxxiii:toldas:1",
+          "nome": "O Homem de Barro que Conta Sacos"
+        },
+        {
+          "id": "lenda:lxxxiii:toldas:2",
+          "nome": "O Retalho que Não Aceita Costura"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:toldas:1",
+          "nome": "Tana Linha-de-Palco",
+          "identidade": "Humana candidata, artista de retalhos",
+          "maneirismo": "Muda a cor dos adereços durante os ensaios.",
+          "objetivo": "Fazer uma peça engraçada com recursos mínimos.",
+          "contradicao": "Promete cenários elaborados antes de conferir material.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:toldas:1",
+          "nome": "Neli Colher-de-Vento",
+          "referencia": "comunidade:lxxxv:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:toldas:1",
+          "nome": "Rei de Papel",
+          "descricao": "Monarca imaginário que declara possuir tudo que desenha.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:toldas:2",
+          "nome": "Semente Sem Coroa",
+          "descricao": "Personagem que se recusa a crescer por decreto.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:toldas:3",
+          "nome": "Retalho Rubro",
+          "descricao": "Figura que deseja ocupar o centro.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:toldas:4",
+          "nome": "Retalho Azul",
+          "descricao": "Figura que prefere mover-se pela borda.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:toldas:1",
+          "nome": "A Colheita do Rei de Papel",
+          "forma": "farsa",
+          "referencia_cancao": "cancao:lxxxv:toldas:1",
+          "referencia_cancao_nome": "A Semente do Amanhã",
+          "artista_candidato": "pessoa:lxxxvi:toldas:1",
+          "papeis": [
+            "papel:lxxxvi:toldas:1",
+            "papel:lxxxvi:toldas:2"
+          ],
+          "cenografia_candidata": "Cartões ilustrados representando uma lavoura fictícia.",
+          "abertura": "O rei exibe um desenho de cem sacos.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:toldas:1",
+              "texto_editorial": "Eis a minha colheita!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:toldas:2",
+              "texto_editorial": "Majestade, isso é um desenho.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:toldas:1",
+              "texto_editorial": "Então desenhem mais duzentos!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:toldas:2",
+              "texto_editorial": "E quando a fome chegar, serviremos a moldura?",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O rei precisa escolher entre admirar o quadro e admitir que não há colheita representada como real.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:toldas:1:1",
+              "descricao": "O rei abre uma exposição de desenhos e perde o título de agricultor.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:toldas:1:2",
+              "descricao": "A Semente lhe oferece um papel de espantalho e ele aceita.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "A plateia inventa uma cultura impossível e distingue ficção de inventário.",
+          "gancho": {
+            "id": "cena:lxxxvi:toldas:1",
+            "situacao": "Tana Linha-de-Palco propõe ensaiar \"A Colheita do Rei de Papel\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:toldas:2",
+          "nome": "O Baile dos Retalhos Briguentos",
+          "forma": "danca_narrativa",
+          "referencia_cancao": "cancao:lxxxv:toldas:2",
+          "referencia_cancao_nome": "A Festa do Retalho",
+          "artista_candidato": "pessoa:lxxxvi:toldas:1",
+          "papeis": [
+            "papel:lxxxvi:toldas:3",
+            "papel:lxxxvi:toldas:4"
+          ],
+          "cenografia_candidata": "Representações coloridas em suporte inerte; gestos adaptáveis e opcionais.",
+          "abertura": "Os dois disputam a posição de destaque.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:toldas:3",
+              "texto_editorial": "Sem mim, o quadro não tem festa!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:toldas:4",
+              "texto_editorial": "Sem espaço, ninguém consegue entrar.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:toldas:3",
+              "texto_editorial": "Então o centro é meu por um compasso.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:toldas:4",
+              "texto_editorial": "E depois deixamos o centro vazio.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "Os participantes podem alterar a disposição em vez de escolher vencedor.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:toldas:2:1",
+              "descricao": "As figuras trocam de posição até rir do próprio orgulho.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:toldas:2:2",
+              "descricao": "O quadro termina assimétrico, com um espaço para uma terceira cor.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher um novo motivo visual, gesto ou descrição.",
+          "gancho": {
+            "id": "cena:lxxxvi:toldas:2",
+            "situacao": "Tana Linha-de-Palco propõe ensaiar \"O Baile dos Retalhos Briguentos\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "continuidade": "comunidade:lxxxv:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "referencias_artisticas": [
+        {
+          "id": "pratica:lxx:panela:1",
+          "nome": "O Concurso do Prato que Falta"
+        },
+        {
+          "id": "pratica:lxx:panela:2",
+          "nome": "Roda das Histórias de Mesa"
+        },
+        {
+          "id": "pratica:lxx:panela:3",
+          "nome": "Dança dos Panos de Cozinha"
+        }
+      ],
+      "referencia_visual": null,
+      "referencias_folcloricas": [
+        {
+          "id": "lenda:lxxxiii:panela:1",
+          "nome": "O Hóspede Atrás da Porta Errada"
+        },
+        {
+          "id": "lenda:lxxxiii:panela:2",
+          "nome": "A Colher que Rouba o Final"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:panela:1",
+          "nome": "Bina Tacho-de-Riso",
+          "identidade": "Hobbit candidata, atriz de farsas domésticas",
+          "maneirismo": "Interrompe discursos pomposos com perguntas banais.",
+          "objetivo": "Criar um personagem que todos queiram imitar por brincadeira.",
+          "contradicao": "Exagera a caricatura até tornar algumas piadas cansativas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:panela:1",
+          "nome": "Polo Tampa-de-Verso",
+          "referencia": "comunidade:lxxxv:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:panela:1",
+          "nome": "Duque da Colher",
+          "descricao": "Nobre de cozinha que quer ser tratado como soberano.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:panela:2",
+          "nome": "Tampa Prudente",
+          "descricao": "Criada fictícia que prefere terminar o almoço.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:panela:3",
+          "nome": "Hóspede Sem Causo",
+          "descricao": "Viajante ficcional que não sabe terminar histórias.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:panela:1",
+          "nome": "O Duque da Colher e o Trono de Sopa",
+          "forma": "comedia",
+          "referencia_cancao": "cancao:lxxxv:panela:1",
+          "referencia_cancao_nome": "O Duque da Colher",
+          "artista_candidato": "pessoa:lxxxvi:panela:1",
+          "papeis": [
+            "papel:lxxxvi:panela:1",
+            "papel:lxxxvi:panela:2"
+          ],
+          "cenografia_candidata": "Mesa imaginada, colher ornamental e coroa de papel opcionais.",
+          "abertura": "O Duque anuncia audiência pública para uma tigela.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:panela:1",
+              "texto_editorial": "Proíbo que a sopa esfrie sem minha licença!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:panela:2",
+              "texto_editorial": "Então vossa excelência precisa conversar com a sopa.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:panela:1",
+              "texto_editorial": "Que insolência! Nomeio-a ministra do calor.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:panela:2",
+              "texto_editorial": "Aceito, desde que a primeira ordem seja comer.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Duque precisa escolher entre governar a sopa e provar o almoço.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:panela:1:1",
+              "descricao": "O Duque renuncia em favor da Tampa e pede outra porção imaginária.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:panela:1:2",
+              "descricao": "A Tampa declara feriado fictício e ninguém precisa governar.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Inventar um título ridículo para um utensílio comum.",
+          "gancho": {
+            "id": "cena:lxxxvi:panela:1",
+            "situacao": "Bina Tacho-de-Riso propõe ensaiar \"O Duque da Colher e o Trono de Sopa\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:panela:2",
+          "nome": "O Hóspede que Tinha Três Finais",
+          "forma": "jogo_dramatico",
+          "referencia_cancao": "cancao:lxxxv:panela:2",
+          "referencia_cancao_nome": "Quando a Casa Dorme",
+          "artista_candidato": "pessoa:lxxxvi:panela:1",
+          "papeis": [
+            "papel:lxxxvi:panela:3",
+            "papel:lxxxvi:panela:2"
+          ],
+          "cenografia_candidata": "Roda pequena; sem palco ou comida necessários.",
+          "abertura": "O hóspede começa um conto pela terceira vez.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:panela:3",
+              "texto_editorial": "Era uma vez um dragão que...",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:panela:2",
+              "texto_editorial": "Já ouvi esse começo. O que acontece depois?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:panela:3",
+              "texto_editorial": "Essa é justamente a parte que perdi.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:panela:2",
+              "texto_editorial": "Então podemos terminar por hoje.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O público pode inventar um final ou escolher a pausa.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:panela:2:1",
+              "descricao": "O dragão fictício perde o próprio final e vira contador de histórias.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:panela:2:2",
+              "descricao": "Os personagens descansam sem concluir a narrativa.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Uma pessoa oferece um final absurdo; outra pode escolher silêncio.",
+          "gancho": {
+            "id": "cena:lxxxvi:panela:2",
+            "situacao": "Bina Tacho-de-Riso propõe ensaiar \"O Hóspede que Tinha Três Finais\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "continuidade": "comunidade:lxxxv:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "referencias_artisticas": [
+        {
+          "id": "pratica:lxx:porto:1",
+          "nome": "Baile das Velas Remendadas"
+        },
+        {
+          "id": "pratica:lxx:porto:2",
+          "nome": "Roda da História que Não Volta Igual"
+        },
+        {
+          "id": "pratica:lxx:porto:3",
+          "nome": "Jogo da Trégua por Um Verso"
+        }
+      ],
+      "referencia_visual": null,
+      "referencias_folcloricas": [
+        {
+          "id": "lenda:lxxxiii:porto:1",
+          "nome": "A Vela que Não Tem Embarcação"
+        },
+        {
+          "id": "lenda:lxxxiii:porto:2",
+          "nome": "O Copo da Última Maré"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:porto:1",
+          "nome": "Cora Vela-de-Cena",
+          "identidade": "Tabaxi candidata, dramaturga itinerante",
+          "maneirismo": "Dá voz aos objetos antes de apresentar marinheiros.",
+          "objetivo": "Escrever uma tragédia que não precise afundar ninguém de verdade.",
+          "contradicao": "Tem dificuldade de aceitar finais felizes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:porto:1",
+          "nome": "Sena Casco-de-Brisa",
+          "referencia": "comunidade:lxxxv:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:porto:1",
+          "nome": "Vela Errante",
+          "descricao": "Figura de pano que procura uma chegada.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:porto:2",
+          "nome": "Farol de Giz",
+          "descricao": "Figura desenhada que só pode indicar um porto fictício.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:porto:3",
+          "nome": "Quem Fica",
+          "descricao": "Pessoa adulta fictícia que espera uma resposta.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:porto:4",
+          "nome": "Quem Parte",
+          "descricao": "Pessoa adulta fictícia que não pode prometer retorno.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:porto:1",
+          "nome": "A Vela Sem Porto",
+          "forma": "tragedia",
+          "referencia_cancao": "cancao:lxxxv:porto:1",
+          "referencia_cancao_nome": "Não Prometo a Maré",
+          "artista_candidato": "pessoa:lxxxvi:porto:1",
+          "papeis": [
+            "papel:lxxxvi:porto:1",
+            "papel:lxxxvi:porto:2"
+          ],
+          "cenografia_candidata": "Silhuetas sobre fundo escuro; mar apenas representado.",
+          "abertura": "A Vela pergunta ao Farol se alguém ainda a espera.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:porto:1",
+              "texto_editorial": "Diz-me onde está o meu porto.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:porto:2",
+              "texto_editorial": "Posso desenhar um, mas não prometer que exista.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:porto:1",
+              "texto_editorial": "Então que faço com todo esse vento?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:porto:2",
+              "texto_editorial": "Guarda-o para a história que ainda não terminou.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "A Vela percebe que o desenho não é uma rota.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:porto:1:1",
+              "descricao": "A Vela se dobra e o Farol apaga a última linha; perda apenas simbólica.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:porto:1:2",
+              "descricao": "O Farol desenha um horizonte aberto e a Vela aceita não conhecer o fim.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher o que a Vela gostaria de reencontrar, sem definir viagem real.",
+          "gancho": {
+            "id": "cena:lxxxvi:porto:1",
+            "situacao": "Cora Vela-de-Cena propõe ensaiar \"A Vela Sem Porto\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:porto:2",
+          "nome": "Os Dois Bancos do Horizonte",
+          "forma": "drama",
+          "referencia_cancao": "cancao:lxxxv:porto:2",
+          "referencia_cancao_nome": "Dois Bancos, Um Horizonte",
+          "artista_candidato": "pessoa:lxxxvi:porto:1",
+          "papeis": [
+            "papel:lxxxvi:porto:3",
+            "papel:lxxxvi:porto:4"
+          ],
+          "cenografia_candidata": "Duas marcas separadas; o espaço entre elas representa distância.",
+          "abertura": "Quem Parte oferece uma lembrança imaginária.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:porto:3",
+              "texto_editorial": "Queres que eu espere?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:porto:4",
+              "texto_editorial": "Quero que escolhas o que fazer enquanto não estou.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:porto:3",
+              "texto_editorial": "E se eu escolher outra vida?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:porto:4",
+              "texto_editorial": "Então espero que essa vida te faça bem.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "A lembrança é aceita, recusada ou deixada no espaço entre os dois.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:porto:2:1",
+              "descricao": "Ambos escolhem manter correspondência ficcional sem voto de fidelidade.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:porto:2:2",
+              "descricao": "Despedem-se com carinho e seguem destinos não definidos.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "A plateia sugere uma lembrança; os intérpretes decidem se a utilizam.",
+          "gancho": {
+            "id": "cena:lxxxvi:porto:2",
+            "situacao": "Cora Vela-de-Cena propõe ensaiar \"Os Dois Bancos do Horizonte\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "continuidade": "comunidade:lxxxv:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "referencias_artisticas": [
+        {
+          "id": "pratica:lxx:mascaras:1",
+          "nome": "Baile do Rosto que Trabalha"
+        },
+        {
+          "id": "pratica:lxx:mascaras:2",
+          "nome": "Jogo das Máscaras Mal Interpretadas"
+        },
+        {
+          "id": "pratica:lxx:mascaras:3",
+          "nome": "Desfile da Costura Vista"
+        }
+      ],
+      "referencia_visual": {
+        "id": "direcao:lxxix:mascaras",
+        "paleta_editorial": [
+          "#291F38",
+          "#BDA36C",
+          "#9C445E"
+        ]
+      },
+      "referencias_folcloricas": [
+        {
+          "id": "lenda:lxxxiii:mascaras:1",
+          "nome": "A Máscara que Sorri por Dentro"
+        },
+        {
+          "id": "lenda:lxxxiii:mascaras:2",
+          "nome": "O Fio do Favor Infinito"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:mascaras:1",
+          "nome": "Yara Ponto-de-Sombra",
+          "identidade": "Humana candidata, costureira subjugada e dramaturga",
+          "maneirismo": "Desenha figurinos com o avesso visível.",
+          "objetivo": "Compor uma farsa cujo crédito pertença a quem a criou.",
+          "contradicao": "Às vezes imagina uma plateia mais tolerante do que realmente seria.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:mascaras:1",
+          "nome": "Nira Bainha-de-Canto",
+          "referencia": "comunidade:lxxxv:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:mascaras:1",
+          "nome": "Conde de Três Chapéus",
+          "descricao": "Aristocrata fictício que consulta os próprios títulos.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:mascaras:2",
+          "nome": "Agulha de Avesso",
+          "descricao": "Personagem de costureira que faz perguntas inconvenientes.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:mascaras:3",
+          "nome": "Máscara Polida",
+          "descricao": "Figura que se gaba de nunca mostrar reparos.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:mascaras:1",
+          "nome": "O Conde de Três Chapéus",
+          "forma": "farsa",
+          "referencia_cancao": "cancao:lxxxv:mascaras:2",
+          "referencia_cancao_nome": "A Valsa dos Três Títulos",
+          "artista_candidato": "pessoa:lxxxvi:mascaras:1",
+          "papeis": [
+            "papel:lxxxvi:mascaras:1",
+            "papel:lxxxvi:mascaras:2"
+          ],
+          "cenografia_candidata": "Três chapéus representados por cartões; ensaio somente se houver condições.",
+          "abertura": "O Conde precisa escolher um chapéu para fazer uma pergunta.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:mascaras:1",
+              "texto_editorial": "Este chapéu pergunta, este responde, este manda!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:mascaras:2",
+              "texto_editorial": "E qual deles sabe costurar?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:mascaras:1",
+              "texto_editorial": "Nenhum. Esse trabalho é de gente sem título.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:mascaras:2",
+              "texto_editorial": "Então por que todos usam minha costura?",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O chapéu que manda recebe uma etiqueta em branco.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:mascaras:1:1",
+              "descricao": "O Conde não sabe a quem mandar e o público encerra a farsa.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:mascaras:1:2",
+              "descricao": "Agulha devolve os chapéus e reivindica o crédito ficcional pela obra.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Inventar títulos fictícios sem identificar patronos ou trabalhadores reais.",
+          "gancho": {
+            "id": "cena:lxxxvi:mascaras:1",
+            "situacao": "Yara Ponto-de-Sombra propõe ensaiar \"O Conde de Três Chapéus\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:mascaras:2",
+          "nome": "A Máscara de Dois Rostos",
+          "forma": "sombras",
+          "referencia_cancao": "cancao:lxxxv:mascaras:1",
+          "referencia_cancao_nome": "Quem Vestiu o Senhor?",
+          "artista_candidato": "pessoa:lxxxvi:mascaras:1",
+          "papeis": [
+            "papel:lxxxvi:mascaras:3",
+            "papel:lxxxvi:mascaras:2"
+          ],
+          "cenografia_candidata": "Silhuetas violeta e rubra como paleta editorial; luz real só se adequada.",
+          "abertura": "A máscara exige que o avesso fique invisível.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:mascaras:3",
+              "texto_editorial": "Sou perfeita quando ninguém olha por dentro.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:mascaras:2",
+              "texto_editorial": "Por dentro estão as linhas que te mantêm inteira.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:mascaras:3",
+              "texto_editorial": "Não diga isso diante da audiência.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:mascaras:2",
+              "texto_editorial": "Então a audiência só verá metade da peça.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "A Agulha decide se vira o objeto cenográfico.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:mascaras:2:1",
+              "descricao": "O avesso é revelado sem nomear autoria real.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:mascaras:2:2",
+              "descricao": "A Agulha retira a peça e deixa o palco vazio.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher a perspectiva que deseja ver, sem obrigar a atriz a expor sua identidade.",
+          "gancho": {
+            "id": "cena:lxxxvi:mascaras:2",
+            "situacao": "Yara Ponto-de-Sombra propõe ensaiar \"A Máscara de Dois Rostos\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "continuidade": "comunidade:lxxxv:velorio",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "referencias_artisticas": [],
+      "referencia_visual": {
+        "id": "direcao:lxxix:velorio",
+        "paleta_editorial": [
+          "#25252C",
+          "#8E9A9B",
+          "#B6A085"
+        ]
+      },
+      "referencias_folcloricas": [
+        {
+          "id": "lenda:lxxxiii:velorio:1",
+          "nome": "O Retrato que Envelhece ao Contrário"
+        },
+        {
+          "id": "lenda:lxxxiii:velorio:2",
+          "nome": "A Voz do Quarto Sem Nome"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:velorio:1",
+          "nome": "Dara Fivela-de-Cena",
+          "identidade": "Morta-viva consciente candidata, dramaturga",
+          "maneirismo": "Começa a leitura pelo título de uma peça futura.",
+          "objetivo": "Escrever histórias sobre mortos conscientes que não sejam só funerais.",
+          "contradicao": "Tende a rejeitar lamentos de que outros gostam.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:velorio:1",
+          "nome": "Vero Fivela-de-Verso",
+          "referencia": "comunidade:lxxxv:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:velorio:1",
+          "nome": "Retrato de Ontem",
+          "descricao": "Figura ficcional que acredita saber quem alguém é.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:velorio:2",
+          "nome": "Visitante de Amanhã",
+          "descricao": "Pessoa ficcional que deseja escolher outro estilo.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:velorio:3",
+          "nome": "Voz Sem Moldura",
+          "descricao": "Papel teatral de emissor indeterminado, não criatura homologada.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:velorio:1",
+          "nome": "O Retrato que Pediu Licença",
+          "forma": "drama",
+          "referencia_cancao": "cancao:lxxxv:velorio:1",
+          "referencia_cancao_nome": "Amanhã Escolho Outra Cor",
+          "artista_candidato": "pessoa:lxxxvi:velorio:1",
+          "papeis": [
+            "papel:lxxxvi:velorio:1",
+            "papel:lxxxvi:velorio:2"
+          ],
+          "cenografia_candidata": "Molduras vazias representadas em papel; nenhum corpo como adereço.",
+          "abertura": "O Retrato exige que o Visitante permaneça igual à imagem.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:velorio:1",
+              "texto_editorial": "Eu conheço cada detalhe de você.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:velorio:2",
+              "texto_editorial": "Conhece o desenho que fizeram de mim.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:velorio:1",
+              "texto_editorial": "Se mudar, deixarei de ser verdadeiro?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:velorio:2",
+              "texto_editorial": "Pode ser verdadeiro sobre um instante, não sobre todos.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Visitante oferece uma moldura nova sem destruir a antiga.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:velorio:1:1",
+              "descricao": "As duas imagens permanecem lado a lado.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:velorio:1:2",
+              "descricao": "O Visitante guarda a moldura vazia para uma escolha futura.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Sugerir um acessório imaginário sem definir a fisiologia do personagem.",
+          "gancho": {
+            "id": "cena:lxxxvi:velorio:1",
+            "situacao": "Dara Fivela-de-Cena propõe ensaiar \"O Retrato que Pediu Licença\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:velorio:2",
+          "nome": "O Quarto que Respondeu",
+          "forma": "horror",
+          "referencia_cancao": "cancao:lxxxv:velorio:2",
+          "referencia_cancao_nome": "O Lugar de Quem Partiu",
+          "artista_candidato": "pessoa:lxxxvi:velorio:1",
+          "papeis": [
+            "papel:lxxxvi:velorio:2",
+            "papel:lxxxvi:velorio:3"
+          ],
+          "cenografia_candidata": "Som encenado ou texto projetado; espaço exato não definido.",
+          "abertura": "Uma frase aparece antes que o Visitante a pronuncie.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:velorio:2",
+              "texto_editorial": "Quem está aí?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:velorio:3",
+              "texto_editorial": "Quem está aí, perguntou você amanhã.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:velorio:2",
+              "texto_editorial": "Ainda não falei isso.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:velorio:3",
+              "texto_editorial": "Então por que já espera a resposta?",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Visitante encontra uma versão incompleta do próprio diálogo.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:velorio:2:1",
+              "descricao": "A Voz desaparece quando o Visitante encerra a leitura.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:velorio:2:2",
+              "descricao": "A última frase permanece em branco e a peça termina sem solução.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher se a cena final contém uma palavra inventada ou silêncio.",
+          "gancho": {
+            "id": "cena:lxxxvi:velorio:2",
+            "situacao": "Dara Fivela-de-Cena propõe ensaiar \"O Quarto que Respondeu\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "continuidade": "comunidade:lxxxv:limo",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "referencias_artisticas": [],
+      "referencia_visual": {
+        "id": "direcao:lxxix:limo",
+        "paleta_editorial": [
+          "#241F37",
+          "#52646A",
+          "#9E5A58"
+        ]
+      },
+      "referencias_folcloricas": [
+        {
+          "id": "lenda:lxxxiii:limo:1",
+          "nome": "O Convite da Boca Fechada"
+        },
+        {
+          "id": "lenda:lxxxiii:limo:2",
+          "nome": "A Espiral que Não Termina"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:limo:1",
+          "nome": "Aven Espiral-de-Cena",
+          "identidade": "Abissal marinho candidato, criador de peças inquietantes",
+          "maneirismo": "Oferece finais incompatíveis sem explicar qual prefere.",
+          "objetivo": "Encenar horror que não se transforme em rito.",
+          "contradicao": "Às vezes confunde a reação do público com desejo de continuar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:limo:1",
+          "nome": "Uren Maré-de-Verso",
+          "referencia": "comunidade:lxxxv:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:limo:1",
+          "nome": "O Sonhador",
+          "descricao": "Figura fictícia que teme um convite incompreensível.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:limo:2",
+          "nome": "Boca Fechada",
+          "descricao": "Papel de uma imagem onírica, sem entidade estabelecida.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:limo:3",
+          "nome": "Visitante de Duas Margens",
+          "descricao": "Pessoa adulta ficcional que não escolheu destino.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:limo:4",
+          "nome": "Guardião do Convite",
+          "descricao": "Figura fictícia que confunde convite e fidelidade.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:limo:1",
+          "nome": "A Boca Atrás do Horizonte",
+          "forma": "horror",
+          "referencia_cancao": "cancao:lxxxv:limo:2",
+          "referencia_cancao_nome": "A Boca que Não Manda",
+          "artista_candidato": "pessoa:lxxxvi:limo:1",
+          "papeis": [
+            "papel:lxxxvi:limo:1",
+            "papel:lxxxvi:limo:2"
+          ],
+          "cenografia_candidata": "Formas rubras e cinza-escuras; meio de representação definido pelos participantes.",
+          "abertura": "O Sonhador encontra um horizonte dentro de outro.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:limo:1",
+              "texto_editorial": "Onde termina esta profundidade?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:limo:2",
+              "texto_editorial": "(A figura permanece sem resposta.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:limo:1",
+              "texto_editorial": "Não sei se pedes que eu vá.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:limo:2",
+              "texto_editorial": "(A figura aponta para um espaço vazio.)",
+              "tipo": "indicacao_de_cena"
+            }
+          ],
+          "virada": "O Sonhador pode interpretar o gesto ou recusar a interpretação.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:limo:1:1",
+              "descricao": "O Sonhador sai do quadro sem descobrir o sentido.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:limo:1:2",
+              "descricao": "O horizonte permanece e o Sonhador escolhe outra imagem.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Sugerir uma interpretação ficcional sem declarar profecia, ordem ou cosmologia verdadeira.",
+          "gancho": {
+            "id": "cena:lxxxvi:limo:1",
+            "situacao": "Aven Espiral-de-Cena propõe ensaiar \"A Boca Atrás do Horizonte\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:limo:2",
+          "nome": "O Visitante de Duas Margens",
+          "forma": "drama",
+          "referencia_cancao": "cancao:lxxxv:limo:1",
+          "referencia_cancao_nome": "Duas Margens de Mim",
+          "artista_candidato": "pessoa:lxxxvi:limo:1",
+          "papeis": [
+            "papel:lxxxvi:limo:3",
+            "papel:lxxxvi:limo:4"
+          ],
+          "cenografia_candidata": "Dois motivos abstratos, sem mapa, corrente ou ambiente físico fixado.",
+          "abertura": "O Guardião exige que o Visitante escolha uma única margem.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:limo:3",
+              "texto_editorial": "Se vieres, serás nosso para sempre.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:limo:4",
+              "texto_editorial": "Posso vir porque quero estar aqui agora.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:limo:3",
+              "texto_editorial": "E o teu outro lugar?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:limo:4",
+              "texto_editorial": "Não cabe no teu direito de decidir.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Guardião precisa decidir se reconhece o limite do convite.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:limo:2:1",
+              "descricao": "Ambos mantêm encontro voluntário sem juramento.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:limo:2:2",
+              "descricao": "O Visitante recusa o convite e a cena termina sem condenação.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Propor uma terceira forma de encontro simbólico.",
+          "gancho": {
+            "id": "cena:lxxxvi:limo:2",
+            "situacao": "Aven Espiral-de-Cena propõe ensaiar \"O Visitante de Duas Margens\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:pedra",
+      "nome": "A Vila da Pedra que Respira",
+      "setor": "Thargrid",
+      "continuidade": "comunidade:lxxxv:pedra",
+      "povos_propostos": "Elementais de pedra com organização própria e escultores gigantes propostos",
+      "referencias_artisticas": [],
+      "referencia_visual": null,
+      "referencias_folcloricas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:pedra:1",
+          "nome": "Bram Veio-de-Palco",
+          "identidade": "Gigante candidato, artista de formas narrativas",
+          "maneirismo": "Descreve cenários maiores do que o necessário.",
+          "objetivo": "Criar uma peça que caiba num desenho pequeno.",
+          "contradicao": "Tem dificuldade de abandonar efeitos grandiosos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:pedra:1",
+          "nome": "Harn Veio-de-Cadência",
+          "referencia": "comunidade:lxxxv:pedra",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:pedra:1",
+          "nome": "Montanha de Bolso",
+          "descricao": "Figura fictícia de montanha que não quer ser carregada.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:pedra:2",
+          "nome": "Escultor de Nuvens",
+          "descricao": "Artista imaginário que tenta esculpir tudo.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:pedra:3",
+          "nome": "Primeira Forma",
+          "descricao": "Papel abstrato que propõe início.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:pedra:4",
+          "nome": "Forma de Intervalo",
+          "descricao": "Papel abstrato que propõe espaço para outras escolhas.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:pedra:1",
+          "nome": "A Montanha Que Pediu Folga",
+          "forma": "comedia",
+          "referencia_cancao": "cancao:lxxxv:pedra:1",
+          "referencia_cancao_nome": "O Peso que Não Carrego",
+          "artista_candidato": "pessoa:lxxxvi:pedra:1",
+          "papeis": [
+            "papel:lxxxvi:pedra:1",
+            "papel:lxxxvi:pedra:2"
+          ],
+          "cenografia_candidata": "Pequenas formas inertes ou descrição; nenhuma carga real.",
+          "abertura": "O Escultor propõe transformar uma montanha em estátua.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:pedra:1",
+              "texto_editorial": "Quero esculpir teu retrato em tamanho natural!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:pedra:2",
+              "texto_editorial": "Eu prefiro tamanho de bolso.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:pedra:1",
+              "texto_editorial": "Mas minha obra será menor que meu prestígio.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:pedra:2",
+              "texto_editorial": "Então esculpe teu prestígio. Eu vou descansar.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Escultor percebe que não precisa mover nada.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:pedra:1:1",
+              "descricao": "Ele desenha a montanha num cartão imaginário.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:pedra:1:2",
+              "descricao": "A montanha se proclama crítica de arte e encerra a sessão.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Inventar um título grandioso para uma obra minúscula.",
+          "gancho": {
+            "id": "cena:lxxxvi:pedra:1",
+            "situacao": "Bram Veio-de-Palco propõe ensaiar \"A Montanha Que Pediu Folga\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:pedra:2",
+          "nome": "Quatro Formas à Espera",
+          "forma": "performance_abstrata",
+          "referencia_cancao": "cancao:lxxxv:pedra:2",
+          "referencia_cancao_nome": "Escultura em Quatro Pausas",
+          "artista_candidato": "pessoa:lxxxvi:pedra:1",
+          "papeis": [
+            "papel:lxxxvi:pedra:3",
+            "papel:lxxxvi:pedra:4"
+          ],
+          "cenografia_candidata": "Quatro posições desenhadas ou descritas; nenhuma emissão sonora corporal presumida.",
+          "abertura": "Uma forma ocupa a primeira posição e outra deixa a seguinte vazia.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:pedra:3",
+              "texto_editorial": "(Propor uma linha inicial.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:pedra:4",
+              "texto_editorial": "(Reservar um intervalo.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:pedra:3",
+              "texto_editorial": "(Propor uma curva diferente.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:pedra:4",
+              "texto_editorial": "(Escolher se haverá resposta.)",
+              "tipo": "indicacao_de_cena"
+            }
+          ],
+          "virada": "A quarta posição pode permanecer desocupada.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:pedra:2:1",
+              "descricao": "As formas criam composição comum sem figura final única.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:pedra:2:2",
+              "descricao": "Cada participante conserva sua versão separada.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher uma posição, uma forma ou nenhuma contribuição.",
+          "gancho": {
+            "id": "cena:lxxxvi:pedra:2",
+            "situacao": "Bram Veio-de-Palco propõe ensaiar \"Quatro Formas à Espera\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:cascos",
+      "nome": "Canto dos Cascos Sem Rei",
+      "setor": "Caatinga",
+      "continuidade": "comunidade:lxxxv:cascos",
+      "povos_propostos": "Centauros viajantes propostos, orcs e criadores de animais ainda não identificados",
+      "referencias_artisticas": [],
+      "referencia_visual": null,
+      "referencias_folcloricas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:cascos:1",
+          "nome": "Ena Casco-de-Fábula",
+          "identidade": "Centaura candidata, atriz de histórias de viagem",
+          "maneirismo": "Começa uma cena anunciando o destino errado de propósito.",
+          "objetivo": "Inventar aventuras que não precisem de jornadas reais.",
+          "contradicao": "Converte jogos tranquilos em disputa de improviso.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:cascos:1",
+          "nome": "Tara Casco-de-Cadência",
+          "referencia": "comunidade:lxxxv:cascos",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:cascos:1",
+          "nome": "Caminho Andarilho",
+          "descricao": "Estrada personificada que busca seu próprio começo.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:cascos:2",
+          "nome": "Viajante de Papel",
+          "descricao": "Pessoa fictícia que prefere imaginar destinos.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:cascos:3",
+          "nome": "Bule Veloz",
+          "descricao": "Utensílio fictício que se declara campeão.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:cascos:4",
+          "nome": "Sela Sonolenta",
+          "descricao": "Adereço personificado que não quer competir.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:cascos:1",
+          "nome": "O Caminho que Foi ao Próprio Encontro",
+          "forma": "jogo_dramatico",
+          "referencia_cancao": "cancao:lxxxv:cascos:1",
+          "referencia_cancao_nome": "O Caminho Que Inventei",
+          "artista_candidato": "pessoa:lxxxvi:cascos:1",
+          "papeis": [
+            "papel:lxxxvi:cascos:1",
+            "papel:lxxxvi:cascos:2"
+          ],
+          "cenografia_candidata": "Marcas abstratas em suporte; nenhum mapa real.",
+          "abertura": "O Caminho pergunta ao Viajante aonde deve ir.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:cascos:1",
+              "texto_editorial": "Preciso encontrar meu começo.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:cascos:2",
+              "texto_editorial": "E se ele estiver no final?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:cascos:1",
+              "texto_editorial": "Então estarei atrasado para mim mesmo!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:cascos:2",
+              "texto_editorial": "Vamos inventar uma curva que descanse.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O público decide qual curva é ficticiamente possível.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:cascos:1:1",
+              "descricao": "O Caminho retorna ao desenho inicial e fica satisfeito.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:cascos:1:2",
+              "descricao": "O Viajante inventa um destino que só existe na peça.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Acrescentar uma paisagem impossível sem mapear o mundo.",
+          "gancho": {
+            "id": "cena:lxxxvi:cascos:1",
+            "situacao": "Ena Casco-de-Fábula propõe ensaiar \"O Caminho que Foi ao Próprio Encontro\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:cascos:2",
+          "nome": "O Bule Campeão de Nada",
+          "forma": "marionetes",
+          "referencia_cancao": "cancao:lxxxv:cascos:2",
+          "referencia_cancao_nome": "A Corrida do Bule",
+          "artista_candidato": "pessoa:lxxxvi:cascos:1",
+          "papeis": [
+            "papel:lxxxvi:cascos:3",
+            "papel:lxxxvi:cascos:4"
+          ],
+          "cenografia_candidata": "Bonecos ou cartões; nenhuma corrida física.",
+          "abertura": "Bule desafia Sela a uma corrida imaginária.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:cascos:3",
+              "texto_editorial": "Eu vencerei antes do primeiro passo!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:cascos:4",
+              "texto_editorial": "Eu vencerei ficando aqui.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:cascos:3",
+              "texto_editorial": "Isso não está nas regras!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:cascos:4",
+              "texto_editorial": "Então inventemos regras que não precisem de vencedor.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O prêmio fictício é uma história ridícula.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:cascos:2:1",
+              "descricao": "Ambos recebem o prêmio por inventar a corrida mais lenta.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:cascos:2:2",
+              "descricao": "A Sela dorme na história e o Bule vira narrador.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Inventar um obstáculo impossível para a corrida fictícia.",
+          "gancho": {
+            "id": "cena:lxxxvi:cascos:2",
+            "situacao": "Ena Casco-de-Fábula propõe ensaiar \"O Bule Campeão de Nada\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:espumas",
+      "nome": "Biblioteca das Espumas Silenciosas",
+      "setor": "Águas Azuis",
+      "continuidade": "comunidade:lxxxv:espumas",
+      "povos_propostos": "Sereias cantoras, Tritões visitantes e seres marinhos menores",
+      "referencias_artisticas": [],
+      "referencia_visual": null,
+      "referencias_folcloricas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:espumas:1",
+          "nome": "Maera Onda-de-Cena",
+          "identidade": "Sereia candidata, dramaturga de cidades imaginadas",
+          "maneirismo": "Oferece duas versões de toda entrada.",
+          "objetivo": "Escrever uma cidade que só exista enquanto for narrada.",
+          "contradicao": "Sente ciúme quando o público prefere outro final.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:espumas:1",
+          "nome": "Liren Espuma-de-Cadência",
+          "referencia": "comunidade:lxxxv:espumas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:espumas:1",
+          "nome": "Janela de Refrão",
+          "descricao": "Casa personificada que coleciona histórias.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:espumas:2",
+          "nome": "Rua Sem Lugar",
+          "descricao": "Caminho ficcional que não aceita virar mapa.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:espumas:3",
+          "nome": "Onda Primeira",
+          "descricao": "Figura ficcional que quer completar a frase alheia.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:espumas:4",
+          "nome": "Onda Segunda",
+          "descricao": "Figura que deseja terminar quando escolher.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:espumas:1",
+          "nome": "A Cidade das Janelas Cantoras",
+          "forma": "marionetes",
+          "referencia_cancao": "cancao:lxxxv:espumas:1",
+          "referencia_cancao_nome": "A Cidade Feita de Refrões",
+          "artista_candidato": "pessoa:lxxxvi:espumas:1",
+          "papeis": [
+            "papel:lxxxvi:espumas:1",
+            "papel:lxxxvi:espumas:2"
+          ],
+          "cenografia_candidata": "Modelos inertes ou descrição em meio acordado.",
+          "abertura": "A Janela pergunta onde a Rua deseja existir.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:espumas:1",
+              "texto_editorial": "Minha casa tem uma canção para cada janela.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:espumas:2",
+              "texto_editorial": "E minha rua não precisa de endereço.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:espumas:1",
+              "texto_editorial": "Mas como virão os visitantes?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:espumas:2",
+              "texto_editorial": "Pela história, não por uma rota.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "A Rua oferece à Janela um novo título.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:espumas:1:1",
+              "descricao": "A cidade imaginária desaparece com o último refrão.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:espumas:1:2",
+              "descricao": "A cidade ganha outra versão narrada por um visitante.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Inventar uma janela sem definir arquitetura real.",
+          "gancho": {
+            "id": "cena:lxxxvi:espumas:1",
+            "situacao": "Maera Onda-de-Cena propõe ensaiar \"A Cidade das Janelas Cantoras\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:espumas:2",
+          "nome": "Dois Finais para Uma Onda",
+          "forma": "drama",
+          "referencia_cancao": "cancao:lxxxv:espumas:2",
+          "referencia_cancao_nome": "Duas Canções Sem Fim",
+          "artista_candidato": "pessoa:lxxxvi:espumas:1",
+          "papeis": [
+            "papel:lxxxvi:espumas:3",
+            "papel:lxxxvi:espumas:4"
+          ],
+          "cenografia_candidata": "Duas linhas narrativas independentes em meio compatível.",
+          "abertura": "Primeira começa a repetir a história de Segunda.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:espumas:3",
+              "texto_editorial": "Conheço o fim da tua frase.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:espumas:4",
+              "texto_editorial": "Conheces o fim que imaginaste.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:espumas:3",
+              "texto_editorial": "Posso oferecê-lo?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:espumas:4",
+              "texto_editorial": "Podes, se eu puder escolher outro.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "A peça admite uma interrupção voluntária.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:espumas:2:1",
+              "descricao": "As duas versões são apresentadas sem vencedor.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:espumas:2:2",
+              "descricao": "Segunda encerra a cena e Primeira guarda sua própria versão.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher uma versão alternativa sem exigir que seja traduzida literalmente.",
+          "gancho": {
+            "id": "cena:lxxxvi:espumas:2",
+            "situacao": "Maera Onda-de-Cena propõe ensaiar \"Dois Finais para Uma Onda\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:conchas",
+      "nome": "Círculo das Conchas Sonoras",
+      "setor": "Foz",
+      "continuidade": "comunidade:lxxxv:conchas",
+      "povos_propostos": "Colônia proposta de moluscos anfíbios sapientes, com visitantes de outros povos somente se a ecologia permitir",
+      "referencias_artisticas": [],
+      "referencia_visual": null,
+      "referencias_folcloricas": [
+        {
+          "id": "lenda:lxxxiii:conchas:1",
+          "nome": "A Concha que Conta Outro Eu"
+        },
+        {
+          "id": "lenda:lxxxiii:conchas:2",
+          "nome": "O Silêncio que Não Acaba"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:conchas:1",
+          "nome": "Iro Intervalo-de-Cena",
+          "identidade": "Molusco anfíbio sapiente candidato, artista de estruturas narrativas",
+          "maneirismo": "Confirma se o outro quer repetir antes de propor forma.",
+          "objetivo": "Criar uma peça que não precise de tradução única.",
+          "contradicao": "Às vezes prefere deixar uma pergunta aberta mesmo quando pedem clareza.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:conchas:1",
+          "nome": "Vela Intervalo-de-Rima",
+          "referencia": "comunidade:lxxxv:conchas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:conchas:1",
+          "nome": "Forma Inicial",
+          "descricao": "Papel abstrato que propõe um motivo.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:conchas:2",
+          "nome": "Pausa Convidada",
+          "descricao": "Papel abstrato que deixa espaço para resposta.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:conchas:3",
+          "nome": "Herói Sem Nome",
+          "descricao": "Figura ficcional que muda de título.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:conchas:4",
+          "nome": "Narrador de Duas Versões",
+          "descricao": "Papel que propõe nomes sem determinar identidade.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:conchas:1",
+          "nome": "A Pausa que Entrou no Palco",
+          "forma": "performance_abstrata",
+          "referencia_cancao": "cancao:lxxxv:conchas:1",
+          "referencia_cancao_nome": "Entre Uma Forma e Outra",
+          "artista_candidato": "pessoa:lxxxvi:conchas:1",
+          "papeis": [
+            "papel:lxxxvi:conchas:1",
+            "papel:lxxxvi:conchas:2"
+          ],
+          "cenografia_candidata": "Representações inertes ou meio consentido; conchas corporais não são instrumentos.",
+          "abertura": "A primeira forma encontra um intervalo.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:conchas:1",
+              "texto_editorial": "(Oferecer um motivo escolhido.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:conchas:2",
+              "texto_editorial": "(Indicar que a resposta ainda não foi escolhida.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:conchas:1",
+              "texto_editorial": "(Apresentar uma variante.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:conchas:2",
+              "texto_editorial": "(Aceitar, recusar ou não continuar.)",
+              "tipo": "indicacao_de_cena"
+            }
+          ],
+          "virada": "O intervalo pode modificar a composição sem receber significado fixo.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:conchas:1:1",
+              "descricao": "A obra termina com um motivo a menos.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:conchas:1:2",
+              "descricao": "Cada participante escolhe uma apresentação própria.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Participar por meio acordado ou apenas observar, se adequado.",
+          "gancho": {
+            "id": "cena:lxxxvi:conchas:1",
+            "situacao": "Iro Intervalo-de-Cena propõe ensaiar \"A Pausa que Entrou no Palco\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:conchas:2",
+          "nome": "O Herói que Trocou de Nome",
+          "forma": "jogo_dramatico",
+          "referencia_cancao": "cancao:lxxxv:conchas:2",
+          "referencia_cancao_nome": "A Fábula que Mudou de Nome",
+          "artista_candidato": "pessoa:lxxxvi:conchas:1",
+          "papeis": [
+            "papel:lxxxvi:conchas:3",
+            "papel:lxxxvi:conchas:4"
+          ],
+          "cenografia_candidata": "Cartões ou descrições em português editorial.",
+          "abertura": "O Narrador tenta iniciar uma fábula com um título pomposo.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:conchas:3",
+              "texto_editorial": "Chamar-te-ei de Grande Senhor do Final!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:conchas:4",
+              "texto_editorial": "Hoje prefiro ser um ponto de interrogação.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:conchas:3",
+              "texto_editorial": "E amanhã?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:conchas:4",
+              "texto_editorial": "Amanhã talvez seja uma história que não conto.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Narrador pode escolher um título para a obra, não para a pessoa.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:conchas:2:1",
+              "descricao": "O título fica em branco.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:conchas:2:2",
+              "descricao": "O herói escolhe um nome absurdo para esta versão.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Inventar nome para o personagem fictício com possibilidade de recusa.",
+          "gancho": {
+            "id": "cena:lxxxvi:conchas:2",
+            "situacao": "Iro Intervalo-de-Cena propõe ensaiar \"O Herói que Trocou de Nome\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:costelas",
+      "nome": "A Oficina das Costelas Negadas",
+      "setor": "Cauda",
+      "continuidade": "comunidade:lxxxv:costelas",
+      "povos_propostos": "Artesãos feéricos, gnomos e seres minerais propostos",
+      "referencias_artisticas": [],
+      "referencia_visual": null,
+      "referencias_folcloricas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:costelas:1",
+          "nome": "Dori Roda-de-Palco",
+          "identidade": "Artífice feérico candidato, inventor de figurinos imaginários",
+          "maneirismo": "Apresenta os defeitos como parte da piada.",
+          "objetivo": "Criar um espetáculo de engenhocas que nunca precisem funcionar.",
+          "contradicao": "Às vezes esquece de distinguir ideia e protótipo.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:costelas:1",
+          "nome": "Evi Cinzel-de-Ritmo",
+          "referencia": "comunidade:lxxxv:costelas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:costelas:1",
+          "nome": "Mestre de Engenhocas",
+          "descricao": "Inventor ficcional de máquinas inúteis.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:costelas:2",
+          "nome": "Roda Preguiçosa",
+          "descricao": "Peça personificada que se recusa a trabalhar.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:costelas:3",
+          "nome": "Autor Mineral",
+          "descricao": "Figura ficcional que deseja contar uma história.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:costelas:4",
+          "nome": "Colecionador de Formas",
+          "descricao": "Personagem que confunde autoria com matéria-prima.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:costelas:1",
+          "nome": "O Inventor de Feriados",
+          "forma": "farsa",
+          "referencia_cancao": "cancao:lxxxv:costelas:1",
+          "referencia_cancao_nome": "A Máquina de Fazer Domingo",
+          "artista_candidato": "pessoa:lxxxvi:costelas:1",
+          "papeis": [
+            "papel:lxxxvi:costelas:1",
+            "papel:lxxxvi:costelas:2"
+          ],
+          "cenografia_candidata": "Modelo desenhado; nenhuma máquina em movimento.",
+          "abertura": "O Mestre anuncia uma máquina que inventa descanso.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:costelas:1",
+              "texto_editorial": "Minha invenção fabrica tempo livre!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:costelas:2",
+              "texto_editorial": "Precisa funcionar para isso?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:costelas:1",
+              "texto_editorial": "Naturalmente, é uma máquina!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:costelas:2",
+              "texto_editorial": "Então desligue-a. Já temos o primeiro intervalo.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Mestre percebe que o descanso não depende do engenho.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:costelas:1:1",
+              "descricao": "O modelo recebe um título e fica apenas desenho.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:costelas:1:2",
+              "descricao": "A Roda inventa outra máquina que também não precisa existir.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Propor uma função absurda sem especificar mecanismo ou calendário.",
+          "gancho": {
+            "id": "cena:lxxxvi:costelas:1",
+            "situacao": "Dori Roda-de-Palco propõe ensaiar \"O Inventor de Feriados\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:costelas:2",
+          "nome": "A Pedra que Escreveu uma Peça",
+          "forma": "sombras",
+          "referencia_cancao": "cancao:lxxxv:costelas:2",
+          "referencia_cancao_nome": "O Mineral Também Sonha",
+          "artista_candidato": "pessoa:lxxxvi:costelas:1",
+          "papeis": [
+            "papel:lxxxvi:costelas:3",
+            "papel:lxxxvi:costelas:4"
+          ],
+          "cenografia_candidata": "Contornos minerais representados em suporte inerte.",
+          "abertura": "O Colecionador pede um fragmento para levar a peça.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:costelas:3",
+              "texto_editorial": "Minha obra é a história, não meu corpo.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:costelas:4",
+              "texto_editorial": "Mas quero guardar a matéria original!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:costelas:3",
+              "texto_editorial": "Guarda uma cópia autorizada do que inventei.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:costelas:4",
+              "texto_editorial": "Então terei de aprender a escutar de outro modo.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Autor escolhe se permite representação.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:costelas:2:1",
+              "descricao": "O Colecionador leva somente uma descrição fictícia autorizada.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:costelas:2:2",
+              "descricao": "O Autor encerra a apresentação e conserva a obra.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher um título ou motivo sem extrair matéria de pessoas.",
+          "gancho": {
+            "id": "cena:lxxxvi:costelas:2",
+            "situacao": "Dori Roda-de-Palco propõe ensaiar \"A Pedra que Escreveu uma Peça\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:casulo",
+      "nome": "O Casulo das Sete Vigílias",
+      "setor": "Eldroth",
+      "continuidade": "comunidade:lxxxv:casulo",
+      "povos_propostos": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+      "referencias_artisticas": [],
+      "referencia_visual": null,
+      "referencias_folcloricas": [
+        {
+          "id": "lenda:lxxxiii:casulo:1",
+          "nome": "A Oitava Vigília"
+        },
+        {
+          "id": "lenda:lxxxiii:casulo:2",
+          "nome": "O Conto que Continua Sem Narrador"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:casulo:1",
+          "nome": "Seth Trama-de-Palco",
+          "identidade": "Aranha sapiente candidata, artista de formas dramáticas",
+          "maneirismo": "Propõe pausa antes de qualquer nova entrada.",
+          "objetivo": "Fazer teatro sem transformar seda em obrigação.",
+          "contradicao": "Insiste demais em dar nome às composições.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:casulo:1",
+          "nome": "Sira Trama-de-Refrão",
+          "referencia": "comunidade:lxxxv:casulo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:casulo:1",
+          "nome": "Linha Imaginada",
+          "descricao": "Papel abstrato que propõe forma.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:casulo:2",
+          "nome": "Espaço Livre",
+          "descricao": "Papel que escolhe não preencher uma lacuna.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:casulo:3",
+          "nome": "Narrador da Sétima Forma",
+          "descricao": "Papel ficcional que encerra uma sequência.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:casulo:4",
+          "nome": "Forma Sem Autor",
+          "descricao": "Figura de palco inexplicada, sem criatura homologada.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:casulo:1",
+          "nome": "A Trama que Não Tinha Função",
+          "forma": "performance_abstrata",
+          "referencia_cancao": "cancao:lxxxv:casulo:1",
+          "referencia_cancao_nome": "Trama Para Coisa Nenhuma",
+          "artista_candidato": "pessoa:lxxxvi:casulo:1",
+          "papeis": [
+            "papel:lxxxvi:casulo:1",
+            "papel:lxxxvi:casulo:2"
+          ],
+          "cenografia_candidata": "Formas descritas ou suportes inertes; nenhuma seda exigida.",
+          "abertura": "Uma composição imaginária encontra uma região vazia.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:casulo:1",
+              "texto_editorial": "(Escolher uma direção fictícia.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:casulo:2",
+              "texto_editorial": "(Reservar espaço sem função.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:casulo:1",
+              "texto_editorial": "(Propor outro motivo.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:casulo:2",
+              "texto_editorial": "(Decidir se haverá continuação.)",
+              "tipo": "indicacao_de_cena"
+            }
+          ],
+          "virada": "O vazio pode constituir o encerramento da obra.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:casulo:1:1",
+              "descricao": "A forma permanece incompleta por escolha.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:casulo:1:2",
+              "descricao": "Duas composições diferentes são apresentadas.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Sugerir um motivo ou preservar um espaço em branco.",
+          "gancho": {
+            "id": "cena:lxxxvi:casulo:1",
+            "situacao": "Seth Trama-de-Palco propõe ensaiar \"A Trama que Não Tinha Função\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:casulo:2",
+          "nome": "A Oitava Entrada",
+          "forma": "horror",
+          "referencia_cancao": "cancao:lxxxv:casulo:2",
+          "referencia_cancao_nome": "O Refrão que Pode Esperar",
+          "artista_candidato": "pessoa:lxxxvi:casulo:1",
+          "papeis": [
+            "papel:lxxxvi:casulo:3",
+            "papel:lxxxvi:casulo:4"
+          ],
+          "cenografia_candidata": "Sete marcas simbólicas; nenhuma vigília real ou crias envolvidas.",
+          "abertura": "Uma marca adicional aparece na representação.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:casulo:3",
+              "texto_editorial": "Eu havia terminado.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:casulo:4",
+              "texto_editorial": "(Surge outra forma na ficção.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:casulo:3",
+              "texto_editorial": "Quem te acrescentou?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:casulo:4",
+              "texto_editorial": "(Nenhum autor responde na peça.)",
+              "tipo": "indicacao_de_cena"
+            }
+          ],
+          "virada": "O narrador decide se continua ou encerra a obra.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:casulo:2:1",
+              "descricao": "A oitava forma fica sem nome.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:casulo:2:2",
+              "descricao": "A representação termina antes que a última forma seja explicada.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher se o suspense permanece aberto, sem procurar criatura no habitat.",
+          "gancho": {
+            "id": "cena:lxxxvi:casulo:2",
+            "situacao": "Seth Trama-de-Palco propõe ensaiar \"A Oitava Entrada\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:teatro",
+      "nome": "O Teatro das Duas Águas",
+      "setor": "Rio Ancestral",
+      "continuidade": "comunidade:lxxxv:teatro",
+      "povos_propostos": "Artistas gnômicos, músicos humanos e fadas de máscara proposta",
+      "referencias_artisticas": [
+        {
+          "id": "pratica:lxx:teatro:1",
+          "nome": "A Comédia do Tributador Sem Bolsos"
+        },
+        {
+          "id": "pratica:lxx:teatro:2",
+          "nome": "O Palco de Duas Versões"
+        },
+        {
+          "id": "pratica:lxx:teatro:3",
+          "nome": "Jogo do Autor Invisível"
+        }
+      ],
+      "referencia_visual": null,
+      "referencias_folcloricas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:teatro:1",
+          "nome": "Pina Dois-Palcos",
+          "identidade": "Gnoma candidata, dramaturga e atriz",
+          "maneirismo": "Entra em cena pelo lado que ninguém espera.",
+          "objetivo": "Escrever uma peça que os técnicos também possam protagonizar.",
+          "contradicao": "Gosta de alterar papéis no último momento.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:teatro:1",
+          "nome": "Rilo Bolso-de-Cadência",
+          "referencia": "comunidade:lxxxv:teatro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:teatro:1",
+          "nome": "Tributador Sem Bolsos",
+          "descricao": "Autoridade fictícia que quer contabilizar tudo.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:teatro:2",
+          "nome": "Bolso Revoltado",
+          "descricao": "Adereço personificado que exige crédito por seu trabalho.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:teatro:3",
+          "nome": "Estrela de Papel",
+          "descricao": "Atriz fictícia que se julga única autora da apresentação.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:teatro:4",
+          "nome": "Contrarregra Invisível",
+          "descricao": "Personagem que sustenta a representação sem aparecer.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:teatro:1",
+          "nome": "O Tributador e o Bolso Revoltado",
+          "forma": "farsa",
+          "referencia_cancao": "cancao:lxxxv:teatro:1",
+          "referencia_cancao_nome": "O Tributador Sem Bolsos",
+          "artista_candidato": "pessoa:lxxxvi:teatro:1",
+          "papeis": [
+            "papel:lxxxvi:teatro:1",
+            "papel:lxxxvi:teatro:2"
+          ],
+          "cenografia_candidata": "Máscaras e bolso de papel como proposta cenográfica.",
+          "abertura": "O Tributador procura o próprio bolso para guardar um recibo.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:teatro:1",
+              "texto_editorial": "Quem roubou meu bolso?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:teatro:2",
+              "texto_editorial": "Ninguém. Pedi demissão do teu calção.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:teatro:1",
+              "texto_editorial": "Um bolso não pode apresentar petição!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:teatro:2",
+              "texto_editorial": "Então onde guardas as petições dos outros?",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Tributador descobre que o próprio traje depende do personagem que despreza.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:teatro:1:1",
+              "descricao": "Ele aceita negociar um lugar de descanso para o Bolso.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:teatro:1:2",
+              "descricao": "O Bolso vira narrador e o Tributador perde o papel principal.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Inventar um tributo fictício absurdo sem associá-lo a cobrança real.",
+          "gancho": {
+            "id": "cena:lxxxvi:teatro:1",
+            "situacao": "Pina Dois-Palcos propõe ensaiar \"O Tributador e o Bolso Revoltado\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:teatro:2",
+          "nome": "A Estrela que Esqueceu os Bastidores",
+          "forma": "comedia",
+          "referencia_cancao": "cancao:lxxxv:teatro:2",
+          "referencia_cancao_nome": "A Canção dos Bastidores",
+          "artista_candidato": "pessoa:lxxxvi:teatro:1",
+          "papeis": [
+            "papel:lxxxvi:teatro:3",
+            "papel:lxxxvi:teatro:4"
+          ],
+          "cenografia_candidata": "Duas marcas de cena e objetos cenográficos imaginados.",
+          "abertura": "A Estrela começa o discurso de agradecimento sozinha.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:teatro:3",
+              "texto_editorial": "Agradeço a mim, por tudo que fiz!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:teatro:4",
+              "texto_editorial": "E quem te avisou que era tua entrada?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:teatro:3",
+              "texto_editorial": "A minha inspiração, naturalmente.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:teatro:4",
+              "texto_editorial": "Que coincidência. Foi ela que escreveu o aviso no meu cartão?",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Contrarregra oferece à Estrela o cartão de agradecimentos.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:teatro:2:1",
+              "descricao": "A Estrela reconhece o trabalho dos demais personagens.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:teatro:2:2",
+              "descricao": "O Contrarregra apresenta sua própria cena e a Estrela assiste.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Inventar um papel de bastidor que mereça crédito, sem atribuir autoria real.",
+          "gancho": {
+            "id": "cena:lxxxvi:teatro:2",
+            "situacao": "Pina Dois-Palcos propõe ensaiar \"A Estrela que Esqueceu os Bastidores\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:coro",
+      "nome": "O Coro das Escamas Juradas",
+      "setor": "Thargrid",
+      "continuidade": "comunidade:lxxxv:coro",
+      "povos_propostos": "Draconatos de clãs diferentes, familiares anões e outros moradores propostos",
+      "referencias_artisticas": [
+        {
+          "id": "pratica:lxx:coro:1",
+          "nome": "Balada dos que Voltaram Juntos"
+        },
+        {
+          "id": "pratica:lxx:coro:2",
+          "nome": "Jogo do Juramento Pequeno"
+        },
+        {
+          "id": "pratica:lxx:coro:3",
+          "nome": "Dança das Escamas Desiguais"
+        }
+      ],
+      "referencia_visual": null,
+      "referencias_folcloricas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:coro:1",
+          "nome": "Sora Escama-de-Cena",
+          "identidade": "Draconata candidata, intérprete de baladas dramáticas",
+          "maneirismo": "Convida o personagem menos lembrado a entrar primeiro.",
+          "objetivo": "Escrever feitos heroicos em que ninguém precisa brandir arma.",
+          "contradicao": "Às vezes transforma reconhecimento em competição.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:coro:1",
+          "nome": "Dhor Escama-de-Cantiga",
+          "referencia": "comunidade:lxxxv:coro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:coro:1",
+          "nome": "Herói de Escamas",
+          "descricao": "Campeão ficcional que reivindica todas as honras.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:coro:2",
+          "nome": "Guardião da Caneca",
+          "descricao": "Cuidador fictício que lembra a importância de auxílio.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:coro:3",
+          "nome": "Campeão das Sete Promessas",
+          "descricao": "Figura que promete mais do que possui.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:coro:4",
+          "nome": "Contadora de Pães",
+          "descricao": "Pessoa ficcional que pergunta o que cabe na promessa.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:coro:1",
+          "nome": "O Herói que Esqueceu a Caneca",
+          "forma": "comedia",
+          "referencia_cancao": "cancao:lxxxv:coro:1",
+          "referencia_cancao_nome": "Aqueles Que Trouxeram Água",
+          "artista_candidato": "pessoa:lxxxvi:coro:1",
+          "papeis": [
+            "papel:lxxxvi:coro:1",
+            "papel:lxxxvi:coro:2"
+          ],
+          "cenografia_candidata": "Caneca representada por cartão; sem água ou combate reais.",
+          "abertura": "O Herói apresenta a lista dos próprios feitos.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:coro:1",
+              "texto_editorial": "Venci sozinho todos os desafios!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:coro:2",
+              "texto_editorial": "E quem te entregou a caneca no intervalo?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:coro:1",
+              "texto_editorial": "Isso não conta como proeza.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:coro:2",
+              "texto_editorial": "Então por que trouxeste a caneca ao desfile?",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Herói percebe que a caneca ocupa o lugar principal em sua história.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:coro:1:1",
+              "descricao": "Ele inclui os cuidadores na balada ficcional.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:coro:1:2",
+              "descricao": "O Guardião recebe uma peça própria e o Herói faz papel secundário.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Inventar um papel de cuidado em uma aventura fictícia.",
+          "gancho": {
+            "id": "cena:lxxxvi:coro:1",
+            "situacao": "Sora Escama-de-Cena propõe ensaiar \"O Herói que Esqueceu a Caneca\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:coro:2",
+          "nome": "O Juramento de Uma Migalha",
+          "forma": "jogo_dramatico",
+          "referencia_cancao": "cancao:lxxxv:coro:2",
+          "referencia_cancao_nome": "O Juramento do Pequeno Pão",
+          "artista_candidato": "pessoa:lxxxvi:coro:1",
+          "papeis": [
+            "papel:lxxxvi:coro:3",
+            "papel:lxxxvi:coro:4"
+          ],
+          "cenografia_candidata": "Fichas inertes representando recursos fictícios.",
+          "abertura": "Campeão promete sete montanhas de pão.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:coro:3",
+              "texto_editorial": "Dou a todos o pão de amanhã e de depois!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:coro:4",
+              "texto_editorial": "Quantos pães há no desenho?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:coro:3",
+              "texto_editorial": "Um. Mas minha honra vale sete montanhas.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:coro:4",
+              "texto_editorial": "Então promete o que podes dividir.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O público pode oferecer recursos imaginários limitados.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:coro:2:1",
+              "descricao": "Campeão reduz sua promessa a um gesto possível.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:coro:2:2",
+              "descricao": "Contadora propõe que ninguém faça juramento algum.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher uma promessa fictícia realizável com os recursos da peça.",
+          "gancho": {
+            "id": "cena:lxxxvi:coro:2",
+            "situacao": "Sora Escama-de-Cena propõe ensaiar \"O Juramento de Uma Migalha\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxvi:jardim",
+      "nome": "Jardim das Canções Recuperadas",
+      "setor": "Águas Azuis",
+      "continuidade": "comunidade:lxxxv:jardim",
+      "povos_propostos": "Sereias, Tritões e cuidadores de corais sapientes propostos",
+      "referencias_artisticas": [
+        {
+          "id": "pratica:lxx:jardim:1",
+          "nome": "Coro das Correntes Incompletas"
+        },
+        {
+          "id": "pratica:lxx:jardim:2",
+          "nome": "Jogo dos Jardins Sem Dono"
+        },
+        {
+          "id": "pratica:lxx:jardim:3",
+          "nome": "Dança de Escuta do Recife"
+        }
+      ],
+      "referencia_visual": null,
+      "referencias_folcloricas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxvi:jardim:1",
+          "nome": "Tali Ramo-de-Palco",
+          "identidade": "Tritão candidato, criador de representações abertas",
+          "maneirismo": "Pergunta quem deseja entrar antes de escolher posição.",
+          "objetivo": "Criar uma obra que não reivindique o recife como cenário próprio.",
+          "contradicao": "Tenta proteger tanto a composição que às vezes impede improviso.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxv:jardim:1",
+          "nome": "Nara Onda-de-Refrão",
+          "referencia": "comunidade:lxxxv:jardim",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "personagens_ficcionais_de_palco": [
+        {
+          "id": "papel:lxxxvi:jardim:1",
+          "nome": "Coroa de Sal",
+          "descricao": "Figura ficcional que deseja possuir um jardim.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:jardim:2",
+          "nome": "Ramo Imaginado",
+          "descricao": "Representação de habitante fictício, sem organismo real usado.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:jardim:3",
+          "nome": "Corrente Primeira",
+          "descricao": "Papel abstrato que inicia um motivo.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        },
+        {
+          "id": "papel:lxxxvi:jardim:4",
+          "nome": "Corrente Livre",
+          "descricao": "Papel que decide se acompanha ou cria outro.",
+          "personagem_ficcional_interno": true,
+          "pessoa_real_do_cenario": false,
+          "criatura_homologada": false
+        }
+      ],
+      "pecas": [
+        {
+          "id": "peca:lxxxvi:jardim:1",
+          "nome": "O Recife que Recusou a Coroa",
+          "forma": "marionetes",
+          "referencia_cancao": "cancao:lxxxv:jardim:2",
+          "referencia_cancao_nome": "O Recife Que Ninguém Possui",
+          "artista_candidato": "pessoa:lxxxvi:jardim:1",
+          "papeis": [
+            "papel:lxxxvi:jardim:1",
+            "papel:lxxxvi:jardim:2"
+          ],
+          "cenografia_candidata": "Modelos inertes ou descrição; não tocar ou colher coral.",
+          "abertura": "A Coroa anuncia que toda beleza pertence a quem a contempla.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:jardim:1",
+              "texto_editorial": "Meu jardim será o mais belo de todos!",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:jardim:2",
+              "texto_editorial": "E se o jardim não quiser ser teu?",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:jardim:1",
+              "texto_editorial": "Mas já desenhei minha coroa sobre ele.",
+              "tipo": "fala"
+            },
+            {
+              "papel_id": "papel:lxxxvi:jardim:2",
+              "texto_editorial": "Desenhaste uma coroa, não um direito.",
+              "tipo": "fala"
+            }
+          ],
+          "virada": "O Ramo pode retirar sua figura da composição.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:jardim:1:1",
+              "descricao": "A Coroa aprende a apreciar o desenho sem reivindicar posse.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:jardim:1:2",
+              "descricao": "O Ramo encerra a visita fictícia e a Coroa fica só.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher um ornamento inerte ou deixar o cenário vazio.",
+          "gancho": {
+            "id": "cena:lxxxvi:jardim:1",
+            "situacao": "Tali Ramo-de-Palco propõe ensaiar \"O Recife que Recusou a Coroa\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "peca:lxxxvi:jardim:2",
+          "nome": "Dança das Correntes Abertas",
+          "forma": "danca_narrativa",
+          "referencia_cancao": "cancao:lxxxv:jardim:1",
+          "referencia_cancao_nome": "Corrente de Vozes Incompletas",
+          "artista_candidato": "pessoa:lxxxvi:jardim:1",
+          "papeis": [
+            "papel:lxxxvi:jardim:3",
+            "papel:lxxxvi:jardim:4"
+          ],
+          "cenografia_candidata": "Representações de linhas; gestos apenas quando ambiente e corpos permitirem.",
+          "abertura": "Uma linha se aproxima de outra sem formar ordem.",
+          "roteiro": [
+            {
+              "papel_id": "papel:lxxxvi:jardim:3",
+              "texto_editorial": "(Propor uma direção imaginária.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:jardim:4",
+              "texto_editorial": "(Escolher acompanhar ou recusar.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:jardim:3",
+              "texto_editorial": "(Deixar espaço para outra linha.)",
+              "tipo": "indicacao_de_cena"
+            },
+            {
+              "papel_id": "papel:lxxxvi:jardim:4",
+              "texto_editorial": "(Encerrar ou oferecer um motivo diferente.)",
+              "tipo": "indicacao_de_cena"
+            }
+          ],
+          "virada": "A obra pode mudar sem sincronização obrigatória.",
+          "desfechos_alternativos": [
+            {
+              "id": "final:lxxxvi:jardim:2:1",
+              "descricao": "As linhas permanecem distintas em composição comum.",
+              "ocorreu": false
+            },
+            {
+              "id": "final:lxxxvi:jardim:2:2",
+              "descricao": "A apresentação termina em pausa escolhida.",
+              "ocorreu": false
+            }
+          ],
+          "participacao_publico": "Escolher direção simbólica em meio acordado, não mover-se em corrente real.",
+          "gancho": {
+            "id": "cena:lxxxvi:jardim:2",
+            "situacao": "Tali Ramo-de-Palco propõe ensaiar \"Dança das Correntes Abertas\" com participantes interessados. A escolha de papéis, meios e final permanece aberta.",
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "idioma_editorial": "pt-BR",
+          "traducao_literal": false,
+          "apresentacao_confirmada": false,
+          "tradicao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxxvi:1",
+      "regra": "Separar pessoa do cenário de personagem ficcional de uma peça."
+    },
+    {
+      "id": "principio:lxxxvi:2",
+      "regra": "Uma fala do personagem não estabelece a crença de seu intérprete."
+    },
+    {
+      "id": "principio:lxxxvi:3",
+      "regra": "Roteiro é proposta, não registro de acontecimento ou tradição confirmada."
+    },
+    {
+      "id": "principio:lxxxvi:4",
+      "regra": "Preferir cenografia inerte e meios acordados; não usar corpos sapientes como objetos."
+    },
+    {
+      "id": "principio:lxxxvi:5",
+      "regra": "Pausas, gestos e formas abstratas podem compor drama sem voz ou audição presumidas."
+    },
+    {
+      "id": "principio:lxxxvi:6",
+      "regra": "Participação de aventureiros e público é opcional; não exigir final único."
+    },
+    {
+      "id": "principio:lxxxvi:7",
+      "regra": "Sátira de autoridade fictícia não comprova crime ou identidade real."
+    },
+    {
+      "id": "principio:lxxxvi:8",
+      "regra": "Proteger autoria, nomes de refugiados e trabalhadores sob coerção."
+    },
+    {
+      "id": "principio:lxxxvi:9",
+      "regra": "Não converter cena de horror em entidade, profecia ou revelação cosmológica."
+    },
+    {
+      "id": "principio:lxxxvi:10",
+      "regra": "Não deduzir rota, edifício, calendário, anatomia ou mecanismo de representação."
+    },
+    {
+      "id": "principio:lxxxvi:11",
+      "regra": "Não tratar abissais marinhos como demônios nem mortos conscientes como exército de Damaris."
+    },
+    {
+      "id": "principio:lxxxvi:12",
+      "regra": "Não adicionar poderes, movimentos, testes, recompensas ou assets automaticamente."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxxvi:1",
+      "pergunta": "Quem deseja ensaiar e quem prefere observar?"
+    },
+    {
+      "id": "checagem:lxxxvi:2",
+      "pergunta": "Quais papéis pertencem à ficção interna?"
+    },
+    {
+      "id": "checagem:lxxxvi:3",
+      "pergunta": "A representação exige suporte, material ou ambiente ainda não estabelecido?"
+    },
+    {
+      "id": "checagem:lxxxvi:4",
+      "pergunta": "Que risco existe na divulgação da autoria?"
+    },
+    {
+      "id": "checagem:lxxxvi:5",
+      "pergunta": "Qual conflito pode ser improvisado sem alterar o cânone?"
+    },
+    {
+      "id": "checagem:lxxxvi:6",
+      "pergunta": "Qual final o grupo deseja testar?"
+    },
+    {
+      "id": "checagem:lxxxvi:7",
+      "pergunta": "É possível encerrar a cena sem participação de todos?"
+    },
+    {
+      "id": "checagem:lxxxvi:8",
+      "pergunta": "O que precisa ser aprovado antes de integrar diálogos aos jogos?"
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente.",
+    "Preparações, ingredientes e costumes são ficcionais e condicionais, não receitas executáveis nem orientação de segurança alimentar.",
+    "Não confirmar cultivo, pesca, coleta, água, estoque, cozinha, combustível, forno, fermentação, conservação, validade ou comércio.",
+    "Não atribuir metabolismo, paladar, digestão, fome, tolerância, nutrição ou comestibilidade a povos pela aparência.",
+    "Não consumir ou coletar seres sapientes, partes de corpos, possíveis descendentes, substratos ou organismos desconhecidos; consulta não substitui verificação de adequação.",
+    "Nenhuma refeição, preparo, ingestão, doença, festa, colheita ou transação ocorreu retroativamente; nenhum ingrediente ou efeito homologado.",
+    "Os encontros são módulos condicionais, não cronologia, primeiro contato histórico, viagem ou visita confirmada.",
+    "Visitantes inéditos não têm local de origem, itinerário, distância, autorização de entrada ou destino confirmados.",
+    "As informações descobríveis são premissas internas de cada cena se selecionada, não fatos anteriores de campanha.",
+    "Nenhuma alternativa, consequência, troca, refeição, confronto, recompensa, pacto ou relação ocorreu retroativamente.",
+    "Não presumir ambiente acessível, capacidade sensorial, idioma, respiração, dieta ou compatibilidade física entre povos.",
+    "Ditos, lendas, presságios, sonhos e tabus são ficções internas candidatas, não tradições já comprovadas nem fatos cronológicos.",
+    "As três hipóteses de cada investigação são alternativas de preparação; nenhuma é escolhida como verdadeira.",
+    "Nenhuma entidade, criatura, magia, milagre, culto, profecia, maldição, capacidade sensorial ou alteração temporal foi homologada.",
+    "A cosmologia v0.3.1 é fonte de controle editorial reservada ao mestre; nenhuma verdade cosmológica é transmitida a narradores por este ciclo.",
+    "Não confundir origem de Golzdov, Kindau, Ubiaca, Corau e Dialel com crenças populares; a identidade autoral e questões abertas permanecem intactas.",
+    "Não registrar ocorrência, prova, punição, acusação, desaparecimento, desastre ou desfecho retroativamente.",
+    "Nenhuma tradição, promessa, peregrinação, festa, criação, presente, encontro ou projeto ocorreu retroativamente.",
+    "Amuletos e motivos são concepções culturais; nenhuma proteção, benção, maldição, bônus, preço ou propriedade confirmados.",
+    "Os quatro eixos são classificação editorial; não implicam que os habitantes conheçam a cosmologia primordial, nem estabelecem forças personificadas, doutrinas ou novas divindades.",
+    "Não transformar promessa de cuidado em obrigação ou exposição a perigo, nem projeto em estoque, obra, infraestrutura, calendário ou rota confirmada.",
+    "Letras originais em português são propostas editoriais, não transcrições ou traduções de idiomas da Carcaça.",
+    "Compassos, andamentos, timbres e texturas são referências externas de composição; instrumentos mencionados como referência não são itens locais confirmados.",
+    "Nenhuma apresentação, gravação, instrumento, partitura, dança, rito, tradição, relação amorosa, viagem ou memória foi confirmada.",
+    "Não modificar movimentos de Bardo, efeitos de Arte Arcana, poderes ou sistema de regras.",
+    "Não pressupor emissão sonora, audição, respiração, sentidos, capacidade de manipulação, habitat ou compatibilidade física. Não usar seres sapientes como instrumentos ou fonte de matéria.",
+    "Peças e papéis são ficções dentro da ficção: personagens de palco não são NPCs reais, criaturas ou entidades da Carcaça.",
+    "Nenhuma apresentação, ensaio, festival, palco, marionete, máscara, adereço, instrumento, dança, relação afetiva ou cenário construído foi confirmado.",
+    "Diálogos em português editorial não são transcrições de língua local. Rubricas de forma e pausa são instruções curatoriais adaptáveis, não gramática ou percepção universal.",
+    "Nenhum final aconteceu retroativamente; não exportar falas, scripts, efeitos, cenas ou assets para jogos sem decisão de integração."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXXVII sugerido: O que o povo lê — desenvolver literatura popular, fábulas escritas ou narradas, romances de aventura, livretos satíricos, almanaques fictícios, cartas imaginárias e coleções de histórias, com excertos originais, autores e usos sociais; sem presumir imprensa, alfabetização universal, idiomas ou acontecimentos históricos."
+}

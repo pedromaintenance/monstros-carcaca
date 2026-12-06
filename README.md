@@ -156,6 +156,10 @@ O [dossiê de esperança, votos e amuletos](docs/O_QUE_O_POVO_ESPERA_CICLO84.md)
 
 O [cancioneiro de letras originais e direção musical](docs/O_QUE_O_POVO_CANTA_CICLO85.md) retoma **17 comunidades**, com **34 canções candidatas, 216 versos, 17 intérpretes inéditos, 27 retomados, 34 cenas e 102 alternativas**. [Dados estruturados](data/propostas/o-que-o-povo-canta-ciclo85.json). Letras em português editorial e indicações de arranjo não homologam idiomas, instrumentos, apresentações, partitura, áudio ou efeitos mágicos.
 
+## Ciclo LXXXVI — O que o povo encena
+
+O [repertório dramático de pequenas peças e performances](docs/O_QUE_O_POVO_ENCENA_CICLO86.md) retoma **16 comunidades**, com **32 peças, 60 papéis ficcionais distintos, 128 intervenções de roteiro, 64 finais alternativos, 16 artistas inéditos e 16 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-encena-ciclo86.json). Papéis de palco não são NPCs confirmados; nenhuma apresentação, tradição, efeito ou acontecimento foi homologado automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
