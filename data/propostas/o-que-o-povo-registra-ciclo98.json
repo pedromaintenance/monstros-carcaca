@@ -1,0 +1,4375 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo98:o-que-o-povo-registra",
+  "titulo": "Ciclo XCVIII — O que o povo registra",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "fontes": [
+    "data/propostas/o-que-o-povo-transporta-ciclo97.json",
+    "data/propostas/o-que-o-povo-reaproveita-ciclo96.json",
+    "data/propostas/o-que-o-povo-precisa-ciclo94.json"
+  ],
+  "criterio": "Modelos de registro vinculados a fluxos, com formulário vazio, exemplos sintéticos de revisão, divergências e critérios de conferência; sem inventário ou documento histórico.",
+  "totais": {
+    "comunidades": 16,
+    "modelos_de_registro": 32,
+    "categorias": 8,
+    "campos_comuns": 9,
+    "campos_especificos": 64,
+    "formularios_em_branco": 32,
+    "versoes_sinteticas": 64,
+    "vinculos_de_revisao": 32,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 32,
+    "investigacoes_candidatas": 32,
+    "alternativas_narrativas": 96,
+    "fluxos_referenciados": 32,
+    "testes": 16,
+    "documentos_reais_confirmados": 0
+  },
+  "categorias": [
+    {
+      "id": "inventario",
+      "descricao": "Relação de objetos ou unidades, sem estoque confirmado."
+    },
+    {
+      "id": "recibo",
+      "descricao": "Evidência delimitada de recebimento, não transferência de propriedade."
+    },
+    {
+      "id": "condicao",
+      "descricao": "Registro de avaliação e finalidade, não liberação automática."
+    },
+    {
+      "id": "proveniencia",
+      "descricao": "Distinção entre alegação, evidência e lacuna."
+    },
+    {
+      "id": "custodia",
+      "descricao": "Guarda e responsabilidades temporárias, não titularidade."
+    },
+    {
+      "id": "versao",
+      "descricao": "Controle de versões, validade e autorização."
+    },
+    {
+      "id": "ordem_trabalho",
+      "descricao": "Planejamento de trabalho sem execução presumida."
+    },
+    {
+      "id": "memoria_trabalho",
+      "descricao": "Descrição de trabalho e autoria autorizada, sem remuneração presumida."
+    }
+  ],
+  "contagem_por_categoria": {
+    "inventario": 6,
+    "recibo": 5,
+    "condicao": 6,
+    "proveniencia": 4,
+    "custodia": 4,
+    "versao": 5,
+    "ordem_trabalho": 1,
+    "memoria_trabalho": 1
+  },
+  "campos_comuns": [
+    {
+      "nome": "identificador_do_exemplar",
+      "tipo": "referencia_opcional",
+      "descricao": "Identificador somente após existência e identificação efetivas."
+    },
+    {
+      "nome": "versao",
+      "tipo": "inteiro_positivo",
+      "descricao": "Versão editorial do registro, não cronologia do mundo."
+    },
+    {
+      "nome": "estado",
+      "tipo": "enum",
+      "descricao": "Distinguir proposta, registro pendente, conferência, divergência e substituição."
+    },
+    {
+      "nome": "responsavel_autorizado",
+      "tipo": "referencia_opcional",
+      "descricao": "Pessoa ou papel autorizado; não publicar identidade protegida."
+    },
+    {
+      "nome": "evidencia",
+      "tipo": "referencia_opcional",
+      "descricao": "Evidência acessível no escopo permitido."
+    },
+    {
+      "nome": "limite_de_acesso",
+      "tipo": "enum",
+      "descricao": "Acesso restrito por padrão até autorização."
+    },
+    {
+      "nome": "anterior",
+      "tipo": "referencia_opcional",
+      "descricao": "Referência à versão anterior quando houver."
+    },
+    {
+      "nome": "recebimento",
+      "tipo": "enum",
+      "descricao": "Não informado, pendente ou confirmado em cena."
+    },
+    {
+      "nome": "atendimento_da_demanda",
+      "tipo": "enum",
+      "descricao": "Não avaliado, parcial, atendido ou em aberto."
+    }
+  ],
+  "modelo_experimental": {
+    "versao": "0.1",
+    "ordem_de_conferencia": [
+      "acesso",
+      "identidade",
+      "versao_vigente",
+      "divergencia",
+      "evidencia",
+      "avaliacao_especifica_se_condicao",
+      "recebimento",
+      "criterio_demanda"
+    ],
+    "regra_revisao": "Mesmo modelo e exemplar sintético, identificador distinto, referência direta à versão anterior e incremento de uma versão.",
+    "casos_de_teste": [
+      {
+        "nome": "Sem autorização",
+        "entrada": {
+          "acesso": false,
+          "identidade": true,
+          "versao_vigente": true,
+          "divergencia": false,
+          "evidencia": true,
+          "tipo": "recibo",
+          "avaliacao_especifica": false,
+          "recebimento": true,
+          "criterio_demanda": true
+        },
+        "esperado": "restringir_acesso",
+        "resultado": "restringir_acesso",
+        "passou": true
+      },
+      {
+        "nome": "Exemplar sem identificação",
+        "entrada": {
+          "acesso": true,
+          "identidade": false,
+          "versao_vigente": true,
+          "divergencia": false,
+          "evidencia": true,
+          "tipo": "recibo",
+          "avaliacao_especifica": false,
+          "recebimento": true,
+          "criterio_demanda": true
+        },
+        "esperado": "identidade_pendente",
+        "resultado": "identidade_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Cópia obsoleta",
+        "entrada": {
+          "acesso": true,
+          "identidade": true,
+          "versao_vigente": false,
+          "divergencia": false,
+          "evidencia": true,
+          "tipo": "recibo",
+          "avaliacao_especifica": false,
+          "recebimento": true,
+          "criterio_demanda": true
+        },
+        "esperado": "versao_pendente",
+        "resultado": "versao_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Divergência não resolvida",
+        "entrada": {
+          "acesso": true,
+          "identidade": true,
+          "versao_vigente": true,
+          "divergencia": true,
+          "evidencia": true,
+          "tipo": "recibo",
+          "avaliacao_especifica": false,
+          "recebimento": true,
+          "criterio_demanda": true
+        },
+        "esperado": "conferir_divergencia",
+        "resultado": "conferir_divergencia",
+        "passou": true
+      },
+      {
+        "nome": "Alegação sem evidência",
+        "entrada": {
+          "acesso": true,
+          "identidade": true,
+          "versao_vigente": true,
+          "divergencia": false,
+          "evidencia": false,
+          "tipo": "recibo",
+          "avaliacao_especifica": false,
+          "recebimento": true,
+          "criterio_demanda": true
+        },
+        "esperado": "evidencia_pendente",
+        "resultado": "evidencia_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Condição sem avaliação específica",
+        "entrada": {
+          "acesso": true,
+          "identidade": true,
+          "versao_vigente": true,
+          "divergencia": false,
+          "evidencia": true,
+          "tipo": "condicao",
+          "avaliacao_especifica": false,
+          "recebimento": true,
+          "criterio_demanda": true
+        },
+        "esperado": "condicao_pendente",
+        "resultado": "condicao_pendente",
+        "passou": true
+      },
+      {
+        "nome": "Condição avaliada, sem recebimento",
+        "entrada": {
+          "acesso": true,
+          "identidade": true,
+          "versao_vigente": true,
+          "divergencia": false,
+          "evidencia": true,
+          "tipo": "condicao",
+          "avaliacao_especifica": true,
+          "recebimento": false,
+          "criterio_demanda": true
+        },
+        "esperado": "registro_conferido_sem_recebimento",
+        "resultado": "registro_conferido_sem_recebimento",
+        "passou": true
+      },
+      {
+        "nome": "Registro não prova entrega",
+        "entrada": {
+          "acesso": true,
+          "identidade": true,
+          "versao_vigente": true,
+          "divergencia": false,
+          "evidencia": true,
+          "tipo": "recibo",
+          "avaliacao_especifica": false,
+          "recebimento": false,
+          "criterio_demanda": true
+        },
+        "esperado": "registro_conferido_sem_recebimento",
+        "resultado": "registro_conferido_sem_recebimento",
+        "passou": true
+      },
+      {
+        "nome": "Entrega não atende demanda",
+        "entrada": {
+          "acesso": true,
+          "identidade": true,
+          "versao_vigente": true,
+          "divergencia": false,
+          "evidencia": true,
+          "tipo": "recibo",
+          "avaliacao_especifica": false,
+          "recebimento": true,
+          "criterio_demanda": false
+        },
+        "esperado": "recebimento_sem_atendimento",
+        "resultado": "recebimento_sem_atendimento",
+        "passou": true
+      },
+      {
+        "nome": "Critério satisfeito",
+        "entrada": {
+          "acesso": true,
+          "identidade": true,
+          "versao_vigente": true,
+          "divergencia": false,
+          "evidencia": true,
+          "tipo": "recibo",
+          "avaliacao_especifica": false,
+          "recebimento": true,
+          "criterio_demanda": true
+        },
+        "esperado": "criterio_satisfeito_no_cenario_sintetico",
+        "resultado": "criterio_satisfeito_no_cenario_sintetico",
+        "passou": true
+      }
+    ],
+    "testes_de_revisao": [
+      {
+        "nome": "Continuidade válida",
+        "entrada": {
+          "anterior": {
+            "id": "exemplo:xcviii:corujas:1:1",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 1,
+            "anterior": null,
+            "estado": "divergente",
+            "observacao": "Uma apara pendente aparece na relação de componentes aptos.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          },
+          "revisao": {
+            "id": "exemplo:xcviii:corujas:1:2",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 2,
+            "anterior": "exemplo:xcviii:corujas:1:1",
+            "estado": "pendente_de_conferencia",
+            "observacao": "Corrigir classificação com evidência; conservar pendência se a peça não for identificável.",
+            "evidencia_requerida": "Comparar avaliação autorizada e identificação do componente, sem confiar só na cor da marca.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          }
+        },
+        "esperado": true,
+        "resultado": true,
+        "passou": true
+      },
+      {
+        "nome": "Versão saltada",
+        "entrada": {
+          "anterior": {
+            "id": "exemplo:xcviii:corujas:1:1",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 1,
+            "anterior": null,
+            "estado": "divergente",
+            "observacao": "Uma apara pendente aparece na relação de componentes aptos.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          },
+          "revisao": {
+            "id": "exemplo:xcviii:corujas:1:2",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 3,
+            "anterior": "exemplo:xcviii:corujas:1:1",
+            "estado": "pendente_de_conferencia",
+            "observacao": "Corrigir classificação com evidência; conservar pendência se a peça não for identificável.",
+            "evidencia_requerida": "Comparar avaliação autorizada e identificação do componente, sem confiar só na cor da marca.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          }
+        },
+        "esperado": false,
+        "resultado": false,
+        "passou": true
+      },
+      {
+        "nome": "Exemplar trocado",
+        "entrada": {
+          "anterior": {
+            "id": "exemplo:xcviii:corujas:1:1",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 1,
+            "anterior": null,
+            "estado": "divergente",
+            "observacao": "Uma apara pendente aparece na relação de componentes aptos.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          },
+          "revisao": {
+            "id": "exemplo:xcviii:corujas:1:2",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-OUTRO",
+            "versao": 2,
+            "anterior": "exemplo:xcviii:corujas:1:1",
+            "estado": "pendente_de_conferencia",
+            "observacao": "Corrigir classificação com evidência; conservar pendência se a peça não for identificável.",
+            "evidencia_requerida": "Comparar avaliação autorizada e identificação do componente, sem confiar só na cor da marca.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          }
+        },
+        "esperado": false,
+        "resultado": false,
+        "passou": true
+      },
+      {
+        "nome": "Anterior desconhecido",
+        "entrada": {
+          "anterior": {
+            "id": "exemplo:xcviii:corujas:1:1",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 1,
+            "anterior": null,
+            "estado": "divergente",
+            "observacao": "Uma apara pendente aparece na relação de componentes aptos.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          },
+          "revisao": {
+            "id": "exemplo:xcviii:corujas:1:2",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 2,
+            "anterior": "SIM-AUSENTE",
+            "estado": "pendente_de_conferencia",
+            "observacao": "Corrigir classificação com evidência; conservar pendência se a peça não for identificável.",
+            "evidencia_requerida": "Comparar avaliação autorizada e identificação do componente, sem confiar só na cor da marca.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          }
+        },
+        "esperado": false,
+        "resultado": false,
+        "passou": true
+      },
+      {
+        "nome": "Modelo trocado",
+        "entrada": {
+          "anterior": {
+            "id": "exemplo:xcviii:corujas:1:1",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 1,
+            "anterior": null,
+            "estado": "divergente",
+            "observacao": "Uma apara pendente aparece na relação de componentes aptos.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          },
+          "revisao": {
+            "id": "exemplo:xcviii:corujas:1:2",
+            "modelo_id": "SIM-OUTRO-MODELO",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 2,
+            "anterior": "exemplo:xcviii:corujas:1:1",
+            "estado": "pendente_de_conferencia",
+            "observacao": "Corrigir classificação com evidência; conservar pendência se a peça não for identificável.",
+            "evidencia_requerida": "Comparar avaliação autorizada e identificação do componente, sem confiar só na cor da marca.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          }
+        },
+        "esperado": false,
+        "resultado": false,
+        "passou": true
+      },
+      {
+        "nome": "Identificador repetido",
+        "entrada": {
+          "anterior": {
+            "id": "exemplo:xcviii:corujas:1:1",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 1,
+            "anterior": null,
+            "estado": "divergente",
+            "observacao": "Uma apara pendente aparece na relação de componentes aptos.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          },
+          "revisao": {
+            "id": "exemplo:xcviii:corujas:1:1",
+            "modelo_id": "modelo_registro:xcviii:corujas:1",
+            "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+            "versao": 2,
+            "anterior": "exemplo:xcviii:corujas:1:1",
+            "estado": "pendente_de_conferencia",
+            "observacao": "Corrigir classificação com evidência; conservar pendência se a peça não for identificável.",
+            "evidencia_requerida": "Comparar avaliação autorizada e identificação do componente, sem confiar só na cor da marca.",
+            "evidencia": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "evento_real": false
+          }
+        },
+        "esperado": false,
+        "resultado": false,
+        "passou": true
+      }
+    ]
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:xcviii:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "continuidade": "comunidade:xcvii:corujas",
+      "referencia_recuperacao": "comunidade:xcvi:corujas",
+      "referencia_demandas": "comunidade:xciv:corujas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:corujas:1",
+          "nome": "Nara Asa-de-Tinta",
+          "identidade": "Gnoma das rochas, registradora de oficina (proposta)",
+          "maneirismo": "Desenha penas ao lado de lacunas.",
+          "objetivo": "Distinguir sobras úteis de encomendas prontas.",
+          "contradicao": "Coleciona versões de etiquetas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:corujas:1",
+          "nome": "Deni Asa-de-Carga",
+          "referencia": "comunidade:xcvii:corujas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:corujas:1",
+          "nome": "Nix Asa-de-Retalho",
+          "referencia": "comunidade:xcvi:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:corujas:1",
+          "nome": "Cartão das Aparas de Duas Asas",
+          "categoria": "inventario",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:corujas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:corujas:1",
+            "fluxo_nome": "As caixas das asas partidas",
+            "unidade_id": "unidade:xcvii:corujas:1",
+            "circuito_id": "circuito:xcvi:corujas:1",
+            "recurso_id": "recurso:xcvi:corujas:1",
+            "cadeia_id": "cadeia:xcv:corujas:1",
+            "demanda_id": "demanda:xciv:corujas:1",
+            "demanda_nome": "Uma bancada para mãos pequenas",
+            "modelo_id": "objeto:xcii:corujas:1:1"
+          },
+          "suporte_visual_candidato": "Placa com duas asas assimétricas e campos separados",
+          "campos_especificos": [
+            {
+              "nome": "origem_da_apara",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "finalidade_avaliada",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "origem_da_apara": null,
+            "finalidade_avaliada": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:corujas:1:1",
+              "modelo_id": "modelo_registro:xcviii:corujas:1",
+              "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma apara pendente aparece na relação de componentes aptos.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:corujas:1:2",
+              "modelo_id": "modelo_registro:xcviii:corujas:1",
+              "exemplar_sintetico": "SIM-XCVIII-CORUJAS-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:corujas:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Corrigir classificação com evidência; conservar pendência se a peça não for identificável.",
+              "evidencia_requerida": "Comparar avaliação autorizada e identificação do componente, sem confiar só na cor da marca.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:corujas:1",
+            "divergencia_candidata": "Uma apara pendente aparece na relação de componentes aptos.",
+            "evidencia_a_buscar": "Comparar avaliação autorizada e identificação do componente, sem confiar só na cor da marca.",
+            "alternativas": [
+              "Corrigir classificação com evidência; conservar pendência se a peça não for identificável.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuário e artífice aceitam solução efetivamente avaliada.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:corujas:2",
+          "nome": "Recibo do Puxador Trocado",
+          "categoria": "recibo",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:corujas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:corujas:2",
+            "fluxo_nome": "O puxador que volta sozinho",
+            "unidade_id": "unidade:xcvii:corujas:2",
+            "circuito_id": "circuito:xcvi:corujas:2",
+            "recurso_id": "recurso:xcvi:corujas:2",
+            "cadeia_id": "cadeia:xcv:corujas:2",
+            "demanda_id": "demanda:xciv:corujas:2",
+            "demanda_nome": "O gaveteiro que não fecha",
+            "modelo_id": "objeto:xcii:corujas:1:2"
+          },
+          "suporte_visual_candidato": "Ficha com dois contornos de puxador",
+          "campos_especificos": [
+            {
+              "nome": "identificador_do_componente",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "limite_de_abertura_autorizado",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "identificador_do_componente": null,
+            "limite_de_abertura_autorizado": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:corujas:2:1",
+              "modelo_id": "modelo_registro:xcviii:corujas:2",
+              "exemplar_sintetico": "SIM-XCVIII-CORUJAS-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Dois puxadores iguais recebem a mesma marca.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:corujas:2:2",
+              "modelo_id": "modelo_registro:xcviii:corujas:2",
+              "exemplar_sintetico": "SIM-XCVIII-CORUJAS-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:corujas:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Emitir correção vinculada ao registro anterior; não liberar por semelhança.",
+              "evidencia_requerida": "Comparar identificação individual e decisão de condição sem abrir a gaveta privada.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:corujas:2",
+            "divergencia_candidata": "Dois puxadores iguais recebem a mesma marca.",
+            "evidencia_a_buscar": "Comparar identificação individual e decisão de condição sem abrir a gaveta privada.",
+            "alternativas": [
+              "Emitir correção vinculada ao registro anterior; não liberar por semelhança.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Responsável confirma reparo ou alternativa que conserva função.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "continuidade": "comunidade:xcvii:toldas",
+      "referencia_recuperacao": "comunidade:xcvi:toldas",
+      "referencia_demandas": "comunidade:xciv:toldas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:toldas:1",
+          "nome": "Nela Trama-de-Marca",
+          "identidade": "Goblin guardiã de registros de partilha (proposta)",
+          "maneirismo": "Dobra a margem em vez de rasurar nomes.",
+          "objetivo": "Organizar partilha sem expor famílias.",
+          "contradicao": "Às vezes anonimiza informações necessárias.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:toldas:1",
+          "nome": "Luma Trama-de-Fardo",
+          "referencia": "comunidade:xcvii:toldas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:toldas:1",
+          "nome": "Tana Trama-de-Retorno",
+          "referencia": "comunidade:xcvi:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:toldas:1",
+          "nome": "Relação das Fibras de Escolha",
+          "categoria": "inventario",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:toldas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:toldas:1",
+            "fluxo_nome": "Cestos de fibras separadas",
+            "unidade_id": "unidade:xcvii:toldas:1",
+            "circuito_id": "circuito:xcvi:toldas:1",
+            "recurso_id": "recurso:xcvi:toldas:1",
+            "cadeia_id": "cadeia:xcv:toldas:1",
+            "demanda_id": "demanda:xciv:toldas:1",
+            "demanda_nome": "Um cesto para cada escolha",
+            "modelo_id": "objeto:xcii:toldas:1:1"
+          },
+          "suporte_visual_candidato": "Faixas gráficas descontínuas que distinguem finalidades",
+          "campos_especificos": [
+            {
+              "nome": "origem_da_fibra",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "uso_coletivo_autorizado",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "origem_da_fibra": null,
+            "uso_coletivo_autorizado": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:toldas:1:1",
+              "modelo_id": "modelo_registro:xcviii:toldas:1",
+              "exemplar_sintetico": "SIM-XCVIII-TOLDAS-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "A marca de doação é apresentada como prova de propriedade.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:toldas:1:2",
+              "modelo_id": "modelo_registro:xcviii:toldas:1",
+              "exemplar_sintetico": "SIM-XCVIII-TOLDAS-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:toldas:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Separar contribuição e guarda sem decidir titularidade por etiqueta.",
+              "evidencia_requerida": "Consultar acordo de uso e evidências de origem em escopo autorizado.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:toldas:1",
+            "divergencia_candidata": "A marca de doação é apresentada como prova de propriedade.",
+            "evidencia_a_buscar": "Consultar acordo de uso e evidências de origem em escopo autorizado.",
+            "alternativas": [
+              "Separar contribuição e guarda sem decidir titularidade por etiqueta.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuários aceitam separação e recursos verificados.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:toldas:2",
+          "nome": "Ficha do Remendo Anônimo",
+          "categoria": "condicao",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:toldas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:toldas:2",
+            "fluxo_nome": "O fardo sem genealogia",
+            "unidade_id": "unidade:xcvii:toldas:2",
+            "circuito_id": "circuito:xcvi:toldas:2",
+            "recurso_id": "recurso:xcvi:toldas:2",
+            "cadeia_id": "cadeia:xcv:toldas:2",
+            "demanda_id": "demanda:xciv:toldas:2",
+            "demanda_nome": "O remendo que ninguém reconhece",
+            "modelo_id": "objeto:xcii:toldas:1:2"
+          },
+          "suporte_visual_candidato": "Cartão com motivo de costura no avesso",
+          "campos_especificos": [
+            {
+              "nome": "motivo_autorizado",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "compatibilidade_do_tecido",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "motivo_autorizado": null,
+            "compatibilidade_do_tecido": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:toldas:2:1",
+              "modelo_id": "modelo_registro:xcviii:toldas:2",
+              "exemplar_sintetico": "SIM-XCVIII-TOLDAS-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Um comprador pede o nome de quem usava a veste.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:toldas:2:2",
+              "modelo_id": "modelo_registro:xcviii:toldas:2",
+              "exemplar_sintetico": "SIM-XCVIII-TOLDAS-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:toldas:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Manter registro técnico mínimo; restringir identificação pessoal.",
+              "evidencia_requerida": "Consultar avaliação de tecido e preferência autorizada, sem genealogia.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:toldas:2",
+            "divergencia_candidata": "Um comprador pede o nome de quem usava a veste.",
+            "evidencia_a_buscar": "Consultar avaliação de tecido e preferência autorizada, sem genealogia.",
+            "alternativas": [
+              "Manter registro técnico mínimo; restringir identificação pessoal.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Reparo avaliado e aceito, sem identidade divulgada.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "continuidade": "comunidade:xcvii:no",
+      "referencia_recuperacao": "comunidade:xcvi:no",
+      "referencia_demandas": "comunidade:xciv:no",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:no:1",
+          "nome": "Tessa Nó-de-Ficha",
+          "identidade": "Humana registradora cooperativa (proposta)",
+          "maneirismo": "Deixa campo de recusa nas listas.",
+          "objetivo": "Evitar que inventário se transforme em cadastro de dívida.",
+          "contradicao": "Quer documentar até conversas informais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:no:1",
+          "nome": "Davi Nó-de-Caixa",
+          "referencia": "comunidade:xcvii:no",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:no:1",
+          "nome": "Jari Ponta-de-Retorno",
+          "referencia": "comunidade:xcvi:no",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:no:1",
+          "nome": "Relação dos Módulos sem Penhor",
+          "categoria": "inventario",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:no:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:no:1",
+            "fluxo_nome": "Módulos sem dono de passagem",
+            "unidade_id": "unidade:xcvii:no:1",
+            "circuito_id": "circuito:xcvi:no:1",
+            "recurso_id": "recurso:xcvi:no:1",
+            "cadeia_id": "cadeia:xcv:no:1",
+            "demanda_id": "demanda:xciv:no:1",
+            "demanda_nome": "Espaço para as mãos anônimas",
+            "modelo_id": "objeto:xcii:no:1:1"
+          },
+          "suporte_visual_candidato": "Painel modular de lacunas e tranças abertas",
+          "campos_especificos": [
+            {
+              "nome": "modulo_de_exposicao",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "permissao_de_uso",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "modulo_de_exposicao": null,
+            "permissao_de_uso": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:no:1:1",
+              "modelo_id": "modelo_registro:xcviii:no:1",
+              "exemplar_sintetico": "SIM-XCVIII-NO-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Credor apresenta inventário de módulos como garantia de pagamento.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:no:1:2",
+              "modelo_id": "modelo_registro:xcviii:no:1",
+              "exemplar_sintetico": "SIM-XCVIII-NO-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:no:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Registrar divergência; não transferir módulo nem declarar dívida.",
+              "evidencia_requerida": "Conferir autorização de guarda e uso, sem inferir contrato.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:no:1",
+            "divergencia_candidata": "Credor apresenta inventário de módulos como garantia de pagamento.",
+            "evidencia_a_buscar": "Conferir autorização de guarda e uso, sem inferir contrato.",
+            "alternativas": [
+              "Registrar divergência; não transferir módulo nem declarar dívida.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autores controlam exposição e suporte é avaliado.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:no:2",
+          "nome": "Ordem Revisável de Bancada",
+          "categoria": "ordem_trabalho",
+          "trilha": "informacao",
+          "registrador_candidato": "pessoa:xcviii:no:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:no:2",
+            "fluxo_nome": "A ordem que acompanha a bancada",
+            "unidade_id": "unidade:xcvii:no:2",
+            "circuito_id": "circuito:xcvi:no:2",
+            "recurso_id": "recurso:xcvi:no:2",
+            "cadeia_id": "cadeia:xcv:no:2",
+            "demanda_id": "demanda:xciv:no:2",
+            "demanda_nome": "A oficina sem fila infinita",
+            "modelo_id": "objeto:xcii:no:2:2"
+          },
+          "suporte_visual_candidato": "Quadro de faixas substituíveis",
+          "campos_especificos": [
+            {
+              "nome": "versao_do_plano",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "prioridade_acordada",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "versao_do_plano": null,
+            "prioridade_acordada": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:no:2:1",
+              "modelo_id": "modelo_registro:xcviii:no:2",
+              "exemplar_sintetico": "SIM-XCVIII-NO-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Dois planos de uso parecem vigentes ao mesmo tempo.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:no:2:2",
+              "modelo_id": "modelo_registro:xcviii:no:2",
+              "exemplar_sintetico": "SIM-XCVIII-NO-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:no:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Marcar conflito de versões e emitir revisão apenas por acordo.",
+              "evidencia_requerida": "Consultar responsáveis e versões autorizadas, verificando aceite.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:no:2",
+            "divergencia_candidata": "Dois planos de uso parecem vigentes ao mesmo tempo.",
+            "evidencia_a_buscar": "Consultar responsáveis e versões autorizadas, verificando aceite.",
+            "alternativas": [
+              "Marcar conflito de versões e emitir revisão apenas por acordo.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Acordo aceito; conflitos remanescentes explícitos.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "continuidade": "comunidade:xcvii:gemas",
+      "referencia_recuperacao": "comunidade:xcvi:gemas",
+      "referencia_demandas": "comunidade:xciv:gemas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:gemas:1",
+          "nome": "Ossa Faceta-de-Ficha",
+          "identidade": "Svirfneblin registradora de amostras (proposta)",
+          "maneirismo": "Desenha polígonos em vez de gemas.",
+          "objetivo": "Evitar classificação por aparência.",
+          "contradicao": "Gosta de categorias numerosas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:gemas:1",
+          "nome": "Oru Faceta-de-Volume",
+          "referencia": "comunidade:xcvii:gemas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:gemas:1",
+          "nome": "Vira Faceta-de-Resto",
+          "referencia": "comunidade:xcvi:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:gemas:1",
+          "nome": "Catálogo dos Fragmentos Foscos",
+          "categoria": "proveniencia",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:gemas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:gemas:1",
+            "fluxo_nome": "As facetas em compartimentos",
+            "unidade_id": "unidade:xcvii:gemas:1",
+            "circuito_id": "circuito:xcvi:gemas:1",
+            "recurso_id": "recurso:xcvi:gemas:1",
+            "cadeia_id": "cadeia:xcv:gemas:1",
+            "demanda_id": "demanda:xciv:gemas:1",
+            "demanda_nome": "A mesa que cabe no desenho",
+            "modelo_id": "objeto:xcii:gemas:1:1"
+          },
+          "suporte_visual_candidato": "Placa angular de superfícies sem brilho",
+          "campos_especificos": [
+            {
+              "nome": "origem_alegada",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "natureza_material_avaliada",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "origem_alegada": null,
+            "natureza_material_avaliada": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:gemas:1:1",
+              "modelo_id": "modelo_registro:xcviii:gemas:1",
+              "exemplar_sintetico": "SIM-XCVIII-GEMAS-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Fragmento ornamental é registrado como gema preciosa.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:gemas:1:2",
+              "modelo_id": "modelo_registro:xcviii:gemas:1",
+              "exemplar_sintetico": "SIM-XCVIII-GEMAS-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:gemas:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Separar natureza desconhecida de procedência alegada; não atribuir valor.",
+              "evidencia_requerida": "Confrontar alegação com avaliação autorizada da matéria.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:gemas:1",
+            "divergencia_candidata": "Fragmento ornamental é registrado como gema preciosa.",
+            "evidencia_a_buscar": "Confrontar alegação com avaliação autorizada da matéria.",
+            "alternativas": [
+              "Separar natureza desconhecida de procedência alegada; não atribuir valor.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuário e responsável aprovam solução avaliada.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:gemas:2",
+          "nome": "Ficha da Lanterna sem Luz",
+          "categoria": "condicao",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:gemas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:gemas:2",
+            "fluxo_nome": "A escultura sem promessa de luz",
+            "unidade_id": "unidade:xcvii:gemas:2",
+            "circuito_id": "circuito:xcvi:gemas:2",
+            "recurso_id": "recurso:xcvi:gemas:2",
+            "cadeia_id": "cadeia:xcv:gemas:2",
+            "demanda_id": "demanda:xciv:gemas:2",
+            "demanda_nome": "O brilho que não se compra",
+            "modelo_id": "objeto:xcii:gemas:2:2"
+          },
+          "suporte_visual_candidato": "Contorno de faceta com centro claro e margem opaca",
+          "campos_especificos": [
+            {
+              "nome": "funcao_pretendida",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "evidencia_de_funcionamento",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "funcao_pretendida": null,
+            "evidencia_de_funcionamento": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:gemas:2:1",
+              "modelo_id": "modelo_registro:xcviii:gemas:2",
+              "exemplar_sintetico": "SIM-XCVIII-GEMAS-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma peça ornamental consta como fonte de luz funcional.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:gemas:2:2",
+              "modelo_id": "modelo_registro:xcviii:gemas:2",
+              "exemplar_sintetico": "SIM-XCVIII-GEMAS-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:gemas:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Manter função luminosa indefinida e registrar apenas acabamento demonstrado.",
+              "evidencia_requerida": "Verificar se existe avaliação de emissão luminosa para o uso pretendido.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:gemas:2",
+            "divergencia_candidata": "Uma peça ornamental consta como fonte de luz funcional.",
+            "evidencia_a_buscar": "Verificar se existe avaliação de emissão luminosa para o uso pretendido.",
+            "alternativas": [
+              "Manter função luminosa indefinida e registrar apenas acabamento demonstrado.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autores e público apreciam obra em meio verificado, sem brilho inventado.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:raizes",
+      "nome": "Oratório das Raízes Sem Nome",
+      "setor": "Ironwood",
+      "povos_propostos": "Elfos, fadas, gnomos e criaturas vegetais sapientes propostas",
+      "continuidade": "comunidade:xcvii:raizes",
+      "referencia_recuperacao": "comunidade:xcvi:raizes",
+      "referencia_demandas": "comunidade:xciv:raizes",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:raizes:1",
+          "nome": "Lira Folha-de-Ficha",
+          "identidade": "Elfa guardiã de procedências (proposta)",
+          "maneirismo": "Começa registros pela origem do material.",
+          "objetivo": "Evitar extração de habitantes vegetais.",
+          "contradicao": "Considera origem duvidosa como rejeição antes de avaliar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:raizes:1",
+          "nome": "Fara Folha-de-Feixe",
+          "referencia": "comunidade:xcvii:raizes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:raizes:1",
+          "nome": "Neri Folha-de-Reparo",
+          "referencia": "comunidade:xcvi:raizes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:raizes:1",
+          "nome": "Marca da Madeira Não Viva",
+          "categoria": "proveniencia",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:raizes:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:raizes:1",
+            "fluxo_nome": "O feixe que não corta raízes",
+            "unidade_id": "unidade:xcvii:raizes:1",
+            "circuito_id": "circuito:xcvi:raizes:1",
+            "recurso_id": "recurso:xcvi:raizes:1",
+            "cadeia_id": "cadeia:xcv:raizes:1",
+            "demanda_id": "demanda:xciv:raizes:1",
+            "demanda_nome": "A raiz que não precisa morrer",
+            "modelo_id": "objeto:xcii:raizes:1:1"
+          },
+          "suporte_visual_candidato": "Motivo de raiz aberto, separado da identificação",
+          "campos_especificos": [
+            {
+              "nome": "origem_verificavel",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "material_nao_vivo_avaliado",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "origem_verificavel": null,
+            "material_nao_vivo_avaliado": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:raizes:1:1",
+              "modelo_id": "modelo_registro:xcviii:raizes:1",
+              "exemplar_sintetico": "SIM-XCVIII-RAIZES-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Um ramo sem origem esclarecida recebe marca de material permitido.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:raizes:1:2",
+              "modelo_id": "modelo_registro:xcviii:raizes:1",
+              "exemplar_sintetico": "SIM-XCVIII-RAIZES-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:raizes:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Suspender classificação até esclarecimento ou escolher alternativa inerte.",
+              "evidencia_requerida": "Consultar evidências de origem e adequação, sem coletar organismo.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:raizes:1",
+            "divergencia_candidata": "Um ramo sem origem esclarecida recebe marca de material permitido.",
+            "evidencia_a_buscar": "Consultar evidências de origem e adequação, sem coletar organismo.",
+            "alternativas": [
+              "Suspender classificação até esclarecimento ou escolher alternativa inerte.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Solução compatível e origem verificadas, nenhum organismo incorporado.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:raizes:2",
+          "nome": "Registro do Apoio Escolhido",
+          "categoria": "condicao",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:raizes:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:raizes:2",
+            "fluxo_nome": "O apoio que viaja por escolha",
+            "unidade_id": "unidade:xcvii:raizes:2",
+            "circuito_id": "circuito:xcvi:raizes:2",
+            "recurso_id": "recurso:xcvi:raizes:2",
+            "cadeia_id": "cadeia:xcv:raizes:2",
+            "demanda_id": "demanda:xciv:raizes:2",
+            "demanda_nome": "Descanso em outra forma",
+            "modelo_id": "objeto:xcii:raizes:2:2"
+          },
+          "suporte_visual_candidato": "Contorno semicircular com área de preferência reservada",
+          "campos_especificos": [
+            {
+              "nome": "preferencia_autorizada",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "adequacao_individual_avaliada",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "preferencia_autorizada": null,
+            "adequacao_individual_avaliada": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:raizes:2:1",
+              "modelo_id": "modelo_registro:xcviii:raizes:2",
+              "exemplar_sintetico": "SIM-XCVIII-RAIZES-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Anfitrião marca apoio como aceito sem consultar usuário.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:raizes:2:2",
+              "modelo_id": "modelo_registro:xcviii:raizes:2",
+              "exemplar_sintetico": "SIM-XCVIII-RAIZES-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:raizes:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Corrigir estado de aceite; não generalizar adequação nem divulgar necessidades privadas.",
+              "evidencia_requerida": "Confirmar escolha diretamente e avaliação individual no escopo permitido.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:raizes:2",
+            "divergencia_candidata": "Anfitrião marca apoio como aceito sem consultar usuário.",
+            "evidencia_a_buscar": "Confirmar escolha diretamente e avaliação individual no escopo permitido.",
+            "alternativas": [
+              "Corrigir estado de aceite; não generalizar adequação nem divulgar necessidades privadas.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Pessoa aceita opção adequada após verificação.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "continuidade": "comunidade:xcvii:velorio",
+      "referencia_recuperacao": "comunidade:xcvi:velorio",
+      "referencia_demandas": "comunidade:xciv:velorio",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:velorio:1",
+          "nome": "Elo Fivela-de-Ficha",
+          "identidade": "Morto-vivo consciente, arquivista de mostras (proposta)",
+          "maneirismo": "Deixa espaços para títulos futuros.",
+          "objetivo": "Preservar novas obras sem impor biografias.",
+          "contradicao": "Retém fichas de exposições canceladas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:velorio:1",
+          "nome": "Tera Fivela-de-Caixa",
+          "referencia": "comunidade:xcvii:velorio",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:velorio:1",
+          "nome": "Ivo Fivela-de-Retorno",
+          "referencia": "comunidade:xcvi:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:velorio:1",
+          "nome": "Recibo da Moldura sem Retrato",
+          "categoria": "recibo",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:velorio:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:velorio:1",
+            "fluxo_nome": "As molduras dos dias seguintes",
+            "unidade_id": "unidade:xcvii:velorio:1",
+            "circuito_id": "circuito:xcvi:velorio:1",
+            "recurso_id": "recurso:xcvi:velorio:1",
+            "cadeia_id": "cadeia:xcv:velorio:1",
+            "demanda_id": "demanda:xciv:velorio:1",
+            "demanda_nome": "Uma moldura para depois",
+            "modelo_id": "objeto:xcii:velorio:2:1"
+          },
+          "suporte_visual_candidato": "Moldura desenhada com centro deliberadamente vazio",
+          "campos_especificos": [
+            {
+              "nome": "suporte_recebido",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "imagem_incluida_autorizada",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "suporte_recebido": null,
+            "imagem_incluida_autorizada": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:velorio:1:1",
+              "modelo_id": "modelo_registro:xcviii:velorio:1",
+              "exemplar_sintetico": "SIM-XCVIII-VELORIO-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma moldura vazia é descrita como obra perdida.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:velorio:1:2",
+              "modelo_id": "modelo_registro:xcviii:velorio:1",
+              "exemplar_sintetico": "SIM-XCVIII-VELORIO-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:velorio:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Separar suporte de imagem; nenhuma perda é atribuída sem evidência.",
+              "evidencia_requerida": "Conferir escopo de entrega e autorização do autor.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:velorio:1",
+            "divergencia_candidata": "Uma moldura vazia é descrita como obra perdida.",
+            "evidencia_a_buscar": "Conferir escopo de entrega e autorização do autor.",
+            "alternativas": [
+              "Separar suporte de imagem; nenhuma perda é atribuída sem evidência.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Reno escolhe meio compatível e mantém controle da obra.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:velorio:2",
+          "nome": "Lista das Obras que Podem Sair",
+          "categoria": "versao",
+          "trilha": "informacao",
+          "registrador_candidato": "pessoa:xcviii:velorio:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:velorio:2",
+            "fluxo_nome": "A mostra que muda de lista",
+            "unidade_id": "unidade:xcvii:velorio:2",
+            "circuito_id": "circuito:xcvi:velorio:2",
+            "recurso_id": "recurso:xcvi:velorio:2",
+            "cadeia_id": "cadeia:xcv:velorio:2",
+            "demanda_id": "demanda:xciv:velorio:2",
+            "demanda_nome": "A mostra de quem mudou de ideia",
+            "modelo_id": "objeto:xcii:velorio:2:2"
+          },
+          "suporte_visual_candidato": "Faixas destacáveis em suporte conceitual",
+          "campos_especificos": [
+            {
+              "nome": "versao_da_selecao",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "autorizacao_por_obra",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "versao_da_selecao": null,
+            "autorizacao_por_obra": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:velorio:2:1",
+              "modelo_id": "modelo_registro:xcviii:velorio:2",
+              "exemplar_sintetico": "SIM-XCVIII-VELORIO-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma obra retirada reaparece em lista antiga.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:velorio:2:2",
+              "modelo_id": "modelo_registro:xcviii:velorio:2",
+              "exemplar_sintetico": "SIM-XCVIII-VELORIO-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:velorio:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Restringir versão obsoleta e atualizar seleção sem divulgar obra revogada.",
+              "evidencia_requerida": "Consultar autorização vigente e histórico permitido.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:velorio:2",
+            "divergencia_candidata": "Uma obra retirada reaparece em lista antiga.",
+            "evidencia_a_buscar": "Consultar autorização vigente e histórico permitido.",
+            "alternativas": [
+              "Restringir versão obsoleta e atualizar seleção sem divulgar obra revogada.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autores aprovam seleção e meio; retiradas respeitadas.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "Costa Sul",
+      "povos_propostos": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+      "continuidade": "comunidade:xcvii:sobrenomes",
+      "referencia_recuperacao": "comunidade:xcvi:sobrenomes",
+      "referencia_demandas": "comunidade:xciv:sobrenomes",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:sobrenomes:1",
+          "nome": "Lora Dois-Registros",
+          "identidade": "Orc registradora doméstica (proposta)",
+          "maneirismo": "Usa duas margens de cores diferentes.",
+          "objetivo": "Preservar escolhas de núcleos familiares.",
+          "contradicao": "Confunde equivalência de registro com igualdade material.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:sobrenomes:1",
+          "nome": "Dora Dois-Fardos",
+          "referencia": "comunidade:xcvii:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:sobrenomes:1",
+          "nome": "Bara Dois-Remendos",
+          "referencia": "comunidade:xcvi:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:sobrenomes:1",
+          "nome": "Guarda das Duas Bordas",
+          "categoria": "custodia",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:sobrenomes:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:sobrenomes:1",
+            "fluxo_nome": "Duas bordas em volumes distintos",
+            "unidade_id": "unidade:xcvii:sobrenomes:1",
+            "circuito_id": "circuito:xcvi:sobrenomes:1",
+            "recurso_id": "recurso:xcvi:sobrenomes:1",
+            "cadeia_id": "cadeia:xcv:sobrenomes:1",
+            "demanda_id": "demanda:xciv:sobrenomes:1",
+            "demanda_nome": "Duas bordas, uma mesa",
+            "modelo_id": "objeto:xcii:sobrenomes:1:1"
+          },
+          "suporte_visual_candidato": "Ficha de bordas alternadas sem brasão",
+          "campos_especificos": [
+            {
+              "nome": "contribuicao_declarada",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "responsavel_pela_guarda",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "contribuicao_declarada": null,
+            "responsavel_pela_guarda": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:sobrenomes:1:1",
+              "modelo_id": "modelo_registro:xcviii:sobrenomes:1",
+              "exemplar_sintetico": "SIM-XCVIII-SOBRENOMES-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma contribuição registrada é tratada como propriedade da mesa.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:sobrenomes:1:2",
+              "modelo_id": "modelo_registro:xcviii:sobrenomes:1",
+              "exemplar_sintetico": "SIM-XCVIII-SOBRENOMES-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:sobrenomes:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Distinguir origem da contribuição de titularidade não estabelecida.",
+              "evidencia_requerida": "Consultar acordo de uso e guarda sem inferir herança.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:sobrenomes:1",
+            "divergencia_candidata": "Uma contribuição registrada é tratada como propriedade da mesa.",
+            "evidencia_a_buscar": "Consultar acordo de uso e guarda sem inferir herança.",
+            "alternativas": [
+              "Distinguir origem da contribuição de titularidade não estabelecida.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Usuários aceitam uso e solução avaliada sem definir titularidade.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:sobrenomes:2",
+          "nome": "Recibo da Amostra sem Baú",
+          "categoria": "recibo",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:sobrenomes:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:sobrenomes:2",
+            "fluxo_nome": "O estojo que não leva o baú",
+            "unidade_id": "unidade:xcvii:sobrenomes:2",
+            "circuito_id": "circuito:xcvi:sobrenomes:2",
+            "recurso_id": "recurso:xcvi:sobrenomes:2",
+            "cadeia_id": "cadeia:xcv:sobrenomes:2",
+            "demanda_id": "demanda:xciv:sobrenomes:2",
+            "demanda_nome": "O brasão que não entrou",
+            "modelo_id": "objeto:xcii:sobrenomes:1:2"
+          },
+          "suporte_visual_candidato": "Estojo desenhado com conteúdo abstrato",
+          "campos_especificos": [
+            {
+              "nome": "amostra_externa_autorizada",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "escopo_da_intervencao",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "amostra_externa_autorizada": null,
+            "escopo_da_intervencao": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:sobrenomes:2:1",
+              "modelo_id": "modelo_registro:xcviii:sobrenomes:2",
+              "exemplar_sintetico": "SIM-XCVIII-SOBRENOMES-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Parente inclui no recibo pertences que não foram entregues.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:sobrenomes:2:2",
+              "modelo_id": "modelo_registro:xcviii:sobrenomes:2",
+              "exemplar_sintetico": "SIM-XCVIII-SOBRENOMES-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:sobrenomes:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Corrigir o escopo; manter baú e conteúdo fora do documento.",
+              "evidencia_requerida": "Confirmar amostras efetivamente autorizadas no cenário.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:sobrenomes:2",
+            "divergencia_candidata": "Parente inclui no recibo pertences que não foram entregues.",
+            "evidencia_a_buscar": "Confirmar amostras efetivamente autorizadas no cenário.",
+            "alternativas": [
+              "Corrigir o escopo; manter baú e conteúdo fora do documento.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Titular aprova intervenção ou alternativa; conteúdo privado.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "continuidade": "comunidade:xcvii:limo",
+      "referencia_recuperacao": "comunidade:xcvi:limo",
+      "referencia_demandas": "comunidade:xciv:limo",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:limo:1",
+          "nome": "Varr Voluta-de-Ficha",
+          "identidade": "Abissal marinho, registrador de representações (proposta)",
+          "maneirismo": "Interrompe espirais no fim da margem.",
+          "objetivo": "Separar registro de compromisso religioso.",
+          "contradicao": "Discute o significado dos sinais por muito tempo.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:limo:1",
+          "nome": "Vrel Voluta-de-Guarda",
+          "referencia": "comunidade:xcvii:limo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:limo:1",
+          "nome": "Vorr Voluta-de-Retorno",
+          "referencia": "comunidade:xcvi:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:limo:1",
+          "nome": "Guarda da Voluta em Outro Meio",
+          "categoria": "custodia",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:limo:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:limo:1",
+            "fluxo_nome": "A voluta em suporte independente",
+            "unidade_id": "unidade:xcvii:limo:1",
+            "circuito_id": "circuito:xcvi:limo:1",
+            "recurso_id": "recurso:xcvi:limo:1",
+            "cadeia_id": "cadeia:xcv:limo:1",
+            "demanda_id": "demanda:xciv:limo:1",
+            "demanda_nome": "Uma espiral para a assembleia",
+            "modelo_id": "objeto:xcii:limo:1:1"
+          },
+          "suporte_visual_candidato": "Espiral aberta em suporte inerte a definir",
+          "campos_especificos": [
+            {
+              "nome": "meio_avaliado",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "limite_de_guarda",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "meio_avaliado": null,
+            "limite_de_guarda": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:limo:1:1",
+              "modelo_id": "modelo_registro:xcviii:limo:1",
+              "exemplar_sintetico": "SIM-XCVIII-LIMO-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Um devoto descreve guarda de ornamento como profissão de fé.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:limo:1:2",
+              "modelo_id": "modelo_registro:xcviii:limo:1",
+              "exemplar_sintetico": "SIM-XCVIII-LIMO-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:limo:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Registrar guarda temporária ou recusa, não adesão religiosa.",
+              "evidencia_requerida": "Conferir finalidade e autorização sem inferir rito.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:limo:1",
+            "divergencia_candidata": "Um devoto descreve guarda de ornamento como profissão de fé.",
+            "evidencia_a_buscar": "Conferir finalidade e autorização sem inferir rito.",
+            "alternativas": [
+              "Registrar guarda temporária ou recusa, não adesão religiosa.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Participantes aceitam apresentação sem adesão compulsória.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:limo:2",
+          "nome": "As Duas Faces Autorizadas",
+          "categoria": "versao",
+          "trilha": "informacao",
+          "registrador_candidato": "pessoa:xcviii:limo:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:limo:2",
+            "fluxo_nome": "A segunda face em outra voz",
+            "unidade_id": "unidade:xcvii:limo:2",
+            "circuito_id": "circuito:xcvi:limo:2",
+            "recurso_id": "recurso:xcvi:limo:2",
+            "cadeia_id": "cadeia:xcv:limo:2",
+            "demanda_id": "demanda:xciv:limo:2",
+            "demanda_nome": "A segunda face que falta",
+            "modelo_id": "objeto:xcii:limo:1:2"
+          },
+          "suporte_visual_candidato": "Duas áreas expressivas independentes em meio a definir",
+          "campos_especificos": [
+            {
+              "nome": "versao_da_interpretacao",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "permissao_de_atribuicao",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "versao_da_interpretacao": null,
+            "permissao_de_atribuicao": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:limo:2:1",
+              "modelo_id": "modelo_registro:xcviii:limo:2",
+              "exemplar_sintetico": "SIM-XCVIII-LIMO-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma face ausente é preenchida como se fosse texto do autor.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:limo:2:2",
+              "modelo_id": "modelo_registro:xcviii:limo:2",
+              "exemplar_sintetico": "SIM-XCVIII-LIMO-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:limo:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Marcar lacuna; não reconstruir interpretação ausente como fato.",
+              "evidencia_requerida": "Consultar versão consentida, respeitando ausência e autoria.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:limo:2",
+            "divergencia_candidata": "Uma face ausente é preenchida como se fosse texto do autor.",
+            "evidencia_a_buscar": "Consultar versão consentida, respeitando ausência e autoria.",
+            "alternativas": [
+              "Marcar lacuna; não reconstruir interpretação ausente como fato.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Versões autorizadas apresentadas sem validar verdade sobrenatural.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "continuidade": "comunidade:xcvii:corais",
+      "referencia_recuperacao": "comunidade:xcvi:corais",
+      "referencia_demandas": "comunidade:xciv:corais",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:corais:1",
+          "nome": "Nara Ramo-de-Ficha",
+          "identidade": "Tritã registradora de obras inertes (proposta)",
+          "maneirismo": "Desenha ramos com centro aberto.",
+          "objetivo": "Distinguir representação e extração.",
+          "contradicao": "Desconfia até de materiais inertes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:corais:1",
+          "nome": "Sira Ramo-de-Volume",
+          "referencia": "comunidade:xcvii:corais",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:corais:1",
+          "nome": "Neri Ramo-de-Retorno",
+          "referencia": "comunidade:xcvi:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:corais:1",
+          "nome": "Relação dos Ramos sem Colheita",
+          "categoria": "proveniencia",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:corais:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:corais:1",
+            "fluxo_nome": "Os ramos que não se quebram por decreto",
+            "unidade_id": "unidade:xcvii:corais:1",
+            "circuito_id": "circuito:xcvi:corais:1",
+            "recurso_id": "recurso:xcvi:corais:1",
+            "cadeia_id": "cadeia:xcv:corais:1",
+            "demanda_id": "demanda:xciv:corais:1",
+            "demanda_nome": "O ramo que basta em desenho",
+            "modelo_id": "objeto:xcii:corais:1:1"
+          },
+          "suporte_visual_candidato": "Roseta aberta em representação inerte",
+          "campos_especificos": [
+            {
+              "nome": "origem_nao_viva",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "compatibilidade_do_meio",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "origem_nao_viva": null,
+            "compatibilidade_do_meio": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:corais:1:1",
+              "modelo_id": "modelo_registro:xcviii:corais:1",
+              "exemplar_sintetico": "SIM-XCVIII-CORAIS-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Etiqueta de maquete é usada para justificar retirada de coral vivo.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:corais:1:2",
+              "modelo_id": "modelo_registro:xcviii:corais:1",
+              "exemplar_sintetico": "SIM-XCVIII-CORAIS-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:corais:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Manter peça pendente ou optar por representação inerte.",
+              "evidencia_requerida": "Conferir origem e material avaliados, sem extração.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:corais:1",
+            "divergencia_candidata": "Etiqueta de maquete é usada para justificar retirada de coral vivo.",
+            "evidencia_a_buscar": "Conferir origem e material avaliados, sem extração.",
+            "alternativas": [
+              "Manter peça pendente ou optar por representação inerte.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Artistas aceitam meio e origem verificados, sem coral vivo.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:corais:2",
+          "nome": "Termo de Guarda do Contorno",
+          "categoria": "custodia",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:corais:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:corais:2",
+            "fluxo_nome": "O contorno de volta ao autor",
+            "unidade_id": "unidade:xcvii:corais:2",
+            "circuito_id": "circuito:xcvi:corais:2",
+            "recurso_id": "recurso:xcvi:corais:2",
+            "cadeia_id": "cadeia:xcv:corais:2",
+            "demanda_id": "demanda:xciv:corais:2",
+            "demanda_nome": "A moldura sem dono de mentira",
+            "modelo_id": "objeto:xcii:corais:2:1"
+          },
+          "suporte_visual_candidato": "Contorno de moldura com duas margens",
+          "campos_especificos": [
+            {
+              "nome": "autorizacao_de_exposicao",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "condicao_de_devolucao",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "autorizacao_de_exposicao": null,
+            "condicao_de_devolucao": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:corais:2:1",
+              "modelo_id": "modelo_registro:xcviii:corais:2",
+              "exemplar_sintetico": "SIM-XCVIII-CORAIS-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Intermediário registra consignação recusada como aquisição.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:corais:2:2",
+              "modelo_id": "modelo_registro:xcviii:corais:2",
+              "exemplar_sintetico": "SIM-XCVIII-CORAIS-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:corais:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Corrigir estado da consignação; devolver conforme autorização, sem declarar transferência.",
+              "evidencia_requerida": "Consultar autorização de guarda e aceite efetivo da proposta.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:corais:2",
+            "divergencia_candidata": "Intermediário registra consignação recusada como aquisição.",
+            "evidencia_a_buscar": "Consultar autorização de guarda e aceite efetivo da proposta.",
+            "alternativas": [
+              "Corrigir estado da consignação; devolver conforme autorização, sem declarar transferência.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autor aceita condições explícitas; eventual entrega só vale se ocorrer.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "continuidade": "comunidade:xcvii:mascaras",
+      "referencia_recuperacao": "comunidade:xcvi:mascaras",
+      "referencia_demandas": "comunidade:xciv:mascaras",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:mascaras:1",
+          "nome": "Sela Avesso-de-Ficha",
+          "identidade": "Humana subjugada, registradora de encomendas (proposta)",
+          "maneirismo": "Mostra a face interna dos rascunhos.",
+          "objetivo": "Reconhecer trabalho sem expor autoria protegida.",
+          "contradicao": "Subestima o poder de censura.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:mascaras:1",
+          "nome": "Mera Avesso-de-Fardo",
+          "referencia": "comunidade:xcvii:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:mascaras:1",
+          "nome": "Ema Avesso-de-Retorno",
+          "referencia": "comunidade:xcvi:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:mascaras:1",
+          "nome": "Memória das Mãos no Fardo",
+          "categoria": "memoria_trabalho",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:mascaras:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:mascaras:1",
+            "fluxo_nome": "O fardo que não apaga as mãos",
+            "unidade_id": "unidade:xcvii:mascaras:1",
+            "circuito_id": "circuito:xcvi:mascaras:1",
+            "recurso_id": "recurso:xcvi:mascaras:1",
+            "cadeia_id": "cadeia:xcv:mascaras:1",
+            "demanda_id": "demanda:xciv:mascaras:1",
+            "demanda_nome": "Um assento que paga as mãos",
+            "modelo_id": "objeto:xcii:mascaras:1:1"
+          },
+          "suporte_visual_candidato": "Faixas de costura com autoria opcional reservada",
+          "campos_especificos": [
+            {
+              "nome": "trabalho_declarado",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "credito_autorizado",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "trabalho_declarado": null,
+            "credito_autorizado": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:mascaras:1:1",
+              "modelo_id": "modelo_registro:xcviii:mascaras:1",
+              "exemplar_sintetico": "SIM-XCVIII-MASCARAS-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Patrono apaga preparação têxtil da relação de serviços.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:mascaras:1:2",
+              "modelo_id": "modelo_registro:xcviii:mascaras:1",
+              "exemplar_sintetico": "SIM-XCVIII-MASCARAS-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:mascaras:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Registrar trabalho demonstrado e divergência de remuneração; proteger identidades.",
+              "evidencia_requerida": "Comparar relatos e condições de trabalho autorizados.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:mascaras:1",
+            "divergencia_candidata": "Patrono apaga preparação têxtil da relação de serviços.",
+            "evidencia_a_buscar": "Comparar relatos e condições de trabalho autorizados.",
+            "alternativas": [
+              "Registrar trabalho demonstrado e divergência de remuneração; proteger identidades.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Condições aceitas livremente pelas trabalhadoras; execução verificada se iniciada.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:mascaras:2",
+          "nome": "Ficha do Bastidor Pendente",
+          "categoria": "condicao",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:mascaras:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:mascaras:2",
+            "fluxo_nome": "O bastidor de retorno pendente",
+            "unidade_id": "unidade:xcvii:mascaras:2",
+            "circuito_id": "circuito:xcvi:mascaras:2",
+            "recurso_id": "recurso:xcvi:mascaras:2",
+            "cadeia_id": "cadeia:xcv:mascaras:2",
+            "demanda_id": "demanda:xciv:mascaras:2",
+            "demanda_nome": "O bastidor antes do baile",
+            "modelo_id": "objeto:xcii:mascaras:2:1"
+          },
+          "suporte_visual_candidato": "Cartão de emendas aparentes e marca de pendência",
+          "campos_especificos": [
+            {
+              "nome": "decisao_de_condicao",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "escopo_de_reparo",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "decisao_de_condicao": null,
+            "escopo_de_reparo": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:mascaras:2:1",
+              "modelo_id": "modelo_registro:xcviii:mascaras:2",
+              "exemplar_sintetico": "SIM-XCVIII-MASCARAS-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Peça entregue sem decisão de condição é marcada como liberada.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:mascaras:2:2",
+              "modelo_id": "modelo_registro:xcviii:mascaras:2",
+              "exemplar_sintetico": "SIM-XCVIII-MASCARAS-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:mascaras:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Manter pendente até decisão verificável; recibo não libera.",
+              "evidencia_requerida": "Consultar avaliação competente e identificação do componente.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:mascaras:2",
+            "divergencia_candidata": "Peça entregue sem decisão de condição é marcada como liberada.",
+            "evidencia_a_buscar": "Consultar avaliação competente e identificação do componente.",
+            "alternativas": [
+              "Manter pendente até decisão verificável; recibo não libera.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Responsáveis confirmam reparo avaliado ou alternativa compatível.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "Thargrid",
+      "povos_propostos": "Gigantes do fogo e anões metalúrgicos propostos, trabalhadores de outras linhagens",
+      "continuidade": "comunidade:xcvii:forjas",
+      "referencia_recuperacao": "comunidade:xcvi:forjas",
+      "referencia_demandas": "comunidade:xciv:forjas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:forjas:1",
+          "nome": "Runa Cinza-de-Ficha",
+          "identidade": "Anã registradora de condições (proposta)",
+          "maneirismo": "Anota lacunas antes de resultados.",
+          "objetivo": "Evitar que uma lista autorize uso por si.",
+          "contradicao": "Revisa registros até atrasar decisões.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:forjas:1",
+          "nome": "Dorn Cinza-de-Guarda",
+          "referencia": "comunidade:xcvii:forjas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:forjas:1",
+          "nome": "Borin Cinza-de-Triagem",
+          "referencia": "comunidade:xcvi:forjas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:forjas:1",
+          "nome": "Registro do Suporte Ainda Não Liberado",
+          "categoria": "condicao",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:forjas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:forjas:1",
+            "fluxo_nome": "O suporte em espera de avaliação",
+            "unidade_id": "unidade:xcvii:forjas:1",
+            "circuito_id": "circuito:xcvi:forjas:1",
+            "recurso_id": "recurso:xcvi:forjas:1",
+            "cadeia_id": "cadeia:xcv:forjas:1",
+            "demanda_id": "demanda:xciv:forjas:1",
+            "demanda_nome": "O suporte que espera",
+            "modelo_id": "objeto:xcii:forjas:1:2"
+          },
+          "suporte_visual_candidato": "Quadro de estados com margem para evidência",
+          "campos_especificos": [
+            {
+              "nome": "parecer_de_condicao",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "finalidade_avaliada",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "parecer_de_condicao": null,
+            "finalidade_avaliada": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:forjas:1:1",
+              "modelo_id": "modelo_registro:xcviii:forjas:1",
+              "exemplar_sintetico": "SIM-XCVIII-FORJAS-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Suporte pendente aparece como pronto após movimentação.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:forjas:1:2",
+              "modelo_id": "modelo_registro:xcviii:forjas:1",
+              "exemplar_sintetico": "SIM-XCVIII-FORJAS-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:forjas:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Manter restrição; corrigir classificação somente com avaliação documentada.",
+              "evidencia_requerida": "Conferir parecer específico e responsável competente.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:forjas:1",
+            "divergencia_candidata": "Suporte pendente aparece como pronto após movimentação.",
+            "evidencia_a_buscar": "Conferir parecer específico e responsável competente.",
+            "alternativas": [
+              "Manter restrição; corrigir classificação somente com avaliação documentada.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Responsável competente registra decisão verificável.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:forjas:2",
+          "nome": "Memória das Aprovações Não Herdadas",
+          "categoria": "versao",
+          "trilha": "informacao",
+          "registrador_candidato": "pessoa:xcviii:forjas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:forjas:2",
+            "fluxo_nome": "O quadro que chega sem aprovação falsa",
+            "unidade_id": "unidade:xcvii:forjas:2",
+            "circuito_id": "circuito:xcvi:forjas:2",
+            "recurso_id": "recurso:xcvi:forjas:2",
+            "cadeia_id": "cadeia:xcv:forjas:2",
+            "demanda_id": "demanda:xciv:forjas:2",
+            "demanda_nome": "O quadro que diz ainda não",
+            "modelo_id": "objeto:xcii:forjas:1:1"
+          },
+          "suporte_visual_candidato": "Campos paralelos de estado e evidência",
+          "campos_especificos": [
+            {
+              "nome": "versao_do_quadro",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "referencia_da_decisao",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "versao_do_quadro": null,
+            "referencia_da_decisao": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:forjas:2:1",
+              "modelo_id": "modelo_registro:xcviii:forjas:2",
+              "exemplar_sintetico": "SIM-XCVIII-FORJAS-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma revisão gráfica muda pendência para aprovação.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:forjas:2:2",
+              "modelo_id": "modelo_registro:xcviii:forjas:2",
+              "exemplar_sintetico": "SIM-XCVIII-FORJAS-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:forjas:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Restaurar distinção entre quadro e parecer; registrar correção.",
+              "evidencia_requerida": "Comparar versão autorizada com decisão técnica de origem.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:forjas:2",
+            "divergencia_candidata": "Uma revisão gráfica muda pendência para aprovação.",
+            "evidencia_a_buscar": "Comparar versão autorizada com decisão técnica de origem.",
+            "alternativas": [
+              "Restaurar distinção entre quadro e parecer; registrar correção.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Equipe distingue estado de evidência; quadro não aprova componentes.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "continuidade": "comunidade:xcvii:panela",
+      "referencia_recuperacao": "comunidade:xcvi:panela",
+      "referencia_demandas": "comunidade:xciv:panela",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:panela:1",
+          "nome": "Pira Tacho-de-Ficha",
+          "identidade": "Hobbit registradora de utensílios (proposta)",
+          "maneirismo": "Desenha pequenas colheres nas margens.",
+          "objetivo": "Evitar que hospitalidade dependa de documentos excessivos.",
+          "contradicao": "Transforma cada recibo em um causo.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:panela:1",
+          "nome": "Polo Tacho-de-Volume",
+          "referencia": "comunidade:xcvii:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:panela:1",
+          "nome": "Bela Tacho-de-Reparo",
+          "referencia": "comunidade:xcvi:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:panela:1",
+          "nome": "Relação do Banco de Duas Histórias",
+          "categoria": "inventario",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:panela:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:panela:1",
+            "fluxo_nome": "O banco que chega por partes",
+            "unidade_id": "unidade:xcvii:panela:1",
+            "circuito_id": "circuito:xcvi:panela:1",
+            "recurso_id": "recurso:xcvi:panela:1",
+            "cadeia_id": "cadeia:xcv:panela:1",
+            "demanda_id": "demanda:xciv:panela:1",
+            "demanda_nome": "O banco para uma visita diferente",
+            "modelo_id": "objeto:xcii:panela:1:1"
+          },
+          "suporte_visual_candidato": "Contornos arredondados de peças de banco",
+          "campos_especificos": [
+            {
+              "nome": "modelo_de_componente",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "compatibilidade_avaliada",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "modelo_de_componente": null,
+            "compatibilidade_avaliada": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:panela:1:1",
+              "modelo_id": "modelo_registro:xcviii:panela:1",
+              "exemplar_sintetico": "SIM-XCVIII-PANELA-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Componentes de modelos diferentes aparecem sob uma única identificação.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:panela:1:2",
+              "modelo_id": "modelo_registro:xcviii:panela:1",
+              "exemplar_sintetico": "SIM-XCVIII-PANELA-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:panela:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Separar grupos incompatíveis; não confirmar montagem ou carga.",
+              "evidencia_requerida": "Conferir desenho autorizado e condição de cada componente.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:panela:1",
+            "divergencia_candidata": "Componentes de modelos diferentes aparecem sob uma única identificação.",
+            "evidencia_a_buscar": "Conferir desenho autorizado e condição de cada componente.",
+            "alternativas": [
+              "Separar grupos incompatíveis; não confirmar montagem ou carga.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Visitantes e anfitriões aceitam solução compatível verificada.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:panela:2",
+          "nome": "Ficha da Tigela Fora da Sopa",
+          "categoria": "condicao",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:panela:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:panela:2",
+            "fluxo_nome": "A tigela que não volta à sopa",
+            "unidade_id": "unidade:xcvii:panela:2",
+            "circuito_id": "circuito:xcvi:panela:2",
+            "recurso_id": "recurso:xcvi:panela:2",
+            "cadeia_id": "cadeia:xcv:panela:2",
+            "demanda_id": "demanda:xciv:panela:2",
+            "demanda_nome": "A tigela que voltou rachada",
+            "modelo_id": "objeto:xcii:panela:2:1"
+          },
+          "suporte_visual_candidato": "Desenho de tigela com campo de finalidade",
+          "campos_especificos": [
+            {
+              "nome": "rejeicao_para_uso",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "uso_alternativo_avaliado",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "rejeicao_para_uso": null,
+            "uso_alternativo_avaliado": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:panela:2:1",
+              "modelo_id": "modelo_registro:xcviii:panela:2",
+              "exemplar_sintetico": "SIM-XCVIII-PANELA-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Recipiente rejeitado é listado como utensílio alimentar novo.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:panela:2:2",
+              "modelo_id": "modelo_registro:xcviii:panela:2",
+              "exemplar_sintetico": "SIM-XCVIII-PANELA-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:panela:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Segregar item para uso não avaliado; não declarar higiene ou reaproveitamento.",
+              "evidencia_requerida": "Consultar decisão de condição e finalidade da avaliação.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:panela:2",
+            "divergencia_candidata": "Recipiente rejeitado é listado como utensílio alimentar novo.",
+            "evidencia_a_buscar": "Consultar decisão de condição e finalidade da avaliação.",
+            "alternativas": [
+              "Segregar item para uso não avaliado; não declarar higiene ou reaproveitamento.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Objeto compatível disponibilizado por acordo e avaliação.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "continuidade": "comunidade:xcvii:porto",
+      "referencia_recuperacao": "comunidade:xcvi:porto",
+      "referencia_demandas": "comunidade:xciv:porto",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:porto:1",
+          "nome": "Taru Casco-de-Ficha",
+          "identidade": "Tortle registrador de procedências e instrumentos (proposta)",
+          "maneirismo": "Desenha horizontes sem direção.",
+          "objetivo": "Distinguir relato, recibo e prova.",
+          "contradicao": "Confia demais em marcas bonitas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:porto:1",
+          "nome": "Mira Casco-de-Volume",
+          "referencia": "comunidade:xcvii:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:porto:1",
+          "nome": "Talo Casco-de-Retorno",
+          "referencia": "comunidade:xcvi:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:porto:1",
+          "nome": "Recibo da Balança sem Selo",
+          "categoria": "recibo",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:porto:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:porto:1",
+            "fluxo_nome": "A balança sem certificado de viagem",
+            "unidade_id": "unidade:xcvii:porto:1",
+            "circuito_id": "circuito:xcvi:porto:1",
+            "recurso_id": "recurso:xcvi:porto:1",
+            "cadeia_id": "cadeia:xcv:porto:1",
+            "demanda_id": "demanda:xciv:porto:1",
+            "demanda_nome": "A balança de duas versões",
+            "modelo_id": "objeto:xcii:porto:2:1"
+          },
+          "suporte_visual_candidato": "Dois pratos desenhados com campos de recepção",
+          "campos_especificos": [
+            {
+              "nome": "referencia_de_avaliacao",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "limite_do_recebimento",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "referencia_de_avaliacao": null,
+            "limite_do_recebimento": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:porto:1:1",
+              "modelo_id": "modelo_registro:xcviii:porto:1",
+              "exemplar_sintetico": "SIM-XCVIII-PORTO-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Recebimento é apresentado como certificado de calibração.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:porto:1:2",
+              "modelo_id": "modelo_registro:xcviii:porto:1",
+              "exemplar_sintetico": "SIM-XCVIII-PORTO-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:porto:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Registrar guarda e condição observada, não validar medição.",
+              "evidencia_requerida": "Conferir parecer e escopo do recebimento separadamente.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:porto:1",
+            "divergencia_candidata": "Recebimento é apresentado como certificado de calibração.",
+            "evidencia_a_buscar": "Conferir parecer e escopo do recebimento separadamente.",
+            "alternativas": [
+              "Registrar guarda e condição observada, não validar medição.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Método e medida verificados ou negociação independe deles.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:porto:2",
+          "nome": "Caderno do Naufrágio Não Provado",
+          "categoria": "proveniencia",
+          "trilha": "informacao",
+          "registrador_candidato": "pessoa:xcviii:porto:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:porto:2",
+            "fluxo_nome": "O relato que não vira mapa",
+            "unidade_id": "unidade:xcvii:porto:2",
+            "circuito_id": "circuito:xcvi:porto:2",
+            "recurso_id": "recurso:xcvi:porto:2",
+            "cadeia_id": "cadeia:xcv:porto:2",
+            "demanda_id": "demanda:xciv:porto:2",
+            "demanda_nome": "A vela de origem incerta",
+            "modelo_id": "objeto:xcii:porto:2:2"
+          },
+          "suporte_visual_candidato": "Motivo de vela sem mapa ou coordenadas",
+          "campos_especificos": [
+            {
+              "nome": "alegacao_de_origem",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "evidencia_autorizada",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "alegacao_de_origem": null,
+            "evidencia_autorizada": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:porto:2:1",
+              "modelo_id": "modelo_registro:xcviii:porto:2",
+              "exemplar_sintetico": "SIM-XCVIII-PORTO-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma narrativa de naufrágio aparece como procedência comprovada.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:porto:2:2",
+              "modelo_id": "modelo_registro:xcviii:porto:2",
+              "exemplar_sintetico": "SIM-XCVIII-PORTO-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:porto:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Reclassificar relato como não verificado; preservar informação privada.",
+              "evidencia_requerida": "Comparar evidência autorizada com alegação e lacunas.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:porto:2",
+            "divergencia_candidata": "Uma narrativa de naufrágio aparece como procedência comprovada.",
+            "evidencia_a_buscar": "Comparar evidência autorizada com alegação e lacunas.",
+            "alternativas": [
+              "Reclassificar relato como não verificado; preservar informação privada.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Declaração distingue alegação, evidência e lacuna, sem revelar rota.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "continuidade": "comunidade:xcvii:pupilas",
+      "referencia_recuperacao": "comunidade:xcvi:pupilas",
+      "referencia_demandas": "comunidade:xciv:pupilas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:pupilas:1",
+          "nome": "Grell Olho-de-Ficha",
+          "identidade": "Kuo-Toa registrador de imagens (proposta)",
+          "maneirismo": "Desenha pupilas em direções divergentes.",
+          "objetivo": "Separar ordem de volumes de hierarquia religiosa.",
+          "contradicao": "Debate cada símbolo de identificação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:pupilas:1",
+          "nome": "Grak Olho-de-Volume",
+          "referencia": "comunidade:xcvii:pupilas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:pupilas:1",
+          "nome": "Kirr Olho-de-Retorno",
+          "referencia": "comunidade:xcvi:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:pupilas:1",
+          "nome": "Relação das Pupilas sem Trono",
+          "categoria": "inventario",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:pupilas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:pupilas:1",
+            "fluxo_nome": "A mesa que chega sem lado sagrado",
+            "unidade_id": "unidade:xcvii:pupilas:1",
+            "circuito_id": "circuito:xcvi:pupilas:1",
+            "recurso_id": "recurso:xcvi:pupilas:1",
+            "cadeia_id": "cadeia:xcv:pupilas:1",
+            "demanda_id": "demanda:xciv:pupilas:1",
+            "demanda_nome": "Uma mesa sem lado certo",
+            "modelo_id": "objeto:xcii:pupilas:1:1"
+          },
+          "suporte_visual_candidato": "Olhos estilizados com eixos diferentes",
+          "campos_especificos": [
+            {
+              "nome": "motivo_do_componente",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "disposicao_consentida",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "motivo_do_componente": null,
+            "disposicao_consentida": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:pupilas:1:1",
+              "modelo_id": "modelo_registro:xcviii:pupilas:1",
+              "exemplar_sintetico": "SIM-XCVIII-PUPILAS-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Ordem da lista é interpretada como classificação de fiéis.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:pupilas:1:2",
+              "modelo_id": "modelo_registro:xcviii:pupilas:1",
+              "exemplar_sintetico": "SIM-XCVIII-PUPILAS-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:pupilas:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Corrigir interpretação e preservar liberdade de participação.",
+              "evidencia_requerida": "Consultar disposição acordada e identificação física, sem inferir crença.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:pupilas:1",
+            "divergencia_candidata": "Ordem da lista é interpretada como classificação de fiéis.",
+            "evidencia_a_buscar": "Consultar disposição acordada e identificação física, sem inferir crença.",
+            "alternativas": [
+              "Corrigir interpretação e preservar liberdade de participação.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Participantes aceitam meio avaliado, posição não implica fé.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:pupilas:2",
+          "nome": "Recibo do Chapéu sem Profecia",
+          "categoria": "recibo",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:pupilas:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:pupilas:2",
+            "fluxo_nome": "O chapéu de muitas caixas",
+            "unidade_id": "unidade:xcvii:pupilas:2",
+            "circuito_id": "circuito:xcvi:pupilas:2",
+            "recurso_id": "recurso:xcvi:pupilas:2",
+            "cadeia_id": "cadeia:xcv:pupilas:2",
+            "demanda_id": "demanda:xciv:pupilas:2",
+            "demanda_nome": "O chapéu que não responde",
+            "modelo_id": "objeto:xcii:pupilas:2:2"
+          },
+          "suporte_visual_candidato": "Contorno cômico de chapéu com margem vazia",
+          "campos_especificos": [
+            {
+              "nome": "natureza_ornamental",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "finalidade_da_apresentacao",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "natureza_ornamental": null,
+            "finalidade_da_apresentacao": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:pupilas:2:1",
+              "modelo_id": "modelo_registro:xcviii:pupilas:2",
+              "exemplar_sintetico": "SIM-XCVIII-PUPILAS-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Ornamento recebido é descrito como relíquia profética.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:pupilas:2:2",
+              "modelo_id": "modelo_registro:xcviii:pupilas:2",
+              "exemplar_sintetico": "SIM-XCVIII-PUPILAS-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:pupilas:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Registrar representação ornamental, sem efeito mágico comprovado.",
+              "evidencia_requerida": "Verificar escopo da apresentação e natureza da peça.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:pupilas:2",
+            "divergencia_candidata": "Ornamento recebido é descrito como relíquia profética.",
+            "evidencia_a_buscar": "Verificar escopo da apresentação e natureza da peça.",
+            "alternativas": [
+              "Registrar representação ornamental, sem efeito mágico comprovado.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Autor aceita representação cômica sem efeito sobrenatural confirmado.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "Garganta",
+      "povos_propostos": "Gnomos arqueólogos, humanos copistas e guardiões espirituais propostos",
+      "continuidade": "comunidade:xcvii:rasuras",
+      "referencia_recuperacao": "comunidade:xcvi:rasuras",
+      "referencia_demandas": "comunidade:xciv:rasuras",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:rasuras:1",
+          "nome": "Vira Margem-de-Ficha",
+          "identidade": "Gnoma arquivista de versões (proposta)",
+          "maneirismo": "Circula lacunas sem completá-las.",
+          "objetivo": "Conservar divergência verificável.",
+          "contradicao": "Acumula variantes de pouco interesse.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:rasuras:1",
+          "nome": "Vena Margem-de-Volume",
+          "referencia": "comunidade:xcvii:rasuras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:rasuras:1",
+          "nome": "Dori Margem-de-Retorno",
+          "referencia": "comunidade:xcvi:rasuras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:rasuras:1",
+          "nome": "Índice das Rasuras Autorizadas",
+          "categoria": "versao",
+          "trilha": "informacao",
+          "registrador_candidato": "pessoa:xcviii:rasuras:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:rasuras:1",
+            "fluxo_nome": "A rasura que chega inteira",
+            "unidade_id": "unidade:xcvii:rasuras:1",
+            "circuito_id": "circuito:xcvi:rasuras:1",
+            "recurso_id": "recurso:xcvi:rasuras:1",
+            "cadeia_id": "cadeia:xcv:rasuras:1",
+            "demanda_id": "demanda:xciv:rasuras:1",
+            "demanda_nome": "A palavra entre duas margens",
+            "modelo_id": "objeto:xcii:rasuras:2:1"
+          },
+          "suporte_visual_candidato": "Margens interrompidas e referências paralelas",
+          "campos_especificos": [
+            {
+              "nome": "versao_comparada",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "escopo_de_consulta",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "versao_comparada": null,
+            "escopo_de_consulta": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:rasuras:1:1",
+              "modelo_id": "modelo_registro:xcviii:rasuras:1",
+              "exemplar_sintetico": "SIM-XCVIII-RASURAS-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma lacuna é preenchida durante a cópia sem evidência.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:rasuras:1:2",
+              "modelo_id": "modelo_registro:xcviii:rasuras:1",
+              "exemplar_sintetico": "SIM-XCVIII-RASURAS-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:rasuras:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Criar revisão atribuída, manter lacuna se não resolvida.",
+              "evidencia_requerida": "Comparar versões autorizadas e distinguir hipótese de fonte.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:rasuras:1",
+            "divergencia_candidata": "Uma lacuna é preenchida durante a cópia sem evidência.",
+            "evidencia_a_buscar": "Comparar versões autorizadas e distinguir hipótese de fonte.",
+            "alternativas": [
+              "Criar revisão atribuída, manter lacuna se não resolvida.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Comparação distingue versões, hipóteses e lacunas sem divulgar fonte privada.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:rasuras:2",
+          "nome": "Guarda do Atril sem Manuscrito",
+          "categoria": "custodia",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:rasuras:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:rasuras:2",
+            "fluxo_nome": "Atril sem página escondida",
+            "unidade_id": "unidade:xcvii:rasuras:2",
+            "circuito_id": "circuito:xcvi:rasuras:2",
+            "recurso_id": "recurso:xcvi:rasuras:2",
+            "cadeia_id": "cadeia:xcv:rasuras:2",
+            "demanda_id": "demanda:xciv:rasuras:2",
+            "demanda_nome": "Um atril para outra leitura",
+            "modelo_id": "objeto:xcii:rasuras:1:1"
+          },
+          "suporte_visual_candidato": "Contorno de apoio inclinado e área sem texto",
+          "campos_especificos": [
+            {
+              "nome": "componente_autorizado",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "conteudo_textual_excluido",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "componente_autorizado": null,
+            "conteudo_textual_excluido": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:rasuras:2:1",
+              "modelo_id": "modelo_registro:xcviii:rasuras:2",
+              "exemplar_sintetico": "SIM-XCVIII-RASURAS-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "O apoio recebido é tratado como autorização para copiar manuscrito.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:rasuras:2:2",
+              "modelo_id": "modelo_registro:xcviii:rasuras:2",
+              "exemplar_sintetico": "SIM-XCVIII-RASURAS-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:rasuras:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Restringir conteúdo e corrigir escopo da guarda.",
+              "evidencia_requerida": "Conferir autorização de suporte e de conteúdo separadamente.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:rasuras:2",
+            "divergencia_candidata": "O apoio recebido é tratado como autorização para copiar manuscrito.",
+            "evidencia_a_buscar": "Conferir autorização de suporte e de conteúdo separadamente.",
+            "alternativas": [
+              "Restringir conteúdo e corrigir escopo da guarda.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Leitor confirma meio compatível avaliado.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xcviii:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "continuidade": "comunidade:xcvii:favor",
+      "referencia_recuperacao": "comunidade:xcvi:favor",
+      "referencia_demandas": "comunidade:xciv:favor",
+      "personagens_novos": [
+        {
+          "id": "pessoa:xcviii:favor:1",
+          "nome": "Eryn Broche-de-Ficha",
+          "identidade": "Shadow fey registradora de propostas (proposta)",
+          "maneirismo": "Deixa em branco o campo de aceitação.",
+          "objetivo": "Distinguir consulta de obrigação.",
+          "contradicao": "Ainda valoriza documentos ornamentados.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xcvii:favor:1",
+          "nome": "Neral Broche-de-Volume",
+          "referencia": "comunidade:xcvii:favor",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcvi:favor:1",
+          "nome": "Vael Broche-de-Retorno",
+          "referencia": "comunidade:xcvi:favor",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "registros": [
+        {
+          "id": "modelo_registro:xcviii:favor:1",
+          "nome": "Relação dos Assentos sem Título",
+          "categoria": "inventario",
+          "trilha": "material",
+          "registrador_candidato": "pessoa:xcviii:favor:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:favor:1",
+            "fluxo_nome": "Os assentos sem cortejo",
+            "unidade_id": "unidade:xcvii:favor:1",
+            "circuito_id": "circuito:xcvi:favor:1",
+            "recurso_id": "recurso:xcvi:favor:1",
+            "cadeia_id": "cadeia:xcv:favor:1",
+            "demanda_id": "demanda:xciv:favor:1",
+            "demanda_nome": "Dois bancos para uma conversa",
+            "modelo_id": "objeto:xcii:favor:1:1"
+          },
+          "suporte_visual_candidato": "Dois contornos equivalentes sem brasão",
+          "campos_especificos": [
+            {
+              "nome": "finalidade_do_assento",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "condicao_avaliada",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "finalidade_do_assento": null,
+            "condicao_avaliada": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:favor:1:1",
+              "modelo_id": "modelo_registro:xcviii:favor:1",
+              "exemplar_sintetico": "SIM-XCVIII-FAVOR-1",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Uma etiqueta atribui prioridade a aliados do patrono.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:favor:1:2",
+              "modelo_id": "modelo_registro:xcviii:favor:1",
+              "exemplar_sintetico": "SIM-XCVIII-FAVOR-1",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:favor:1:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Corrigir classificação; não transformar acabamento em direito de acesso.",
+              "evidencia_requerida": "Consultar necessidades e acordo de uso sem presumir cargo.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:favor:1",
+            "divergencia_candidata": "Uma etiqueta atribui prioridade a aliados do patrono.",
+            "evidencia_a_buscar": "Consultar necessidades e acordo de uso sem presumir cargo.",
+            "alternativas": [
+              "Corrigir classificação; não transformar acabamento em direito de acesso.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Condições aceitas e adequação verificada sem cargo inferido.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "modelo_registro:xcviii:favor:2",
+          "nome": "Registro da Proposta Recusada",
+          "categoria": "versao",
+          "trilha": "informacao",
+          "registrador_candidato": "pessoa:xcviii:favor:1",
+          "referencias": {
+            "fluxo_id": "fluxo:xcvii:favor:2",
+            "fluxo_nome": "A proposta que não viaja como dívida",
+            "unidade_id": "unidade:xcvii:favor:2",
+            "circuito_id": "circuito:xcvi:favor:2",
+            "recurso_id": "recurso:xcvi:favor:2",
+            "cadeia_id": "cadeia:xcv:favor:2",
+            "demanda_id": "demanda:xciv:favor:2",
+            "demanda_nome": "A proposta que pode ser recusada",
+            "modelo_id": "objeto:xcii:favor:2:1"
+          },
+          "suporte_visual_candidato": "Campos separados para consulta e escolha",
+          "campos_especificos": [
+            {
+              "nome": "estado_da_proposta",
+              "tipo": "valor_ou_referencia_condicional"
+            },
+            {
+              "nome": "aceite_explicito",
+              "tipo": "valor_ou_referencia_condicional"
+            }
+          ],
+          "formulario_em_branco": {
+            "identificador_do_exemplar": null,
+            "versao": 1,
+            "estado": "proposta",
+            "responsavel_autorizado": null,
+            "evidencia": null,
+            "limite_de_acesso": "restrito_ate_autorizacao",
+            "anterior": null,
+            "recebimento": "nao_informado",
+            "atendimento_da_demanda": "nao_avaliado",
+            "estado_da_proposta": null,
+            "aceite_explicito": null
+          },
+          "acesso_candidato": "restrito_ate_autorizacao",
+          "exemplos_sinteticos": [
+            {
+              "id": "exemplo:xcviii:favor:2:1",
+              "modelo_id": "modelo_registro:xcviii:favor:2",
+              "exemplar_sintetico": "SIM-XCVIII-FAVOR-2",
+              "versao": 1,
+              "anterior": null,
+              "estado": "divergente",
+              "observacao": "Cópia de uma proposta recusada é usada para cobrar dívida.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            },
+            {
+              "id": "exemplo:xcviii:favor:2:2",
+              "modelo_id": "modelo_registro:xcviii:favor:2",
+              "exemplar_sintetico": "SIM-XCVIII-FAVOR-2",
+              "versao": 2,
+              "anterior": "exemplo:xcviii:favor:2:1",
+              "estado": "pendente_de_conferencia",
+              "observacao": "Corrigir versão e manter recusa; nenhum débito por mera consulta.",
+              "evidencia_requerida": "Conferir estado vigente e evidência de aceitação livre.",
+              "evidencia": null,
+              "recebimento": "nao_informado",
+              "atendimento_da_demanda": "nao_avaliado",
+              "evento_real": false
+            }
+          ],
+          "investigacao": {
+            "id": "cena:xcviii:favor:2",
+            "divergencia_candidata": "Cópia de uma proposta recusada é usada para cobrar dívida.",
+            "evidencia_a_buscar": "Conferir estado vigente e evidência de aceitação livre.",
+            "alternativas": [
+              "Corrigir versão e manter recusa; nenhum débito por mera consulta.",
+              "Manter o registro em divergência e solicitar conferência autorizada.",
+              "Recusar acesso indevido e registrar apenas a pendência no escopo permitido."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "criterio_de_atendimento": "Requerente compreende alternativas e escolhe livremente.",
+          "registro_existente_confirmado": false,
+          "exemplar_confirmado": false,
+          "estoque_confirmado": false,
+          "recebimento_confirmado": false,
+          "propriedade_confirmada": false,
+          "contrato_confirmado": false,
+          "demanda_atendida": false,
+          "quantidade": null,
+          "data_do_evento": null,
+          "valor": null,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:xcviii:1",
+      "regra": "Modelo documental não é documento existente; exemplo sintético não é acontecimento."
+    },
+    {
+      "id": "principio:xcviii:2",
+      "regra": "Identificar modelo, exemplar, unidade de manuseio, registro e versão separadamente."
+    },
+    {
+      "id": "principio:xcviii:3",
+      "regra": "Registro de inventário não comprova saldo, disponibilidade ou propriedade."
+    },
+    {
+      "id": "principio:xcviii:4",
+      "regra": "Recebimento não equivale a transferência, quitação, aprovação técnica ou atendimento."
+    },
+    {
+      "id": "principio:xcviii:5",
+      "regra": "Origem alegada, evidência e conclusão são campos distintos."
+    },
+    {
+      "id": "principio:xcviii:6",
+      "regra": "Condição exige avaliação específica à finalidade; etiqueta não valida segurança."
+    },
+    {
+      "id": "principio:xcviii:7",
+      "regra": "Conservar revisão anterior no histórico autorizado, não substituir silenciosamente evidência."
+    },
+    {
+      "id": "principio:xcviii:8",
+      "regra": "Revogação de acesso exige restringir cópias e não implica apagar todo histórico legítimo."
+    },
+    {
+      "id": "principio:xcviii:9",
+      "regra": "Acesso privado não se amplia por recibo, guarda ou transporte."
+    },
+    {
+      "id": "principio:xcviii:10",
+      "regra": "Suportes e marcas são direções artísticas, não alfabetos, escrita universal ou materiais confirmados."
+    },
+    {
+      "id": "principio:xcviii:11",
+      "regra": "Não revelar refúgios, identidades protegidas ou segredos de mestre; abissais marinhos não são demônios."
+    },
+    {
+      "id": "principio:xcviii:12",
+      "regra": "Sem homologar instituições, contratos, punições, falsificações ocorridas ou mecânicas de RPG."
+    }
+  ],
+  "limites": [
+    "Nenhuma ficha, estoque, exemplar, entrega, registro histórico, escrita regional ou instituição confirmada.",
+    "Exemplos SIM-XCVIII são dados sintéticos para validação, isolados do cânone e de qualquer inventário real.",
+    "Não presumir data, quantidade, custo, validade jurídica, autoria ou segurança; nenhum evento ocorreu.",
+    "As salvaguardas de XCIV, XCVI e XCVII continuam aplicáveis. Não há implementação em motor de jogo."
+  ],
+  "proximo_recorte_sugerido": "Ciclo XCIX sugerido: O que o povo contesta — divergências de guarda, autoria, condição, prioridade e procedência; mediação, testemunhos, evidências conflitantes, reparação e consequências condicionais. Conectar registros de XCVIII às demandas sem homologar leis, tribunais, acusações, culpas, punições ou acontecimentos."
+}

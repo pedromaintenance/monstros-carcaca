@@ -204,6 +204,10 @@ O [catálogo de conservação e recuperação](docs/O_QUE_O_POVO_REAPROVEITA_CIC
 
 O [catálogo de fluxos logísticos](docs/O_QUE_O_POVO_TRANSPORTA_CICLO97.md) reúne **32 fluxos, 128 etapas, 25 retornos materiais, 7 revisões de informação, 16 novos organizadores e 32 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-transporta-ciclo97.json). 10 testes sintéticos de lógica editorial; sem rotas, capacidade, veículos, estoques, entregas ou operações confirmadas.
 
+## Ciclo XCVIII — O que o povo registra
+
+O [catálogo de modelos documentais](docs/O_QUE_O_POVO_REGISTRA_CICLO98.md) reúne **32 modelos, 64 versões sintéticas, 32 investigações, 16 novos registradores e 32 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-registra-ciclo98.json). 16 testes de lógica de conferência e revisão; sem documentos históricos, estoques, transações, entregas ou eventos confirmados.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
