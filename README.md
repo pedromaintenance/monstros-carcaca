@@ -192,6 +192,10 @@ O [catálogo de comércio e trabalho](docs/O_QUE_O_POVO_VENDE_CICLO93.md) reúne
 
 O [manual de demandas e missões](docs/O_QUE_O_POVO_PRECISA_CICLO94.md) reúne **32 demandas em 16 comunidades, 16 solicitantes inéditos, 32 retomados e 96 caminhos de ação**. [Dados estruturados](data/propostas/o-que-o-povo-precisa-ciclo94.json). Cada demanda possui oferta relacionada, alternativa de compra ou não comercial, critério verificável e desfechos parciais ou em aberto; sem pedidos, escassez, preços, entregas ou missões confirmados.
 
+## Ciclo XCV — O que o povo transforma
+
+O [catálogo de cadeias produtivas](docs/O_QUE_O_POVO_TRANSFORMA_CICLO95.md) reúne **32 cadeias, 96 etapas, 64 dependências, 64 intermediários, 16 novos especialistas e 48 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-transforma-ciclo95.json). Vincula demandas de XCIV, ofertas de XCIII e modelos de XCII; inclui gargalos, substituições e reaproveitamento. Sem receitas executáveis, produção, estoque ou liberação técnica confirmados.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
