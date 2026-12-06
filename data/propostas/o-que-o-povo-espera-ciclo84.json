@@ -1,0 +1,1913 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo84:o-que-o-povo-espera",
+  "titulo": "Ciclo LXXXIV — O que o povo espera",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Contrapontos culturais ao medo: coragem, certeza, fé e esperança como escolhas e práticas situadas, sem estabelecer eficácia sobrenatural ou revelar segredos de mestre.",
+  "fontes": [
+    "data/propostas/o-que-o-povo-teme-ciclo83.json",
+    "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+    "data/worldbuilding/cosmologia-primordial-kindau-ubiaca-v0.3.1.json"
+  ],
+  "fonte_reservada_ao_mestre": "data/worldbuilding/cosmologia-primordial-kindau-ubiaca-v0.3.1.json",
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "assentamentos_novos": 0,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 16,
+    "tradicoes_candidatas": 32,
+    "ditos_candidatos": 32,
+    "cenas_nao_ocorridas": 32,
+    "alternativas_de_acao": 96,
+    "referencias_lendas": 32,
+    "referencias_objetos": 8,
+    "categorias": 5,
+    "eixos": 4,
+    "principios": 12,
+    "perguntas_operacionais": 8,
+    "efeitos_magicos_homologados": 0,
+    "viagens_confirmadas": 0,
+    "segredos_revelados": 0
+  },
+  "categorias": [
+    {
+      "id": "amuleto",
+      "descricao": "Objeto ou motivo pessoal de lembrança ou proteção acreditada; sem eficácia comprovada."
+    },
+    {
+      "id": "voto",
+      "descricao": "Compromisso pessoal revisável, não obrigação jurídica ou religiosa."
+    },
+    {
+      "id": "gesto",
+      "descricao": "Prática cotidiana de cuidado, escolha, coragem ou fé."
+    },
+    {
+      "id": "projeto_futuro",
+      "descricao": "Desejo ou plano condicional; não obra, instituição ou recurso confirmado."
+    },
+    {
+      "id": "peregrinacao",
+      "descricao": "Intenção de visita significativa, sem rota, destino ou jornada confirmados."
+    }
+  ],
+  "eixos_editoriais": [
+    {
+      "id": "coragem",
+      "descricao": "Agir apesar do medo, sem confundir coragem com risco obrigatório."
+    },
+    {
+      "id": "certeza",
+      "descricao": "Buscar confirmação e reconhecer limites do conhecimento."
+    },
+    {
+      "id": "fe",
+      "descricao": "Confiança, devoção ou compromisso escolhido, sem imposição nem eficácia mágica presumida."
+    },
+    {
+      "id": "esperanca",
+      "descricao": "Imaginar futuros possíveis e cultivar meios para realizá-los."
+    }
+  ],
+  "contagem_por_categoria": {
+    "amuleto": 10,
+    "voto": 6,
+    "gesto": 7,
+    "projeto_futuro": 6,
+    "peregrinacao": 3
+  },
+  "contagem_por_eixo": {
+    "coragem": 8,
+    "certeza": 2,
+    "fe": 5,
+    "esperanca": 17
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxxiv:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "continuidade": "comunidade:lxxxiii:gemas",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:gemas:1",
+          "nome": "Tilda Faceta-de-Aurora",
+          "identidade": "Svirfneblin candidata, artesã de lembranças",
+          "maneirismo": "Dá nomes alegres a formas irregulares.",
+          "objetivo": "Ajudar Vessi a encontrar companhia quando desejar.",
+          "contradicao": "Quer consolar até quem prefere silêncio.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:gemas:1",
+          "nome": "Vessi Conta-de-Eco",
+          "referencia": "comunidade:lxxxiii:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:gemas:1",
+          "nome": "A Pedra da Segunda Pergunta",
+          "categoria": "amuleto",
+          "eixo": "certeza",
+          "dito_candidato": "Uma resposta não dispensa a pergunta.",
+          "pratica_candidata": "Escolher um pequeno objeto fosco para lembrar de conferir o que se ouviu antes de reagir. Pode ser oferecido a um companheiro.",
+          "simbolo_ou_material_candidato": "Broche da Gema Feia como inspiração, sem necessidade de gema real.",
+          "referencia_lenda": "lenda:lxxxiii:gemas:1",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:gemas:1",
+            "nome": "Broche da Gema Feia"
+          },
+          "pessoa_referencia": "pessoa:lxxxiv:gemas:1",
+          "dependencias": "Suporte inerte autorizado, escolha do portador.",
+          "tensao": "Alguns confundem lembrança com proteção contra qualquer voz.",
+          "gancho": {
+            "id": "cena:lxxxiv:gemas:1",
+            "abertura": "Vessi pede companhia para examinar um relato de eco; Tilda propõe levar um símbolo de prudência.",
+            "alternativas": [
+              "Acompanhar sem revelar passagens",
+              "propor registro independente",
+              "recusar investigação sem desqualificar o medo"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:gemas:2",
+          "nome": "O Museu das Noites Bonitas",
+          "categoria": "projeto_futuro",
+          "eixo": "esperanca",
+          "dito_candidato": "A noite também merece coisas belas.",
+          "pratica_candidata": "Sonhar com uma coleção de desenhos de lugares imaginários, incluindo aqueles que visitantes desejariam conhecer um dia.",
+          "simbolo_ou_material_candidato": "Desenhos ou descrições de paisagens fictícias.",
+          "referencia_lenda": "lenda:lxxxiii:gemas:2",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:gemas:2",
+            "nome": "Tabuleta dos Caminhos Inventados"
+          },
+          "pessoa_referencia": "pessoa:lxxxiv:gemas:1",
+          "dependencias": "Tempo, suporte e autorização de exposição.",
+          "tensao": "Um colecionador quer transformar os desenhos em mapa.",
+          "gancho": {
+            "id": "cena:lxxxiv:gemas:2",
+            "abertura": "Tilda pede ao grupo uma paisagem que não precise existir.",
+            "alternativas": [
+              "Criar uma imagem fictícia",
+              "contribuir com um título",
+              "guardar a ideia para depois"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:chama",
+      "nome": "O Refúgio da Chama Apagada",
+      "setor": "Garganta",
+      "continuidade": "comunidade:lxxxiii:chama",
+      "povos_propostos": "Humanos que abandonaram o culto de Yolskaariin, meio-demônios e famílias goblins propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:chama:1",
+          "nome": "Mara Pavio-de-Aurora",
+          "identidade": "Goblin candidata, compositora amadora",
+          "maneirismo": "Muda o refrão quando alguém pede.",
+          "objetivo": "Cantar com Orel sem exigir que ele explique o passado.",
+          "contradicao": "Tem dificuldade de ouvir canções de que discorda.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:chama:1",
+          "nome": "Orel Cinza-de-Boca",
+          "referencia": "comunidade:lxxxiii:chama",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:chama:1",
+          "nome": "A Canção que Escolhemos Hoje",
+          "categoria": "gesto",
+          "eixo": "coragem",
+          "dito_candidato": "Minha voz é minha, mesmo quando treme.",
+          "pratica_candidata": "Cantar, recitar ou ouvir um verso escolhido para uma ocasião, religioso ou secular, sem obrigação de repetir a letra de ninguém.",
+          "simbolo_ou_material_candidato": "Verso pessoal por meio escolhido.",
+          "referencia_lenda": "lenda:lxxxiii:chama:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:chama:1",
+          "dependencias": "Consentimento e ambiente apropriado; não criar liturgia obrigatória.",
+          "tensao": "Uma pessoa interpreta toda canção antiga como submissão.",
+          "gancho": {
+            "id": "cena:lxxxiv:chama:1",
+            "abertura": "Orel quer compartilhar um verso sem precisar defender sua biografia.",
+            "alternativas": [
+              "Ouvir",
+              "compor outro verso",
+              "respeitar quem prefere não participar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:chama:2",
+          "nome": "O Voto do Nome Livre",
+          "categoria": "voto",
+          "eixo": "esperanca",
+          "dito_candidato": "Amanhã posso escolher como me chamar.",
+          "pratica_candidata": "Promessa pessoal de respeitar o nome que outra pessoa deseja usar; pode ser feita em silêncio, sem testemunha.",
+          "simbolo_ou_material_candidato": "Palavra ou marca fictícia de livre escolha.",
+          "referencia_lenda": "lenda:lxxxiii:chama:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:chama:1",
+          "dependencias": "Privacidade e possibilidade de revogar promessa.",
+          "tensao": "Um anfitrião tenta exigir nomes anteriores como prova de sinceridade.",
+          "gancho": {
+            "id": "cena:lxxxiv:chama:2",
+            "abertura": "Mara deseja dedicar uma composição a Orel sem identificar seu passado.",
+            "alternativas": [
+              "Consultar o nome autorizado",
+              "dedicar anonimamente",
+              "não publicar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "continuidade": "comunidade:lxxxiii:toldas",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:toldas:1",
+          "nome": "Lina Retalho-de-Amanhã",
+          "identidade": "Humana candidata, desenhista de lembranças",
+          "maneirismo": "Deixa uma margem larga para ideias futuras.",
+          "objetivo": "Inventar um painel dedicado a alegrias ainda possíveis.",
+          "contradicao": "Promete projetos sem conferir tempo e material.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:toldas:1",
+          "nome": "Deni Retalho-de-Noite",
+          "referencia": "comunidade:lxxxiii:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:toldas:1",
+          "nome": "O Retalho do Próximo Dia",
+          "categoria": "amuleto",
+          "eixo": "esperanca",
+          "dito_candidato": "Nem todo espaço vazio pertence à perda.",
+          "pratica_candidata": "Escolher um motivo pequeno que represente algo desejado para o futuro, sem precisar narrar o passado.",
+          "simbolo_ou_material_candidato": "Motivo de tecido ou desenho, inspirado no Painel do Espaço em Branco.",
+          "referencia_lenda": "lenda:lxxxiii:toldas:1",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:toldas:1",
+            "nome": "Painel do Espaço em Branco"
+          },
+          "pessoa_referencia": "pessoa:lxxxiv:toldas:1",
+          "dependencias": "Material autorizado; não confirmar produção ou colheita.",
+          "tensao": "Uma autoridade quer interpretar desejos como previsão de safra.",
+          "gancho": {
+            "id": "cena:lxxxiv:toldas:1",
+            "abertura": "Deni e Lina convidam o grupo a inventar um símbolo de futuro.",
+            "alternativas": [
+              "Desenhar",
+              "descrever oralmente",
+              "deixar a margem vazia"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:toldas:2",
+          "nome": "A Festa que Ainda Vamos Inventar",
+          "categoria": "projeto_futuro",
+          "eixo": "esperanca",
+          "dito_candidato": "Primeiro a vontade, depois o que houver.",
+          "pratica_candidata": "Planejar uma celebração adaptável: histórias, jogos, alimento somente se disponível, e nenhum dever de contribuir.",
+          "simbolo_ou_material_candidato": "Lista de ideias, não calendário ou reserva.",
+          "referencia_lenda": "lenda:lxxxiii:toldas:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:toldas:1",
+          "dependencias": "Acordar trabalho, recursos e possibilidade de recusa.",
+          "tensao": "Famílias mais ricas querem determinar o formato da festa.",
+          "gancho": {
+            "id": "cena:lxxxiv:toldas:2",
+            "abertura": "Lina pergunta o que faria os convidados felizes mesmo sem banquete.",
+            "alternativas": [
+              "Propor brincadeira",
+              "rever recursos",
+              "reduzir o plano sem cancelar a alegria"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:cumbucas",
+      "nome": "Conselho das Sete Cumbucas",
+      "setor": "Caatinga",
+      "continuidade": "comunidade:lxxxiii:cumbucas",
+      "povos_propostos": "Orcs de clãs distintos, goblins oleiros e famílias humanas exiladas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:cumbucas:1",
+          "nome": "Ugra Caco-de-Sol",
+          "identidade": "Orc candidata, inventora de presentes",
+          "maneirismo": "Pergunta antes de entregar uma lembrança.",
+          "objetivo": "Oferecer um gesto que não cobre lealdade.",
+          "contradicao": "Fica magoada quando presentes são recusados.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:cumbucas:1",
+          "nome": "Ragra Caco-de-Sombra",
+          "referencia": "comunidade:lxxxiii:cumbucas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:cumbucas:1",
+          "nome": "A Tigela do Lugar Livre",
+          "categoria": "gesto",
+          "eixo": "esperanca",
+          "dito_candidato": "Quem ainda não chegou não precisa dever nada.",
+          "pratica_candidata": "Reservar simbolicamente espaço para companhia escolhida, sem prometer comida ou pressupor que alguém está ausente.",
+          "simbolo_ou_material_candidato": "Tigela candidata ou desenho de uma tigela.",
+          "referencia_lenda": "lenda:lxxxiii:cumbucas:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:cumbucas:1",
+          "dependencias": "Provisões e espaço somente se estabelecidos.",
+          "tensao": "Um líder quer usar a oferta para obter juramento.",
+          "gancho": {
+            "id": "cena:lxxxiv:cumbucas:1",
+            "abertura": "Ragra pergunta se uma pessoa de clã rival pode sentar-se com os demais.",
+            "alternativas": [
+              "Oferecer companhia",
+              "consultar recursos",
+              "aceitar recusa sem declarar trégua"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:cumbucas:2",
+          "nome": "A Promessa da Mão Aberta",
+          "categoria": "voto",
+          "eixo": "coragem",
+          "dito_candidato": "Mão aberta não é mão que entrega tudo.",
+          "pratica_candidata": "Comprometer-se a não exigir gratidão ou fidelidade por um presente; reconhecer limites de ajuda.",
+          "simbolo_ou_material_candidato": "Gesto ou frase pessoal, não código universal.",
+          "referencia_lenda": "lenda:lxxxiii:cumbucas:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:cumbucas:1",
+          "dependencias": "Consentimento e recursos realmente disponíveis.",
+          "tensao": "Ugra confunde recusa de presente com rejeição pessoal.",
+          "gancho": {
+            "id": "cena:lxxxiv:cumbucas:2",
+            "abertura": "Um convidado rejeita lembrança proposta por Ugra.",
+            "alternativas": [
+              "Conversar sobre preferências",
+              "retirar oferta",
+              "combinar outra forma de convivência"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "continuidade": "comunidade:lxxxiii:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:panela:1",
+          "nome": "Mina Tampa-de-Aurora",
+          "identidade": "Hobbit candidata, contadora de finais felizes",
+          "maneirismo": "Oferece dois finais e deixa o ouvinte escolher.",
+          "objetivo": "Fazer Pota rir de uma história assustadora.",
+          "contradicao": "Insiste em finais alegres quando alguém prefere ambiguidade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:panela:1",
+          "nome": "Pota Sussurro-de-Tampa",
+          "referencia": "comunidade:lxxxiii:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:panela:1",
+          "nome": "A Colher do Novo Final",
+          "categoria": "amuleto",
+          "eixo": "esperanca",
+          "dito_candidato": "Um fim perdido não é o fim de todos os causos.",
+          "pratica_candidata": "Imaginar uma pequena colher decorativa que lembre o direito de recomeçar uma história ou escolher outro final.",
+          "simbolo_ou_material_candidato": "Madeira inerte ou desenho de colher, sem uso alimentar presumido.",
+          "referencia_lenda": "lenda:lxxxiii:panela:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:panela:1",
+          "dependencias": "Material autorizado; nenhuma propriedade especial.",
+          "tensao": "Um anfitrião exige que todo conto termine bem.",
+          "gancho": {
+            "id": "cena:lxxxiv:panela:1",
+            "abertura": "Pota desafia Mina a terminar uma história de horror sem eliminar o medo.",
+            "alternativas": [
+              "Inventar final agridoce",
+              "escolher final cômico",
+              "deixar final aberto"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:panela:2",
+          "nome": "O Dia em que Não Recebemos Ninguém",
+          "categoria": "gesto",
+          "eixo": "coragem",
+          "dito_candidato": "A casa também pertence a quem a abre.",
+          "pratica_candidata": "Reconhecer que anfitriões podem escolher um período de descanso sem dívida com visitantes.",
+          "simbolo_ou_material_candidato": "Pequeno sinal pessoal ou conversa, não código local estabelecido.",
+          "referencia_lenda": "lenda:lxxxiii:panela:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:panela:1",
+          "dependencias": "Possibilidade de repouso e alternativas de acolhimento a verificar.",
+          "tensao": "Um hóspede acredita que recusar visita seja desonra.",
+          "gancho": {
+            "id": "cena:lxxxiv:panela:2",
+            "abertura": "Mina oferece contar histórias para que anfitriões possam descansar, se desejarem.",
+            "alternativas": [
+              "Aceitar ajuda",
+              "combinar repouso",
+              "simplesmente encerrar o encontro"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "continuidade": "comunidade:lxxxiii:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:porto:1",
+          "nome": "Ravi Vela-de-Ânimo",
+          "identidade": "Tabaxi candidato, desenhista de lembranças marítimas",
+          "maneirismo": "Diz adeus sem prometer data de retorno.",
+          "objetivo": "Criar lembranças que não prometam viagens seguras.",
+          "contradicao": "Confunde esperança de reencontro com certeza.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:porto:1",
+          "nome": "Mavo Bandeira-de-Bruma",
+          "referencia": "comunidade:lxxxiii:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:porto:1",
+          "nome": "O Pano do Reencontro",
+          "categoria": "amuleto",
+          "eixo": "fe",
+          "dito_candidato": "Posso desejar que voltes sem saber quando.",
+          "pratica_candidata": "Conceber pequena faixa pessoal que expresse esperança de reencontro, sem bandeira militar, previsão ou promessa de salvação.",
+          "simbolo_ou_material_candidato": "Tecido inerte ou desenho de vela.",
+          "referencia_lenda": "lenda:lxxxiii:porto:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:porto:1",
+          "dependencias": "Origem e uso autorizados; nenhuma embarcação presumida.",
+          "tensao": "Um comerciante afirma que a faixa garante retorno.",
+          "gancho": {
+            "id": "cena:lxxxiv:porto:1",
+            "abertura": "Mavo ouve uma promessa milagrosa de travessia.",
+            "alternativas": [
+              "Distinguir desejo de garantia",
+              "oferecer lembrança sem promessa",
+              "recusar a compra"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:porto:2",
+          "nome": "A Visita que Não Precisa de Mar",
+          "categoria": "peregrinacao",
+          "eixo": "esperanca",
+          "dito_candidato": "A distância não decide o valor do encontro.",
+          "pratica_candidata": "Idealizar uma visita a alguém importante; se deslocamento não for possível, compor relato ou presente autorizado em seu lugar.",
+          "simbolo_ou_material_candidato": "Esboço de mensagem ou objeto sentimental.",
+          "referencia_lenda": "lenda:lxxxiii:porto:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:porto:1",
+          "dependencias": "Trajeto, meios, ambiente e recepção precisam ser estabelecidos pela mesa.",
+          "tensao": "Ravi quer partir antes de conhecer as condições.",
+          "gancho": {
+            "id": "cena:lxxxiv:porto:2",
+            "abertura": "Ravi pede companhia para preparar uma visita ainda sem destino confirmado.",
+            "alternativas": [
+              "Investigar viabilidade",
+              "propor alternativa simbólica",
+              "adiar sem transformar desejo em fracasso"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "continuidade": "comunidade:lxxxiii:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:mascaras:1",
+          "nome": "Dalia Ponto-de-Aurora",
+          "identidade": "Humana candidata, costureira subjugada",
+          "maneirismo": "Imagina uma cor para cada desejo.",
+          "objetivo": "Criar um adorno que não precise ser aprovado por patrono.",
+          "contradicao": "Às vezes promete a outras trabalhadoras liberdade que não controla.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:mascaras:1",
+          "nome": "Neris Agulha-de-Névoa",
+          "referencia": "comunidade:lxxxiii:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:mascaras:1",
+          "nome": "A Bainha do Meu Amanhã",
+          "categoria": "amuleto",
+          "eixo": "esperanca",
+          "dito_candidato": "O que sonho não pertence a quem encomenda.",
+          "pratica_candidata": "Conceber pequeno motivo pessoal em desenho ou acabamento de traje, reservado à autora se ela desejar.",
+          "simbolo_ou_material_candidato": "Bainha de Assinatura Oculta como inspiração, sem identificação compulsória.",
+          "referencia_lenda": "lenda:lxxxiii:mascaras:1",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:mascaras:2",
+            "nome": "Bainha de Assinatura Oculta"
+          },
+          "pessoa_referencia": "pessoa:lxxxiv:mascaras:1",
+          "dependencias": "Material, tempo, privacidade e risco sob coerção a verificar.",
+          "tensao": "Um patrono reivindica até a criação pessoal.",
+          "gancho": {
+            "id": "cena:lxxxiv:mascaras:1",
+            "abertura": "Neris quer ajudar Dalia a escolher um motivo que não revele sua identidade.",
+            "alternativas": [
+              "Criar desenho privado",
+              "escolher forma não identificável",
+              "adiar se a exposição for perigosa"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:mascaras:2",
+          "nome": "O Voto de Não Entregar o Nome",
+          "categoria": "voto",
+          "eixo": "coragem",
+          "dito_candidato": "Minha gratidão não compra a vida de outra pessoa.",
+          "pratica_candidata": "Promessa individual de não divulgar autoria ou identidade protegida sem autorização; não pressupõe capacidade de enfrentar retaliação.",
+          "simbolo_ou_material_candidato": "Frase privada ou intenção não registrada.",
+          "referencia_lenda": "lenda:lxxxiii:mascaras:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:mascaras:1",
+          "dependencias": "Avaliar coerção e alternativas reais, sem exigir sacrifício.",
+          "tensao": "Uma autoridade tenta tornar o voto prova pública de lealdade.",
+          "gancho": {
+            "id": "cena:lxxxiv:mascaras:2",
+            "abertura": "Uma colega pede que Dalia não divulgue seu desenho.",
+            "alternativas": [
+              "Respeitar sigilo",
+              "negociar forma anônima",
+              "não exigir declaração pública"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "continuidade": "comunidade:lxxxiii:velorio",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:velorio:1",
+          "nome": "Orin Fivela-de-Primavera",
+          "identidade": "Morto-vivo consciente candidato, inventor de projetos",
+          "maneirismo": "Nomeia algo que gostaria de criar antes de falar do passado.",
+          "objetivo": "Escrever uma lista de coisas novas que deseja experimentar.",
+          "contradicao": "Impacienta-se com quem prefere recordar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:velorio:1",
+          "nome": "Tavia Véu-de-Intervalo",
+          "referencia": "comunidade:lxxxiii:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:velorio:1",
+          "nome": "A Fivela do Primeiro Desejo",
+          "categoria": "amuleto",
+          "eixo": "esperanca",
+          "dito_candidato": "Ainda posso gostar de algo pela primeira vez.",
+          "pratica_candidata": "Escolher adorno ou representação que lembre um interesse atual, sem pretensão de alterar corpo, idade ou condição vital.",
+          "simbolo_ou_material_candidato": "Fivela do Dia Seguinte como inspiração.",
+          "referencia_lenda": "lenda:lxxxiii:velorio:1",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:velorio:1",
+            "nome": "Fivela do Dia Seguinte"
+          },
+          "pessoa_referencia": "pessoa:lxxxiv:velorio:1",
+          "dependencias": "Compatibilidade, vontade e material em aberto.",
+          "tensao": "Parentes interpretam novidade como abandono de memória.",
+          "gancho": {
+            "id": "cena:lxxxiv:velorio:1",
+            "abertura": "Tavia quer dedicar um conto assustador ao futuro, não à vida anterior.",
+            "alternativas": [
+              "Escolher um tema",
+              "ouvir outro desejo",
+              "preservar lembranças se a pessoa quiser"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:velorio:2",
+          "nome": "O Catálogo das Coisas que Ainda Quero Fazer",
+          "categoria": "projeto_futuro",
+          "eixo": "esperanca",
+          "dito_candidato": "A história não precisa terminar no passado.",
+          "pratica_candidata": "Reunir desejos pessoais revisáveis: aprender uma arte, conhecer alguém, inventar um conto, contemplar uma obra.",
+          "simbolo_ou_material_candidato": "Lista ou relato reservado, conforme meio escolhido.",
+          "referencia_lenda": "lenda:lxxxiii:velorio:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:velorio:1",
+          "dependencias": "Não confirmar capacidade fisiológica, deslocamento ou aprendizado.",
+          "tensao": "Um visitante quer usar a lista como prova de identidade anterior.",
+          "gancho": {
+            "id": "cena:lxxxiv:velorio:2",
+            "abertura": "Orin convida o grupo a inventar um desejo que não dependa de memória.",
+            "alternativas": [
+              "Contribuir com ideia",
+              "guardar lista privada",
+              "aceitar quem não quer planejar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:areia",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "Caatinga",
+      "continuidade": "comunidade:lxxxiii:areia",
+      "povos_propostos": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:areia:1",
+          "nome": "Zara Grão-de-Manhã",
+          "identidade": "Insetoide sapiente candidata, apreciadora de formas",
+          "maneirismo": "Deixa espaço para confirmação antes de continuar.",
+          "objetivo": "Compartilhar uma composição que represente possibilidade, não ordem.",
+          "contradicao": "Tem dificuldade de aceitar mudanças bruscas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:areia:1",
+          "nome": "Kavra Intervalo-de-Pedra",
+          "referencia": "comunidade:lxxxiii:areia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:areia:1",
+          "nome": "A Pausa Escolhida",
+          "categoria": "gesto",
+          "eixo": "certeza",
+          "dito_candidato": "Só a resposta escolhida pode responder.",
+          "pratica_candidata": "Propor intervalo voluntário antes de interpretar sinal desconhecido; participantes combinam meio apropriado de confirmação.",
+          "simbolo_ou_material_candidato": "Forma incompleta em representação, não código.",
+          "referencia_lenda": "lenda:lxxxiii:areia:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:areia:1",
+          "dependencias": "Meio acordado individualmente, sem inferir sentidos.",
+          "tensao": "Um visitante lê silêncio como concordância.",
+          "gancho": {
+            "id": "cena:lxxxiv:areia:1",
+            "abertura": "Kavra pede uma pausa durante encontro.",
+            "alternativas": [
+              "Esperar",
+              "consultar em outro meio",
+              "encerrar sem impor resposta"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:areia:2",
+          "nome": "O Disco das Formas de Amanhã",
+          "categoria": "projeto_futuro",
+          "eixo": "esperanca",
+          "dito_candidato": "Ainda há espaço para outra forma.",
+          "pratica_candidata": "Imaginar uma coleção de padrões com partes reservadas a futuras contribuições escolhidas.",
+          "simbolo_ou_material_candidato": "Disco dos Intervalos como inspiração; suporte inerte.",
+          "referencia_lenda": "lenda:lxxxiii:areia:2",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:areia:1",
+            "nome": "Disco dos Intervalos"
+          },
+          "pessoa_referencia": "pessoa:lxxxiv:areia:1",
+          "dependencias": "Autoria, percepção e adequação por verificar.",
+          "tensao": "Um representante quer fixar padrão de todos os habitantes.",
+          "gancho": {
+            "id": "cena:lxxxiv:areia:2",
+            "abertura": "Zara pede ao grupo uma variante que ninguém seja obrigado a interpretar.",
+            "alternativas": [
+              "Propor forma",
+              "preservar versão distinta",
+              "deixar parte vazia"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "continuidade": "comunidade:lxxxiii:limo",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:limo:1",
+          "nome": "Vess Maré-de-Abertura",
+          "identidade": "Abissal marinha candidata, colecionadora de relatos de escolha",
+          "maneirismo": "Pergunta o que a pessoa deseja antes de ouvir a história.",
+          "objetivo": "Encontrar uma forma de fé que não determine morada.",
+          "contradicao": "Tem dificuldade de confiar em quem fala por uma autoridade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:limo:1",
+          "nome": "Ulven Fenda-de-Maré",
+          "referencia": "comunidade:lxxxiii:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:limo:1",
+          "nome": "O Voto da Maré Própria",
+          "categoria": "voto",
+          "eixo": "coragem",
+          "dito_candidato": "Meu sonho não promete meu retorno.",
+          "pratica_candidata": "Promessa pessoal de consultar a própria vontade antes de aceitar convite, inclusive religioso, sem estabelecer direito institucional ou transformação.",
+          "simbolo_ou_material_candidato": "Frase em meio escolhido.",
+          "referencia_lenda": "lenda:lxxxiii:limo:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:limo:1",
+          "dependencias": "Habitat, possibilidade real de recusa e condições individuais abertas.",
+          "tensao": "Autoridade tenta converter promessa em juramento de fidelidade.",
+          "gancho": {
+            "id": "cena:lxxxiv:limo:1",
+            "abertura": "Ulven pede ajuda para responder a uma interpretação de seu sonho.",
+            "alternativas": [
+              "Separar sonho e compromisso",
+              "consultar vontade",
+              "preservar silêncio se houver risco"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:limo:2",
+          "nome": "As Duas Faces da Esperança",
+          "categoria": "amuleto",
+          "eixo": "fe",
+          "dito_candidato": "Posso amar uma lembrança sem entregar meu amanhã.",
+          "pratica_candidata": "Escolher uma representação de pertencimentos distintos, sem exigir que uma das faces seja abandonada.",
+          "simbolo_ou_material_candidato": "Dupla Face de Maré como inspiração.",
+          "referencia_lenda": "lenda:lxxxiii:limo:2",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:limo:2",
+            "nome": "Dupla Face de Maré"
+          },
+          "pessoa_referencia": "pessoa:lxxxiv:limo:1",
+          "dependencias": "Material inerte adequado e consentimento; sem resistência subaquática presumida.",
+          "tensao": "Alguém atribui ao adorno proteção espiritual obrigatória.",
+          "gancho": {
+            "id": "cena:lxxxiv:limo:2",
+            "abertura": "Vess oferece um desenho de duas faces a um descendente anfíbio interessado.",
+            "alternativas": [
+              "Consultar gosto",
+              "aceitar interpretação pessoal",
+              "recusar imposição ritual"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:casulo",
+      "nome": "O Casulo das Sete Vigílias",
+      "setor": "Eldroth",
+      "continuidade": "comunidade:lxxxiii:casulo",
+      "povos_propostos": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:casulo:1",
+          "nome": "Thessa Trama-de-Aurora",
+          "identidade": "Aranha sapiente candidata, apreciadora de arte imaginada",
+          "maneirismo": "Convida outra pessoa a escolher o título.",
+          "objetivo": "Criar uma obra que celebre algo futuro.",
+          "contradicao": "Fica frustrada quando ninguém quer concluir a composição.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:casulo:1",
+          "nome": "Sirr Trama-de-Sombra",
+          "referencia": "comunidade:lxxxiii:casulo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:casulo:1",
+          "nome": "A Forma da Oitava Alegria",
+          "categoria": "gesto",
+          "eixo": "esperanca",
+          "dito_candidato": "Se a vigília pesa, a alegria pode ter outra forma.",
+          "pratica_candidata": "Inventar uma forma que represente repouso ou alegria em contraponto à história da oitava vigília; não exige produção de seda.",
+          "simbolo_ou_material_candidato": "Descrição ou suporte inerte consentido.",
+          "referencia_lenda": "lenda:lxxxiii:casulo:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:casulo:1",
+          "dependencias": "Sem retirada de fio, interferência em crias ou capacidade sensorial presumida.",
+          "tensao": "Um comprador deseja adquirir a forma como material.",
+          "gancho": {
+            "id": "cena:lxxxiv:casulo:1",
+            "abertura": "Sirr quer imaginar uma alegria sem construir nada.",
+            "alternativas": [
+              "Descrever",
+              "sugerir título",
+              "apreciar sem encomenda"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:casulo:2",
+          "nome": "O Conto que Espera por Nós",
+          "categoria": "voto",
+          "eixo": "fe",
+          "dito_candidato": "Posso parar sem abandonar a amizade.",
+          "pratica_candidata": "Prometer apenas que uma história poderá ser retomada se todos quiserem, não que haverá conclusão.",
+          "simbolo_ou_material_candidato": "Final aberto narrado em meio escolhido.",
+          "referencia_lenda": "lenda:lxxxiii:casulo:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:casulo:1",
+          "dependencias": "Participação voluntária e autoria respeitada.",
+          "tensao": "Thessa tenta transformar promessa em compromisso de produção.",
+          "gancho": {
+            "id": "cena:lxxxiv:casulo:2",
+            "abertura": "Um narrador prefere interromper uma criação conjunta.",
+            "alternativas": [
+              "Aceitar pausa",
+              "continuar separadamente",
+              "guardar ideia com permissão"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "continuidade": "comunidade:lxxxiii:pupilas",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:pupilas:1",
+          "nome": "Glu Olho-de-Ânimo",
+          "identidade": "Kuo-Toa candidato, narrador de histórias esperançosas",
+          "maneirismo": "Oferece uma versão alternativa quando convidado.",
+          "objetivo": "Contar uma história de fé sem exigir unanimidade.",
+          "contradicao": "Gosta de defender uma interpretação mesmo quando ninguém pediu.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:pupilas:1",
+          "nome": "Skrul Olho-de-Avesso",
+          "referencia": "comunidade:lxxxiii:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:pupilas:1",
+          "nome": "O Olho que Pode Descansar",
+          "categoria": "amuleto",
+          "eixo": "fe",
+          "dito_candidato": "Não preciso vigiar todos para guardar o que amo.",
+          "pratica_candidata": "Conceber uma figura de olho em repouso que possa lembrar descanso ou confiança, conforme interpretação individual.",
+          "simbolo_ou_material_candidato": "Desenho ou peça inerte, sem emblema de facção presumido.",
+          "referencia_lenda": "lenda:lxxxiii:pupilas:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:pupilas:1",
+          "dependencias": "Meio e suporte escolhidos; sem eficácia ritual ou semântica fixa.",
+          "tensao": "Um sacerdote atribui ao motivo uma declaração doutrinária.",
+          "gancho": {
+            "id": "cena:lxxxiv:pupilas:1",
+            "abertura": "Skrul e Glu discordam se a figura deve receber um nome religioso.",
+            "alternativas": [
+              "Permitir versões",
+              "consultar autor",
+              "não expor obra se houver risco"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:pupilas:2",
+          "nome": "A História que Não Precisa de Milagre",
+          "categoria": "gesto",
+          "eixo": "coragem",
+          "dito_candidato": "Uma boa ação não espera um prodígio.",
+          "pratica_candidata": "Narrar uma fábula de personagens que ajudam uns aos outros sem depender de sinal divino; fé pessoal continua livre.",
+          "simbolo_ou_material_candidato": "Fábula inventada, sem criatura ou deus novo.",
+          "referencia_lenda": "lenda:lxxxiii:pupilas:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:pupilas:1",
+          "dependencias": "Escolha de participação e risco religioso a avaliar.",
+          "tensao": "Alguém exige que a história comprove a vontade de Daegon.",
+          "gancho": {
+            "id": "cena:lxxxiv:pupilas:2",
+            "abertura": "Glu pede um final em que o herói recebe ajuda de um vizinho.",
+            "alternativas": [
+              "Inventar final",
+              "deixar fé em aberto",
+              "encerrar se participação não for livre"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:sinais",
+      "nome": "Pouso dos Sinais de Queda",
+      "setor": "Foz",
+      "continuidade": "comunidade:lxxxiii:sinais",
+      "povos_propostos": "Trabalhadores humanos das margens altas, algumas famílias goblins e viajantes resgatados, todos propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:sinais:1",
+          "nome": "Dora Pano-de-Amanhã",
+          "identidade": "Humana candidata, reparadora de lembranças",
+          "maneirismo": "Distingue pedido de ajuda de ordem.",
+          "objetivo": "Deseja aprender a oferecer companhia sem prometer resgate.",
+          "contradicao": "Sente culpa quando precisa admitir limite.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:sinais:1",
+          "nome": "Rena Pano-de-Névoa",
+          "referencia": "comunidade:lxxxiii:sinais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:sinais:1",
+          "nome": "O Pano de Quem Espera",
+          "categoria": "amuleto",
+          "eixo": "esperanca",
+          "dito_candidato": "Esperar também pode ser cuidar.",
+          "pratica_candidata": "Conceber um retalho pessoal para lembrar alguém que se deseja reencontrar, sem funcionar como sinal de vigília.",
+          "simbolo_ou_material_candidato": "Tecido ou representação inerte de contraste escolhido.",
+          "referencia_lenda": "lenda:lxxxiii:sinais:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:sinais:1",
+          "dependencias": "Origem conhecida e distinção de sinais efetivos.",
+          "tensao": "Alguém quer usar o retalho como instrução de passagem.",
+          "gancho": {
+            "id": "cena:lxxxiv:sinais:1",
+            "abertura": "Rena nota que uma lembrança pode ser confundida com aviso.",
+            "alternativas": [
+              "Redesenhar motivo",
+              "reservar uso pessoal",
+              "não emitir sinal ambíguo"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:sinais:2",
+          "nome": "A Promessa de Voltar com Ajuda",
+          "categoria": "voto",
+          "eixo": "coragem",
+          "dito_candidato": "Não é preciso cair para provar que se importa.",
+          "pratica_candidata": "Assumir apenas compromisso de buscar ajuda compatível quando possível, sem prometer acesso, resgate ou retorno certo.",
+          "simbolo_ou_material_candidato": "Frase pessoal, sem ordem militar.",
+          "referencia_lenda": "lenda:lxxxiii:sinais:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:sinais:1",
+          "dependencias": "Condições, responsáveis e meios precisam ser estabelecidos.",
+          "tensao": "Um observador chama a prudência de covardia.",
+          "gancho": {
+            "id": "cena:lxxxiv:sinais:2",
+            "abertura": "Dora ouve pedido de auxílio de origem incerta.",
+            "alternativas": [
+              "Consultar meios adequados",
+              "alertar responsáveis",
+              "recusar aproximação insegura"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:conchas",
+      "nome": "Círculo das Conchas Sonoras",
+      "setor": "Foz",
+      "continuidade": "comunidade:lxxxiii:conchas",
+      "povos_propostos": "Colônia proposta de moluscos anfíbios sapientes, com visitantes de outros povos somente se a ecologia permitir",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:conchas:1",
+          "nome": "Oru Intervalo-de-Aurora",
+          "identidade": "Molusco anfíbio sapiente candidato, apreciador de versões",
+          "maneirismo": "Pergunta se uma lembrança pode ser repetida.",
+          "objetivo": "Encontrar amizade que não exija compartilhar memória.",
+          "contradicao": "Tem receio de que versões diferentes afastem pessoas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:conchas:1",
+          "nome": "Arua Intervalo-de-Névoa",
+          "referencia": "comunidade:lxxxiii:conchas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:conchas:1",
+          "nome": "A Lembrança de Duas Vozes",
+          "categoria": "gesto",
+          "eixo": "fe",
+          "dito_candidato": "Podemos lembrar diferente e continuar juntos.",
+          "pratica_candidata": "Compartilhar versões consentidas de uma história alegre, sem exigir correspondência ou memória biológica comum.",
+          "simbolo_ou_material_candidato": "Narrativa por meio acordado.",
+          "referencia_lenda": "lenda:lxxxiii:conchas:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:conchas:1",
+          "dependencias": "Compatibilidade expressiva, autoria e consentimento.",
+          "tensao": "Um visitante exige uma tradução definitiva.",
+          "gancho": {
+            "id": "cena:lxxxiv:conchas:1",
+            "abertura": "Arua oferece duas versões de uma fábula e Oru teme que discordem.",
+            "alternativas": [
+              "Ouvir ambas",
+              "propor nova ficção",
+              "respeitar recusa de repetição"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:conchas:2",
+          "nome": "A Visita do Silêncio Amigo",
+          "categoria": "peregrinacao",
+          "eixo": "esperanca",
+          "dito_candidato": "Não preciso de uma resposta para desejar companhia.",
+          "pratica_candidata": "Idealizar encontro com pessoa querida em ambiente mutuamente adequado; alternativa é um relato autorizado, sem deslocamento presumido.",
+          "simbolo_ou_material_candidato": "Convite ou intenção em meio escolhido.",
+          "referencia_lenda": "lenda:lxxxiii:conchas:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:conchas:1",
+          "dependencias": "Habitat, acesso e disponibilidade individuais por estabelecer.",
+          "tensao": "Um visitante entende silêncio como aceitação de viagem.",
+          "gancho": {
+            "id": "cena:lxxxiv:conchas:2",
+            "abertura": "Oru quer convidar alguém sem impor resposta.",
+            "alternativas": [
+              "Consultar em meio acordado",
+              "adiar",
+              "aceitar recusa"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:bandeiras",
+      "nome": "A Vila das Bandeiras Viradas",
+      "setor": "Ironwood",
+      "continuidade": "comunidade:lxxxiii:bandeiras",
+      "povos_propostos": "Elfos da floresta, desertores shadow fey e famílias de meio-demônios propostas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:bandeiras:1",
+          "nome": "Elar Ramo-de-Amanhã",
+          "identidade": "Elfo da floresta candidato, desenhista de projetos",
+          "maneirismo": "Desenha espaços para pessoas que não conhece.",
+          "objetivo": "Imaginar convivência sem antigo comando.",
+          "contradicao": "Confunde desejo de reconciliação com dever de perdoar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:bandeiras:1",
+          "nome": "Eri Bandeira-de-Chuva",
+          "referencia": "comunidade:lxxxiii:bandeiras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:bandeiras:1",
+          "nome": "A Bandeira Ainda por Desenhar",
+          "categoria": "projeto_futuro",
+          "eixo": "esperanca",
+          "dito_candidato": "O futuro não precisa vestir o antigo comando.",
+          "pratica_candidata": "Imaginar padrões de uma obra comum, sem escolher bandeira oficial nem exigir que todos apaguem suas histórias.",
+          "simbolo_ou_material_candidato": "Esboços de motivos distintos.",
+          "referencia_lenda": "lenda:lxxxiii:bandeiras:1",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:bandeiras:1",
+          "dependencias": "Autoria, participação e sigilo por verificar.",
+          "tensao": "Um desertor quer usar novo desenho como prova de absolvição.",
+          "gancho": {
+            "id": "cena:lxxxiv:bandeiras:1",
+            "abertura": "Eri e Elar divergem sobre incluir um motivo antigo.",
+            "alternativas": [
+              "Permitir versões",
+              "discutir responsabilidade concreta",
+              "não adotar emblema"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:bandeiras:2",
+          "nome": "O Caminho da Palavra Cumprível",
+          "categoria": "peregrinacao",
+          "eixo": "coragem",
+          "dito_candidato": "Só prometo o passo que posso escolher.",
+          "pratica_candidata": "Planejar visita voluntária para ouvir alguém, reparar um dano ou entregar mensagem autorizada; não confundir intenção com reparação realizada.",
+          "simbolo_ou_material_candidato": "Mensagem ou relato reservado.",
+          "referencia_lenda": "lenda:lxxxiii:bandeiras:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:bandeiras:1",
+          "dependencias": "Autorização, destino, segurança e condições a estabelecer; não revelar refúgios.",
+          "tensao": "Um antigo comandante exige encontro público.",
+          "gancho": {
+            "id": "cena:lxxxiv:bandeiras:2",
+            "abertura": "Elar deseja propor conversa com alguém que pode não aceitá-la.",
+            "alternativas": [
+              "Consultar vontade por meio apropriado",
+              "propor mediação",
+              "desistir sem exigir perdão"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiv:flores",
+      "nome": "O Jardim das Flores que Escutam",
+      "setor": "Cauda",
+      "continuidade": "comunidade:lxxxiii:flores",
+      "povos_propostos": "Plantas conscientes e polinizadores inteligentes propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiv:flores:1",
+          "nome": "Ili Broto-de-Amanhã",
+          "identidade": "Planta consciente candidata, apreciadora de paisagens imaginadas",
+          "maneirismo": "Solicita que descrevam um espaço sem ocupá-lo.",
+          "objetivo": "Imaginar um lugar onde ninguém seja ornamento obrigatório.",
+          "contradicao": "Às vezes rejeita até visitas desejadas por outros.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiii:flores:1",
+          "nome": "Leth Pétala-de-Névoa",
+          "referencia": "comunidade:lxxxiii:flores",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "tradicoes": [
+        {
+          "id": "esperanca:lxxxiv:flores:1",
+          "nome": "A Flor que Ainda Não Existe",
+          "categoria": "amuleto",
+          "eixo": "esperanca",
+          "dito_candidato": "A beleza que imagino não precisa ser colhida.",
+          "pratica_candidata": "Escolher motivo floral fictício como lembrança de autonomia, sem usar matéria viva ou prever floração.",
+          "simbolo_ou_material_candidato": "Broche da Flor que Não Foi Colhida como inspiração.",
+          "referencia_lenda": "lenda:lxxxiii:flores:1",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:flores:3",
+            "nome": "Broche da Flor que Não Foi Colhida"
+          },
+          "pessoa_referencia": "pessoa:lxxxiv:flores:1",
+          "dependencias": "Suporte inerte identificado, escolha individual.",
+          "tensao": "Um patrono exige flor verdadeira como prova de devoção.",
+          "gancho": {
+            "id": "cena:lxxxiv:flores:1",
+            "abertura": "Leth e Ili imaginam motivo floral para alguém que não deseja ser exibido.",
+            "alternativas": [
+              "Propor representação abstrata",
+              "consultar vontade",
+              "não criar peça"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "esperanca:lxxxiv:flores:2",
+          "nome": "O Jardim de Lugares Escolhidos",
+          "categoria": "projeto_futuro",
+          "eixo": "esperanca",
+          "dito_candidato": "Cada presença pode escolher o seu lugar.",
+          "pratica_candidata": "Imaginar espaço de convivência com possibilidade de presença, distância ou retirada, sem obrigar nenhum habitante a posar.",
+          "simbolo_ou_material_candidato": "Projeto conceitual ou descrição, não construção.",
+          "referencia_lenda": "lenda:lxxxiii:flores:2",
+          "referencia_objeto": null,
+          "pessoa_referencia": "pessoa:lxxxiv:flores:1",
+          "dependencias": "Ecologia, localização, recursos e autonomia sob a Corte em aberto.",
+          "tensao": "Um patrono quer determinar posições fixas dos moradores.",
+          "gancho": {
+            "id": "cena:lxxxiv:flores:2",
+            "abertura": "Ili pede ideias para um jardim imaginário que permita sair.",
+            "alternativas": [
+              "Desenhar alternativas",
+              "ouvir moradores",
+              "deixar projeto sem forma final"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "rito_confirmado": false,
+          "objeto_existente_confirmado": false,
+          "efeito_magico_confirmado": false,
+          "viagem_confirmada": false,
+          "obrigacao_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxxiv:1",
+      "regra": "Esperança não exige certeza de sucesso."
+    },
+    {
+      "id": "principio:lxxxiv:2",
+      "regra": "Coragem não obriga risco, exposição ou sacrifício."
+    },
+    {
+      "id": "principio:lxxxiv:3",
+      "regra": "Certeza requer evidência; reconhecer dúvida é compatível com agir."
+    },
+    {
+      "id": "principio:lxxxiv:4",
+      "regra": "Fé pessoal não prova milagre nem autoriza coerção."
+    },
+    {
+      "id": "principio:lxxxiv:5",
+      "regra": "Amuleto candidato é referência cultural, não bônus ou proteção comprovada."
+    },
+    {
+      "id": "principio:lxxxiv:6",
+      "regra": "Voto pessoal não cria dívida, contrato, culto ou obrigação alheia."
+    },
+    {
+      "id": "principio:lxxxiv:7",
+      "regra": "Peregrinação planejada não comprova viagem, acesso ou destino."
+    },
+    {
+      "id": "principio:lxxxiv:8",
+      "regra": "Projetos de futuro dependem de tempo, recursos, autonomia e pessoas."
+    },
+    {
+      "id": "principio:lxxxiv:9",
+      "regra": "Permitir alegria, arte e amizade sem utilidade produtiva obrigatória."
+    },
+    {
+      "id": "principio:lxxxiv:10",
+      "regra": "Não deduzir metabolismo, sentidos ou necessidades por linhagem."
+    },
+    {
+      "id": "principio:lxxxiv:11",
+      "regra": "As categorias são curatoriais, não doutrina popular sobre a cosmologia reservada."
+    },
+    {
+      "id": "principio:lxxxiv:12",
+      "regra": "Nenhuma lenda anterior é resolvida pela tradição que a contrapõe."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxxiv:1",
+      "pergunta": "O que esta pessoa deseja que ainda não possui?"
+    },
+    {
+      "id": "checagem:lxxxiv:2",
+      "pergunta": "Qual ação pequena está realmente ao alcance dela?"
+    },
+    {
+      "id": "checagem:lxxxiv:3",
+      "pergunta": "O símbolo é pessoal ou alguém tenta impor seu significado?"
+    },
+    {
+      "id": "checagem:lxxxiv:4",
+      "pergunta": "A promessa pode ser recusada ou revista?"
+    },
+    {
+      "id": "checagem:lxxxiv:5",
+      "pergunta": "Que recursos e condições faltam para o projeto?"
+    },
+    {
+      "id": "checagem:lxxxiv:6",
+      "pergunta": "O encontro pode acontecer sem deslocamento?"
+    },
+    {
+      "id": "checagem:lxxxiv:7",
+      "pergunta": "Que medo anterior continua sem explicação?"
+    },
+    {
+      "id": "checagem:lxxxiv:8",
+      "pergunta": "Como a cena termina sem exigir milagre ou sucesso?"
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente.",
+    "Preparações, ingredientes e costumes são ficcionais e condicionais, não receitas executáveis nem orientação de segurança alimentar.",
+    "Não confirmar cultivo, pesca, coleta, água, estoque, cozinha, combustível, forno, fermentação, conservação, validade ou comércio.",
+    "Não atribuir metabolismo, paladar, digestão, fome, tolerância, nutrição ou comestibilidade a povos pela aparência.",
+    "Não consumir ou coletar seres sapientes, partes de corpos, possíveis descendentes, substratos ou organismos desconhecidos; consulta não substitui verificação de adequação.",
+    "Nenhuma refeição, preparo, ingestão, doença, festa, colheita ou transação ocorreu retroativamente; nenhum ingrediente ou efeito homologado.",
+    "Os encontros são módulos condicionais, não cronologia, primeiro contato histórico, viagem ou visita confirmada.",
+    "Visitantes inéditos não têm local de origem, itinerário, distância, autorização de entrada ou destino confirmados.",
+    "As informações descobríveis são premissas internas de cada cena se selecionada, não fatos anteriores de campanha.",
+    "Nenhuma alternativa, consequência, troca, refeição, confronto, recompensa, pacto ou relação ocorreu retroativamente.",
+    "Não presumir ambiente acessível, capacidade sensorial, idioma, respiração, dieta ou compatibilidade física entre povos.",
+    "Ditos, lendas, presságios, sonhos e tabus são ficções internas candidatas, não tradições já comprovadas nem fatos cronológicos.",
+    "As três hipóteses de cada investigação são alternativas de preparação; nenhuma é escolhida como verdadeira.",
+    "Nenhuma entidade, criatura, magia, milagre, culto, profecia, maldição, capacidade sensorial ou alteração temporal foi homologada.",
+    "A cosmologia v0.3.1 é fonte de controle editorial reservada ao mestre; nenhuma verdade cosmológica é transmitida a narradores por este ciclo.",
+    "Não confundir origem de Golzdov, Kindau, Ubiaca, Corau e Dialel com crenças populares; a identidade autoral e questões abertas permanecem intactas.",
+    "Não registrar ocorrência, prova, punição, acusação, desaparecimento, desastre ou desfecho retroativamente.",
+    "Nenhuma tradição, promessa, peregrinação, festa, criação, presente, encontro ou projeto ocorreu retroativamente.",
+    "Amuletos e motivos são concepções culturais; nenhuma proteção, benção, maldição, bônus, preço ou propriedade confirmados.",
+    "Os quatro eixos são classificação editorial; não implicam que os habitantes conheçam a cosmologia primordial, nem estabelecem forças personificadas, doutrinas ou novas divindades.",
+    "Não transformar promessa de cuidado em obrigação ou exposição a perigo, nem projeto em estoque, obra, infraestrutura, calendário ou rota confirmada."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXXV sugerido: O que o povo canta — desenvolver repertórios de canções de trabalho, acalantos, sátiras, cantos de resistência, melodias de viagem e performances de povos não humanoides, com letras originais candidatas, contextos sociais, intérpretes e cenas; sem estabelecer idiomas, poderes, liturgias ou acontecimentos."
+}

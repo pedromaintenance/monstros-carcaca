@@ -148,6 +148,10 @@ O [dossiê de encontros e pequenas aventuras](docs/O_ESTRANHO_A_PORTA_CICLO82.md
 
 O [dossiê de folclore, presságios e horror](docs/O_QUE_O_POVO_TEME_CICLO83.md) aprofunda **16 comunidades**, com **32 lendas e ditos, 32 investigações, 96 hipóteses concorrentes, 16 narradores inéditos e 26 personagens retomados**. [Dados estruturados](data/propostas/o-que-o-povo-teme-ciclo83.json). Nenhuma lenda, criatura, maldição, fenômeno, ocorrência ou revelação cosmológica é homologada automaticamente.
 
+## Ciclo LXXXIV — O que o povo espera
+
+O [dossiê de esperança, votos e amuletos](docs/O_QUE_O_POVO_ESPERA_CICLO84.md) retoma **16 comunidades**, com **32 tradições e ditos candidatos, 16 habitantes inéditos, 16 retomados, 32 cenas e 96 alternativas**. [Dados estruturados](data/propostas/o-que-o-povo-espera-ciclo84.json). Nenhuma tradição, amuleto, voto, viagem, efeito ou revelação cosmológica é homologada automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
