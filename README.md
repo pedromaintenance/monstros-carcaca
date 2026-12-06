@@ -180,6 +180,10 @@ O [catálogo de vestuário e direção visual](docs/O_QUE_O_POVO_VESTE_CICLO90.m
 
 O [catálogo de arquitetura conceitual](docs/O_QUE_O_POVO_CONSTROI_CICLO91.md) reúne **32 espaços e plantas funcionais, 160 zonas, 130 adjacências, 16 comunidades, 16 novos projetistas e 19 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-constroi-ciclo91.json). Grafos conectados e verificados, sem confirmar edifícios, localização, acesso físico, engenharia, segurança ou assets.
 
+## Ciclo XCII — O que o povo guarda
+
+O [catálogo de interiores e cultura material](docs/O_QUE_O_POVO_GUARDA_CICLO92.md) reúne **64 objetos, 32 composições, 64 zonas referenciadas, 16 comunidades, 16 novos artesãos e 16 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-guarda-ciclo92.json). Objetos opcionais ligados aos grafos de XCI, com acesso, silhuetas, função candidata e interações; sem estoque, colocação física, fabricação, propriedade ou efeitos confirmados.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
