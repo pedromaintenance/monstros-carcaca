@@ -144,6 +144,10 @@ O [dossiê de culinária e hospitalidade](docs/AS_MESAS_DA_CARCACA_CICLO81.md) r
 
 O [dossiê de encontros e pequenas aventuras](docs/O_ESTRANHO_A_PORTA_CICLO82.md) retoma **18 comunidades**, com **36 encontros candidatos, 108 alternativas de ação, 18 visitantes inéditos e 20 anfitriões retomados**. [Dados estruturados](data/propostas/o-estranho-a-porta-ciclo82.json). Nenhum encontro, viagem, contato histórico, aliança ou desfecho foi confirmado automaticamente.
 
+## Ciclo LXXXIII — O que o povo teme
+
+O [dossiê de folclore, presságios e horror](docs/O_QUE_O_POVO_TEME_CICLO83.md) aprofunda **16 comunidades**, com **32 lendas e ditos, 32 investigações, 96 hipóteses concorrentes, 16 narradores inéditos e 26 personagens retomados**. [Dados estruturados](data/propostas/o-que-o-povo-teme-ciclo83.json). Nenhuma lenda, criatura, maldição, fenômeno, ocorrência ou revelação cosmológica é homologada automaticamente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

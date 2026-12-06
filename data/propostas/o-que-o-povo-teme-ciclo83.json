@@ -1,0 +1,2520 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo83:o-que-o-povo-teme",
+  "titulo": "Ciclo LXXXIII — O que o povo teme",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Horror folclórico com hipóteses concorrentes e agência narrativa; distinguir crença, observação e verdade cosmológica.",
+  "fontes": [
+    "data/propostas/o-estranho-a-porta-ciclo82.json",
+    "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/worldbuilding/cosmologia-primordial-kindau-ubiaca-v0.3.1.json"
+  ],
+  "fonte_reservada_ao_mestre": "data/worldbuilding/cosmologia-primordial-kindau-ubiaca-v0.3.1.json",
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "assentamentos_novos": 0,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 26,
+    "lendas_candidatas": 32,
+    "ditos_candidatos": 32,
+    "investigacoes_candidatas": 32,
+    "hipoteses_concorrentes": 96,
+    "categorias": 6,
+    "principios": 12,
+    "perguntas_operacionais": 8,
+    "criaturas_homologadas": 0,
+    "fenomenos_confirmados": 0,
+    "segredos_revelados": 0
+  },
+  "categorias": [
+    {
+      "id": "assombracao",
+      "descricao": "Relato de presença ou manifestação não identificada."
+    },
+    {
+      "id": "lenda",
+      "descricao": "Narrativa transmitida, não evento comprovado."
+    },
+    {
+      "id": "pressagio",
+      "descricao": "Interpretação de sinal, não previsão validada."
+    },
+    {
+      "id": "conto_advertencia",
+      "descricao": "História de advertência, inclusive para jovens quando adequada."
+    },
+    {
+      "id": "tabu",
+      "descricao": "Limite ou proibição narrada, não norma universal."
+    },
+    {
+      "id": "sonho",
+      "descricao": "Relato onírico, não revelação confirmada."
+    }
+  ],
+  "contagem_por_categoria": {
+    "assombracao": 8,
+    "lenda": 10,
+    "pressagio": 6,
+    "conto_advertencia": 3,
+    "tabu": 3,
+    "sonho": 2
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxxiii:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:gemas",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:gemas:1",
+          "nome": "O mapa que não leva a lugar algum"
+        },
+        {
+          "id": "encontro:lxxxii:gemas:2",
+          "nome": "A degustação sem cogumelo"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:gemas:1",
+          "nome": "Vessi Conta-de-Eco",
+          "identidade": "Svirfneblin candidata, colecionadora de histórias cavernícolas",
+          "maneirismo": "Conta o silêncio antes de contar o ruído.",
+          "objetivo": "Quer distinguir avisos úteis de ameaças imaginadas.",
+          "contradicao": "Tem medo de ouvir a própria voz quando está só.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:gemas:1",
+          "nome": "Evin Botão-de-Pedra",
+          "referencia": "comunidade:lxxxii:gemas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:gemas:1",
+          "nome": "Brena Crosta-de-Panela",
+          "referencia": "comunidade:lxxxii:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:gemas:1",
+          "nome": "O eco que chega primeiro",
+          "tipo": "assombracao",
+          "dito_candidato": "Nunca responda a uma voz que ainda não chamou.",
+          "relato_popular_candidato": "Dizem que, em certas cavidades, alguém ouve a resposta antes de formular a pergunta; a segunda voz pede que se complete a frase.",
+          "narrador_referencia": "pessoa:lxxxiii:gemas:1",
+          "referencia_anterior": "encontro:lxxxii:gemas:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:gemas:1",
+            "abertura_condicional": "Uma pessoa relata ter ouvido o próprio nome antes de Evin pronunciar palavra alguma.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:gemas:1:1",
+                "natureza": "material",
+                "explicacao": "Reflexão acústica ou som distante confundido com fala",
+                "verificacao_possivel": "comparar registros independentes em local acessível.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:gemas:1:2",
+                "natureza": "social",
+                "explicacao": "Alguém conhece o nome e prepara uma brincadeira",
+                "verificacao_possivel": "perguntar quem sabia e quando, sem acusar.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:gemas:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Um fenômeno imita respostas ainda não pronunciadas",
+                "verificacao_possivel": "propor pergunta inédita e verificar se há resposta observável, sem declarar sua origem.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "A busca pela voz não pode expor as passagens do enclave.",
+            "fecho_possivel": "Se a voz repetir a pergunta em vez de respondê-la, a mesa pode deixar o enigma inquietantemente aberto.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:gemas:2",
+          "nome": "A gema que guarda uma noite",
+          "tipo": "lenda",
+          "dito_candidato": "Pedra que escurece sem sombra guarda uma noite alheia.",
+          "relato_popular_candidato": "Conta-se que uma lapidadora encontrou uma faceta onde a iluminação parecia desaparecer e viu uma casa que nunca conhecera.",
+          "narrador_referencia": "pessoa:lxxxiii:gemas:1",
+          "referencia_anterior": "encontro:lxxxii:gemas:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:gemas:2",
+            "abertura_condicional": "Vessi apresenta uma peça candidata cujo reflexo parece variar de ângulo sem mostrar a fonte.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:gemas:2:1",
+                "natureza": "material",
+                "explicacao": "Diferença de polimento e iluminação",
+                "verificacao_possivel": "comparar a peça com suportes inertes sob condições conhecidas.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:gemas:2:2",
+                "natureza": "social",
+                "explicacao": "Relato embelezado para aumentar valor ou reputação",
+                "verificacao_possivel": "pedir versões anteriores e distinguir observação de narrativa.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:gemas:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Imagem anômala vinculada à peça",
+                "verificacao_possivel": "comparar o que observadores descrevem separadamente, sem afirmar visão comum.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Um comprador quer partir a peça para libertar o que imagina preso.",
+            "fecho_possivel": "Preservar a peça mediante autorização, ou encerrar a busca se ninguém quiser examiná-la.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:chama",
+      "nome": "O Refúgio da Chama Apagada",
+      "setor": "Garganta",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:chama",
+      "povos_propostos": "Humanos que abandonaram o culto de Yolskaariin, meio-demônios e famílias goblins propostos",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:chama:1",
+          "nome": "Uma canção sem deus obrigatório"
+        },
+        {
+          "id": "encontro:lxxxii:chama:2",
+          "nome": "O nome que ficou na caneca"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:chama:1",
+          "nome": "Orel Cinza-de-Boca",
+          "identidade": "Meio-demônio candidato, contador de histórias",
+          "maneirismo": "Interrompe a frase quando ouve o próprio nome.",
+          "objetivo": "Quer narrar o passado sem ser reduzido a ele.",
+          "contradicao": "Confunde às vezes lembrança dolorosa com presságio.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:chama:1",
+          "nome": "Sabel Voto-de-Brisa",
+          "referencia": "comunidade:lxxxii:chama",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:chama:1",
+          "nome": "Vika Pavio-de-Sopa",
+          "referencia": "comunidade:lxxxii:chama",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:chama:1",
+          "nome": "O Pavio que Reza Sozinho",
+          "tipo": "assombracao",
+          "dito_candidato": "Se a chama apagada pedir oração, não lhe empreste sua voz.",
+          "relato_popular_candidato": "Há quem conte que restos de uma vela podem murmurar palavras de um culto abandonado quando ninguém os observa.",
+          "narrador_referencia": "pessoa:lxxxiii:chama:1",
+          "referencia_anterior": "encontro:lxxxii:chama:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:chama:1",
+            "abertura_condicional": "Sabel reconhece, num som breve, parte de um verso que Vika não ouviu.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:chama:1:1",
+                "natureza": "material",
+                "explicacao": "Ruído ambiental associado a lembranças",
+                "verificacao_possivel": "comparar descrições sem induzir respostas.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:chama:1:2",
+                "natureza": "social",
+                "explicacao": "Uma pessoa repete versos escondida por hábito ou saudade",
+                "verificacao_possivel": "ouvir sem exigir confissão.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:chama:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Um vestígio sobrenatural reproduz fórmulas sem agente visível",
+                "verificacao_possivel": "observar de distância segura, sem repetir ou executar rito.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "O medo ameaça tornar a ascendência de Orel uma acusação.",
+            "fecho_possivel": "Uma oração voluntária, um silêncio ou a retirada do objeto podem concluir a cena sem definir sua natureza.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:chama:2",
+          "nome": "O Nome de Dentro da Cinza",
+          "tipo": "tabu",
+          "dito_candidato": "Nome antigo pertence a quem o carrega.",
+          "relato_popular_candidato": "A advertência diz que chamar alguém por um nome que ela abandonou pode convidar uma sombra a ocupar seu lugar.",
+          "narrador_referencia": "pessoa:lxxxiii:chama:1",
+          "referencia_anterior": "encontro:lxxxii:chama:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:chama:2",
+            "abertura_condicional": "Um nome aparece num suporte candidato que Orel não deseja reconhecer.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:chama:2:1",
+                "natureza": "material",
+                "explicacao": "Coincidência entre nomes comuns ou marcas ambíguas",
+                "verificacao_possivel": "verificar a forma sem exigir identidade.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:chama:2:2",
+                "natureza": "social",
+                "explicacao": "Intimidação por alguém que conhece o passado",
+                "verificacao_possivel": "perguntar sobre acesso autorizado ao suporte.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:chama:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Inscrição anômala que parece mudar conforme quem a lê",
+                "verificacao_possivel": "comparar registros consentidos sem nomes pessoais.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Curiosidade ameaça expor pessoas protegidas.",
+            "fecho_possivel": "Devolver ou cobrir o suporte conforme escolha de quem o guarda; nenhuma identidade é revelada.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:toldas",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:toldas:1",
+          "nome": "O cardápio de uma colheita inexistente"
+        },
+        {
+          "id": "encontro:lxxxii:toldas:2",
+          "nome": "O bolinho de três nomes"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:toldas:1",
+          "nome": "Deni Retalho-de-Noite",
+          "identidade": "Goblin candidata, narradora de histórias da margem",
+          "maneirismo": "Deixa um espaço vazio em desenhos de coisas temidas.",
+          "objetivo": "Quer inventar histórias que não provoquem pânico.",
+          "contradicao": "Acredita demais em coincidências de formas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:toldas:1",
+          "nome": "Jani Saco-de-Papel",
+          "referencia": "comunidade:lxxxii:toldas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:toldas:1",
+          "nome": "Teca Colher-de-Retalho",
+          "referencia": "comunidade:lxxxii:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:toldas:1",
+          "nome": "O Homem de Barro que Conta Sacos",
+          "tipo": "lenda",
+          "dito_candidato": "Não conte a colheita que ainda não entrou na casa.",
+          "relato_popular_candidato": "Um vulto de barro, dizem, aparece nas bordas das plantações e conta sacos inexistentes; quem o corrige perde o direito de dormir.",
+          "narrador_referencia": "pessoa:lxxxiii:toldas:1",
+          "referencia_anterior": "encontro:lxxxii:toldas:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:toldas:1",
+            "abertura_condicional": "Jani vê uma silhueta cuja posição parece mudar entre dois relatos.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:toldas:1:1",
+                "natureza": "material",
+                "explicacao": "Contorno de sedimento ou objeto deslocado",
+                "verificacao_possivel": "verificar marcas e condições sem entrar em área instável.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:toldas:1:2",
+                "natureza": "social",
+                "explicacao": "Um cobrador usa a história para intimidar moradores",
+                "verificacao_possivel": "comparar pedidos e relatos sem expor famílias.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:toldas:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Vulto repete números não pronunciados",
+                "verificacao_possivel": "ouvir relatos independentes e manter contagem real separada.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "A história pode justificar cobrança fictícia ou busca arriscada pela margem.",
+            "fecho_possivel": "A mesa pode desmentir a contagem sem decidir se havia algo observando.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:toldas:2",
+          "nome": "O Retalho que Não Aceita Costura",
+          "tipo": "pressagio",
+          "dito_candidato": "Quando o ponto volta vazio, deixe a história sem fim.",
+          "relato_popular_candidato": "Dizem que um pano reservado a uma lembrança esquecida se recusa a aceitar a última linha.",
+          "narrador_referencia": "pessoa:lxxxiii:toldas:1",
+          "referencia_anterior": "encontro:lxxxii:toldas:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:toldas:2",
+            "abertura_condicional": "Deni apresenta um desenho de costura cujo último segmento parece ausente em uma cópia.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:toldas:2:1",
+                "natureza": "material",
+                "explicacao": "Linha ou contraste inadequado",
+                "verificacao_possivel": "comparar suportes em condições conhecidas.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:toldas:2:2",
+                "natureza": "social",
+                "explicacao": "Alguém retirou o trecho para preservar privacidade",
+                "verificacao_possivel": "consultar autoria.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:toldas:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Alteração inexplicada na cópia após registro",
+                "verificacao_possivel": "comparar versões sem afirmar causa.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "A comunidade pode pressionar alguém a contar uma perda que prefere calar.",
+            "fecho_possivel": "O vazio pode permanecer uma escolha estética mesmo se a anomalia continuar.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:cumbucas",
+      "nome": "Conselho das Sete Cumbucas",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:cumbucas",
+      "povos_propostos": "Orcs de clãs distintos, goblins oleiros e famílias humanas exiladas",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:cumbucas:1",
+          "nome": "A primeira tigela do estranho"
+        },
+        {
+          "id": "encontro:lxxxii:cumbucas:2",
+          "nome": "O orc que não gosta de pimenta"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:cumbucas:1",
+          "nome": "Ragra Caco-de-Sombra",
+          "identidade": "Orc candidata, narradora de advertências",
+          "maneirismo": "Bate na própria cumbuca antes da conclusão, se houver utensílio adequado.",
+          "objetivo": "Quer contar histórias que não acusem clãs.",
+          "contradicao": "Tem dificuldade de abandonar a versão que aprendeu.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:cumbucas:1",
+          "nome": "Turgan Dente-de-Folga",
+          "referencia": "comunidade:lxxxii:cumbucas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:cumbucas:1",
+          "nome": "Gorla Pimenta-de-Causo",
+          "referencia": "comunidade:lxxxii:cumbucas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:cumbucas:1",
+          "nome": "A Oitava Cumbuca",
+          "tipo": "lenda",
+          "dito_candidato": "Quando ninguém pediu uma oitava tigela, pergunte quem falta.",
+          "relato_popular_candidato": "Fala-se de uma tigela adicional que aparece quando um anfitrião esquece alguém; ninguém concorda se é convite ou ameaça.",
+          "narrador_referencia": "pessoa:lxxxiii:cumbucas:1",
+          "referencia_anterior": "encontro:lxxxii:cumbucas:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:cumbucas:1",
+            "abertura_condicional": "Gorla e Turgan discordam sobre a origem de um recipiente extra, se a mesa o introduzir.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:cumbucas:1:1",
+                "natureza": "material",
+                "explicacao": "Erro de contagem ou recipiente parecido",
+                "verificacao_possivel": "conferir procedência e uso.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:cumbucas:1:2",
+                "natureza": "social",
+                "explicacao": "Alguém colocou a tigela para chamar atenção a uma exclusão",
+                "verificacao_possivel": "ouvir envolvidos.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:cumbucas:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Recipiente surge depois de inventário conferido",
+                "verificacao_possivel": "manter observação e não presumir entidade.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "A busca por culpado pode reacender rivalidade de clã.",
+            "fecho_possivel": "Reservar lugar a quem desejar participar, sem declarar que um espírito foi satisfeito.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:cumbucas:2",
+          "nome": "A Fome do Caco Vermelho",
+          "tipo": "conto_advertencia",
+          "dito_candidato": "Não ofereça a um estranho o que você não conhece.",
+          "relato_popular_candidato": "Na história, uma criança encontra um caco que promete encher toda tigela; a promessa muda sempre que ela tenta mostrá-lo.",
+          "narrador_referencia": "pessoa:lxxxiii:cumbucas:1",
+          "referencia_anterior": "encontro:lxxxii:cumbucas:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:cumbucas:2",
+            "abertura_condicional": "Ragra ouve duas versões incompatíveis sobre uma peça vermelha.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:cumbucas:2:1",
+                "natureza": "material",
+                "explicacao": "Fragmento comum interpretado por expectativa",
+                "verificacao_possivel": "avaliar sem tocar matéria desconhecida.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:cumbucas:2:2",
+                "natureza": "social",
+                "explicacao": "Vendedor promete provisões que não possui",
+                "verificacao_possivel": "pedir evidência da oferta.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:cumbucas:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Objeto parece alterar seu próprio enunciado",
+                "verificacao_possivel": "registrar sem usar ou ingerir nada.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Uma promessa milagrosa pode levar alguém a abrir mão de alimento real.",
+            "fecho_possivel": "Recusar a oferta sem destruir a história; preservar a escolha das pessoas.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:panela:1",
+          "nome": "O hóspede que não conta causos"
+        },
+        {
+          "id": "encontro:lxxxii:panela:2",
+          "nome": "A caneca sem chá"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:panela:1",
+          "nome": "Pota Sussurro-de-Tampa",
+          "identidade": "Hobbit candidata, contadora de histórias domésticas",
+          "maneirismo": "Sussurra o final de propósito, mesmo em contos alegres.",
+          "objetivo": "Quer fazer visitantes rirem e sentirem calafrios.",
+          "contradicao": "Dramatiza ruídos comuns.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:panela:1",
+          "nome": "Pimble Botão-de-Sossego",
+          "referencia": "comunidade:lxxxii:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:panela:1",
+          "nome": "Dora Tampa-de-Causo",
+          "referencia": "comunidade:lxxxii:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:panela:1",
+          "nome": "O Hóspede Atrás da Porta Errada",
+          "tipo": "assombracao",
+          "dito_candidato": "A porta que você não abriu não lhe deve visita.",
+          "relato_popular_candidato": "Uma história de pouso conta que uma voz educada agradece hospedagem de dentro de um espaço que ninguém ofereceu.",
+          "narrador_referencia": "pessoa:lxxxiii:panela:1",
+          "referencia_anterior": "encontro:lxxxii:panela:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:panela:1",
+            "abertura_condicional": "Dora e Pimble ouvem agradecimentos indistintos; a origem não é visível no cenário escolhido.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:panela:1:1",
+                "natureza": "material",
+                "explicacao": "Som de outro espaço ou de alguém adormecido",
+                "verificacao_possivel": "perguntar e observar apenas áreas autorizadas.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:panela:1:2",
+                "natureza": "social",
+                "explicacao": "Pessoa procura abrigo mas teme anunciar-se",
+                "verificacao_possivel": "oferecer contato voluntário sem invadir.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:panela:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Voz repete gratidão por algo que ainda não foi oferecido",
+                "verificacao_possivel": "comparar testemunhos e não prometer resposta.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "O medo pode fazer anfitriões negar companhia a pessoas reais.",
+            "fecho_possivel": "A voz pode não voltar quando todos decidem descansar; sem confirmar exorcismo.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:panela:2",
+          "nome": "A Colher que Rouba o Final",
+          "tipo": "conto_advertencia",
+          "dito_candidato": "Se o causo perdeu o fim, invente outro.",
+          "relato_popular_candidato": "Pota conta que uma colher cobiça histórias e engole o desfecho quando o narrador repete demais a mesma aventura.",
+          "narrador_referencia": "pessoa:lxxxiii:panela:1",
+          "referencia_anterior": "encontro:lxxxii:panela:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:panela:2",
+            "abertura_condicional": "Uma história contada em conjunto perde um trecho de maneira inesperada.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:panela:2:1",
+                "natureza": "material",
+                "explicacao": "Lapso de memória ou distração",
+                "verificacao_possivel": "pedir versões sem humilhar.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:panela:2:2",
+                "natureza": "social",
+                "explicacao": "Alguém retirou o final para fazer graça",
+                "verificacao_possivel": "perguntar se deseja revelar.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:panela:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Pessoas distintas esquecem a mesma passagem após anotá-la",
+                "verificacao_possivel": "comparar registros se disponíveis.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Um anfitrião quer transformar brincadeira em acusação de mentira.",
+            "fecho_possivel": "Criar final novo e deixar a colher fora da disputa, sem comprovar seu poder.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:porto:1",
+          "nome": "A bandeira que não existe"
+        },
+        {
+          "id": "encontro:lxxxii:porto:2",
+          "nome": "A porção antes do depoimento"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:porto:1",
+          "nome": "Mavo Bandeira-de-Bruma",
+          "identidade": "Tabaxi candidato, colecionador de relatos costeiros",
+          "maneirismo": "Diz o que não viu antes de contar o que ouviu.",
+          "objetivo": "Quer investigar uma história sem inventar desaparecidos.",
+          "contradicao": "Tem fascínio por narrativas de embarcações perdidas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:porto:1",
+          "nome": "Sivan Casco-de-Papel",
+          "referencia": "comunidade:lxxxii:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:porto:1",
+          "nome": "Tora Sal-de-Colher",
+          "referencia": "comunidade:lxxxii:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:porto:1",
+          "nome": "A Vela que Não Tem Embarcação",
+          "tipo": "lenda",
+          "dito_candidato": "Não siga um pano que o vento não explica.",
+          "relato_popular_candidato": "Relatos candidatos descrevem uma forma de vela no horizonte sem casco visível; alguns dizem que chama pelo nome dos que a observam.",
+          "narrador_referencia": "pessoa:lxxxiii:porto:1",
+          "referencia_anterior": "encontro:lxxxii:porto:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:porto:1",
+            "abertura_condicional": "Sivan aponta uma forma clara distante, se condições de observação forem estabelecidas.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:porto:1:1",
+                "natureza": "material",
+                "explicacao": "Reflexo, neblina ou objeto distante",
+                "verificacao_possivel": "observar de lugar seguro sem partir em perseguição.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:porto:1:2",
+                "natureza": "social",
+                "explicacao": "Alguém faz sinal deliberado ou difunde relato para atrair curiosos",
+                "verificacao_possivel": "comparar testemunhos sem pressupor barco.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:porto:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Forma responde a sinal combinado de maneira anômala",
+                "verificacao_possivel": "registrar sem inferir rota ou entidade.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Pressão para organizar busca sem provisão ou condições adequadas.",
+            "fecho_possivel": "O grupo pode escolher manter observação e recusar perseguição.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:porto:2",
+          "nome": "O Copo da Última Maré",
+          "tipo": "pressagio",
+          "dito_candidato": "Copo vazio não é previsão de água.",
+          "relato_popular_candidato": "Diz-se que um copo sem bandeira mostra o gosto da maré que ainda não chegou, embora ninguém concorde sobre o que significa.",
+          "narrador_referencia": "pessoa:lxxxiii:porto:1",
+          "referencia_anterior": "encontro:lxxxii:porto:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:porto:2",
+            "abertura_condicional": "Tora recebe relatos divergentes de um recipiente candidato com mudança aparente de cor.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:porto:2:1",
+                "natureza": "material",
+                "explicacao": "Resíduo ou iluminação altera aparência",
+                "verificacao_possivel": "verificar procedência sem provar pelo consumo.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:porto:2:2",
+                "natureza": "social",
+                "explicacao": "Narrador adapta versões para vender previsão",
+                "verificacao_possivel": "confrontar alegações sem presumir transação.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:porto:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Mudança repetida sob observação controlada, sem explicação imediata",
+                "verificacao_possivel": "registrar sem beber ou atribuir profecia.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Alguém quer usar a peça para decidir partida marítima.",
+            "fecho_possivel": "Nenhum horário de maré ou viagem é inferido.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:mascaras:1",
+          "nome": "A convidada que trouxe trabalho"
+        },
+        {
+          "id": "encontro:lxxxii:mascaras:2",
+          "nome": "A torta que revelou as mãos"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:mascaras:1",
+          "nome": "Neris Agulha-de-Névoa",
+          "identidade": "Humana candidata, costureira subjugada",
+          "maneirismo": "Conta histórias de máscaras em voz baixa.",
+          "objetivo": "Quer que o medo não obrigue colegas a denunciar umas às outras.",
+          "contradicao": "Às vezes vê ameaças em elogios inocentes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:mascaras:1",
+          "nome": "Célia Leque-de-Riso",
+          "referencia": "comunidade:lxxxii:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:mascaras:1",
+          "nome": "Iria Colher-de-Veludo",
+          "referencia": "comunidade:lxxxii:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:mascaras:1",
+          "nome": "A Máscara que Sorri por Dentro",
+          "tipo": "assombracao",
+          "dito_candidato": "Não confunda a máscara com o rosto que a fez.",
+          "relato_popular_candidato": "Dizem que uma máscara sem usuário continua sorrindo para quem a costurou; na versão mais temida, o sorriso não combina com a expressão externa.",
+          "narrador_referencia": "pessoa:lxxxiii:mascaras:1",
+          "referencia_anterior": "encontro:lxxxii:mascaras:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:mascaras:1",
+            "abertura_condicional": "Célia descreve uma mudança aparente no acabamento de uma máscara candidata.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:mascaras:1:1",
+                "natureza": "material",
+                "explicacao": "Curvatura, reflexo ou mudança de perspectiva",
+                "verificacao_possivel": "examinar apenas com autorização.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:mascaras:1:2",
+                "natureza": "social",
+                "explicacao": "Patrono ou observador manipula a peça para intimidar",
+                "verificacao_possivel": "comparar acesso e relato.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:mascaras:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Expressão interna muda sem alteração material observável",
+                "verificacao_possivel": "comparar descrições independentes.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "A investigação pode expor a autoria de uma trabalhadora.",
+            "fecho_possivel": "Preservar sigilo e retirar a peça da apresentação se consentido, sem declarar maldição.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:mascaras:2",
+          "nome": "O Fio do Favor Infinito",
+          "tipo": "tabu",
+          "dito_candidato": "Presente não se mede pelo comprimento de uma dívida.",
+          "relato_popular_candidato": "Uma história diz que o fio oferecido por um nobre se alonga cada vez que o receptor agradece, até que a pessoa não consegue abandoná-lo.",
+          "narrador_referencia": "pessoa:lxxxiii:mascaras:1",
+          "referencia_anterior": "encontro:lxxxii:mascaras:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:mascaras:2",
+            "abertura_condicional": "Iria ouve um patrono exigir novo serviço invocando um presente antigo, apenas na cena.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:mascaras:2:1",
+                "natureza": "material",
+                "explicacao": "Fio ou tecido muda de aparência pela posição",
+                "verificacao_possivel": "comparar sem tracionar material.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:mascaras:2:2",
+                "natureza": "social",
+                "explicacao": "A história mascara coerção social",
+                "verificacao_possivel": "distinguir favor, obrigação alegada e possibilidade real de recusa.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:mascaras:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Objeto retorna a uma posição após ser deixado de lado",
+                "verificacao_possivel": "observar sem estabelecer encantamento.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "A pessoa subjugada pode não poder recusar publicamente.",
+            "fecho_possivel": "Priorizar autonomia e segurança; nenhuma dívida jurídica ou glamour confirmado.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:velorio",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:velorio:1",
+          "nome": "O convidado que não precisa provar vida"
+        },
+        {
+          "id": "encontro:lxxxii:velorio:2",
+          "nome": "O retrato que olha adiante"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:velorio:1",
+          "nome": "Tavia Véu-de-Intervalo",
+          "identidade": "Morta-viva consciente candidata, narradora de contos",
+          "maneirismo": "Pergunta se uma história precisa ter início.",
+          "objetivo": "Quer ser autora de horror sem virar o monstro da narrativa.",
+          "contradicao": "Não aprecia histórias com finais excessivamente felizes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:velorio:1",
+          "nome": "Nilo Laço-de-Lembrança",
+          "referencia": "comunidade:lxxxii:velorio",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:velorio:1",
+          "nome": "Darel Guardanapo-de-Outono",
+          "referencia": "comunidade:lxxxii:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:velorio:1",
+          "nome": "O Retrato que Envelhece ao Contrário",
+          "tipo": "assombracao",
+          "dito_candidato": "Não peça ao retrato que devolva aquilo que não prometeu.",
+          "relato_popular_candidato": "Uma pintura parece trocar sinais de idade entre observador e figura; quem conta a história nunca descreve o mesmo rosto.",
+          "narrador_referencia": "pessoa:lxxxiii:velorio:1",
+          "referencia_anterior": "encontro:lxxxii:velorio:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:velorio:1",
+            "abertura_condicional": "Nilo apresenta dois esboços candidatos aparentemente diferentes de uma mesma figura.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:velorio:1:1",
+                "natureza": "material",
+                "explicacao": "Variação de traço, iluminação ou cópia",
+                "verificacao_possivel": "comparar versões autorizadas.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:velorio:1:2",
+                "natureza": "social",
+                "explicacao": "Alguém substituiu esboço para impor uma identidade anterior",
+                "verificacao_possivel": "consultar o retratado.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:velorio:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Alteração inexplicada sob observação",
+                "verificacao_possivel": "manter registros sem afirmar rejuvenescimento.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Parentes querem usar imagem para decidir identidade do retratado.",
+            "fecho_possivel": "A pessoa escolhe se deseja guardar ou descartar a imagem, independentemente do enigma.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:velorio:2",
+          "nome": "A Voz do Quarto Sem Nome",
+          "tipo": "lenda",
+          "dito_candidato": "Não chame de morto quem está lhe respondendo.",
+          "relato_popular_candidato": "Conta-se de uma voz que pergunta quem a nomeou e depois devolve uma palavra que ninguém admite ter dito.",
+          "narrador_referencia": "pessoa:lxxxiii:velorio:1",
+          "referencia_anterior": "encontro:lxxxii:velorio:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:velorio:2",
+            "abertura_condicional": "Darel relata uma pergunta ouvida num espaço cuja origem não identifica.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:velorio:2:1",
+                "natureza": "material",
+                "explicacao": "Som distante ou memória associada",
+                "verificacao_possivel": "comparar horários relatados sem entrar em área desconhecida.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:velorio:2:2",
+                "natureza": "social",
+                "explicacao": "Alguém procura companhia e teme ser identificado",
+                "verificacao_possivel": "abrir possibilidade de conversa voluntária.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:velorio:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Resposta parece antecipar palavra ainda não dita",
+                "verificacao_possivel": "registrar separadamente, sem atribuir agente.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Visitantes podem acusar mortos conscientes ou Damaris sem evidência.",
+            "fecho_possivel": "Investigar o relato, não os corpos dos moradores; a origem pode permanecer incerta.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:areia",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:areia",
+      "povos_propostos": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:areia:1",
+          "nome": "O tabuleiro que parece ordem"
+        },
+        {
+          "id": "encontro:lxxxii:areia:2",
+          "nome": "O prato que ninguém pediu"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:areia:1",
+          "nome": "Kavra Intervalo-de-Pedra",
+          "identidade": "Insetoide sapiente candidata, narradora de formas imaginadas",
+          "maneirismo": "Espera confirmação antes de prosseguir.",
+          "objetivo": "Quer que suas histórias sejam apreciadas sem tradução automática.",
+          "contradicao": "Tem receio de repetições inesperadas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:areia:1",
+          "nome": "Bira Grão-de-Fábula",
+          "referencia": "comunidade:lxxxii:areia",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:areia:1",
+          "nome": "Zekk Grão-de-Espera",
+          "referencia": "comunidade:lxxxii:areia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:areia:1",
+          "nome": "O Passo Sob o Passo",
+          "tipo": "pressagio",
+          "dito_candidato": "Se a terra parece responder, primeiro deixe de pisar.",
+          "relato_popular_candidato": "Relata-se um segundo passo que acompanha o primeiro sem que ninguém consiga atribuir-lhe origem.",
+          "narrador_referencia": "pessoa:lxxxiii:areia:1",
+          "referencia_anterior": "encontro:lxxxii:areia:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:areia:1",
+            "abertura_condicional": "Bira percebe, por meio compatível definido na cena, uma repetição associada a movimento.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:areia:1:1",
+                "natureza": "material",
+                "explicacao": "Ressonância ou movimento ambiental",
+                "verificacao_possivel": "verificar condições sem escavar nem presumir sentidos.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:areia:1:2",
+                "natureza": "social",
+                "explicacao": "Pessoa acompanha o grupo por motivo não conhecido",
+                "verificacao_possivel": "consultar de modo seguro.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:areia:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Padrão se repete quando não há movimento identificado",
+                "verificacao_possivel": "observar de modo acordado.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "O medo pode provocar invasão de câmara ou acusação de profanação.",
+            "fecho_possivel": "Suspender deslocamento se houver risco e aceitar que o padrão não seja linguagem.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:areia:2",
+          "nome": "O Intervalo Sem Dono",
+          "tipo": "lenda",
+          "dito_candidato": "Pausa não é promessa.",
+          "relato_popular_candidato": "Uma história fala de um intervalo que se insere numa composição sem que seu autor o tenha escolhido; dizem que ele aguarda uma resposta.",
+          "narrador_referencia": "pessoa:lxxxiii:areia:1",
+          "referencia_anterior": "encontro:lxxxii:areia:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:areia:2",
+            "abertura_condicional": "Kavra e Zekk discordam sobre um trecho ausente numa representação consentida.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:areia:2:1",
+                "natureza": "material",
+                "explicacao": "Lacuna de registro ou suporte",
+                "verificacao_possivel": "comparar versões.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:areia:2:2",
+                "natureza": "social",
+                "explicacao": "Outro autor propôs mudança sem comunicar",
+                "verificacao_possivel": "consultar autoria sem presumir delito.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:areia:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Forma reaparece com lacuna mesmo em nova versão",
+                "verificacao_possivel": "observar sem definir semântica.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Um visitante lê o intervalo como comando de casta.",
+            "fecho_possivel": "Manter versões distintas, deixando o significado aberto.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:limo",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:limo:1",
+          "nome": "A cadeira de dois mundos"
+        },
+        {
+          "id": "encontro:lxxxii:limo:2",
+          "nome": "A espiral oferecida sem altar"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:limo:1",
+          "nome": "Ulven Fenda-de-Maré",
+          "identidade": "Abissal marinho candidato, narrador de pesadelos",
+          "maneirismo": "Pergunta se o ouvinte quer conhecer o final.",
+          "objetivo": "Quer contar horror sem converter ficção em mandamento.",
+          "contradicao": "Tem medo de convites que não possam ser recusados.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:limo:1",
+          "nome": "Rhen Contorno-de-Fora",
+          "referencia": "comunidade:lxxxii:limo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxxi:limo:1",
+          "nome": "Vorr Espiral-de-Recusa",
+          "referencia": "comunidade:lxxxii:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:limo:1",
+          "nome": "O Convite da Boca Fechada",
+          "tipo": "sonho",
+          "dito_candidato": "Sonho não escolhe a morada de ninguém.",
+          "relato_popular_candidato": "Alguns contam que uma boca sem voz aparece em sonho e aponta para profundidade impossível; a pessoa desperta sem saber se foi convite.",
+          "narrador_referencia": "pessoa:lxxxiii:limo:1",
+          "referencia_anterior": "encontro:lxxxii:limo:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:limo:1",
+            "abertura_condicional": "Rhen relata, voluntariamente, sonho com imagem semelhante a uma fábula local.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:limo:1:1",
+                "natureza": "material",
+                "explicacao": "Experiência onírica influenciada por histórias e ansiedade",
+                "verificacao_possivel": "comparar relatos sem diagnosticar.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:limo:1:2",
+                "natureza": "social",
+                "explicacao": "Autoridade usa semelhanças para exigir retorno",
+                "verificacao_possivel": "examinar alegação e interesse sem atribuir culpa automática.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:limo:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Sonhos compartilham detalhe incomum sem contato demonstrado",
+                "verificacao_possivel": "registrar com consentimento sem estabelecer comunicação sobrenatural.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "O sonho pode ser usado para impor morada ou fidelidade.",
+            "fecho_possivel": "Respeitar escolha de habitat e manter significado do sonho em aberto.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:limo:2",
+          "nome": "A Espiral que Não Termina",
+          "tipo": "lenda",
+          "dito_candidato": "Não confunda desenho sem fim com ordem eterna.",
+          "relato_popular_candidato": "Uma espiral seria capaz de repetir a última volta indefinidamente, fazendo observadores discordarem sobre quanto tempo se passou.",
+          "narrador_referencia": "pessoa:lxxxiii:limo:1",
+          "referencia_anterior": "encontro:lxxxii:limo:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:limo:2",
+            "abertura_condicional": "Vorr recebe duas descrições incompatíveis de um motivo ornamental candidato.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:limo:2:1",
+                "natureza": "material",
+                "explicacao": "Padrão repetitivo ou atenção alterada",
+                "verificacao_possivel": "comparar desenhos por critérios acordados.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:limo:2:2",
+                "natureza": "social",
+                "explicacao": "Artista encena a repetição para provocar reflexão ou autoridade reivindica sentido",
+                "verificacao_possivel": "consultar intenção.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:limo:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Registro apresenta voltas adicionais sem alteração explicada",
+                "verificacao_possivel": "comparar suportes, sem inferir manipulação temporal.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "A história pode virar exigência de devoção.",
+            "fecho_possivel": "Abandonar a contemplação ou preservar a obra consentidamente; nenhum efeito temporal ou cosmologia revelado.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:casulo",
+      "nome": "O Casulo das Sete Vigílias",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:casulo",
+      "povos_propostos": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:casulo:1",
+          "nome": "A trama que não sustenta nada"
+        },
+        {
+          "id": "encontro:lxxxii:casulo:2",
+          "nome": "Uma história que pode parar"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:casulo:1",
+          "nome": "Sirr Trama-de-Sombra",
+          "identidade": "Aranha sapiente candidata, inventora de histórias",
+          "maneirismo": "Deixa uma pausa antes do detalhe assustador.",
+          "objetivo": "Quer narrar sobre coisas que não precisam ser tecidas.",
+          "contradicao": "Às vezes interpreta repetição como imitação deliberada.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:casulo:1",
+          "nome": "Fenn Fio-de-Causo",
+          "referencia": "comunidade:lxxxii:casulo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:casulo:1",
+          "nome": "Setha Fio-de-Festa",
+          "referencia": "comunidade:lxxxii:casulo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:casulo:2",
+          "nome": "Kirr Trama-de-Lua",
+          "referencia": "comunidade:lxxxii:casulo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:casulo:1",
+          "nome": "A Oitava Vigília",
+          "tipo": "lenda",
+          "dito_candidato": "Nem todo fio que se imagina pertence a alguém.",
+          "relato_popular_candidato": "A história afirma que uma forma extra aparece depois das sete vigílias narradas, e quem tenta contá-la encontra outra no lugar.",
+          "narrador_referencia": "pessoa:lxxxiii:casulo:1",
+          "referencia_anterior": "encontro:lxxxii:casulo:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:casulo:1",
+            "abertura_condicional": "Fenn nota diferença entre duas representações imaginadas por participantes.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:casulo:1:1",
+                "natureza": "material",
+                "explicacao": "Variação de contagem ou suporte",
+                "verificacao_possivel": "comparar versões sem tocar seda.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:casulo:1:2",
+                "natureza": "social",
+                "explicacao": "Um narrador acrescenta trecho para fazer suspense",
+                "verificacao_possivel": "perguntar se é ficção.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:casulo:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Uma forma extra reaparece em registros independentes",
+                "verificacao_possivel": "investigar representação, não habitat.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Visitantes querem procurar a suposta forma junto a crias.",
+            "fecho_possivel": "Não invadir ninho; a oitava vigília pode ficar apenas no conto.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:casulo:2",
+          "nome": "O Conto que Continua Sem Narrador",
+          "tipo": "assombracao",
+          "dito_candidato": "Quem encerrou a história não precisa voltar.",
+          "relato_popular_candidato": "Dizem que uma narrativa de formas continua mesmo quando seus autores escolhem parar, e apresenta finais que nenhum deles reconhece.",
+          "narrador_referencia": "pessoa:lxxxiii:casulo:1",
+          "referencia_anterior": "encontro:lxxxii:casulo:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:casulo:2",
+            "abertura_condicional": "Kirr ouve a atribuição de uma nova versão que não autorizou.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:casulo:2:1",
+                "natureza": "material",
+                "explicacao": "Erro de lembrança ou transmissão",
+                "verificacao_possivel": "consultar registro autorizado.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:casulo:2:2",
+                "natureza": "social",
+                "explicacao": "Outro narrador cria variante e atribui autoria indevida",
+                "verificacao_possivel": "esclarecer consentimento.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:casulo:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Uma versão surge em suporte sem contribuição identificada",
+                "verificacao_possivel": "examinar origem com autorização.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "O medo ameaça transformar autoria em obrigação de continuar.",
+            "fecho_possivel": "Distinguir versões, respeitar quem deseja parar e deixar a origem incerta.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "fonte": "data/propostas/o-estranho-a-porta-ciclo82.json",
+      "continuidade": "comunidade:lxxxii:pupilas",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "base_anterior": [
+        {
+          "id": "encontro:lxxxii:pupilas:1",
+          "nome": "O milagre do chapéu perdido"
+        },
+        {
+          "id": "encontro:lxxxii:pupilas:2",
+          "nome": "A pergunta com três respostas"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:pupilas:1",
+          "nome": "Skrul Olho-de-Avesso",
+          "identidade": "Kuo-Toa candidato, colecionador de versões de presságios",
+          "maneirismo": "Diz primeiro de quem ouviu a história, se autorizado.",
+          "objetivo": "Quer narrar sem servir de testemunha de milagre.",
+          "contradicao": "Gosta tanto de ambiguidades que demora a corrigir erros.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxii:pupilas:1",
+          "nome": "Grik Bolha-de-Pergunta",
+          "referencia": "comunidade:lxxxii:pupilas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:pupilas:1",
+          "nome": "Klu Bolha-de-Causo",
+          "referencia": "comunidade:lxxxii:pupilas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:pupilas:2",
+          "nome": "Vesha Olho-de-Riso",
+          "referencia": "comunidade:lxxxii:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:pupilas:1",
+          "nome": "A Pupila que Olha o Ouvinte",
+          "tipo": "pressagio",
+          "dito_candidato": "Um olho desenhado não escolhe seu juiz.",
+          "relato_popular_candidato": "Dizem que um desenho de olho pode parecer acompanhar quem questiona uma profecia, mas muda de alvo quando outro narrador intervém.",
+          "narrador_referencia": "pessoa:lxxxiii:pupilas:1",
+          "referencia_anterior": "encontro:lxxxii:pupilas:1",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:pupilas:1",
+            "abertura_condicional": "Grik apresenta figura fictícia; ouvintes discordam sobre a direção aparente do olhar.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:pupilas:1:1",
+                "natureza": "material",
+                "explicacao": "Perspectiva da representação",
+                "verificacao_possivel": "comparar posições e descrições.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:pupilas:1:2",
+                "natureza": "social",
+                "explicacao": "Alguém altera a história para classificar opositores",
+                "verificacao_possivel": "ouvir variantes sem nomes protegidos.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:pupilas:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Figura muda de orientação entre registros autorizados sem causa identificada",
+                "verificacao_possivel": "não declarar milagre.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Facções podem usar o relato como acusação.",
+            "fecho_possivel": "Suspender leitura religiosa obrigatória, sem resolver a crença de ninguém.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:pupilas:2",
+          "nome": "O Deus do Chapéu Vazio",
+          "tipo": "conto_advertencia",
+          "dito_candidato": "Não dê ao medo um nome que não possa retirar.",
+          "relato_popular_candidato": "Uma anedota sombria fala de um chapéu que recebe orações por engano; versões divergem se algo começa a responder.",
+          "narrador_referencia": "pessoa:lxxxiii:pupilas:1",
+          "referencia_anterior": "encontro:lxxxii:pupilas:2",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:pupilas:2",
+            "abertura_condicional": "Klu e Vesha ouvem uma versão em que o objeto teria falado.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:pupilas:2:1",
+                "natureza": "material",
+                "explicacao": "Ruído ou atuação confundidos com fala",
+                "verificacao_possivel": "comparar relatos.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:pupilas:2:2",
+                "natureza": "social",
+                "explicacao": "Narrador acrescentou voz para provocar ou obter prestígio",
+                "verificacao_possivel": "consultar intenção.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:pupilas:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Resposta inesperada ocorre sem emissor identificado",
+                "verificacao_possivel": "investigar sem culto, evocação ou nome divino.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "A piada pode virar exigência de prova de fé.",
+            "fecho_possivel": "Encerrar a apresentação se houver risco; não criar divindade nem vontade de Daegon.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:sinais",
+      "nome": "Pouso dos Sinais de Queda",
+      "setor": "Foz",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "continuidade": "ciclo52:comunidade:f-sinais",
+      "povos_propostos": "Trabalhadores humanos das margens altas, algumas famílias goblins e viajantes resgatados, todos propostos",
+      "base_anterior": {
+        "cultura": "Os alertas são transmitidos por gestos e panos de alto contraste, porque o ruído da queda poderia dificultar palavras; isso é proposta, não medição acústica do Abismo.",
+        "contradicao": "Uma força militar quer controlar quem pode emitir avisos e impedir sinais durante operações secretas."
+      },
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:sinais:1",
+          "nome": "Rena Pano-de-Névoa",
+          "identidade": "Humana candidata, narradora de avisos",
+          "maneirismo": "Distingue gesto visto de gesto lembrado.",
+          "objetivo": "Quer preservar advertências sem espalhar pânico.",
+          "contradicao": "Às vezes acredita que repetir um aviso o torna mais verdadeiro.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:sinais:1",
+          "nome": "O Pano que Avisa Ninguém",
+          "tipo": "pressagio",
+          "dito_candidato": "Sinal sem origem não é ordem.",
+          "relato_popular_candidato": "Fala-se de um pano que aparece onde ninguém admite ter colocado aviso e indica uma direção que cada pessoa descreve de forma diferente.",
+          "narrador_referencia": "pessoa:lxxxiii:sinais:1",
+          "referencia_anterior": "ciclo52:comunidade:f-sinais",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:sinais:1",
+            "abertura_condicional": "Rena recebe relatos incompatíveis sobre um sinal candidato.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:sinais:1:1",
+                "natureza": "material",
+                "explicacao": "Movimento ambiental ou ângulo de observação",
+                "verificacao_possivel": "comparar de local seguro.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:sinais:1:2",
+                "natureza": "social",
+                "explicacao": "Alguém usa marca falsa para provocar deslocamento",
+                "verificacao_possivel": "consultar emissores sem revelar sinais protegidos.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:sinais:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Forma varia entre registros simultâneos",
+                "verificacao_possivel": "manter observação sem fixar origem.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Curiosos querem aproximar-se da queda sem condições estabelecidas.",
+            "fecho_possivel": "Não seguir direção desconhecida; nenhuma rota ou acidente confirmado.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:sinais:2",
+          "nome": "O Último Chamado da Queda",
+          "tipo": "assombracao",
+          "dito_candidato": "Não responda com os pés a uma voz que não conhece.",
+          "relato_popular_candidato": "Dizem que um chamado parece vir de lugar inacessível e repete palavras de quem o escuta.",
+          "narrador_referencia": "pessoa:lxxxiii:sinais:1",
+          "referencia_anterior": "ciclo52:comunidade:f-sinais",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:sinais:2",
+            "abertura_condicional": "Uma pessoa relata voz cujo emissor não identifica.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:sinais:2:1",
+                "natureza": "material",
+                "explicacao": "Ruído, reflexão ou som distante",
+                "verificacao_possivel": "comparar relatos sem se aproximar do perigo.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:sinais:2:2",
+                "natureza": "social",
+                "explicacao": "Pessoa real precisa ser ouvida ou alguém simula alerta",
+                "verificacao_possivel": "consultar responsáveis por aviso.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:sinais:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Voz repete detalhe ainda não comunicado",
+                "verificacao_possivel": "registrar sem afirmar resgate ou entidade.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Desejo de socorrer compete com risco de aproximação.",
+            "fecho_possivel": "Buscar auxílio compatível com condições estabelecidas; deixar origem indeterminada se necessário.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:conchas",
+      "nome": "Círculo das Conchas Sonoras",
+      "setor": "Foz",
+      "fonte": "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+      "continuidade": "ciclo52:comunidade:f-conchas",
+      "povos_propostos": "Colônia proposta de moluscos anfíbios sapientes, com visitantes de outros povos somente se a ecologia permitir",
+      "base_anterior": {
+        "cultura": "Memória é mantida em sequências de vibrações entre conchas vivas, sem declarar que isso traduza inscrições Yokai ou segredos da Biblioteca.",
+        "contradicao": "Mercadores querem vender conchas como instrumentos raros, sem reconhecer que cada concha pode ser parte do próprio corpo de alguém."
+      },
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:conchas:1",
+          "nome": "Arua Intervalo-de-Névoa",
+          "identidade": "Molusco anfíbio sapiente candidato, narrador de versões",
+          "maneirismo": "Solicita confirmação antes de repetir relato.",
+          "objetivo": "Quer contar histórias sem que a tratem como instrumento.",
+          "contradicao": "Tem medo de que uma repetição altere autoria.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:conchas:1",
+          "nome": "A Concha que Conta Outro Eu",
+          "tipo": "lenda",
+          "dito_candidato": "Ressonância alheia não é sua lembrança.",
+          "relato_popular_candidato": "Uma história descreve uma expressão que parece pertencer a outra pessoa, mas os narradores divergem sobre o que foi percebido.",
+          "narrador_referencia": "pessoa:lxxxiii:conchas:1",
+          "referencia_anterior": "ciclo52:comunidade:f-conchas",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:conchas:1",
+            "abertura_condicional": "Arua ouve a atribuição de uma narrativa que não reconhece.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:conchas:1:1",
+                "natureza": "material",
+                "explicacao": "Confusão de transmissão ou percepção",
+                "verificacao_possivel": "comparar relatos em meio acordado.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:conchas:1:2",
+                "natureza": "social",
+                "explicacao": "Pessoa atribui versão a outra para obter prestígio",
+                "verificacao_possivel": "consultar consentimento.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:conchas:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Expressão reaparece sem emissor identificado",
+                "verificacao_possivel": "observar sem presumir ressonância universal.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Visitante quer tratar corpo como objeto de estudo.",
+            "fecho_possivel": "Investigar relatos sem tocar conchas vivas ou definir memória biológica.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:conchas:2",
+          "nome": "O Silêncio que Não Acaba",
+          "tipo": "sonho",
+          "dito_candidato": "Não transforme silêncio em resposta.",
+          "relato_popular_candidato": "Conta-se que alguém sonhou com uma pausa que permanecia mesmo após despertar; não se sabe se é lembrança, ficção ou relato.",
+          "narrador_referencia": "pessoa:lxxxiii:conchas:1",
+          "referencia_anterior": "ciclo52:comunidade:f-conchas",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:conchas:2",
+            "abertura_condicional": "Um visitante descreve experiência voluntária de ausência de resposta.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:conchas:2:1",
+                "natureza": "material",
+                "explicacao": "Expectativa ou diferença de meios expressivos",
+                "verificacao_possivel": "consultar preferências.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:conchas:2:2",
+                "natureza": "social",
+                "explicacao": "Narrador encena pausa para contar uma fábula",
+                "verificacao_possivel": "esclarecer intenção.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:conchas:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Relatos coincidem em detalhe não compartilhado",
+                "verificacao_possivel": "comparar com consentimento.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Alguém interpreta ausência de expressão como concordância.",
+            "fecho_possivel": "Aceitar pausa e recusa, sem afirmar comunicação, sono universal ou fenômeno.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:bandeiras",
+      "nome": "A Vila das Bandeiras Viradas",
+      "setor": "Ironwood",
+      "fonte": "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+      "continuidade": "povoamento:liii:08",
+      "povos_propostos": "Elfos da floresta, desertores shadow fey e famílias de meio-demônios propostas",
+      "base_anterior": {
+        "pratica_cultural_candidata": "Virar a bandeira sinaliza abandono de antigo comando, mas não apaga responsabilidade por abusos.",
+        "conflito_material": "Desertores da Corte e refugiados disputam critérios de reparação e convivência."
+      },
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:bandeiras:1",
+          "nome": "Eri Bandeira-de-Chuva",
+          "identidade": "Elfa da floresta candidata, narradora de memórias",
+          "maneirismo": "Nomeia a versão antes do narrador, quando autorizado.",
+          "objetivo": "Quer distinguir responsabilidade de culpa por origem.",
+          "contradicao": "Tem dificuldade de ouvir relatos de antigos comandantes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:bandeiras:1",
+          "nome": "A Bandeira que Volta do Avesso",
+          "tipo": "pressagio",
+          "dito_candidato": "Pano virado não apaga o que foi feito.",
+          "relato_popular_candidato": "Dizem que um emblema abandonado volta a mostrar a face antiga quando alguém tenta esquecer uma promessa.",
+          "narrador_referencia": "pessoa:lxxxiii:bandeiras:1",
+          "referencia_anterior": "povoamento:liii:08",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:bandeiras:1",
+            "abertura_condicional": "Eri recebe duas descrições incompatíveis de um pano candidato.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:bandeiras:1:1",
+                "natureza": "material",
+                "explicacao": "Dobra, vento ou posição",
+                "verificacao_possivel": "examinar sem inferir insígnia real.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:bandeiras:1:2",
+                "natureza": "social",
+                "explicacao": "Alguém vira o pano para intimidar ou lembrar responsabilidade",
+                "verificacao_possivel": "consultar testemunhos.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:bandeiras:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Orientação muda entre observações sem causa identificada",
+                "verificacao_possivel": "registrar sem atribuir espírito.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "A história pode acusar desertores sem evidência.",
+            "fecho_possivel": "Discutir atos e reparação concretos, não o presságio.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:bandeiras:2",
+          "nome": "O Sentinela de Ninguém",
+          "tipo": "assombracao",
+          "dito_candidato": "Não obedeça a voz que não pode responder por sua ordem.",
+          "relato_popular_candidato": "Uma figura sem insígnia seria vista pedindo que se repita um comando antigo; os narradores discordam de sua forma.",
+          "narrador_referencia": "pessoa:lxxxiii:bandeiras:1",
+          "referencia_anterior": "povoamento:liii:08",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:bandeiras:2",
+            "abertura_condicional": "Eri relata que uma pessoa ouviu ordem cuja origem não verificou.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:bandeiras:2:1",
+                "natureza": "material",
+                "explicacao": "Som distante ou relato confundido",
+                "verificacao_possivel": "comparar testemunhos.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:bandeiras:2:2",
+                "natureza": "social",
+                "explicacao": "Alguém tenta recuperar autoridade por comando falso",
+                "verificacao_possivel": "verificar legitimidade sem divulgar refúgios.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:bandeiras:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Voz responde a perguntas inéditas sem emissor identificado",
+                "verificacao_possivel": "observar sem obedecer.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "O medo pode reinstaurar submissão ou expor pessoas protegidas.",
+            "fecho_possivel": "Recusar ordem sem origem verificada e preservar escolhas locais.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxiii:flores",
+      "nome": "O Jardim das Flores que Escutam",
+      "setor": "Cauda",
+      "fonte": "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+      "continuidade": "povoamento:lv:09",
+      "povos_propostos": "Plantas conscientes e polinizadores inteligentes propostos",
+      "base_anterior": {
+        "contradicao": "A Corte pode tratar habitantes vegetais como ornamento; iluminação, água e sustento não estão comprovados."
+      },
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxiii:flores:1",
+          "nome": "Leth Pétala-de-Névoa",
+          "identidade": "Planta consciente candidata, apreciadora de histórias estranhas",
+          "maneirismo": "Pede que descrevam a forma sem corrigi-la.",
+          "objetivo": "Quer narrar sem ser exibida como curiosidade.",
+          "contradicao": "Reluta em aceitar perguntas sobre representações florais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [],
+      "lendas": [
+        {
+          "id": "lenda:lxxxiii:flores:1",
+          "nome": "O Jardim que Apaga o Centro",
+          "tipo": "lenda",
+          "dito_candidato": "Quem quer ser admirado não precisa estar no meio.",
+          "relato_popular_candidato": "Dizem que uma composição floral deixa seu centro vazio cada vez que alguém tenta impor um modelo vivo.",
+          "narrador_referencia": "pessoa:lxxxiii:flores:1",
+          "referencia_anterior": "povoamento:lv:09",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:flores:1",
+            "abertura_condicional": "Leth recebe uma imagem candidata com contorno central ausente.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:flores:1:1",
+                "natureza": "material",
+                "explicacao": "Escolha gráfica ou falha de reprodução",
+                "verificacao_possivel": "comparar autorização e versões.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:flores:1:2",
+                "natureza": "social",
+                "explicacao": "Artista removeu centro para resistir a encomenda",
+                "verificacao_possivel": "perguntar sem expor autoria.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:flores:1:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Lacuna surge em novas versões sem alteração identificada",
+                "verificacao_possivel": "registrar sem afirmar efeito.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Patrono quer substituir vazio por pessoa vegetal.",
+            "fecho_possivel": "Preservar direito de não ser representada, independentemente da hipótese.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        },
+        {
+          "id": "lenda:lxxxiii:flores:2",
+          "nome": "A Flor que Não Aceita Nome",
+          "tipo": "tabu",
+          "dito_candidato": "Nome não é etiqueta de propriedade.",
+          "relato_popular_candidato": "Uma história afirma que toda vez que um visitante tenta catalogar uma pessoa vegetal como ornamento, a etiqueta perde uma palavra.",
+          "narrador_referencia": "pessoa:lxxxiii:flores:1",
+          "referencia_anterior": "povoamento:lv:09",
+          "crenca_confirmada": false,
+          "ocorrencia_confirmada": false,
+          "criatura_confirmada": false,
+          "segredo_cosmologico_revelado": false,
+          "aprovacao_autoral": false,
+          "investigacao": {
+            "id": "investigacao:lxxxiii:flores:2",
+            "abertura_condicional": "Uma etiqueta fictícia apresenta lacuna que ninguém sabe explicar.",
+            "hipoteses": [
+              {
+                "id": "hipotese:lxxxiii:flores:2:1",
+                "natureza": "material",
+                "explicacao": "Desgaste ou suporte inadequado",
+                "verificacao_possivel": "examinar registro autorizado.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:flores:2:2",
+                "natureza": "social",
+                "explicacao": "Alguém retirou palavra por privacidade ou protesto",
+                "verificacao_possivel": "consultar escolha.",
+                "comprovada": false
+              },
+              {
+                "id": "hipotese:lxxxiii:flores:2:3",
+                "natureza": "sobrenatural_indeterminada",
+                "explicacao": "Palavra desaparece entre registros sem causa identificada",
+                "verificacao_possivel": "não declarar magia.",
+                "comprovada": false
+              }
+            ],
+            "risco_narrativo": "Um comprador quer usar nome como direito de retirada.",
+            "fecho_possivel": "Distinguir nome, pessoa e titularidade; não coletar ou definir biologia.",
+            "ocorreu": false,
+            "desfecho": null,
+            "hipotese_escolhida": null,
+            "efeito_mecanico": null,
+            "rota_confirmada": false
+          }
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxxiii:1",
+      "regra": "Uma lenda pode ser divertida, aterradora ou útil sem ser verdadeira."
+    },
+    {
+      "id": "principio:lxxxiii:2",
+      "regra": "Distinguir fala popular, testemunho, observação e explicação."
+    },
+    {
+      "id": "principio:lxxxiii:3",
+      "regra": "Atribuir cada relato a narrador candidato, não a todo um povo."
+    },
+    {
+      "id": "principio:lxxxiii:4",
+      "regra": "Oferecer hipóteses materiais, sociais e sobrenaturais sem escolher antecipadamente."
+    },
+    {
+      "id": "principio:lxxxiii:5",
+      "regra": "Não usar aparência, origem, linhagem ou fé como prova de culpa."
+    },
+    {
+      "id": "principio:lxxxiii:6",
+      "regra": "Não converter uma história sobre medo em revelação de Ubiaca ou outros segredos de mestre."
+    },
+    {
+      "id": "principio:lxxxiii:7",
+      "regra": "Não homologar criatura, espírito, maldição, magia ou efeito por relato."
+    },
+    {
+      "id": "principio:lxxxiii:8",
+      "regra": "Permitir que uma investigação termine sem resposta definitiva."
+    },
+    {
+      "id": "principio:lxxxiii:9",
+      "regra": "Preservar a possibilidade de um fenômeno genuinamente sobrenatural se a autoria decidir."
+    },
+    {
+      "id": "principio:lxxxiii:10",
+      "regra": "Não exigir reprodução de ritos, ingestão, invasão de habitat ou acesso a refúgios para verificar hipótese."
+    },
+    {
+      "id": "principio:lxxxiii:11",
+      "regra": "Não tratar abissais marinhos como demônios do Abismo nem mortos conscientes como subordinados automáticos de Damaris."
+    },
+    {
+      "id": "principio:lxxxiii:12",
+      "regra": "O horror surge da incerteza e das escolhas; nenhum desfecho ou punição é obrigatório."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxxiii:1",
+      "pergunta": "Quem conta a história e de quem diz tê-la ouvido?"
+    },
+    {
+      "id": "checagem:lxxxiii:2",
+      "pergunta": "O que o jogador observa diretamente?"
+    },
+    {
+      "id": "checagem:lxxxiii:3",
+      "pergunta": "Que detalhe distingue as hipóteses concorrentes?"
+    },
+    {
+      "id": "checagem:lxxxiii:4",
+      "pergunta": "Há como investigar sem expor pessoas, corpos ou lugares protegidos?"
+    },
+    {
+      "id": "checagem:lxxxiii:5",
+      "pergunta": "Qual interpretação está sendo imposta por medo ou interesse?"
+    },
+    {
+      "id": "checagem:lxxxiii:6",
+      "pergunta": "O que permanece inexplicado após a observação?"
+    },
+    {
+      "id": "checagem:lxxxiii:7",
+      "pergunta": "A mesa deseja resolver o fenômeno ou manter a ambiguidade?"
+    },
+    {
+      "id": "checagem:lxxxiii:8",
+      "pergunta": "Que informação deve ficar apenas no registro do mestre?"
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente.",
+    "Preparações, ingredientes e costumes são ficcionais e condicionais, não receitas executáveis nem orientação de segurança alimentar.",
+    "Não confirmar cultivo, pesca, coleta, água, estoque, cozinha, combustível, forno, fermentação, conservação, validade ou comércio.",
+    "Não atribuir metabolismo, paladar, digestão, fome, tolerância, nutrição ou comestibilidade a povos pela aparência.",
+    "Não consumir ou coletar seres sapientes, partes de corpos, possíveis descendentes, substratos ou organismos desconhecidos; consulta não substitui verificação de adequação.",
+    "Nenhuma refeição, preparo, ingestão, doença, festa, colheita ou transação ocorreu retroativamente; nenhum ingrediente ou efeito homologado.",
+    "Os encontros são módulos condicionais, não cronologia, primeiro contato histórico, viagem ou visita confirmada.",
+    "Visitantes inéditos não têm local de origem, itinerário, distância, autorização de entrada ou destino confirmados.",
+    "As informações descobríveis são premissas internas de cada cena se selecionada, não fatos anteriores de campanha.",
+    "Nenhuma alternativa, consequência, troca, refeição, confronto, recompensa, pacto ou relação ocorreu retroativamente.",
+    "Não presumir ambiente acessível, capacidade sensorial, idioma, respiração, dieta ou compatibilidade física entre povos.",
+    "Ditos, lendas, presságios, sonhos e tabus são ficções internas candidatas, não tradições já comprovadas nem fatos cronológicos.",
+    "As três hipóteses de cada investigação são alternativas de preparação; nenhuma é escolhida como verdadeira.",
+    "Nenhuma entidade, criatura, magia, milagre, culto, profecia, maldição, capacidade sensorial ou alteração temporal foi homologada.",
+    "A cosmologia v0.3.1 é fonte de controle editorial reservada ao mestre; nenhuma verdade cosmológica é transmitida a narradores por este ciclo.",
+    "Não confundir origem de Golzdov, Kindau, Ubiaca, Corau e Dialel com crenças populares; a identidade autoral e questões abertas permanecem intactas.",
+    "Não registrar ocorrência, prova, punição, acusação, desaparecimento, desastre ou desfecho retroativamente."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXXIV sugerido: O que o povo espera — desenvolver amuletos cotidianos, promessas, peregrinações possíveis, votos pessoais, sonhos de futuro, crenças de proteção e gestos de coragem e esperança, sem confirmar efeitos mágicos, cultos novos, ritos eficazes ou segredos de mestre."
+}
