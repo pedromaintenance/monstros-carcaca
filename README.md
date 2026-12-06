@@ -168,6 +168,10 @@ A [biblioteca de literatura interna](docs/O_QUE_O_POVO_LE_CICLO87.md) retoma **1
 
 O [manual experimental de jogos](docs/O_QUE_O_POVO_JOGA_CICLO88.md) retoma **16 comunidades**, com **16 jogos v0.1, 16 variantes, 11 gêneros, 16 novos criadores e 22 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-joga-ciclo88.json). Preparação, turnos, término, pontuação e exemplos; 10 checagens limitadas, sem playtest humano ou integração. Nenhuma partida, tradição, componente ou efeito é homologado automaticamente.
 
+## Ciclo LXXXIX — O que o povo disputa
+
+O [circuito experimental de disputas](docs/O_QUE_O_POVO_DISPUTA_CICLO89.md) reúne **20 competições candidatas, 40 equipes, 20 troféus, 20 rivalidades e 20 novos competidores**, em quatro formatos. [Dados estruturados](data/propostas/o-que-o-povo-disputa-ciclo89.json). Sem campeões, eventos realizados, apostas ou instituições confirmados. Três checagens pontuais, sem playtest humano.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

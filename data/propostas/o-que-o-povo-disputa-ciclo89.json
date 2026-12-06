@@ -1,0 +1,2211 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo89:o-que-o-povo-disputa",
+  "titulo": "Ciclo LXXXIX — O que o povo disputa",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Competições lúdicas e artísticas com regulamentos experimentais, rivalidades candidatas e consequências abertas.",
+  "fontes": [
+    "data/propostas/o-que-o-povo-joga-ciclo88.json",
+    "data/propostas/o-que-o-povo-encena-ciclo86.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 20,
+    "disputas_candidatas": 20,
+    "formatos": 4,
+    "personagens_ineditos": 20,
+    "personagens_retornados": 20,
+    "equipes_candidatas": 40,
+    "trofeus_candidatos": 20,
+    "rivalidades_candidatas": 20,
+    "cenas_nao_ocorridas": 20,
+    "alternativas_de_acao": 60,
+    "checagens_automaticas": 3,
+    "campeoes_confirmados": 0,
+    "eventos_confirmados": 0
+  },
+  "formatos": {
+    "duelo": {
+      "nome": "Todos contra todos",
+      "vagas": 4,
+      "agenda": [
+        [
+          [
+            "A",
+            "D"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "C"
+          ],
+          [
+            "D",
+            "B"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "C",
+            "D"
+          ]
+        ]
+      ],
+      "classificacao": "Somar pontos de todos os confrontos. Empate compartilha posição.",
+      "operacao": "Sortear quatro inscritos individuais nas vagas A–D. Cada par se enfrenta uma vez com partidas conforme a prova."
+    },
+    "puzzle": {
+      "nome": "Desafios paralelos",
+      "vagas_maximas": 4,
+      "classificacao": "Aplicar métrica específica na ordem indicada. Igualdade final compartilha posição.",
+      "operacao": "Equipes do tamanho previsto; mesmos desafios e regras; não consultar soluções rivais antes do término. Sem desempate por velocidade física."
+    },
+    "mesa": {
+      "nome": "Circuito de partidas",
+      "vagas": 4,
+      "classificacao": "Métrica cumulativa específica; empate compartilhado.",
+      "operacao": "Quatro inscritos individuais ou equipes conforme prova; estado reiniciado por partida."
+    },
+    "arte": {
+      "nome": "Mostra com rubrica",
+      "vagas_maximas": 4,
+      "classificacao": "Somar notas dos três critérios de três jurados, 0–2 por critério por jurado, máximo 18 por apresentação; somar apresentações se duas rodadas. Empates compartilhados.",
+      "operacao": "Até quatro inscritos ou equipes. Três jurados sem vínculo direto com inscritos. 0 = não demonstrado, 1 = parcialmente demonstrado, 2 = claramente demonstrado. Critérios publicados antes. Sem três jurados independentes, mostra sem ranking."
+    }
+  },
+  "contagem_por_formato": {
+    "duelo": 6,
+    "puzzle": 4,
+    "mesa": 4,
+    "arte": 6
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxxix:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:corujas",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:corujas:1",
+          "nome": "Drel Arruela-de-Riso",
+          "identidade": "Goblin aprendiz de quebra-cabeças (proposta)",
+          "maneirismo": "Conta movimentos em voz baixa.",
+          "objetivo": "Resolver sem pistas de Zuri.",
+          "contradicao": "Esquece de conferir o estado inicial.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:corujas:1",
+          "nome": "Zuri Bico-de-Enigma",
+          "referencia": "comunidade:lxxxviii:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:corujas:1",
+          "nome": "A Copa das Pálpebras de Bronze",
+          "formato": "puzzle",
+          "referencia_anterior": "jogo:lxxxviii:corujas:1",
+          "referencia_nome": "Os Nove Olhos da Coruja",
+          "prova": "Mesmos dois desafios 3×3 gerados por duas e quatro inversões legais; seis ações por desafio.",
+          "metrica": "Mais desafios resolvidos, depois menos ações totais nos resolvidos.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:corujas:1",
+              "nome": "As Corujas de Papel",
+              "participante_candidato": "pessoa:lxxxix:corujas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:corujas:2",
+              "nome": "Os Rebites Tardios",
+              "participante_candidato": "pessoa:lxxxviii:corujas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:corujas:1",
+            "nome": "Broche da Pálpebra Clara",
+            "aparencia": "Nove olhos desenhados.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:corujas:1",
+            "pessoas": [
+              "pessoa:lxxxix:corujas:1",
+              "pessoa:lxxxviii:corujas:1"
+            ],
+            "proposta": "Zuri prefere economia de movimentos; Drel gosta de caminhos inesperados.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:corujas:1",
+            "abertura": "Drel Arruela-de-Riso propõe uma disputa a Zuri Bico-de-Enigma; os aventureiros podem inscrever-se, observar ou mediar. Um patrono exige conhecer o segundo desafio antecipadamente.",
+            "alternativas": [
+              "Lacrar desafios idênticos",
+              "substituir conjunto vazado antes do início",
+              "cancelar classificação"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:no",
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:no:1",
+          "nome": "Tara Nó-de-Giz",
+          "identidade": "Goblin estrategista (proposta)",
+          "maneirismo": "Deixa centro livre.",
+          "objetivo": "Vencer Mira com armadilha de borda.",
+          "contradicao": "Arrisca empate por beleza.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:no:1",
+          "nome": "Mira Trama-de-Jogo",
+          "referencia": "comunidade:lxxxviii:no",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:no:1",
+          "nome": "O Torneio das Quatro Margens",
+          "formato": "duelo",
+          "referencia_anterior": "jogo:lxxxviii:no:1",
+          "referencia_nome": "O Jogo dos Vazios",
+          "prova": "Duas partidas do Jogo dos Vazios por confronto, uma começando cada lado.",
+          "metrica": "Vitória 3, empate 1, derrota 0 por partida.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:no:1",
+              "nome": "As Margens Abertas",
+              "participante_candidato": "pessoa:lxxxix:no:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:no:2",
+              "nome": "Os Quatro Cantos",
+              "participante_candidato": "pessoa:lxxxviii:no:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:no:1",
+            "nome": "Fita do Quadrado Vazio",
+            "aparencia": "Quatro marcas interrompidas.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:no:1",
+            "pessoas": [
+              "pessoa:lxxxix:no:1",
+              "pessoa:lxxxviii:no:1"
+            ],
+            "proposta": "Mira busca linhas rápidas; Tara prefere bloqueios.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:no:1",
+            "abertura": "Tara Nó-de-Giz propõe uma disputa a Mira Trama-de-Jogo; os aventureiros podem inscrever-se, observar ou mediar. Organizador favorece doador de material.",
+            "alternativas": [
+              "Sortear lugares",
+              "usar peças equivalentes",
+              "recusar vantagem do patrono"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:gemas",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:gemas:1",
+          "nome": "Dorin Faceta-de-Rumo",
+          "identidade": "Svirfneblin solucionador (proposta)",
+          "maneirismo": "Anota desvios.",
+          "objetivo": "Superar percurso de Vorn.",
+          "contradicao": "Confunde beleza e menor percurso.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:gemas:1",
+          "nome": "Vorn Faceta-de-Dado",
+          "referencia": "comunidade:lxxxviii:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:gemas:1",
+          "nome": "A Corrida das Chaves Foscas",
+          "formato": "puzzle",
+          "referencia_anterior": "jogo:lxxxviii:gemas:1",
+          "referencia_nome": "Labirinto das Três Chaves",
+          "prova": "Equipes de 1–2 resolvem o mesmo labirinto original, limite 14 movimentos, sem consultar registros rivais.",
+          "metrica": "Vitórias precedem falhas; menos movimentos entre vitórias; falhas empatam.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:gemas:1",
+              "nome": "Os Três Fechos",
+              "participante_candidato": "pessoa:lxxxix:gemas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:gemas:2",
+              "nome": "As Facetas Desiguais",
+              "participante_candidato": "pessoa:lxxxviii:gemas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:gemas:1",
+            "nome": "Chave de Giz",
+            "aparencia": "Chave ornamental sem mecanismo.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:gemas:1",
+            "pessoas": [
+              "pessoa:lxxxix:gemas:1",
+              "pessoa:lxxxviii:gemas:1"
+            ],
+            "proposta": "Vorn planeja; Dorin explora retornos.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:gemas:1",
+            "abertura": "Dorin Faceta-de-Rumo propõe uma disputa a Vorn Faceta-de-Dado; os aventureiros podem inscrever-se, observar ou mediar. Curioso propõe usar galeria real como segunda etapa.",
+            "alternativas": [
+              "Manter grade fictícia",
+              "criar outro desafio verificável",
+              "proteger rotas"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:sombras",
+      "nome": "A Horta das Sombras Curtas",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:sombras",
+      "povos_propostos": "Cactáceas sencientes propostas e cuidadores goblins temporários",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:sombras:1",
+          "nome": "Pika Traço-de-Carta",
+          "identidade": "Goblin jogadora de cartas (proposta)",
+          "maneirismo": "Alinha símbolos em vez de cores.",
+          "objetivo": "Ganhar rodada com carta pequena.",
+          "contradicao": "Subestima descartes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:sombras:1",
+          "nome": "Beka Contorno-de-Jogo",
+          "referencia": "comunidade:lxxxviii:sombras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:sombras:1",
+          "nome": "O Festival dos Contornos",
+          "formato": "mesa",
+          "referencia_anterior": "jogo:lxxxviii:sombras:1",
+          "referencia_nome": "Cartas de Contornos Vazados",
+          "prova": "Quatro indivíduos disputam quatro mãos; reembaralhar cada mão, alternando primeiro inicial em ordem fixa.",
+          "metrica": "Somar rodadas vencidas nas quatro mãos.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:sombras:1",
+              "nome": "Os Círculos Tortos",
+              "participante_candidato": "pessoa:lxxxix:sombras:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:sombras:2",
+              "nome": "Os Triângulos Abertos",
+              "participante_candidato": "pessoa:lxxxviii:sombras:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:sombras:1",
+            "nome": "Medalha dos Três Contornos",
+            "aparencia": "Círculo, triângulo e quadrado.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:sombras:1",
+            "pessoas": [
+              "pessoa:lxxxix:sombras:1",
+              "pessoa:lxxxviii:sombras:1"
+            ],
+            "proposta": "Beka planeja a mão; Pika induz descartes.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:sombras:1",
+            "abertura": "Pika Traço-de-Carta propõe uma disputa a Beka Contorno-de-Jogo; os aventureiros podem inscrever-se, observar ou mediar. Baralho distingue figuras apenas por cor.",
+            "alternativas": [
+              "Escolher símbolos acessíveis",
+              "substituir baralho",
+              "repetir mão comprometida por acordo"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:areia",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:areia",
+      "povos_propostos": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:areia:1",
+          "nome": "Rikk Grão-de-Conta",
+          "identidade": "Insetoide sapiente estrategista (proposta)",
+          "maneirismo": "Confere o número restante.",
+          "objetivo": "Prever três turnos.",
+          "contradicao": "Impacienta-se com estratégias conhecidas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:areia:1",
+          "nome": "Kerr Intervalo-de-Jogo",
+          "referencia": "comunidade:lxxxviii:areia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:areia:1",
+          "nome": "O Encontro dos Quinze Intervalos",
+          "formato": "duelo",
+          "referencia_anterior": "jogo:lxxxviii:areia:1",
+          "referencia_nome": "Disco dos Intervalos",
+          "prova": "Duas partidas de Disco dos Intervalos por confronto, alternando primeiro; retirar última unidade vence.",
+          "metrica": "Vitória 3, empate 1, derrota 0 por partida.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:areia:1",
+              "nome": "Os Quatro Restantes",
+              "participante_candidato": "pessoa:lxxxix:areia:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:areia:2",
+              "nome": "As Três Retiradas",
+              "participante_candidato": "pessoa:lxxxviii:areia:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:areia:1",
+            "nome": "Disco do Último Ponto",
+            "aparencia": "Quinze marcas em suporte inerte.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:areia:1",
+            "pessoas": [
+              "pessoa:lxxxix:areia:1",
+              "pessoa:lxxxviii:areia:1"
+            ],
+            "proposta": "Kerr demonstra estratégia; Rikk procura surpresas.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:areia:1",
+            "abertura": "Rikk Grão-de-Conta propõe uma disputa a Kerr Intervalo-de-Jogo; os aventureiros podem inscrever-se, observar ou mediar. Alguém muda regra ao perceber derrota.",
+            "alternativas": [
+              "Manter regra registrada",
+              "reservar variante reversa para outra divisão",
+              "aceitar empate"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:corais",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:corais:1",
+          "nome": "Suri Ramo-de-Conta",
+          "identidade": "Tritão planejador de padrões (proposta)",
+          "maneirismo": "Compara ramificações.",
+          "objetivo": "Conectar alvos com poucas peças.",
+          "contradicao": "Confunde economia de peças e beleza.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:corais:1",
+          "nome": "Meri Ramo-de-Jogo",
+          "referencia": "comunidade:lxxxviii:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:corais:1",
+          "nome": "A Mostra dos Ramos Econômicos",
+          "formato": "puzzle",
+          "referencia_anterior": "jogo:lxxxviii:corais:1",
+          "referencia_nome": "Recife de Ramos Separados",
+          "prova": "Equipes de 1–4 usam configuração original de Recife, até 12 fichas.",
+          "metrica": "Vitórias precedem falhas; menos fichas entre vitórias; mais alvos entre falhas.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:corais:1",
+              "nome": "Os Ramos Livres",
+              "participante_candidato": "pessoa:lxxxix:corais:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:corais:2",
+              "nome": "As Três Pontas",
+              "participante_candidato": "pessoa:lxxxviii:corais:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:corais:1",
+            "nome": "Roseta das Nove Peças",
+            "aparencia": "Roseta desenhada sem coral vivo.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:corais:1",
+            "pessoas": [
+              "pessoa:lxxxix:corais:1",
+              "pessoa:lxxxviii:corais:1"
+            ],
+            "proposta": "Meri prefere construção conjunta; Suri busca mínimo.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:corais:1",
+            "abertura": "Suri Ramo-de-Conta propõe uma disputa a Meri Ramo-de-Jogo; os aventureiros podem inscrever-se, observar ou mediar. Patrono quer premiar com coral vivo.",
+            "alternativas": [
+              "Oferecer desenho",
+              "recusar extração",
+              "preservar registro"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:cercas",
+      "nome": "Campos das Cercas Relutantes",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:cercas",
+      "povos_propostos": "Hobbits herdeiros, agricultores e reparadores de cercas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:cercas:1",
+          "nome": "Nela Cerca-de-Semente",
+          "identidade": "Hobbit jogadora de economia (proposta)",
+          "maneirismo": "Conta sementes com exagero.",
+          "objetivo": "Testar investimento precoce.",
+          "contradicao": "Ignora planos alheios.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:cercas:1",
+          "nome": "Timo Cerca-de-Conta",
+          "referencia": "comunidade:lxxxviii:cercas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:cercas:1",
+          "nome": "A Feira dos Celeiros de Bolso",
+          "formato": "mesa",
+          "referencia_anterior": "jogo:lxxxviii:cercas:1",
+          "referencia_nome": "Os Campos de Bolso",
+          "prova": "Quatro indivíduos disputam duas partidas de quatro rodadas, inverter ordem inicial na segunda, reiniciar recursos.",
+          "metrica": "Somar pontuações finais das partidas.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:cercas:1",
+              "nome": "Os Celeiros Miúdos",
+              "participante_candidato": "pessoa:lxxxix:cercas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:cercas:2",
+              "nome": "As Sementes Errantes",
+              "participante_candidato": "pessoa:lxxxviii:cercas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:cercas:1",
+            "nome": "Colher do Celeiro Imaginário",
+            "aparencia": "Celeiro em miniatura desenhada.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:cercas:1",
+            "pessoas": [
+              "pessoa:lxxxix:cercas:1",
+              "pessoa:lxxxviii:cercas:1"
+            ],
+            "proposta": "Timo poupa; Nela investe.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:cercas:1",
+            "abertura": "Nela Cerca-de-Semente propõe uma disputa a Timo Cerca-de-Conta; os aventureiros podem inscrever-se, observar ou mediar. Anfitrião quer converter pontos em parcela real da colheita.",
+            "alternativas": [
+              "Separar fichas e recursos",
+              "cancelar prêmio condicionado",
+              "manter reconhecimento simbólico"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:favor",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:favor:1",
+          "nome": "Elyr Broche-de-Farsa",
+          "identidade": "Shadow fey jogador de blefe (proposta)",
+          "maneirismo": "Faz pausa dramática.",
+          "objetivo": "Vencer sem revelar estilo.",
+          "contradicao": "Leva crítica à etiqueta como ofensa.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:favor:1",
+          "nome": "Velar Broche-de-Dado",
+          "referencia": "comunidade:lxxxviii:favor",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:favor:1",
+          "nome": "O Salão das Quatro Máscaras",
+          "formato": "duelo",
+          "referencia_anterior": "jogo:lxxxviii:favor:1",
+          "referencia_nome": "As Máscaras do Favor",
+          "prova": "Duas partidas de As Máscaras do Favor por confronto; anúncios e desafios registrados de forma privada conforme regras simultâneas.",
+          "metrica": "Vitória 3, empate 1, derrota 0 por partida.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:favor:1",
+              "nome": "Os Leques de Vidro",
+              "participante_candidato": "pessoa:lxxxix:favor:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:favor:2",
+              "nome": "As Máscaras de Giz",
+              "participante_candidato": "pessoa:lxxxviii:favor:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:favor:1",
+            "nome": "Leque do Blefe Desfeito",
+            "aparencia": "Leque desenhado sem brasão.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:favor:1",
+            "pessoas": [
+              "pessoa:lxxxix:favor:1",
+              "pessoa:lxxxviii:favor:1"
+            ],
+            "proposta": "Velar usa pose; Elyr explora anúncios.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:favor:1",
+            "abertura": "Elyr Broche-de-Farsa propõe uma disputa a Velar Broche-de-Dado; os aventureiros podem inscrever-se, observar ou mediar. Nobre exige favor real de perdedor.",
+            "alternativas": [
+              "Recusar exigência",
+              "separar hierarquia de resultado",
+              "suspender se recusa não for livre"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:pupilas",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:pupilas:1",
+          "nome": "Grul Pupila-de-Conta",
+          "identidade": "Kuo-Toa jogador de dedução (proposta)",
+          "maneirismo": "Repete a pista.",
+          "objetivo": "Resolver sem recorrer à fé.",
+          "contradicao": "Questiona pistas corretas quando perde.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:pupilas:1",
+          "nome": "Vruk Pupila-de-Jogo",
+          "referencia": "comunidade:lxxxviii:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:pupilas:1",
+          "nome": "A Taça do Olho Fechado",
+          "formato": "duelo",
+          "referencia_anterior": "jogo:lxxxviii:pupilas:1",
+          "referencia_nome": "O Olho Oculto",
+          "prova": "Cada confronto contém as duas rodadas do Olho Oculto, alternando guardião e investigador; segredo previamente registrado.",
+          "metrica": "Vitória 3, empate 1, derrota 0 por confronto.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:pupilas:1",
+              "nome": "Os Olhos de Giz",
+              "participante_candidato": "pessoa:lxxxix:pupilas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:pupilas:2",
+              "nome": "Os Três Sinais",
+              "participante_candidato": "pessoa:lxxxviii:pupilas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:pupilas:1",
+            "nome": "Tabuleta da Pista Justa",
+            "aparencia": "Três símbolos sem significado religioso.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:pupilas:1",
+            "pessoas": [
+              "pessoa:lxxxix:pupilas:1",
+              "pessoa:lxxxviii:pupilas:1"
+            ],
+            "proposta": "Vruk usa exclusão; Grul tenta padrões.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:pupilas:1",
+            "abertura": "Grul Pupila-de-Conta propõe uma disputa a Vruk Pupila-de-Jogo; os aventureiros podem inscrever-se, observar ou mediar. Facção lê vitória como aprovação divina.",
+            "alternativas": [
+              "Conferir registro numérico",
+              "recusar interpretação obrigatória",
+              "proteger crenças pessoais"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:panela:1",
+          "nome": "Boro Tampa-de-Sorte",
+          "identidade": "Hobbit jogador de dados (proposta)",
+          "maneirismo": "Inventa títulos para cada resultado.",
+          "objetivo": "Vencer sem rolar sempre três vezes.",
+          "contradicao": "Ri e perde a conta.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:panela:1",
+          "nome": "Tibo Tampa-de-Dado",
+          "referencia": "comunidade:lxxxviii:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:panela:1",
+          "nome": "O Grande Duque das Seis Colheres",
+          "formato": "mesa",
+          "referencia_anterior": "jogo:lxxxviii:panela:1",
+          "referencia_nome": "O Duque e as Seis Colheres",
+          "prova": "Quatro indivíduos jogam duas partidas de cinco turnos por pessoa, inverter ordem inicial na segunda.",
+          "metrica": "Somar pontos acumulados das duas partidas.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:panela:1",
+              "nome": "As Colheres de Pano",
+              "participante_candidato": "pessoa:lxxxix:panela:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:panela:2",
+              "nome": "Os Duques Sem Sopa",
+              "participante_candidato": "pessoa:lxxxviii:panela:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:panela:1",
+            "nome": "Coroa de Colher",
+            "aparencia": "Coroa de papel, sem cargo.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:panela:1",
+            "pessoas": [
+              "pessoa:lxxxix:panela:1",
+              "pessoa:lxxxviii:panela:1"
+            ],
+            "proposta": "Tibo arrisca terceira rolagem; Boro para cedo.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:panela:1",
+            "abertura": "Boro Tampa-de-Sorte propõe uma disputa a Tibo Tampa-de-Dado; os aventureiros podem inscrever-se, observar ou mediar. Visitante insiste em aposta.",
+            "alternativas": [
+              "Recusar apostas",
+              "oferecer título cômico",
+              "respeitar retirada"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:historias",
+      "nome": "Vila das Histórias Cruzadas",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:historias",
+      "povos_propostos": "Hobbits narradores, jovens aprendizes e famílias antigas",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:historias:1",
+          "nome": "Lilo Pote-de-Cena",
+          "identidade": "Hobbit inventora de causos (proposta)",
+          "maneirismo": "Escolhe palavra absurda.",
+          "objetivo": "Surpreender Peli com conto curto.",
+          "contradicao": "Confunde aplauso com avaliação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:historias:1",
+          "nome": "Peli Pote-de-Rimas",
+          "referencia": "comunidade:lxxxviii:historias",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:historias:1",
+          "nome": "A Roda dos Sete Finais",
+          "formato": "arte",
+          "referencia_anterior": "jogo:lxxxviii:historias:1",
+          "referencia_nome": "Sete Finais, Três Palavras",
+          "prova": "Indivíduos recebem mesmas três palavras sorteadas por rodada; duas rodadas, até cinco frases por história. Substitui votação do jogo pela rubrica anunciada.",
+          "metrica": "Uso dos três motivos, coerência interna e inventividade; 0–2 por critério por jurado.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:historias:1",
+              "nome": "Os Potes Sem Tampa",
+              "participante_candidato": "pessoa:lxxxix:historias:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:historias:2",
+              "nome": "As Luas de Bota",
+              "participante_candidato": "pessoa:lxxxviii:historias:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:historias:1",
+            "nome": "Página dos Três Motivos",
+            "aparencia": "Folha ilustrada de três símbolos.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:historias:1",
+            "pessoas": [
+              "pessoa:lxxxix:historias:1",
+              "pessoa:lxxxviii:historias:1"
+            ],
+            "proposta": "Peli gosta de finais longos; Lilo prefere surpresa.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:historias:1",
+            "abertura": "Lilo Pote-de-Cena propõe uma disputa a Peli Pote-de-Rimas; os aventureiros podem inscrever-se, observar ou mediar. Público quer votar só em parentes.",
+            "alternativas": [
+              "Usar jurados independentes",
+              "avaliar anonimamente se possível",
+              "converter em mostra"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:praia",
+      "nome": "A Vigia da Praia Sem Sinos",
+      "setor": "Costa Sul",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:praia",
+      "povos_propostos": "humanos veteranos, orcs de famílias aliadas e tortles marinheiros visitantes propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:praia:1",
+          "nome": "Gara Sal-de-Giz",
+          "identidade": "Orc estrategista (proposta)",
+          "maneirismo": "Revisa tabuleiro antes de mover.",
+          "objetivo": "Demonstrar valor do bloqueio.",
+          "contradicao": "Debate cada empate.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:praia:1",
+          "nome": "Rugo Sal-de-Tabuleiro",
+          "referencia": "comunidade:lxxxviii:praia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:praia:1",
+          "nome": "A Disputa das Três Torres",
+          "formato": "duelo",
+          "referencia_anterior": "jogo:lxxxviii:praia:1",
+          "referencia_nome": "As Três Torres de Marfim Fictício",
+          "prova": "Duas partidas das Três Torres de Marfim Fictício, trocando lado inicial e primeiro jogador.",
+          "metrica": "Vitória 3, empate 1, derrota 0 por partida.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:praia:1",
+              "nome": "Os Vigias de Giz",
+              "participante_candidato": "pessoa:lxxxix:praia:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:praia:2",
+              "nome": "As Torres Tortas",
+              "participante_candidato": "pessoa:lxxxviii:praia:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:praia:1",
+            "nome": "Tríptico das Torres",
+            "aparencia": "Três silhuetas sem marfim.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:praia:1",
+            "pessoas": [
+              "pessoa:lxxxix:praia:1",
+              "pessoa:lxxxviii:praia:1"
+            ],
+            "proposta": "Rugo ocupa alvos; Gara bloqueia.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:praia:1",
+            "abertura": "Gara Sal-de-Giz propõe uma disputa a Rugo Sal-de-Tabuleiro; os aventureiros podem inscrever-se, observar ou mediar. Veterano quer qualificar combatentes pelo resultado.",
+            "alternativas": [
+              "Recusar equivalência",
+              "usar peças fictícias",
+              "manter disputa recreativa"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:costelas",
+      "nome": "A Oficina das Costelas Negadas",
+      "setor": "Cauda",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:costelas",
+      "povos_propostos": "Artesãos feéricos, gnomos e seres minerais propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:costelas:1",
+          "nome": "Nima Roda-de-Conta",
+          "identidade": "Gnoma projetista de enigmas (proposta)",
+          "maneirismo": "Escreve alvo antes do desenho.",
+          "objetivo": "Resolver sem construir máquina.",
+          "contradicao": "Tenta criar alvos insolúveis.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:costelas:1",
+          "nome": "Feni Roda-de-Enigma",
+          "referencia": "comunidade:lxxxviii:costelas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:costelas:1",
+          "nome": "O Desafio dos Discos Impossíveis",
+          "formato": "puzzle",
+          "referencia_anterior": "jogo:lxxxviii:costelas:1",
+          "referencia_nome": "A Engenhoca dos Três Discos",
+          "prova": "Equipes de 1–4 resolvem alvos (2,1,3) e (1,2,3), partindo de zero a cada desafio, sete ações por alvo.",
+          "metrica": "Mais alvos resolvidos, depois menos ações totais nos resolvidos.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:costelas:1",
+              "nome": "As Rodas de Papel",
+              "participante_candidato": "pessoa:lxxxix:costelas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:costelas:2",
+              "nome": "Os Três Botões",
+              "participante_candidato": "pessoa:lxxxviii:costelas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:costelas:1",
+            "nome": "Medalhão dos Discos",
+            "aparencia": "Três círculos numerados.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:costelas:1",
+            "pessoas": [
+              "pessoa:lxxxix:costelas:1",
+              "pessoa:lxxxviii:costelas:1"
+            ],
+            "proposta": "Feni busca elegância; Nima experimenta.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:costelas:1",
+            "abertura": "Nima Roda-de-Conta propõe uma disputa a Feni Roda-de-Enigma; os aventureiros podem inscrever-se, observar ou mediar. Juiz exige construir máquina real.",
+            "alternativas": [
+              "Aceitar registro matemático",
+              "dispensar fabricação",
+              "verificar alvo previamente"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:casulo",
+      "nome": "O Casulo das Sete Vigílias",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:casulo",
+      "povos_propostos": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:casulo:1",
+          "nome": "Sira Fio-de-Conta",
+          "identidade": "Aranha sapiente estrategista (proposta)",
+          "maneirismo": "Deixa lacunas antes da linha.",
+          "objetivo": "Vencer Kethra com assimetria.",
+          "contradicao": "Prefere estética à vitória.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:casulo:1",
+          "nome": "Kethra Trama-de-Jogo",
+          "referencia": "comunidade:lxxxviii:casulo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:casulo:1",
+          "nome": "A Trama dos Dois Mestres",
+          "formato": "duelo",
+          "referencia_anterior": "jogo:lxxxviii:casulo:1",
+          "referencia_nome": "A Trama das Cinco Casas",
+          "prova": "Duas partidas da Trama das Cinco Casas por confronto, alternando primeiro; respeitar limite de doze movimentos após colocações.",
+          "metrica": "Vitória 3, empate 1, derrota 0 por partida.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:casulo:1",
+              "nome": "As Formas Vazadas",
+              "participante_candidato": "pessoa:lxxxix:casulo:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:casulo:2",
+              "nome": "Os Três Motivos",
+              "participante_candidato": "pessoa:lxxxviii:casulo:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:casulo:1",
+            "nome": "Marca da Linha Imaginada",
+            "aparencia": "Três marcas inertes, sem seda.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:casulo:1",
+            "pessoas": [
+              "pessoa:lxxxix:casulo:1",
+              "pessoa:lxxxviii:casulo:1"
+            ],
+            "proposta": "Kethra busca simetria; Sira usa lacunas.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:casulo:1",
+            "abertura": "Sira Fio-de-Conta propõe uma disputa a Kethra Trama-de-Jogo; os aventureiros podem inscrever-se, observar ou mediar. Visitante exige velocidade física.",
+            "alternativas": [
+              "Escolher meio comum",
+              "dispensar cronômetro",
+              "corrigir posição ambígua por acordo"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:espumas",
+      "nome": "Biblioteca das Espumas Silenciosas",
+      "setor": "Águas Azuis",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:espumas",
+      "povos_propostos": "Sereias cantoras, Tritões visitantes e seres marinhos menores",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:espumas:1",
+          "nome": "Eren Espuma-de-Cena",
+          "identidade": "Sereia narradora (proposta)",
+          "maneirismo": "Convida cada participante a escolher motivo.",
+          "objetivo": "Criar cidade com finais diferentes.",
+          "contradicao": "Força harmonia entre versões.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:espumas:1",
+          "nome": "Neris Espuma-de-Jogo",
+          "referencia": "comunidade:lxxxviii:espumas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:espumas:1",
+          "nome": "A Mostra das Cidades Cantadas",
+          "formato": "arte",
+          "referencia_anterior": "jogo:lxxxviii:espumas:1",
+          "referencia_nome": "A Cidade dos Três Refrões",
+          "prova": "Equipes de 2–5 usam seis motivos do jogo, uma apresentação por equipe, sem voz obrigatória.",
+          "metrica": "Uso dos seis motivos, continuidade do protagonista e inventividade; 0–2 por critério por jurado.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:espumas:1",
+              "nome": "As Janelas de Papel",
+              "participante_candidato": "pessoa:lxxxix:espumas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:espumas:2",
+              "nome": "As Ruas Sem Nome",
+              "participante_candidato": "pessoa:lxxxviii:espumas:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:espumas:1",
+            "nome": "Moldura das Seis Ideias",
+            "aparencia": "Seis motivos em suporte escolhido.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:espumas:1",
+            "pessoas": [
+              "pessoa:lxxxix:espumas:1",
+              "pessoa:lxxxviii:espumas:1"
+            ],
+            "proposta": "Neris conserva versões; Eren compõe em conjunto.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:espumas:1",
+            "abertura": "Eren Espuma-de-Cena propõe uma disputa a Neris Espuma-de-Jogo; os aventureiros podem inscrever-se, observar ou mediar. Jurado quer pontuar potência vocal.",
+            "alternativas": [
+              "Avaliar conteúdo",
+              "substituir critério antes do início",
+              "permitir mostra sem ranking"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "fonte": "data/propostas/o-que-o-povo-joga-ciclo88.json",
+      "continuidade": "comunidade:lxxxviii:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:porto:1",
+          "nome": "Taru Casco-de-Conta",
+          "identidade": "Tortle jogador cooperativo (proposta)",
+          "maneirismo": "Conta provisões.",
+          "objetivo": "Vencer sem cancelar todo dano.",
+          "contradicao": "Poupa demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxviii:porto:1",
+          "nome": "Ralo Casco-de-Sorte",
+          "referencia": "comunidade:lxxxviii:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:porto:1",
+          "nome": "A Regata do Farol de Giz",
+          "formato": "mesa",
+          "referencia_anterior": "jogo:lxxxviii:porto:1",
+          "referencia_nome": "A Vela e o Farol",
+          "prova": "Quatro equipes de 1–4 jogam três cenários, cada qual com sequência idêntica de oito resultados para todas as equipes, oculta até cada turno; reiniciar estado.",
+          "metrica": "Mais vitórias; depois menor dano total nos cenários vencidos; depois mais provisões restantes nos vencidos.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:porto:1",
+              "nome": "As Velas de Giz",
+              "participante_candidato": "pessoa:lxxxix:porto:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:porto:2",
+              "nome": "Os Faróis de Papel",
+              "participante_candidato": "pessoa:lxxxviii:porto:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:porto:1",
+            "nome": "Miniatura do Farol Vazio",
+            "aparencia": "Farol desenhado, sem rota.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:porto:1",
+            "pessoas": [
+              "pessoa:lxxxix:porto:1",
+              "pessoa:lxxxviii:porto:1"
+            ],
+            "proposta": "Ralo cancela dano cedo; Taru poupa.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:porto:1",
+            "abertura": "Taru Casco-de-Conta propõe uma disputa a Ralo Casco-de-Sorte; os aventureiros podem inscrever-se, observar ou mediar. Organizador revela sequência à equipe favorita.",
+            "alternativas": [
+              "Cancelar cenário comprometido",
+              "preparar novo conjunto igual",
+              "não comparar dados vazados"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "fonte": "data/propostas/o-que-o-povo-encena-ciclo86.json",
+      "continuidade": "comunidade:lxxxvi:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:mascaras:1",
+          "nome": "Luma Agulha-de-Riso",
+          "identidade": "Humana atriz subjugada (proposta)",
+          "maneirismo": "Dá títulos absurdos aos figurinos.",
+          "objetivo": "Fazer farsa que reconheça bastidores.",
+          "contradicao": "Subestima risco público.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvi:mascaras:1",
+          "nome": "Yara Ponto-de-Sombra",
+          "referencia": "comunidade:lxxxvi:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:mascaras:1",
+          "nome": "O Concurso dos Três Chapéus",
+          "formato": "arte",
+          "referencia_anterior": "peca:lxxxvi:mascaras:1",
+          "referencia_nome": "O Conde de Três Chapéus",
+          "prova": "Duplas representam quatro falas ou rubricas inspiradas na peça, com um final escolhido; sem nomes reais.",
+          "metrica": "Clareza da farsa, uso dos dois papéis e invenção do final; 0–2 por critério por jurado.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:mascaras:1",
+              "nome": "Os Chapéus Trocados",
+              "participante_candidato": "pessoa:lxxxix:mascaras:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:mascaras:2",
+              "nome": "As Agulhas Invisíveis",
+              "participante_candidato": "pessoa:lxxxvi:mascaras:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:mascaras:1",
+            "nome": "Leque do Avesso",
+            "aparencia": "Leque desenhado com costuras visíveis.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:mascaras:1",
+            "pessoas": [
+              "pessoa:lxxxix:mascaras:1",
+              "pessoa:lxxxvi:mascaras:1"
+            ],
+            "proposta": "Luma improvisa; Yara preserva roteiro.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:mascaras:1",
+            "abertura": "Luma Agulha-de-Riso propõe uma disputa a Yara Ponto-de-Sombra; os aventureiros podem inscrever-se, observar ou mediar. Patrono exige identidade da autora.",
+            "alternativas": [
+              "Manter anonimato autorizado",
+              "leitura reservada se segura",
+              "cancelar sem punir recusa"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:teatro",
+      "nome": "O Teatro das Duas Águas",
+      "setor": "Rio Ancestral",
+      "fonte": "data/propostas/o-que-o-povo-encena-ciclo86.json",
+      "continuidade": "comunidade:lxxxvi:teatro",
+      "povos_propostos": "Artistas gnômicos, músicos humanos e fadas de máscara proposta",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:teatro:1",
+          "nome": "Beni Bolso-de-Palco",
+          "identidade": "Gnomo ator de marionetes (proposta)",
+          "maneirismo": "Cumprimenta o adereço.",
+          "objetivo": "Criar farsa absurda sobre bolso.",
+          "contradicao": "Ri antes da fala final.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvi:teatro:1",
+          "nome": "Pina Dois-Palcos",
+          "referencia": "comunidade:lxxxvi:teatro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:teatro:1",
+          "nome": "O Festival dos Bolsos Revoltados",
+          "formato": "arte",
+          "referencia_anterior": "peca:lxxxvi:teatro:1",
+          "referencia_nome": "O Tributador e o Bolso Revoltado",
+          "prova": "Duplas criam quatro intervenções e final usando Tributador e Bolso, sem equipamento obrigatório.",
+          "metrica": "Conflito compreensível, uso dos papéis e surpresa cômica; 0–2 por critério por jurado.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:teatro:1",
+              "nome": "Os Bolsos Livres",
+              "participante_candidato": "pessoa:lxxxix:teatro:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:teatro:2",
+              "nome": "As Cortinas Tardias",
+              "participante_candidato": "pessoa:lxxxvi:teatro:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:teatro:1",
+            "nome": "Botão da Gargalhada",
+            "aparencia": "Botão ornamental desenhado.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:teatro:1",
+            "pessoas": [
+              "pessoa:lxxxix:teatro:1",
+              "pessoa:lxxxvi:teatro:1"
+            ],
+            "proposta": "Beni prefere absurdo; Pina valoriza equipe de montagem.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:teatro:1",
+            "abertura": "Beni Bolso-de-Palco propõe uma disputa a Pina Dois-Palcos; os aventureiros podem inscrever-se, observar ou mediar. Diretor reivindica autoria de todas as cenas.",
+            "alternativas": [
+              "Registrar créditos consentidos",
+              "separar autoria e avaliação",
+              "permitir retirada"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:coro",
+      "nome": "O Coro das Escamas Juradas",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/o-que-o-povo-encena-ciclo86.json",
+      "continuidade": "comunidade:lxxxvi:coro",
+      "povos_propostos": "Draconatos de clãs diferentes, familiares anões e outros moradores propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:coro:1",
+          "nome": "Kora Escama-de-Verso",
+          "identidade": "Draconata atriz de baladas (proposta)",
+          "maneirismo": "Anuncia coadjuvante primeiro.",
+          "objetivo": "Criar história heroica de cuidado.",
+          "contradicao": "Transforma elogios em competição.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvi:coro:1",
+          "nome": "Sora Escama-de-Cena",
+          "referencia": "comunidade:lxxxvi:coro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:coro:1",
+          "nome": "A Mostra dos Heróis sem Pedestal",
+          "formato": "arte",
+          "referencia_anterior": "peca:lxxxvi:coro:1",
+          "referencia_nome": "O Herói que Esqueceu a Caneca",
+          "prova": "Duplas apresentam quatro falas ou rubricas com herói e cuidador fictícios, sem combate.",
+          "metrica": "Contribuição dos dois papéis, conflito compreensível e invenção do final; 0–2 por critério por jurado.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:coro:1",
+              "nome": "As Canecas Heroicas",
+              "participante_candidato": "pessoa:lxxxix:coro:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:coro:2",
+              "nome": "Os Escudos de Papel",
+              "participante_candidato": "pessoa:lxxxvi:coro:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:coro:1",
+            "nome": "Caneca do Coadjuvante",
+            "aparencia": "Utensílio representado, sem metal ou água presumidos.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:coro:1",
+            "pessoas": [
+              "pessoa:lxxxix:coro:1",
+              "pessoa:lxxxvi:coro:1"
+            ],
+            "proposta": "Kora enfatiza cuidado; Sora busca papéis equilibrados.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:coro:1",
+            "abertura": "Kora Escama-de-Verso propõe uma disputa a Sora Escama-de-Cena; os aventureiros podem inscrever-se, observar ou mediar. Comandante exige excluir não combatentes.",
+            "alternativas": [
+              "Preservar critérios",
+              "oferecer ficção alternativa",
+              "suspender se houver coerção"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxix:pedra",
+      "nome": "A Vila da Pedra que Respira",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/o-que-o-povo-encena-ciclo86.json",
+      "continuidade": "comunidade:lxxxvi:pedra",
+      "povos_propostos": "Elementais de pedra com organização própria e escultores gigantes propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxix:pedra:1",
+          "nome": "Runa Veio-de-Riso",
+          "identidade": "Gigante artista (proposta)",
+          "maneirismo": "Mostra menor figura primeiro.",
+          "objetivo": "Criar obra sem esculpir.",
+          "contradicao": "Prefere grandiosidade até em miniatura.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvi:pedra:1",
+          "nome": "Bram Veio-de-Palco",
+          "referencia": "comunidade:lxxxvi:pedra",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "disputas": [
+        {
+          "id": "disputa:lxxxix:pedra:1",
+          "nome": "A Exposição das Formas Impossíveis",
+          "formato": "arte",
+          "referencia_anterior": "peca:lxxxvi:pedra:2",
+          "referencia_nome": "Quatro Formas à Espera",
+          "prova": "Equipes de 1–4 representam quatro posições em meio escolhido, podendo deixar uma vazia.",
+          "metrica": "Uso intencional do espaço, coerência e inventividade; 0–2 por critério por jurado.",
+          "desempate": "Colocação compartilhada após todos os critérios anunciados.",
+          "equipes_candidatas": [
+            {
+              "id": "equipe:lxxxix:pedra:1",
+              "nome": "As Montanhas Miúdas",
+              "participante_candidato": "pessoa:lxxxix:pedra:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            },
+            {
+              "id": "equipe:lxxxix:pedra:2",
+              "nome": "Os Espaços Vazios",
+              "participante_candidato": "pessoa:lxxxvi:pedra:1",
+              "membros_confirmados": false,
+              "existencia_confirmada": false
+            }
+          ],
+          "trofeu": {
+            "id": "trofeu:lxxxix:pedra:1",
+            "nome": "Moldura da Quarta Forma",
+            "aparencia": "Moldura vazia desenhada.",
+            "material_confirmado": false,
+            "existencia_confirmada": false,
+            "efeito_mecanico": null,
+            "preco": null
+          },
+          "rivalidade": {
+            "id": "rivalidade:lxxxix:pedra:1",
+            "pessoas": [
+              "pessoa:lxxxix:pedra:1",
+              "pessoa:lxxxvi:pedra:1"
+            ],
+            "proposta": "Runa prefere contraste; Bram prefere formas abertas.",
+            "relacao_confirmada": false
+          },
+          "intriga": {
+            "id": "cena:lxxxix:pedra:1",
+            "abertura": "Runa Veio-de-Riso propõe uma disputa a Bram Veio-de-Palco; os aventureiros podem inscrever-se, observar ou mediar. Colecionador quer usar ser mineral como escultura.",
+            "alternativas": [
+              "Recusar apropriação",
+              "usar suporte inerte",
+              "abandonar prova se necessário"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "evento_confirmado": false,
+          "campeao": null,
+          "resultado": null,
+          "calendario": null,
+          "local_exato": null,
+          "aposta_confirmada": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "checagens_automaticas": [
+    {
+      "nome": "Agenda",
+      "resultado": "passou",
+      "detalhe": "Seis pares distintos em três rodadas; cada vaga joga uma vez por rodada."
+    },
+    {
+      "nome": "Rubrica",
+      "resultado": "passou",
+      "detalhe": "3 critérios × 3 jurados × 2 = 18 pontos por apresentação."
+    },
+    {
+      "nome": "Discos",
+      "resultado": "passou",
+      "detalhe": "(2,1,3): 3 ações mínimas; (1,2,3): 3 ações mínimas"
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxxix:1",
+      "regra": "Regulamento acordado antes de iniciar."
+    },
+    {
+      "id": "principio:lxxxix:2",
+      "regra": "Nenhum campeão estabelecido."
+    },
+    {
+      "id": "principio:lxxxix:3",
+      "regra": "Nomes de equipes e associações são propostas; demais vagas ficam abertas."
+    },
+    {
+      "id": "principio:lxxxix:4",
+      "regra": "Pontos não são dinheiro, dívida, favor ou título jurídico."
+    },
+    {
+      "id": "principio:lxxxix:5",
+      "regra": "Competência lúdica não é militar, produtiva ou religiosa."
+    },
+    {
+      "id": "principio:lxxxix:6",
+      "regra": "Escolher meios compatíveis e critérios iguais."
+    },
+    {
+      "id": "principio:lxxxix:7",
+      "regra": "Não comparar variantes distintas."
+    },
+    {
+      "id": "principio:lxxxix:8",
+      "regra": "Sem desempate por velocidade física."
+    },
+    {
+      "id": "principio:lxxxix:9",
+      "regra": "Jurados independentes não são competidores."
+    },
+    {
+      "id": "principio:lxxxix:10",
+      "regra": "Julgar obra e não anatomia ou origem."
+    },
+    {
+      "id": "principio:lxxxix:11",
+      "regra": "Permitir recusa, retirada e mostra sem ranking."
+    },
+    {
+      "id": "principio:lxxxix:12",
+      "regra": "Registrar resultados somente quando decididos pela campanha."
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente.",
+    "Preparações, ingredientes e costumes são ficcionais e condicionais, não receitas executáveis nem orientação de segurança alimentar.",
+    "Não confirmar cultivo, pesca, coleta, água, estoque, cozinha, combustível, forno, fermentação, conservação, validade ou comércio.",
+    "Não atribuir metabolismo, paladar, digestão, fome, tolerância, nutrição ou comestibilidade a povos pela aparência.",
+    "Não consumir ou coletar seres sapientes, partes de corpos, possíveis descendentes, substratos ou organismos desconhecidos; consulta não substitui verificação de adequação.",
+    "Nenhuma refeição, preparo, ingestão, doença, festa, colheita ou transação ocorreu retroativamente; nenhum ingrediente ou efeito homologado.",
+    "Os encontros são módulos condicionais, não cronologia, primeiro contato histórico, viagem ou visita confirmada.",
+    "Visitantes inéditos não têm local de origem, itinerário, distância, autorização de entrada ou destino confirmados.",
+    "As informações descobríveis são premissas internas de cada cena se selecionada, não fatos anteriores de campanha.",
+    "Nenhuma alternativa, consequência, troca, refeição, confronto, recompensa, pacto ou relação ocorreu retroativamente.",
+    "Não presumir ambiente acessível, capacidade sensorial, idioma, respiração, dieta ou compatibilidade física entre povos.",
+    "Ditos, lendas, presságios, sonhos e tabus são ficções internas candidatas, não tradições já comprovadas nem fatos cronológicos.",
+    "As três hipóteses de cada investigação são alternativas de preparação; nenhuma é escolhida como verdadeira.",
+    "Nenhuma entidade, criatura, magia, milagre, culto, profecia, maldição, capacidade sensorial ou alteração temporal foi homologada.",
+    "A cosmologia v0.3.1 é fonte de controle editorial reservada ao mestre; nenhuma verdade cosmológica é transmitida a narradores por este ciclo.",
+    "Não confundir origem de Golzdov, Kindau, Ubiaca, Corau e Dialel com crenças populares; a identidade autoral e questões abertas permanecem intactas.",
+    "Não registrar ocorrência, prova, punição, acusação, desaparecimento, desastre ou desfecho retroativamente.",
+    "Nenhuma tradição, promessa, peregrinação, festa, criação, presente, encontro ou projeto ocorreu retroativamente.",
+    "Amuletos e motivos são concepções culturais; nenhuma proteção, benção, maldição, bônus, preço ou propriedade confirmados.",
+    "Os quatro eixos são classificação editorial; não implicam que os habitantes conheçam a cosmologia primordial, nem estabelecem forças personificadas, doutrinas ou novas divindades.",
+    "Não transformar promessa de cuidado em obrigação ou exposição a perigo, nem projeto em estoque, obra, infraestrutura, calendário ou rota confirmada.",
+    "Letras originais em português são propostas editoriais, não transcrições ou traduções de idiomas da Carcaça.",
+    "Compassos, andamentos, timbres e texturas são referências externas de composição; instrumentos mencionados como referência não são itens locais confirmados.",
+    "Nenhuma apresentação, gravação, instrumento, partitura, dança, rito, tradição, relação amorosa, viagem ou memória foi confirmada.",
+    "Não modificar movimentos de Bardo, efeitos de Arte Arcana, poderes ou sistema de regras.",
+    "Não pressupor emissão sonora, audição, respiração, sentidos, capacidade de manipulação, habitat ou compatibilidade física. Não usar seres sapientes como instrumentos ou fonte de matéria.",
+    "Peças e papéis são ficções dentro da ficção: personagens de palco não são NPCs reais, criaturas ou entidades da Carcaça.",
+    "Nenhuma apresentação, ensaio, festival, palco, marionete, máscara, adereço, instrumento, dança, relação afetiva ou cenário construído foi confirmado.",
+    "Diálogos em português editorial não são transcrições de língua local. Rubricas de forma e pausa são instruções curatoriais adaptáveis, não gramática ou percepção universal.",
+    "Nenhum final aconteceu retroativamente; não exportar falas, scripts, efeitos, cenas ou assets para jogos sem decisão de integração.",
+    "As obras são propostas de literatura interna com excertos originais, não livros completos, manuscritos encontrados, bibliotecas construídas ou exemplares confirmados.",
+    "Não presumir alfabetização, imprensa, suporte, preço, tiragem, rotas de circulação, gênero literário universal ou escrita de todos os povos.",
+    "Atribuição autoral é candidata e não autoriza divulgar identidades ou textos sob coerção.",
+    "Cartas, personagens, viagens, criaturas, tratados e acontecimentos das obras são internos à ficção; não revelam segredos de mestre nem estabelecem fatos canônicos.",
+    "Regras experimentais v0.1 para mesa real, não regras canônicas ou implementação digital.",
+    "Tempos estimados são editoriais; exemplos são ilustrativos ou checados por algoritmo.",
+    "Não confirmar componentes, fabricação, tradição, partida, aposta, recompensa ou campeonato.",
+    "Checagens limitadas a exemplos; sem teste humano, auditoria de equilíbrio ou integração.",
+    "Formatos experimentais, não campeonatos históricos.",
+    "Equipes, rivalidades e troféus não implicam filiação, propriedade ou existência material.",
+    "Vagas abertas são abstrações, não inscritos confirmados. Nos duelos, nomes de equipes são alcunhas candidatas de representantes individuais.",
+    "Sem apostas, prêmio monetário, título jurídico, deslocamento ou evento agendado.",
+    "Verificações pontuais de agenda, rubrica e solvabilidade, sem equilíbrio ou playtest."
+  ],
+  "proximo_recorte_sugerido": "Ciclo XC sugerido: O que o povo veste — vestuário cotidiano, trajes de trabalho e cerimônia, armaduras sociais, ornamentos e identidades visuais, com silhuetas e materiais candidatos, distinguindo anatomia, disponibilidade e adequação de direção artística."
+}
