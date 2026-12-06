@@ -152,6 +152,10 @@ O [dossiê de folclore, presságios e horror](docs/O_QUE_O_POVO_TEME_CICLO83.md)
 
 O [dossiê de esperança, votos e amuletos](docs/O_QUE_O_POVO_ESPERA_CICLO84.md) retoma **16 comunidades**, com **32 tradições e ditos candidatos, 16 habitantes inéditos, 16 retomados, 32 cenas e 96 alternativas**. [Dados estruturados](data/propostas/o-que-o-povo-espera-ciclo84.json). Nenhuma tradição, amuleto, voto, viagem, efeito ou revelação cosmológica é homologada automaticamente.
 
+## Ciclo LXXXV — O que o povo canta
+
+O [cancioneiro de letras originais e direção musical](docs/O_QUE_O_POVO_CANTA_CICLO85.md) retoma **17 comunidades**, com **34 canções candidatas, 216 versos, 17 intérpretes inéditos, 27 retomados, 34 cenas e 102 alternativas**. [Dados estruturados](data/propostas/o-que-o-povo-canta-ciclo85.json). Letras em português editorial e indicações de arranjo não homologam idiomas, instrumentos, apresentações, partitura, áudio ou efeitos mágicos.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

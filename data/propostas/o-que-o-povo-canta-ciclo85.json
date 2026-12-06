@@ -1,0 +1,2605 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo85:o-que-o-povo-canta",
+  "titulo": "Ciclo LXXXV — O que o povo canta",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Repertório original de letras e concepções musicais, ligado a práticas e pessoas propostas; diversidade estética e formas expressivas sem fixar idioma, fisiologia ou magia.",
+  "fontes": [
+    "data/propostas/o-que-o-povo-espera-ciclo84.json",
+    "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+    "data/propostas/cultura-popular-festas-satira-ciclo70.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 17,
+    "assentamentos_novos": 0,
+    "cancoes_candidatas": 34,
+    "estrofes_originais": 34,
+    "refroes_originais": 34,
+    "versos_escritos": 216,
+    "personagens_ineditos": 17,
+    "personagens_retornados": 27,
+    "cenas_nao_ocorridas": 34,
+    "alternativas_de_acao": 102,
+    "categorias": 12,
+    "principios": 12,
+    "perguntas_operacionais": 8,
+    "audios_produzidos": 0,
+    "partituras_produzidas": 0,
+    "efeitos_magicos_homologados": 0
+  },
+  "categorias": [
+    {
+      "id": "trabalho",
+      "descricao": "Canto sobre trabalho e reconhecimento, não instrução operacional."
+    },
+    {
+      "id": "resistencia",
+      "descricao": "Canto sobre autonomia e contestação."
+    },
+    {
+      "id": "acalanto",
+      "descricao": "Cantiga de repouso, não efeito fisiológico."
+    },
+    {
+      "id": "festa",
+      "descricao": "Música recreativa ou dança opcional."
+    },
+    {
+      "id": "satira",
+      "descricao": "Farsa musical ficcional."
+    },
+    {
+      "id": "viagem",
+      "descricao": "Canto de partida ou trajeto imaginado."
+    },
+    {
+      "id": "amor",
+      "descricao": "Afeto ficcional, sem relações confirmadas."
+    },
+    {
+      "id": "lamento",
+      "descricao": "Memória ou saudade."
+    },
+    {
+      "id": "esperanca",
+      "descricao": "Desejo de futuro ou apoio."
+    },
+    {
+      "id": "experimental",
+      "descricao": "Performance não necessariamente vocal ou sonora."
+    },
+    {
+      "id": "horror",
+      "descricao": "Ficção de medo, sem fenômeno confirmado."
+    },
+    {
+      "id": "humor",
+      "descricao": "Brincadeira musical."
+    }
+  ],
+  "contagem_por_categoria": {
+    "trabalho": 3,
+    "resistencia": 2,
+    "acalanto": 4,
+    "festa": 3,
+    "satira": 3,
+    "viagem": 2,
+    "amor": 3,
+    "lamento": 2,
+    "esperanca": 3,
+    "experimental": 5,
+    "horror": 1,
+    "humor": 3
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:lxxxv:chama",
+      "nome": "O Refúgio da Chama Apagada",
+      "setor": "Garganta",
+      "fonte": "data/propostas/o-que-o-povo-espera-ciclo84.json",
+      "continuidade": "comunidade:lxxxiv:chama",
+      "povos_propostos": "Humanos que abandonaram o culto de Yolskaariin, meio-demônios e famílias goblins propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:chama:1",
+          "nome": "Brel Pavio-de-Rima",
+          "identidade": "Meio-demônio candidato, cantor de melodias antigas",
+          "maneirismo": "Experimenta o refrão em voz baixa.",
+          "objetivo": "Cantar uma música antiga com palavras novas.",
+          "contradicao": "Tem dificuldade de abandonar uma melodia quando alguém se incomoda.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiv:chama:1",
+          "nome": "Mara Pavio-de-Aurora",
+          "referencia": "comunidade:lxxxiv:chama",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:chama:1",
+          "nome": "Minha Voz é Minha",
+          "categoria": "resistencia",
+          "referencia_anterior": "esperanca:lxxxiv:chama:1",
+          "referencia_nome": "A Canção que Escolhemos Hoje",
+          "interprete_candidato": "pessoa:lxxxv:chama:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Trago um nome que escolhi",
+                "Trago um canto que mudei",
+                "Se a lembrança mora em mim",
+                "Não é dona do que serei"
+              ]
+            ],
+            "refrao": [
+              "Minha voz, minha canção",
+              "Não se vende em oração",
+              "Canto agora porque quero",
+              "Não por medo ou obrigação"
+            ]
+          },
+          "arranjo_editorial": "Balada em 6/8, solo que admite resposta; violão ou alaúde como referência externa de timbre, se houver equivalente.",
+          "contexto_candidato": "Reunião voluntária de antigos devotos e outros moradores.",
+          "tensao": "Uma pessoa prefere conservar o verso religioso anterior.",
+          "gancho": {
+            "id": "cena:lxxxv:chama:1",
+            "abertura": "Mara e Brel ensaiam dois refrões diante de ouvintes.",
+            "alternativas": [
+              "Ouvir as duas versões",
+              "improvisar outra",
+              "interromper a apresentação"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:chama:2",
+          "nome": "O Pavio e a Lua",
+          "categoria": "acalanto",
+          "referencia_anterior": "esperanca:lxxxiv:chama:2",
+          "referencia_nome": "O Voto do Nome Livre",
+          "interprete_candidato": "pessoa:lxxxv:chama:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Dorme, pequeno pavio",
+                "Deixa a noite descansar",
+                "Não há nome que te prenda",
+                "Nem promessa a te cobrar"
+              ]
+            ],
+            "refrao": [
+              "Lua, lua, vai devagar",
+              "Deixa o sonho escolher seu lugar"
+            ]
+          },
+          "arranjo_editorial": "Frases curtas, pulso ternário suave e dinâmica baixa; canto solo.",
+          "contexto_candidato": "Acalanto concebido para quem aprecia a canção, sem ritual.",
+          "tensao": "O cantor pode confundir lembrança de cuidado com antigo dever.",
+          "gancho": {
+            "id": "cena:lxxxv:chama:2",
+            "abertura": "Brel oferece cantar a alguém que prefere repouso silencioso.",
+            "alternativas": [
+              "Aceitar canto",
+              "pedir outra letra",
+              "escolher silêncio"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "fonte": "data/propostas/o-que-o-povo-espera-ciclo84.json",
+      "continuidade": "comunidade:lxxxiv:toldas",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:toldas:1",
+          "nome": "Neli Colher-de-Vento",
+          "identidade": "Goblin candidata, cantora de trabalho e festas",
+          "maneirismo": "Inventa rimas com ingredientes ausentes.",
+          "objetivo": "Fazer uma festa mesmo quando o menu muda.",
+          "contradicao": "Transforma qualquer tarefa em ensaio.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiv:toldas:1",
+          "nome": "Lina Retalho-de-Amanhã",
+          "referencia": "comunidade:lxxxiv:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:toldas:1",
+          "nome": "A Semente do Amanhã",
+          "categoria": "trabalho",
+          "referencia_anterior": "esperanca:lxxxiv:toldas:1",
+          "referencia_nome": "O Retalho do Próximo Dia",
+          "interprete_candidato": "pessoa:lxxxv:toldas:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Uma mão prepara a terra",
+                "Outra guarda o que virá",
+                "Não se come a primavera",
+                "Antes dela germinar"
+              ]
+            ],
+            "refrao": [
+              "Guarda um pouco, canta então",
+              "Nem só hoje vive o pão"
+            ]
+          },
+          "arranjo_editorial": "Pulso binário, alternância de frases e refrão independente da velocidade do trabalho; sem sincronizar atividade perigosa.",
+          "contexto_candidato": "Canto figurativo de cultivo e reserva, se tarefas e recursos existirem.",
+          "tensao": "Um responsável tenta converter refrão em meta de produção.",
+          "gancho": {
+            "id": "cena:lxxxv:toldas:1",
+            "abertura": "Lina quer cantar enquanto desenha o futuro da comunidade.",
+            "alternativas": [
+              "Cantar em repouso",
+              "mudar versos",
+              "separar canção de cobrança"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:toldas:2",
+          "nome": "A Festa do Retalho",
+          "categoria": "festa",
+          "referencia_anterior": "esperanca:lxxxiv:toldas:2",
+          "referencia_nome": "A Festa que Ainda Vamos Inventar",
+          "interprete_candidato": "pessoa:lxxxv:toldas:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Um pedaço cor de barro",
+                "Outro do azul que inventei",
+                "Se não cabe mais no pano",
+                "Faço um verso e costurei"
+              ]
+            ],
+            "refrao": [
+              "Vem com riso, vem sem par",
+              "Cada cor tem seu lugar"
+            ]
+          },
+          "arranjo_editorial": "Dança em 2/4, frases de quatro compassos como referência, palmas opcionais.",
+          "contexto_candidato": "Celebração improvisada, sem confirmar festa ou tecido disponível.",
+          "tensao": "Alguém insiste em escolher a única cor aceitável.",
+          "gancho": {
+            "id": "cena:lxxxv:toldas:2",
+            "abertura": "Neli propõe um refrão para uma celebração imaginária.",
+            "alternativas": [
+              "Inventar cores",
+              "propor um passo adaptado",
+              "apreciar sem dançar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "fonte": "data/propostas/o-que-o-povo-espera-ciclo84.json",
+      "continuidade": "comunidade:lxxxiv:panela",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:panela:1",
+          "nome": "Polo Tampa-de-Verso",
+          "identidade": "Hobbit candidato, compositor de cantigas cômicas",
+          "maneirismo": "Ri antes do último verso.",
+          "objetivo": "Escrever a música mais engraçada de um pouso.",
+          "contradicao": "Prolonga refrões além da paciência dos ouvintes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiv:panela:1",
+          "nome": "Mina Tampa-de-Aurora",
+          "referencia": "comunidade:lxxxiv:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:panela:1",
+          "nome": "O Duque da Colher",
+          "categoria": "satira",
+          "referencia_anterior": "esperanca:lxxxiv:panela:1",
+          "referencia_nome": "A Colher do Novo Final",
+          "interprete_candidato": "pessoa:lxxxv:panela:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Um duque comprou uma colher",
+                "Mandou que todos se curvassem",
+                "Mas a sopa, sem saber ler",
+                "Fez que os títulos boiassem"
+              ]
+            ],
+            "refrao": [
+              "Ó colher, nobre senhor",
+              "Mexa a sopa, por favor!"
+            ]
+          },
+          "arranjo_editorial": "Marcha caricata em 2/4 com pausas para resposta falada.",
+          "contexto_candidato": "Farsa doméstica, sem nobre real identificado.",
+          "tensao": "Um ouvinte toma o personagem por uma autoridade conhecida.",
+          "gancho": {
+            "id": "cena:lxxxv:panela:1",
+            "abertura": "Mina pede que Polo invente um último título absurdo.",
+            "alternativas": [
+              "Inventar título",
+              "cantar o refrão",
+              "separar a farsa de acusação real"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:panela:2",
+          "nome": "Quando a Casa Dorme",
+          "categoria": "acalanto",
+          "referencia_anterior": "esperanca:lxxxiv:panela:2",
+          "referencia_nome": "O Dia em que Não Recebemos Ninguém",
+          "interprete_candidato": "pessoa:lxxxv:panela:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Fecha o livro, dobra o pano",
+                "Deixa o banco repousar",
+                "Quem contou causos o dia inteiro",
+                "Também pode se calar"
+              ]
+            ],
+            "refrao": [
+              "Boa noite, bom descanso",
+              "Amanhã talvez eu canto"
+            ]
+          },
+          "arranjo_editorial": "Canção de andamento lento, final descendente, sem acompanhamento obrigatório.",
+          "contexto_candidato": "Encerramento de encontro, não toque de recolher.",
+          "tensao": "Um visitante exige outra apresentação.",
+          "gancho": {
+            "id": "cena:lxxxv:panela:2",
+            "abertura": "Polo tenta encerrar a cantoria e Mina deseja mais um verso.",
+            "alternativas": [
+              "Respeitar descanso",
+              "combinar outra ocasião",
+              "encerrar com silêncio"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "fonte": "data/propostas/o-que-o-povo-espera-ciclo84.json",
+      "continuidade": "comunidade:lxxxiv:porto",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:porto:1",
+          "nome": "Sena Casco-de-Brisa",
+          "identidade": "Tortle candidata, compositora de despedidas",
+          "maneirismo": "Evita prometer o retorno no refrão.",
+          "objetivo": "Criar uma canção que possa ser cantada por quem fica.",
+          "contradicao": "Fica triste quando as pessoas pedem um final triunfal.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiv:porto:1",
+          "nome": "Ravi Vela-de-Ânimo",
+          "referencia": "comunidade:lxxxiv:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:porto:1",
+          "nome": "Não Prometo a Maré",
+          "categoria": "viagem",
+          "referencia_anterior": "esperanca:lxxxiv:porto:1",
+          "referencia_nome": "O Pano do Reencontro",
+          "interprete_candidato": "pessoa:lxxxv:porto:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Se eu levar teu nome ao longe",
+                "Não direi quando voltar",
+                "Levo a falta como vento",
+                "Deixo o abraço a me esperar"
+              ]
+            ],
+            "refrao": [
+              "Não prometo a maré",
+              "Nem o rumo que ela der",
+              "Se eu voltar, quero encontrar",
+              "Teu lugar, se tu quiser"
+            ]
+          },
+          "arranjo_editorial": "Balada em 6/8, andamento moderado, contorno melódico ondulante.",
+          "contexto_candidato": "Despedida ficcional; não comprova navegação ou maré.",
+          "tensao": "Um vendedor quer apresentar música como proteção marítima.",
+          "gancho": {
+            "id": "cena:lxxxv:porto:1",
+            "abertura": "Ravi pede uma canção para um presente imaginado.",
+            "alternativas": [
+              "Cantar como desejo",
+              "recusar promessa mágica",
+              "adaptar a destinatário"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:porto:2",
+          "nome": "Dois Bancos, Um Horizonte",
+          "categoria": "amor",
+          "referencia_anterior": "esperanca:lxxxiv:porto:2",
+          "referencia_nome": "A Visita que Não Precisa de Mar",
+          "interprete_candidato": "pessoa:lxxxv:porto:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Teu banco guarda uma sombra",
+                "O meu guarda um pensamento",
+                "Se não posso cruzar a água",
+                "Posso te escrever um vento"
+              ]
+            ],
+            "refrao": [
+              "Se quiseres, guarda um verso",
+              "Se não, deixa o verso ir",
+              "Não preciso de promessa",
+              "Para desejar te ouvir"
+            ]
+          },
+          "arranjo_editorial": "Dueto opcional em 3/4, vozes alternadas sem uníssono obrigatório.",
+          "contexto_candidato": "Canção amorosa ficcional para adultos; nenhuma relação estabelecida.",
+          "tensao": "Alguém interpreta letra como pedido de compromisso.",
+          "gancho": {
+            "id": "cena:lxxxv:porto:2",
+            "abertura": "Sena quer entregar a Ravi uma composição para uma história de amor inventada.",
+            "alternativas": [
+              "Escolher intérpretes voluntários",
+              "fazer versão solo",
+              "guardar a letra"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "fonte": "data/propostas/o-que-o-povo-espera-ciclo84.json",
+      "continuidade": "comunidade:lxxxiv:mascaras",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:mascaras:1",
+          "nome": "Nira Bainha-de-Canto",
+          "identidade": "Humana candidata, costureira subjugada e letrista",
+          "maneirismo": "Troca nomes por figuras fictícias.",
+          "objetivo": "Compor sem ter a autoria apropriada.",
+          "contradicao": "Subestima o risco de uma sátira em público.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiv:mascaras:1",
+          "nome": "Dalia Ponto-de-Aurora",
+          "referencia": "comunidade:lxxxiv:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:mascaras:1",
+          "nome": "Quem Vestiu o Senhor?",
+          "categoria": "resistencia",
+          "referencia_anterior": "esperanca:lxxxiv:mascaras:1",
+          "referencia_nome": "A Bainha do Meu Amanhã",
+          "interprete_candidato": "pessoa:lxxxv:mascaras:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Quem riscou a linha fina?",
+                "Quem juntou o veludo ao véu?",
+                "Quem ficou sem ver a festa",
+                "Pra vestir o dono do céu?"
+              ]
+            ],
+            "refrao": [
+              "Minha mão não é brasão",
+              "Meu trabalho tem canção"
+            ]
+          },
+          "arranjo_editorial": "Pulso marcado e refrão responsorial; versão privada recitada como alternativa.",
+          "contexto_candidato": "Sátira de trabalho subjugado; apresentação depende de risco e vontade.",
+          "tensao": "Patrono exige apagar ou identificar a autoria.",
+          "gancho": {
+            "id": "cena:lxxxv:mascaras:1",
+            "abertura": "Dalia lê um verso e teme que colegas sejam expostas.",
+            "alternativas": [
+              "Preservar anonimato autorizado",
+              "mudar apresentação",
+              "não executar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:mascaras:2",
+          "nome": "A Valsa dos Três Títulos",
+          "categoria": "satira",
+          "referencia_anterior": "esperanca:lxxxiv:mascaras:2",
+          "referencia_nome": "O Voto de Não Entregar o Nome",
+          "interprete_candidato": "pessoa:lxxxv:mascaras:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Seu título tem doze linhas",
+                "Seu retrato tem três pés",
+                "Se lhe pedem uma resposta",
+                "Ele consulta seus chapéus"
+              ]
+            ],
+            "refrao": [
+              "Gira, gira, excelência",
+              "Que comprida é a reverência!"
+            ]
+          },
+          "arranjo_editorial": "Valsa caricata em 3/4 com acentos deslocados, pausa cômica no final.",
+          "contexto_candidato": "Número teatral ficcional, não descrição de protocolo oficial.",
+          "tensao": "Um nobre reivindica poder de censurar a peça.",
+          "gancho": {
+            "id": "cena:lxxxv:mascaras:2",
+            "abertura": "Nira propõe trocar todos os títulos por palavras absurdas.",
+            "alternativas": [
+              "Inventar títulos",
+              "ensaiar em privado se seguro",
+              "abandonar apresentação"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/o-que-o-povo-espera-ciclo84.json",
+      "continuidade": "comunidade:lxxxiv:velorio",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:velorio:1",
+          "nome": "Vero Fivela-de-Verso",
+          "identidade": "Morto-vivo consciente candidato, poeta de baladas",
+          "maneirismo": "Começa pelo verso que deseja escrever amanhã.",
+          "objetivo": "Criar uma música que não seja sempre lamento.",
+          "contradicao": "Fica impaciente quando pedem história anterior.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiv:velorio:1",
+          "nome": "Orin Fivela-de-Primavera",
+          "referencia": "comunidade:lxxxiv:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:velorio:1",
+          "nome": "Amanhã Escolho Outra Cor",
+          "categoria": "esperanca",
+          "referencia_anterior": "esperanca:lxxxiv:velorio:1",
+          "referencia_nome": "A Fivela do Primeiro Desejo",
+          "interprete_candidato": "pessoa:lxxxv:velorio:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Não me vistas de ontem sempre",
+                "Não me guardes num retrato",
+                "Se eu quiser cantar de novo",
+                "Deixa o verso ser exato"
+              ]
+            ],
+            "refrao": [
+              "Amanhã escolho outra cor",
+              "Outro nome para a flor",
+              "Se não sei o fim da estrada",
+              "Ainda posso desejar"
+            ]
+          },
+          "arranjo_editorial": "Balada lenta em 4/4, crescendo discreto; texto adaptável a meio não vocal.",
+          "contexto_candidato": "Expressão de gosto atual, não fisiologia dos mortos.",
+          "tensao": "Parentes exigem que a música cite lembranças anteriores.",
+          "gancho": {
+            "id": "cena:lxxxv:velorio:1",
+            "abertura": "Orin quer acrescentar algo que nunca experimentou.",
+            "alternativas": [
+              "Inventar desejo",
+              "oferecer verso",
+              "preservar privacidade"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:velorio:2",
+          "nome": "O Lugar de Quem Partiu",
+          "categoria": "lamento",
+          "referencia_anterior": "esperanca:lxxxiv:velorio:2",
+          "referencia_nome": "O Catálogo das Coisas que Ainda Quero Fazer",
+          "interprete_candidato": "pessoa:lxxxv:velorio:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Há um lugar em nossa história",
+                "Que não vou preencher à força",
+                "Se a saudade pede um nome",
+                "Deixo o nome em tua escolha"
+              ]
+            ],
+            "refrao": [
+              "Fica o canto, fica a pausa",
+              "Fica o que pudermos dar"
+            ]
+          },
+          "arranjo_editorial": "Lamento de frases livres, espaço entre estrofes e resposta opcional.",
+          "contexto_candidato": "Memória ficcional ou autorizada; não identifica falecimento ocorrido.",
+          "tensao": "Ouvinte exige que Vero confirme a condição de uma pessoa.",
+          "gancho": {
+            "id": "cena:lxxxv:velorio:2",
+            "abertura": "Tavia prefere um final aberto para a composição.",
+            "alternativas": [
+              "Cantar sem nomes",
+              "escolher outra memória consentida",
+              "manter pausa"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "fonte": "data/propostas/o-que-o-povo-espera-ciclo84.json",
+      "continuidade": "comunidade:lxxxiv:limo",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:limo:1",
+          "nome": "Uren Maré-de-Verso",
+          "identidade": "Abissal marinho candidato, compositor de narrativas",
+          "maneirismo": "Oferece duas interpretações para o mesmo motivo.",
+          "objetivo": "Criar obra que não seja ordem de retorno.",
+          "contradicao": "Suspeita até de leituras religiosas voluntárias.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxiv:limo:1",
+          "nome": "Vess Maré-de-Abertura",
+          "referencia": "comunidade:lxxxiv:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:limo:1",
+          "nome": "Duas Margens de Mim",
+          "categoria": "amor",
+          "referencia_anterior": "esperanca:lxxxiv:limo:2",
+          "referencia_nome": "As Duas Faces da Esperança",
+          "interprete_candidato": "pessoa:lxxxv:limo:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Se um dia a água me chamar",
+                "Não será por tua ordem",
+                "Se eu guardar teu nome em mim",
+                "Não preciso dar-te um norte"
+              ]
+            ],
+            "refrao": [
+              "Duas faces, um desejo",
+              "Que o meu caminho seja meu",
+              "Se houver encontro entre nós",
+              "Que nenhum seja troféu"
+            ]
+          },
+          "arranjo_editorial": "Referência de dueto lento e duas linhas independentes; performance real depende do meio escolhido.",
+          "contexto_candidato": "Canção ficcional de afeto e pertencimento, entre adultos se encenada romanticamente.",
+          "tensao": "Uma autoridade lê o motivo como voto religioso.",
+          "gancho": {
+            "id": "cena:lxxxv:limo:1",
+            "abertura": "Vess pergunta como representar duas escolhas sem impor habitat.",
+            "alternativas": [
+              "Oferecer versão não ritual",
+              "aceitar leitura individual",
+              "encerrar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:limo:2",
+          "nome": "A Boca que Não Manda",
+          "categoria": "horror",
+          "referencia_anterior": "esperanca:lxxxiv:limo:1",
+          "referencia_nome": "O Voto da Maré Própria",
+          "interprete_candidato": "pessoa:lxxxv:limo:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Uma boca em sonho aberto",
+                "Apontava para o fundo",
+                "Se me chama sem palavra",
+                "Não lhe entrego o meu mundo"
+              ]
+            ],
+            "refrao": [
+              "Deixa o sonho terminar",
+              "Deixa a escolha despertar"
+            ]
+          },
+          "arranjo_editorial": "Ostinato em 5/4 como referência de tensão, alternância entre frase e pausa.",
+          "contexto_candidato": "Releitura ficcional de pesadelo; não estabelece efeito ou profecia.",
+          "tensao": "Ouvinte reivindica autoridade sobre interpretação.",
+          "gancho": {
+            "id": "cena:lxxxv:limo:2",
+            "abertura": "Uren quer narrar horror sem provocar juramento.",
+            "alternativas": [
+              "Separar ficção e testemunho",
+              "variar final",
+              "interromper"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:pedra",
+      "nome": "A Vila da Pedra que Respira",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "continuidade": "comunidade:lxxviii:pedra",
+      "povos_propostos": "Elementais de pedra com organização própria e escultores gigantes propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:pedra:1",
+          "nome": "Harn Veio-de-Cadência",
+          "identidade": "Gigante candidato, apreciador de cantos e esculturas imaginárias",
+          "maneirismo": "Descreve formas como se fossem frases.",
+          "objetivo": "Inventar uma obra musical que não precise ser esculpida.",
+          "contradicao": "Insiste em grandiosidade até em pequenas peças.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:pedra:1",
+          "nome": "Orma Veio-de-Riso",
+          "referencia": "comunidade:lxxviii:pedra",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:pedra:2",
+          "nome": "Halla Cinzel-de-Nuvem",
+          "referencia": "comunidade:lxxviii:pedra",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:pedra:1",
+          "nome": "O Peso que Não Carrego",
+          "categoria": "trabalho",
+          "referencia_anterior": "pessoa:lxxviii:pedra:1",
+          "referencia_nome": "Orma Veio-de-Riso",
+          "interprete_candidato": "pessoa:lxxxv:pedra:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Imagina uma montanha",
+                "Que não tens de levantar",
+                "Imagina uma escultura",
+                "Que não tens de terminar"
+              ]
+            ],
+            "refrao": [
+              "Pedra, forma, pensamento",
+              "Deixa o peso e guarda o tempo"
+            ]
+          },
+          "arranjo_editorial": "Pulso grave espaçado como referência para percussão inerte ou representação; nenhuma ressonância corporal inferida.",
+          "contexto_candidato": "Canto de descanso ligado a trabalho artístico, não cadência de içamento.",
+          "tensao": "Um mestre quer transformar letra em desafio de força.",
+          "gancho": {
+            "id": "cena:lxxxv:pedra:1",
+            "abertura": "Orma e Harn inventam uma escultura em versos.",
+            "alternativas": [
+              "Imaginar sem fabricar",
+              "atribuir título",
+              "rejeitar desafio físico"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:pedra:2",
+          "nome": "Escultura em Quatro Pausas",
+          "categoria": "experimental",
+          "referencia_anterior": "pessoa:lxxviii:pedra:2",
+          "referencia_nome": "Halla Cinzel-de-Nuvem",
+          "interprete_candidato": "pessoa:lxxxv:pedra:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Forma que não se sustenta",
+                "Linha que não quer pesar",
+                "Deixo um espaço entre as coisas",
+                "Para outra forma chegar"
+              ]
+            ],
+            "refrao": [
+              "Uma pausa, outra forma",
+              "O silêncio não se transforma à força"
+            ]
+          },
+          "arranjo_editorial": "Sequência de quatro frases com pausas de duração escolhida, versão gráfica ou narrativa possível.",
+          "contexto_candidato": "Arte entre gigantes e elementais sem pressupor audição, voz ou anatomia.",
+          "tensao": "Um espectador exige que o elemental produza vibração.",
+          "gancho": {
+            "id": "cena:lxxxv:pedra:2",
+            "abertura": "Halla pergunta qual representação Orma prefere.",
+            "alternativas": [
+              "Consultar meio",
+              "apresentar desenho",
+              "dispensar som"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:cascos",
+      "nome": "Canto dos Cascos Sem Rei",
+      "setor": "Caatinga",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "continuidade": "comunidade:lxxviii:cascos",
+      "povos_propostos": "Centauros viajantes propostos, orcs e criadores de animais ainda não identificados",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:cascos:1",
+          "nome": "Tara Casco-de-Cadência",
+          "identidade": "Centaura candidata, inventora de cantos de viagem",
+          "maneirismo": "Muda a letra para não repetir um destino.",
+          "objetivo": "Criar refrões que não sejam ordens de marcha.",
+          "contradicao": "Fica competitiva quando alguém inventa rima melhor.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:cascos:1",
+          "nome": "Asha Casco-de-Causo",
+          "referencia": "comunidade:lxxviii:cascos",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:cascos:2",
+          "nome": "Brok Correia-de-Riso",
+          "referencia": "comunidade:lxxviii:cascos",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:cascos:1",
+          "nome": "O Caminho Que Inventei",
+          "categoria": "viagem",
+          "referencia_anterior": "pessoa:lxxviii:cascos:1",
+          "referencia_nome": "Asha Casco-de-Causo",
+          "interprete_candidato": "pessoa:lxxxv:cascos:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Na estrada que eu inventei",
+                "Tinha um céu feito de linha",
+                "Cada curva me dizia",
+                "Que a chegada era todinha minha"
+              ]
+            ],
+            "refrao": [
+              "Vai cantando quem quiser",
+              "Vai parando quem puder",
+              "Nenhum passo é juramento",
+              "Nem destino é o que se quer"
+            ]
+          },
+          "arranjo_editorial": "Compasso composto em 6/8 como referência; canto em repouso ou ritmo adaptado.",
+          "contexto_candidato": "Viagem imaginária, sem confirmar percurso ou capacidade física.",
+          "tensao": "Um chefe confunde canção com ordem de marcha.",
+          "gancho": {
+            "id": "cena:lxxxv:cascos:1",
+            "abertura": "Asha desafia os ouvintes a criar a próxima curva fictícia.",
+            "alternativas": [
+              "Inventar lugar",
+              "escolher repouso",
+              "não registrar rota"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:cascos:2",
+          "nome": "A Corrida do Bule",
+          "categoria": "festa",
+          "referencia_anterior": "pessoa:lxxviii:cascos:2",
+          "referencia_nome": "Brok Correia-de-Riso",
+          "interprete_candidato": "pessoa:lxxxv:cascos:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Um bule quis ganhar corrida",
+                "Uma sela quis dançar",
+                "O caminho ficou sentado",
+                "Vendo os dois se atrapalhar"
+              ]
+            ],
+            "refrao": [
+              "Corre, bule, sem sair",
+              "Nosso prêmio é só sorrir"
+            ]
+          },
+          "arranjo_editorial": "Número rápido em 2/4, humor responsorial; não exige corrida real.",
+          "contexto_candidato": "Brincadeira narrativa com centauros, orcs e convidados.",
+          "tensao": "Um participante exige competição física.",
+          "gancho": {
+            "id": "cena:lxxxv:cascos:2",
+            "abertura": "Brok improvisa rimas para objetos imaginários.",
+            "alternativas": [
+              "Cantar sentado se adequado",
+              "inventar refrão",
+              "recusar competição"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:espumas",
+      "nome": "Biblioteca das Espumas Silenciosas",
+      "setor": "Águas Azuis",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "continuidade": "comunidade:lxxviii:espumas",
+      "povos_propostos": "Sereias cantoras, Tritões visitantes e seres marinhos menores",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:espumas:1",
+          "nome": "Liren Espuma-de-Cadência",
+          "identidade": "Sereia candidata, autora de melodias de ficção",
+          "maneirismo": "Pergunta se pode repetir uma linha alheia.",
+          "objetivo": "Compor uma obra sem obrigação genealógica.",
+          "contradicao": "Tem ciúme de finais mais populares.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:espumas:1",
+          "nome": "Lysa Espuma-de-Fábula",
+          "referencia": "comunidade:lxxviii:espumas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:espumas:2",
+          "nome": "Oren Maré-sem-Título",
+          "referencia": "comunidade:lxxviii:espumas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:espumas:1",
+          "nome": "A Cidade Feita de Refrões",
+          "categoria": "festa",
+          "referencia_anterior": "pessoa:lxxviii:espumas:1",
+          "referencia_nome": "Lysa Espuma-de-Fábula",
+          "interprete_candidato": "pessoa:lxxxv:espumas:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Numa cidade que inventei",
+                "Toda casa era um cantar",
+                "A janela tinha versos",
+                "E a rua não tinha lugar"
+              ]
+            ],
+            "refrao": [
+              "Canta a casa, canta a rua",
+              "A história não é só tua"
+            ]
+          },
+          "arranjo_editorial": "Frases em 3/4 e resposta em compasso livre, tradução editorial de possibilidades expressivas.",
+          "contexto_candidato": "Fábula musical sem criar cidade ou arquitetura.",
+          "tensao": "Um coletor tenta registrar a letra como mapa verdadeiro.",
+          "gancho": {
+            "id": "cena:lxxxv:espumas:1",
+            "abertura": "Lysa e Liren convidam a inventar uma casa impossível.",
+            "alternativas": [
+              "Contribuir com verso",
+              "propor outro título",
+              "deixar ficção explícita"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:espumas:2",
+          "nome": "Duas Canções Sem Fim",
+          "categoria": "amor",
+          "referencia_anterior": "pessoa:lxxviii:espumas:2",
+          "referencia_nome": "Oren Maré-sem-Título",
+          "interprete_candidato": "pessoa:lxxxv:espumas:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Se tua frase não termina",
+                "Não completo sem perguntar",
+                "Guardo o eco que me ofertas",
+                "Deixo o resto repousar"
+              ]
+            ],
+            "refrao": [
+              "Minha voz não toma a tua",
+              "Nem teu silêncio quer me dar"
+            ]
+          },
+          "arranjo_editorial": "Dueto de linhas independentes, pausas escolhidas e alternativas não vocais.",
+          "contexto_candidato": "Canção de carinho ficcional; sem presumir acústica submersa, reciprocidade ou idioma.",
+          "tensao": "Ouvinte interpreta dueto como relação já existente.",
+          "gancho": {
+            "id": "cena:lxxxv:espumas:2",
+            "abertura": "Oren deseja um final diferente para a peça.",
+            "alternativas": [
+              "Criar versão solo",
+              "negociar final",
+              "aceitar não apresentar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:conchas",
+      "nome": "Círculo das Conchas Sonoras",
+      "setor": "Foz",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "continuidade": "comunidade:lxxviii:conchas",
+      "povos_propostos": "Colônia proposta de moluscos anfíbios sapientes, com visitantes de outros povos somente se a ecologia permitir",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:conchas:1",
+          "nome": "Vela Intervalo-de-Rima",
+          "identidade": "Molusco anfíbio sapiente candidato, apreciador de formas temporais",
+          "maneirismo": "Solicita confirmação antes de repetir uma sequência.",
+          "objetivo": "Inventar uma obra cuja pausa seja parte dela.",
+          "contradicao": "Confunde às vezes repetição com aprovação.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:conchas:1",
+          "nome": "Elo Intervalo-Longo",
+          "referencia": "comunidade:lxxviii:conchas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:conchas:2",
+          "nome": "Suri Forma-de-Maré",
+          "referencia": "comunidade:lxxviii:conchas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:conchas:1",
+          "nome": "Entre Uma Forma e Outra",
+          "categoria": "experimental",
+          "referencia_anterior": "pessoa:lxxviii:conchas:1",
+          "referencia_nome": "Elo Intervalo-Longo",
+          "interprete_candidato": "pessoa:lxxxv:conchas:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Entre uma forma e outra",
+                "Deixo o espaço que escolheste",
+                "Não traduzo a tua pausa",
+                "Nem devolvo o que não deste"
+              ]
+            ],
+            "refrao": [
+              "Uma forma, um intervalo",
+              "Uma escolha que não calo"
+            ]
+          },
+          "arranjo_editorial": "Partitura editorial abstrata: frase A, pausa livre, frase B; representação por meio consentido, não transcrição de sinais locais.",
+          "contexto_candidato": "Performance candidata entre moluscos e visitantes compatíveis.",
+          "tensao": "Alguém tenta definir significado universal de ressonância.",
+          "gancho": {
+            "id": "cena:lxxxv:conchas:1",
+            "abertura": "Elo propõe que a segunda forma seja omitida.",
+            "alternativas": [
+              "Aceitar omissão",
+              "criar variante",
+              "trocar meio de expressão"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:conchas:2",
+          "nome": "A Fábula que Mudou de Nome",
+          "categoria": "humor",
+          "referencia_anterior": "pessoa:lxxviii:conchas:2",
+          "referencia_nome": "Suri Forma-de-Maré",
+          "interprete_candidato": "pessoa:lxxxv:conchas:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Meu herói perdeu o nome",
+                "Chamou-se nuvem e limão",
+                "Quando quis contar de novo",
+                "Era apenas um refrão"
+              ]
+            ],
+            "refrao": [
+              "Dá-lhe um nome, se quiser",
+              "Ou deixa o conto como é"
+            ]
+          },
+          "arranjo_editorial": "Alternância livre de propostas e respostas, versão textual em português.",
+          "contexto_candidato": "Jogo de narrativas absurdas sem presumir fala ou canto.",
+          "tensao": "Um visitante exige tradução literal.",
+          "gancho": {
+            "id": "cena:lxxxv:conchas:2",
+            "abertura": "Suri quer substituir o herói por paisagem impossível.",
+            "alternativas": [
+              "Inventar nome",
+              "deixar forma anônima",
+              "não interpretar sem acordo"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:costelas",
+      "nome": "A Oficina das Costelas Negadas",
+      "setor": "Cauda",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "continuidade": "comunidade:lxxviii:costelas",
+      "povos_propostos": "Artesãos feéricos, gnomos e seres minerais propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:costelas:1",
+          "nome": "Evi Cinzel-de-Ritmo",
+          "identidade": "Gnoma candidata, inventora de instrumentos imaginários",
+          "maneirismo": "Dá nome à peça antes de conceber seu uso.",
+          "objetivo": "Criar música com formas que não precisem ser extraídas.",
+          "contradicao": "Promete protótipos que ainda não sabe fazer.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:costelas:1",
+          "nome": "Elior Roda-de-Nuvem",
+          "referencia": "comunidade:lxxviii:costelas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:costelas:2",
+          "nome": "Noro Veio-de-Brincadeira",
+          "referencia": "comunidade:lxxviii:costelas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:costelas:1",
+          "nome": "A Máquina de Fazer Domingo",
+          "categoria": "humor",
+          "referencia_anterior": "pessoa:lxxviii:costelas:1",
+          "referencia_nome": "Elior Roda-de-Nuvem",
+          "interprete_candidato": "pessoa:lxxxv:costelas:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Uma roda sem destino",
+                "Um ponteiro sem patrão",
+                "Minha máquina de domingo",
+                "Só fabrica distração"
+              ]
+            ],
+            "refrao": [
+              "Gira, gira, sem encomenda",
+              "Se parar, ninguém remenda"
+            ]
+          },
+          "arranjo_editorial": "Ritmo quebrado em 7/8 como referência externa; palmas ou timbres percussivos hipotéticos, sem máquina funcional.",
+          "contexto_candidato": "Farsa de oficina, sem calendário local confirmado.",
+          "tensao": "Um patrono quer encomendar a máquina.",
+          "gancho": {
+            "id": "cena:lxxxv:costelas:1",
+            "abertura": "Elior pede uma função absurda para o instrumento fictício.",
+            "alternativas": [
+              "Inventar função",
+              "compor ruído imaginário",
+              "não prometer protótipo"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:costelas:2",
+          "nome": "O Mineral Também Sonha",
+          "categoria": "experimental",
+          "referencia_anterior": "pessoa:lxxviii:costelas:2",
+          "referencia_nome": "Noro Veio-de-Brincadeira",
+          "interprete_candidato": "pessoa:lxxxv:costelas:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Não me peças a matéria",
+                "Para ouvires minha ideia",
+                "Deixa a forma ser palavra",
+                "Deixa a pausa ser inteira"
+              ]
+            ],
+            "refrao": [
+              "O que canto não é minério",
+              "O que invento não é império"
+            ]
+          },
+          "arranjo_editorial": "Textura de notas longas ou representação gráfica, conforme meio individual; não exige emissão sonora do corpo mineral.",
+          "contexto_candidato": "Expressão artística candidata de seres minerais e artífices.",
+          "tensao": "Um visitante quer extrair material para reproduzir timbre.",
+          "gancho": {
+            "id": "cena:lxxxv:costelas:2",
+            "abertura": "Noro escolhe como apresentar a obra.",
+            "alternativas": [
+              "Consultar suporte",
+              "usar representação inerte",
+              "recusar extração"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:casulo",
+      "nome": "O Casulo das Sete Vigílias",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+      "continuidade": "comunidade:lxxviii:casulo",
+      "povos_propostos": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:casulo:1",
+          "nome": "Sira Trama-de-Refrão",
+          "identidade": "Aranha sapiente candidata, compositora de estruturas imaginárias",
+          "maneirismo": "Propõe finais em aberto.",
+          "objetivo": "Criar uma performance sem produzir cordame.",
+          "contradicao": "Reluta em aceitar que uma forma não receba título.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxviii:casulo:1",
+          "nome": "Setha Fio-de-Festa",
+          "referencia": "comunidade:lxxviii:casulo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxviii:casulo:2",
+          "nome": "Kirr Trama-de-Lua",
+          "referencia": "comunidade:lxxviii:casulo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:casulo:1",
+          "nome": "Trama Para Coisa Nenhuma",
+          "categoria": "experimental",
+          "referencia_anterior": "pessoa:lxxviii:casulo:1",
+          "referencia_nome": "Setha Fio-de-Festa",
+          "interprete_candidato": "pessoa:lxxxv:casulo:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Forma que não guarda teto",
+                "Linha que não prende mão",
+                "Se me pedem para quê",
+                "Dou de volta a indagação"
+              ]
+            ],
+            "refrao": [
+              "Deixa a trama ser beleza",
+              "Sem tarefa, sem promessa"
+            ]
+          },
+          "arranjo_editorial": "Sequência editorial de três motivos e intervalos; visual, textual ou outro meio escolhido, sem tecer matéria real.",
+          "contexto_candidato": "Arte abstrata de lazer, não trabalho de seda.",
+          "tensao": "Comprador transforma peça em amostra de produto.",
+          "gancho": {
+            "id": "cena:lxxxv:casulo:1",
+            "abertura": "Setha propõe que a obra exista só na descrição.",
+            "alternativas": [
+              "Apreciar",
+              "sugerir título se permitido",
+              "não encomendar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:casulo:2",
+          "nome": "O Refrão que Pode Esperar",
+          "categoria": "acalanto",
+          "referencia_anterior": "pessoa:lxxviii:casulo:2",
+          "referencia_nome": "Kirr Trama-de-Lua",
+          "interprete_candidato": "pessoa:lxxxv:casulo:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Se a história fica aberta",
+                "Não a prendas para mim",
+                "Se quiseres outra pausa",
+                "Não preciso ouvir o fim"
+              ]
+            ],
+            "refrao": [
+              "Descansa a forma, deixa estar",
+              "Amanhã talvez voltar"
+            ]
+          },
+          "arranjo_editorial": "Motivo repetitivo de intensidade suave e pausas livres; forma de expressão a definir.",
+          "contexto_candidato": "Canção ou representação de repouso, sem presumir sono ou audição da espécie.",
+          "tensao": "Um narrador quer impor conclusão.",
+          "gancho": {
+            "id": "cena:lxxxv:casulo:2",
+            "abertura": "Kirr deseja interromper a criação.",
+            "alternativas": [
+              "Aceitar pausa",
+              "guardar versão autorizada",
+              "encerrar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:teatro",
+      "nome": "O Teatro das Duas Águas",
+      "setor": "Rio Ancestral",
+      "fonte": "data/propostas/cultura-popular-festas-satira-ciclo70.json",
+      "continuidade": "comunidade:lxx:teatro",
+      "povos_propostos": "Artistas gnômicos, músicos humanos e fadas de máscara proposta",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:teatro:1",
+          "nome": "Rilo Bolso-de-Cadência",
+          "identidade": "Gnomo candidato, letrista de teatro",
+          "maneirismo": "Canta a última palavra de cada fala.",
+          "objetivo": "Criar uma farsa que dê voz à equipe de montagem.",
+          "contradicao": "Às vezes ri antes de verificar se a piada é justa.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxx:teatro:1",
+          "nome": "Rilia Palco-Seco",
+          "referencia": "comunidade:lxx:teatro",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxx:teatro:2",
+          "nome": "Tamon Três-Entradas",
+          "referencia": "comunidade:lxx:teatro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:teatro:1",
+          "nome": "O Tributador Sem Bolsos",
+          "categoria": "satira",
+          "referencia_anterior": "pratica:lxx:teatro:1",
+          "referencia_nome": "A Comédia do Tributador Sem Bolsos",
+          "interprete_candidato": "pessoa:lxxxv:teatro:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Contou a linha, contou o pano",
+                "Contou a mesa e o calção",
+                "Mas o bolso do tributador",
+                "Não cabia na contação"
+              ]
+            ],
+            "refrao": [
+              "Conta, conta, majestade",
+              "Quem costura a tua vaidade?"
+            ]
+          },
+          "arranjo_editorial": "Farsa em 2/4, alternância solista/coro, pausas para fala.",
+          "contexto_candidato": "Desdobramento musical da Comédia do Tributador Sem Bolsos.",
+          "tensao": "Censor tenta identificar pessoa real.",
+          "gancho": {
+            "id": "cena:lxxxv:teatro:1",
+            "abertura": "Rilia pede uma versão sem nomes próprios.",
+            "alternativas": [
+              "Inventar autoridade fictícia",
+              "improvisar resposta",
+              "cancelar se risco"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:teatro:2",
+          "nome": "A Canção dos Bastidores",
+          "categoria": "trabalho",
+          "referencia_anterior": "pratica:lxx:teatro:3",
+          "referencia_nome": "Jogo do Autor Invisível",
+          "interprete_candidato": "pessoa:lxxxv:teatro:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Quem ajeita o pano torto",
+                "Quem prepara o último chão",
+                "Quando a luz da peça acaba",
+                "Ainda resta outra função"
+              ]
+            ],
+            "refrao": [
+              "Se o palco tem uma estrela",
+              "Tem mais mãos atrás da tela"
+            ]
+          },
+          "arranjo_editorial": "Andamento moderado em 4/4, coro alternado; timbre de percussão leve se disponível.",
+          "contexto_candidato": "Homenagem a montagem, não confirmação de palco ou equipamentos.",
+          "tensao": "Diretor reivindica autoria exclusiva.",
+          "gancho": {
+            "id": "cena:lxxxv:teatro:2",
+            "abertura": "Tamon quer incluir quem não aparece na apresentação.",
+            "alternativas": [
+              "Consultar equipe",
+              "compor crédito coletivo autorizado",
+              "reduzir trabalho"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:ponte",
+      "nome": "A Ponte que Não É Ponte",
+      "setor": "Eldroth",
+      "fonte": "data/propostas/cultura-popular-festas-satira-ciclo70.json",
+      "continuidade": "comunidade:lxx:ponte",
+      "povos_propostos": "Elfos da floresta, humanos exilados e pequenos feéricos não alinhados",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:ponte:1",
+          "nome": "Dara Galho-de-Cantiga",
+          "identidade": "Elfa da floresta candidata, compositora de acalantos",
+          "maneirismo": "Deixa nomes próprios fora do primeiro rascunho.",
+          "objetivo": "Criar canção que preserve afetos sem revelar refúgios.",
+          "contradicao": "Às vezes insiste em guardar versões que autores querem apagar.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxx:ponte:1",
+          "nome": "Elvi Folha-Emendada",
+          "referencia": "comunidade:lxx:ponte",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxx:ponte:2",
+          "nome": "Dorin Vento-Quebrado",
+          "referencia": "comunidade:lxx:ponte",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:ponte:1",
+          "nome": "Um Nome Que Cabe no Canto",
+          "categoria": "lamento",
+          "referencia_anterior": "pratica:lxx:ponte:1",
+          "referencia_nome": "Canto dos Nomes que Cabem",
+          "interprete_candidato": "pessoa:lxxxv:ponte:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Não direi onde a tua casa",
+                "Nem o nome que deixaste",
+                "Se me deres uma palavra",
+                "Guardo só a que escolheste"
+              ]
+            ],
+            "refrao": [
+              "Quem quiser lembrar, recorda",
+              "Quem quiser calar, descansa"
+            ]
+          },
+          "arranjo_editorial": "Balada de frases livres, refrão simples, sem nomes obrigatórios.",
+          "contexto_candidato": "Memória consentida de pessoas e afetos; não confirmar perdas ou paradeiros.",
+          "tensao": "Organizador exige autenticidade por identificação.",
+          "gancho": {
+            "id": "cena:lxxxv:ponte:1",
+            "abertura": "Dorin pede uma versão sem nomes.",
+            "alternativas": [
+              "Cantar metáforas",
+              "consultar autores",
+              "omitir trecho"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:ponte:2",
+          "nome": "O Galho Que Virou Lua",
+          "categoria": "acalanto",
+          "referencia_anterior": "pratica:lxx:ponte:3",
+          "referencia_nome": "Brincadeira da Canção Errada",
+          "interprete_candidato": "pessoa:lxxxv:ponte:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Era um galho de mentira",
+                "Era a lua de papel",
+                "Era um bicho tão pequeno",
+                "Que inventava o próprio céu"
+              ]
+            ],
+            "refrao": [
+              "Dorme, história, dorme agora",
+              "Outro verso vem noutra hora"
+            ]
+          },
+          "arranjo_editorial": "Canção curta em 3/4 com final aberto; narrativa sem acompanhamento possível.",
+          "contexto_candidato": "Cantiga infantil ficcional ou brincadeira entre adultos.",
+          "tensao": "Um ancião exige versão única.",
+          "gancho": {
+            "id": "cena:lxxxv:ponte:2",
+            "abertura": "Elvi propõe trocar o personagem fictício.",
+            "alternativas": [
+              "Inventar outro",
+              "manter variante",
+              "não exigir participação"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:coro",
+      "nome": "O Coro das Escamas Juradas",
+      "setor": "Thargrid",
+      "fonte": "data/propostas/cultura-popular-festas-satira-ciclo70.json",
+      "continuidade": "comunidade:lxx:coro",
+      "povos_propostos": "Draconatos de clãs diferentes, familiares anões e outros moradores propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:coro:1",
+          "nome": "Dhor Escama-de-Cantiga",
+          "identidade": "Draconato candidato, compositor de baladas",
+          "maneirismo": "Menciona o ajudante antes do herói.",
+          "objetivo": "Compor uma balada que reconheça cuidados.",
+          "contradicao": "Fica irritado com versos exclusivamente marciais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxx:coro:1",
+          "nome": "Sarenna Escama-de-Cobre",
+          "referencia": "comunidade:lxx:coro",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxx:coro:2",
+          "nome": "Vek Ressonância-Mansa",
+          "referencia": "comunidade:lxx:coro",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:coro:1",
+          "nome": "Aqueles Que Trouxeram Água",
+          "categoria": "esperanca",
+          "referencia_anterior": "pratica:lxx:coro:1",
+          "referencia_nome": "Balada dos que Voltaram Juntos",
+          "interprete_candidato": "pessoa:lxxxv:coro:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Uns trouxeram a notícia",
+                "Outros deram de beber",
+                "Uns ficaram junto aos que sofriam",
+                "Para o medo não vencer"
+              ]
+            ],
+            "refrao": [
+              "Não há glória de uma mão",
+              "Cada ajuda tem canção"
+            ]
+          },
+          "arranjo_editorial": "Balada em 4/4, refrão coral de tessitura adaptável; nenhuma marcha obrigatória.",
+          "contexto_candidato": "Feito ficcional de ajuda, inspirado na Balada dos que Voltaram Juntos.",
+          "tensao": "Um capitão exige omitir cuidadores.",
+          "gancho": {
+            "id": "cena:lxxxv:coro:1",
+            "abertura": "Sarenna convida a criar um verso de reconhecimento.",
+            "alternativas": [
+              "Homenagear com consentimento",
+              "manter personagens fictícios",
+              "recusar censura se possível"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:coro:2",
+          "nome": "O Juramento do Pequeno Pão",
+          "categoria": "humor",
+          "referencia_anterior": "pratica:lxx:coro:2",
+          "referencia_nome": "Jogo do Juramento Pequeno",
+          "interprete_candidato": "pessoa:lxxxv:coro:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Prometeram três montanhas",
+                "Prometeram sete céus",
+                "Eu prometo, se puder",
+                "Dividir o pão que é meu"
+              ]
+            ],
+            "refrao": [
+              "Menos trono, mais porção",
+              "Menos grito, mais ação"
+            ]
+          },
+          "arranjo_editorial": "Marcha jocosa com pausa antes do refrão; não é ordem de marcha.",
+          "contexto_candidato": "Jogo de promessas fictícias, sem juramento real.",
+          "tensao": "Um juiz interpreta brincadeira como recrutamento.",
+          "gancho": {
+            "id": "cena:lxxxv:coro:2",
+            "abertura": "Vek deseja versos compatíveis com recursos imaginários.",
+            "alternativas": [
+              "Inventar promessa pequena",
+              "recusar desafio",
+              "terminar sem vencedor"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:lxxxv:jardim",
+      "nome": "Jardim das Canções Recuperadas",
+      "setor": "Águas Azuis",
+      "fonte": "data/propostas/cultura-popular-festas-satira-ciclo70.json",
+      "continuidade": "comunidade:lxx:jardim",
+      "povos_propostos": "Sereias, Tritões e cuidadores de corais sapientes propostos",
+      "personagens_novos": [
+        {
+          "id": "pessoa:lxxxv:jardim:1",
+          "nome": "Nara Onda-de-Refrão",
+          "identidade": "Sereia candidata, compositora de coros abertos",
+          "maneirismo": "Oferece pausas em vez de exigir respostas.",
+          "objetivo": "Escrever música que não seja alerta de patrulha.",
+          "contradicao": "Tem dificuldade de impedir que um refrão vire rotina obrigatória.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxx:jardim:1",
+          "nome": "Ilyra Onda-Suspensa",
+          "referencia": "comunidade:lxx:jardim",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxx:jardim:2",
+          "nome": "Talren Espuma-Serena",
+          "referencia": "comunidade:lxx:jardim",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "cancoes": [
+        {
+          "id": "cancao:lxxxv:jardim:1",
+          "nome": "Corrente de Vozes Incompletas",
+          "categoria": "experimental",
+          "referencia_anterior": "pratica:lxx:jardim:1",
+          "referencia_nome": "Coro das Correntes Incompletas",
+          "interprete_candidato": "pessoa:lxxxv:jardim:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "Uma linha busca outra",
+                "Outra escolhe repousar",
+                "O espaço que fica aberto",
+                "Também deixa a obra respirar"
+              ]
+            ],
+            "refrao": [
+              "Não completo o teu silêncio",
+              "Não te peço para cantar"
+            ]
+          },
+          "arranjo_editorial": "Coro de entradas livres e pausas, versão conceitual de contraponto; meio subaquático não validado.",
+          "contexto_candidato": "Desdobramento do Coro das Correntes Incompletas.",
+          "tensao": "Patrulha tenta usar motivo como sinal.",
+          "gancho": {
+            "id": "cena:lxxxv:jardim:1",
+            "abertura": "Ilyra pede que o refrão não seja repetido como alerta.",
+            "alternativas": [
+              "Manter arte",
+              "variar motivo",
+              "não executar como sinal"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "cancao:lxxxv:jardim:2",
+          "nome": "O Recife Que Ninguém Possui",
+          "categoria": "esperanca",
+          "referencia_anterior": "pratica:lxx:jardim:2",
+          "referencia_nome": "Jogo dos Jardins Sem Dono",
+          "interprete_candidato": "pessoa:lxxxv:jardim:1",
+          "letra": {
+            "idioma_editorial": "pt-BR",
+            "traducao_literal": false,
+            "original_para_o_projeto": true,
+            "estrofes": [
+              [
+                "No jardim que imaginei",
+                "Nenhum ramo foi colhido",
+                "Cada forma tinha escolha",
+                "Cada espaço era vivido"
+              ]
+            ],
+            "refrao": [
+              "Deixa o belo onde quiser",
+              "Não lhe peças para pertencer"
+            ]
+          },
+          "arranjo_editorial": "Balada lenta com motivos ramificados, representação gráfica opcional.",
+          "contexto_candidato": "Ficção de convivência, sem confirmar ecologia ou consciência de corais individuais.",
+          "tensao": "Patrono quer executar decoração com coral vivo.",
+          "gancho": {
+            "id": "cena:lxxxv:jardim:2",
+            "abertura": "Talren sugere uma representação inerte.",
+            "alternativas": [
+              "Escolher suporte",
+              "consultar moradores",
+              "não coletar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "idioma_canonico_confirmado": false,
+          "liturgia_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "audio_produzido": false,
+          "partitura_produzida": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:lxxxv:1",
+      "regra": "Letra em português é representação editorial, não língua ou tradução literal estabelecida."
+    },
+    {
+      "id": "principio:lxxxv:2",
+      "regra": "Indicações de compasso e timbre são referências para composição futura, não teoria musical local confirmada."
+    },
+    {
+      "id": "principio:lxxxv:3",
+      "regra": "Não atribuir voz, audição, ressonância corporal ou comunicação universal por espécie."
+    },
+    {
+      "id": "principio:lxxxv:4",
+      "regra": "Povos não humanoides podem escolher forma expressiva compatível, inclusive não sonora."
+    },
+    {
+      "id": "principio:lxxxv:5",
+      "regra": "Canto de trabalho não é procedimento operacional, ordem, meta ou autorização de tarefa."
+    },
+    {
+      "id": "principio:lxxxv:6",
+      "regra": "Nenhuma canção é prova de milagre, rito eficaz, doutrina, poder ou movimento de Bardo."
+    },
+    {
+      "id": "principio:lxxxv:7",
+      "regra": "Farsa não estabelece acusação contra pessoa real; proteger nomes e autoria."
+    },
+    {
+      "id": "principio:lxxxv:8",
+      "regra": "Afeto ficcional não cria namoro, casamento ou reciprocidade."
+    },
+    {
+      "id": "principio:lxxxv:9",
+      "regra": "Canções de viagem não estabelecem rotas, datas, barcos ou condições de navegação."
+    },
+    {
+      "id": "principio:lxxxv:10",
+      "regra": "Repertório não comprova instrumentos, recursos, palco, gravação ou apresentação."
+    },
+    {
+      "id": "principio:lxxxv:11",
+      "regra": "Permitir silêncio, pausas, variantes, autoria e participação voluntária."
+    },
+    {
+      "id": "principio:lxxxv:12",
+      "regra": "Preservar letra original como proposta; futuras mudanças devem manter referência e revisão autoral."
+    }
+  ],
+  "perguntas_de_preparacao": [
+    {
+      "id": "checagem:lxxxv:1",
+      "pergunta": "Quem deseja interpretar e por quê?"
+    },
+    {
+      "id": "checagem:lxxxv:2",
+      "pergunta": "A letra é ficção, memória autorizada ou representação editorial?"
+    },
+    {
+      "id": "checagem:lxxxv:3",
+      "pergunta": "Que meio expressivo os participantes escolhem?"
+    },
+    {
+      "id": "checagem:lxxxv:4",
+      "pergunta": "Qual versão do refrão faz sentido para o contexto?"
+    },
+    {
+      "id": "checagem:lxxxv:5",
+      "pergunta": "Quem controla tempo, materiais e autoria?"
+    },
+    {
+      "id": "checagem:lxxxv:6",
+      "pergunta": "A execução pode expor alguém a risco?"
+    },
+    {
+      "id": "checagem:lxxxv:7",
+      "pergunta": "A canção é proposta ou prática já aprovada?"
+    },
+    {
+      "id": "checagem:lxxxv:8",
+      "pergunta": "Quais decisões faltam antes de criar áudio, partitura ou integração?"
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhum objeto foi fabricado, adquirido, vendido, encontrado, perdido, usado ou incorporado a inventário retroativamente.",
+    "Vínculos indicam criador ou interessado possível, não propriedade, autoria ou transação confirmada.",
+    "Materiais são hipóteses: disponibilidade, composição, segurança, resistência, mecanismo, flutuabilidade, higiene, dimensões e peso não confirmados.",
+    "Preço, moeda, peso, dimensões, raridade mecânica, efeito mecânico e quantidade permanecem nulos; null significa indefinido, não zero.",
+    "Não gerar assets, itens mágicos, novos monstros, regras, loot ou exportações automaticamente.",
+    "Preparações, ingredientes e costumes são ficcionais e condicionais, não receitas executáveis nem orientação de segurança alimentar.",
+    "Não confirmar cultivo, pesca, coleta, água, estoque, cozinha, combustível, forno, fermentação, conservação, validade ou comércio.",
+    "Não atribuir metabolismo, paladar, digestão, fome, tolerância, nutrição ou comestibilidade a povos pela aparência.",
+    "Não consumir ou coletar seres sapientes, partes de corpos, possíveis descendentes, substratos ou organismos desconhecidos; consulta não substitui verificação de adequação.",
+    "Nenhuma refeição, preparo, ingestão, doença, festa, colheita ou transação ocorreu retroativamente; nenhum ingrediente ou efeito homologado.",
+    "Os encontros são módulos condicionais, não cronologia, primeiro contato histórico, viagem ou visita confirmada.",
+    "Visitantes inéditos não têm local de origem, itinerário, distância, autorização de entrada ou destino confirmados.",
+    "As informações descobríveis são premissas internas de cada cena se selecionada, não fatos anteriores de campanha.",
+    "Nenhuma alternativa, consequência, troca, refeição, confronto, recompensa, pacto ou relação ocorreu retroativamente.",
+    "Não presumir ambiente acessível, capacidade sensorial, idioma, respiração, dieta ou compatibilidade física entre povos.",
+    "Ditos, lendas, presságios, sonhos e tabus são ficções internas candidatas, não tradições já comprovadas nem fatos cronológicos.",
+    "As três hipóteses de cada investigação são alternativas de preparação; nenhuma é escolhida como verdadeira.",
+    "Nenhuma entidade, criatura, magia, milagre, culto, profecia, maldição, capacidade sensorial ou alteração temporal foi homologada.",
+    "A cosmologia v0.3.1 é fonte de controle editorial reservada ao mestre; nenhuma verdade cosmológica é transmitida a narradores por este ciclo.",
+    "Não confundir origem de Golzdov, Kindau, Ubiaca, Corau e Dialel com crenças populares; a identidade autoral e questões abertas permanecem intactas.",
+    "Não registrar ocorrência, prova, punição, acusação, desaparecimento, desastre ou desfecho retroativamente.",
+    "Nenhuma tradição, promessa, peregrinação, festa, criação, presente, encontro ou projeto ocorreu retroativamente.",
+    "Amuletos e motivos são concepções culturais; nenhuma proteção, benção, maldição, bônus, preço ou propriedade confirmados.",
+    "Os quatro eixos são classificação editorial; não implicam que os habitantes conheçam a cosmologia primordial, nem estabelecem forças personificadas, doutrinas ou novas divindades.",
+    "Não transformar promessa de cuidado em obrigação ou exposição a perigo, nem projeto em estoque, obra, infraestrutura, calendário ou rota confirmada.",
+    "Letras originais em português são propostas editoriais, não transcrições ou traduções de idiomas da Carcaça.",
+    "Compassos, andamentos, timbres e texturas são referências externas de composição; instrumentos mencionados como referência não são itens locais confirmados.",
+    "Nenhuma apresentação, gravação, instrumento, partitura, dança, rito, tradição, relação amorosa, viagem ou memória foi confirmada.",
+    "Não modificar movimentos de Bardo, efeitos de Arte Arcana, poderes ou sistema de regras.",
+    "Não pressupor emissão sonora, audição, respiração, sentidos, capacidade de manipulação, habitat ou compatibilidade física. Não usar seres sapientes como instrumentos ou fonte de matéria."
+  ],
+  "proximo_recorte_sugerido": "Ciclo LXXXVI sugerido: O que o povo encena — desenvolver peças curtas, marionetes, teatro de sombras, danças narrativas, jogos dramáticos e personagens folclóricos de palco, com roteiros originais, papéis, conflitos e finais alternativos, sem canonizar apresentações ou identificar pessoas protegidas."
+}
