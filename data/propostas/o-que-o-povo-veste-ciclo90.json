@@ -1,0 +1,3240 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo90:o-que-o-povo-veste",
+  "titulo": "Ciclo XC — O que o povo veste",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Guarda-roupas regionais candidatos, silhuetas, cores e orientações para assets, preservando escolhas e limites materiais.",
+  "fontes": [
+    "data/propostas/a-beleza-do-estranho-ciclo79.json",
+    "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+    "data/propostas/o-que-o-povo-disputa-ciclo89.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "trajes_candidatos": 48,
+    "paletas_reutilizadas": 16,
+    "categorias": 8,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 32,
+    "referencias_objetos": 48,
+    "referencias_disputas": 4,
+    "cenas_nao_ocorridas": 48,
+    "alternativas_de_acao": 144,
+    "assets_produzidos": 0,
+    "pecas_fabricadas_confirmadas": 0
+  },
+  "categorias": [
+    {
+      "id": "cotidiano",
+      "descricao": "Uso pessoal comum proposto."
+    },
+    {
+      "id": "trabalho",
+      "descricao": "Direção visual de ofício; não EPI."
+    },
+    {
+      "id": "festa",
+      "descricao": "Figurino recreativo."
+    },
+    {
+      "id": "cerimonia",
+      "descricao": "Apresentação ou devoção possível."
+    },
+    {
+      "id": "adorno",
+      "descricao": "Acessório opcional, inclusive independente."
+    },
+    {
+      "id": "viagem",
+      "descricao": "Conceito visual de viajante."
+    },
+    {
+      "id": "competicao",
+      "descricao": "Motivo recreativo, sem vitória."
+    },
+    {
+      "id": "prestigio",
+      "descricao": "Representação social, não cargo ou armadura mecânica."
+    }
+  ],
+  "contagem_por_categoria": {
+    "cotidiano": 14,
+    "trabalho": 5,
+    "festa": 8,
+    "cerimonia": 5,
+    "adorno": 9,
+    "viagem": 2,
+    "competicao": 4,
+    "prestigio": 1
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:xc:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "continuidade": "comunidade:lxxix:corujas",
+      "referencia_direcao": "direcao:lxxix:corujas",
+      "paleta_editorial": [
+        "#342D29",
+        "#B68B4E",
+        "#77928B"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:corujas:1",
+          "nome": "Liri Bico-de-Bainha",
+          "identidade": "Gnoma das rochas, figurinista (proposta)",
+          "maneirismo": "Desenha bolsos primeiro.",
+          "objetivo": "Criar vestes de oficina bonitas.",
+          "contradicao": "Confunde ornamento e proteção.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:corujas:1",
+          "nome": "Zib Rebite-de-Lua",
+          "referencia": "comunidade:lxxix:corujas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:corujas:1",
+          "nome": "Nix Arruela-de-Festa",
+          "referencia": "comunidade:lxxx:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:corujas:1",
+          "nome": "Avental dos Rebites Oblíquos",
+          "categoria": "trabalho",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:corujas:3",
+            "nome": "Avental dos Bolsos Errados"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:corujas:1",
+          "silhueta_editorial": "Trapézio curto, três painéis frontais e bolsos desencontrados.",
+          "distribuicao_cromatica": "Marrom dominante; ocre nas bordas; verde nos remendos.",
+          "materiais_candidatos": "Tecido espesso, fechos inertes.",
+          "uso_proposto": "Organização de pequenos objetos em tarefa adequada, não EPI.",
+          "notas_para_asset": {
+            "frente": "Trapézio curto, três painéis frontais e bolsos desencontrados.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#342D29",
+              "#B68B4E",
+              "#77928B"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:corujas:1",
+            "situacao": "Um cliente toma rebites decorativos por proteção térmica.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:corujas:2",
+          "nome": "Colete do Bico Redondo",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:corujas:2",
+            "nome": "Corujinha de Pálpebras Tortas"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:corujas:1",
+          "silhueta_editorial": "Colete curto, gola curva e lapelas assimétricas.",
+          "distribuicao_cromatica": "Ocre dominante, marrom interior e verde pontual.",
+          "materiais_candidatos": "Tecido flexível, aplique inerte.",
+          "uso_proposto": "Visita ou lazer, sem metal obrigatório.",
+          "notas_para_asset": {
+            "frente": "Colete curto, gola curva e lapelas assimétricas.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#342D29",
+              "#B68B4E",
+              "#77928B"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:corujas:2",
+            "situacao": "Aprendiz prefere uma gola discreta.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:corujas:3",
+          "nome": "Manto dos Nove Olhos",
+          "categoria": "competicao",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:corujas:2",
+            "nome": "Corujinha de Pálpebras Tortas"
+          },
+          "referencia_disputa": {
+            "id": "disputa:lxxxix:corujas:1",
+            "nome": "A Copa das Pálpebras de Bronze"
+          },
+          "artesao_candidato": "pessoa:xc:corujas:1",
+          "silhueta_editorial": "Sobreposição curta, nove motivos em grade e borda escalonada.",
+          "distribuicao_cromatica": "Marrom, olhos ocres e contraste verde.",
+          "materiais_candidatos": "Tecido ou representação gráfica.",
+          "uso_proposto": "Motivo da Copa das Pálpebras, sem indicar vitória.",
+          "notas_para_asset": {
+            "frente": "Sobreposição curta, nove motivos em grade e borda escalonada.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#342D29",
+              "#B68B4E",
+              "#77928B"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:corujas:3",
+            "situacao": "Drel quer vestir o motivo antes de competir.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "continuidade": "comunidade:lxxix:toldas",
+      "referencia_direcao": "direcao:lxxix:toldas",
+      "paleta_editorial": [
+        "#5D5841",
+        "#BA784F",
+        "#E2CB9A"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:toldas:1",
+          "nome": "Mara Retalho-de-Sol",
+          "identidade": "Goblin, remendadora (proposta)",
+          "maneirismo": "Escolhe a linha pelo contraste.",
+          "objetivo": "Fazer roupas reparáveis e bonitas.",
+          "contradicao": "Acumula retalhos para projetos inacabados.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:toldas:1",
+          "nome": "Pika Retalho-de-Cheia",
+          "referencia": "comunidade:lxxix:toldas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:toldas:1",
+          "nome": "Nelo Botão-de-Semente",
+          "referencia": "comunidade:lxxx:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:toldas:1",
+          "nome": "Casaco das Margens Costuradas",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:toldas:1",
+            "nome": "Painel do Espaço em Branco"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:toldas:1",
+          "silhueta_editorial": "Camadas horizontais, retalhos e barra irregular.",
+          "distribuicao_cromatica": "Oliva, ocre e creme nas costuras.",
+          "materiais_candidatos": "Tecido reaproveitável e linha.",
+          "uso_proposto": "Reparos visíveis por gosto, não uniforme de refugiado.",
+          "notas_para_asset": {
+            "frente": "Camadas horizontais, retalhos e barra irregular.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#5D5841",
+              "#BA784F",
+              "#E2CB9A"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:toldas:1",
+            "situacao": "Uma pessoa não quer que o traje revele sua história.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:toldas:2",
+          "nome": "Faixa das Sementes Guardadas",
+          "categoria": "trabalho",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:toldas:2",
+            "nome": "Estojo das Sementes de Mentira"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:toldas:1",
+          "silhueta_editorial": "Faixa estreita com bolsas desenhadas e sementes fictícias.",
+          "distribuicao_cromatica": "Oliva e creme, contornos ocres.",
+          "materiais_candidatos": "Tecido e fechos.",
+          "uso_proposto": "Organização conceitual de pequenos itens, sem estoque presumido.",
+          "notas_para_asset": {
+            "frente": "Faixa estreita com bolsas desenhadas e sementes fictícias.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#5D5841",
+              "#BA784F",
+              "#E2CB9A"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:toldas:2",
+            "situacao": "Administrador quer fazer da faixa uma marca de produtividade.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:toldas:3",
+          "nome": "Capa da Tolda de Duas Faces",
+          "categoria": "festa",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:toldas:3",
+            "nome": "Miniatura da Tolda Reversível"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:toldas:1",
+          "silhueta_editorial": "Capa curta reversível, barra recortada.",
+          "distribuicao_cromatica": "Face ocre, face oliva, borda creme.",
+          "materiais_candidatos": "Camadas de tecido.",
+          "uso_proposto": "Celebração possível; sem impermeabilidade garantida.",
+          "notas_para_asset": {
+            "frente": "Capa curta reversível, barra recortada.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#5D5841",
+              "#BA784F",
+              "#E2CB9A"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:toldas:3",
+            "situacao": "Anfitrião exige que todos usem a mesma face.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "continuidade": "comunidade:lxxix:no",
+      "referencia_direcao": "direcao:lxxix:no",
+      "paleta_editorial": [
+        "#51443B",
+        "#B8A37D",
+        "#577B80"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:no:1",
+          "nome": "Daro Nó-de-Bainha",
+          "identidade": "Humano, artesão de faixas (proposta)",
+          "maneirismo": "Deixa pontas abertas nos desenhos.",
+          "objetivo": "Criar adornos sem marcas de propriedade.",
+          "contradicao": "Promete encomendas sem verificar recursos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:no:1",
+          "nome": "Jessa Trama-Aberta",
+          "referencia": "comunidade:lxxix:no",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:no:1",
+          "nome": "Tess Ponta-de-Riso",
+          "referencia": "comunidade:lxxx:no",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:no:1",
+          "nome": "Faixa das Pontas Livres",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:no:2",
+            "nome": "Faixa das Mãos Desiguais"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:no:1",
+          "silhueta_editorial": "Segmentos descontínuos e extremidades abertas.",
+          "distribuicao_cromatica": "Areia, verde-água nas junções, fundo marrom.",
+          "materiais_candidatos": "Tecido ou tira inerte.",
+          "uso_proposto": "Entrelaçamento pessoal, sem filiação.",
+          "notas_para_asset": {
+            "frente": "Segmentos descontínuos e extremidades abertas.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#51443B",
+              "#B8A37D",
+              "#577B80"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:no:1",
+            "situacao": "Credor interpreta a faixa como declaração de pertencimento.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:no:2",
+          "nome": "Colete do Nó Aberto",
+          "categoria": "trabalho",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:no:1",
+            "nome": "Pingente do Nó Aberto"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:no:1",
+          "silhueta_editorial": "Painéis independentes e costuras desenhadas.",
+          "distribuicao_cromatica": "Marrom, areia nos painéis e verde-água nas linhas.",
+          "materiais_candidatos": "Tecido e presilhas.",
+          "uso_proposto": "Roupa de artesão sem garantia de resistência.",
+          "notas_para_asset": {
+            "frente": "Painéis independentes e costuras desenhadas.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#51443B",
+              "#B8A37D",
+              "#577B80"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:no:2",
+            "situacao": "Comprador exige nomes de trabalhadores no acabamento.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:no:3",
+          "nome": "Mantilha das Quatro Margens",
+          "categoria": "competicao",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:no:3",
+            "nome": "Jogo dos Vazios"
+          },
+          "referencia_disputa": {
+            "id": "disputa:lxxxix:no:1",
+            "nome": "O Torneio das Quatro Margens"
+          },
+          "artesao_candidato": "pessoa:xc:no:1",
+          "silhueta_editorial": "Quatro segmentos separados por faixas abertas.",
+          "distribuicao_cromatica": "Areia, marrom e verde-água.",
+          "materiais_candidatos": "Tecido ou desenho.",
+          "uso_proposto": "Motivo do Torneio das Quatro Margens.",
+          "notas_para_asset": {
+            "frente": "Quatro segmentos separados por faixas abertas.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#51443B",
+              "#B8A37D",
+              "#577B80"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:no:3",
+            "situacao": "Equipe tenta monopolizar o desenho depois de vitória hipotética.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "continuidade": "comunidade:lxxix:gemas",
+      "referencia_direcao": "direcao:lxxix:gemas",
+      "paleta_editorial": [
+        "#222C3A",
+        "#716F8E",
+        "#C0B8AC"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:gemas:1",
+          "nome": "Sira Faceta-de-Pano",
+          "identidade": "Svirfneblin, desenhista de trajes (proposta)",
+          "maneirismo": "Compara fosco e brilhante.",
+          "objetivo": "Criar roupa sem gemas preciosas.",
+          "contradicao": "Exagera geometrias.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:gemas:1",
+          "nome": "Durn Faceta-Mansa",
+          "referencia": "comunidade:lxxix:gemas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:gemas:1",
+          "nome": "Olin Faceta-de-Bolso",
+          "referencia": "comunidade:lxxx:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:gemas:1",
+          "nome": "Casaco das Facetas Foscas",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:gemas:1",
+            "nome": "Broche da Gema Feia"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:gemas:1",
+          "silhueta_editorial": "Volumes compactos, painéis triangulares, gola curta.",
+          "distribuicao_cromatica": "Azul-escuro, violeta e cinza-bege.",
+          "materiais_candidatos": "Tecido de aparência fosca.",
+          "uso_proposto": "Visita ou lazer sem minério obrigatório.",
+          "notas_para_asset": {
+            "frente": "Volumes compactos, painéis triangulares, gola curta.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#222C3A",
+              "#716F8E",
+              "#C0B8AC"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:gemas:1",
+            "situacao": "Visitante confunde desenho com joia valiosa.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:gemas:2",
+          "nome": "Bolsa dos Caminhos Inventados",
+          "categoria": "viagem",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:gemas:2",
+            "nome": "Tabuleta dos Caminhos Inventados"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:gemas:1",
+          "silhueta_editorial": "Bolsa angular, traços descontínuos, alça conceitual.",
+          "distribuicao_cromatica": "Azul-escuro e violeta com linhas claras.",
+          "materiais_candidatos": "Tecido e fecho inerte.",
+          "uso_proposto": "Acessório de viajante imaginado.",
+          "notas_para_asset": {
+            "frente": "Bolsa angular, traços descontínuos, alça conceitual.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#222C3A",
+              "#716F8E",
+              "#C0B8AC"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:gemas:2",
+            "situacao": "Curioso tenta ler as linhas como mapa real.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:gemas:3",
+          "nome": "Gola dos Três Relevos",
+          "categoria": "cerimonia",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:gemas:3",
+            "nome": "Conta dos Três Relevos"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:gemas:1",
+          "silhueta_editorial": "Três planos desiguais de contorno compacto.",
+          "distribuicao_cromatica": "Cinza-bege, violeta e azul-escuro.",
+          "materiais_candidatos": "Aplique leve ou representação.",
+          "uso_proposto": "Apresentação artística, não insígnia.",
+          "notas_para_asset": {
+            "frente": "Três planos desiguais de contorno compacto.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#222C3A",
+              "#716F8E",
+              "#C0B8AC"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:gemas:3",
+            "situacao": "Comprador exige gemas verdadeiras.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:raizes",
+      "nome": "Oratório das Raízes Sem Nome",
+      "setor": "Ironwood",
+      "povos_propostos": "Elfos, fadas, gnomos e criaturas vegetais sapientes propostas",
+      "continuidade": "comunidade:lxxix:raizes",
+      "referencia_direcao": "direcao:lxxix:raizes",
+      "paleta_editorial": [
+        "#2E4339",
+        "#8A7251",
+        "#B8B9A1"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:raizes:1",
+          "nome": "Elen Raiz-de-Costura",
+          "identidade": "Elfa, ilustradora (proposta)",
+          "maneirismo": "Deixa contornos abertos.",
+          "objetivo": "Criar opções para corpos diversos.",
+          "contradicao": "Resiste a estilos simétricos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:raizes:1",
+          "nome": "Arel Folha-Desigual",
+          "referencia": "comunidade:lxxix:raizes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:raizes:1",
+          "nome": "Fira Folha-de-Rascunho",
+          "referencia": "comunidade:lxxx:raizes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:raizes:1",
+          "nome": "Veste das Raízes Interrompidas",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:raizes:1",
+            "nome": "Caderno da Raiz Interrompida"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:raizes:1",
+          "silhueta_editorial": "Bordas orgânicas abertas e um lado mais longo.",
+          "distribuicao_cromatica": "Verde-floresta, terra e cinza claro.",
+          "materiais_candidatos": "Tecido ou suporte inerte.",
+          "uso_proposto": "Opção para quem deseja vestir, sem obrigação vegetal.",
+          "notas_para_asset": {
+            "frente": "Bordas orgânicas abertas e um lado mais longo.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#2E4339",
+              "#8A7251",
+              "#B8B9A1"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:raizes:1",
+            "situacao": "Visitante quer alinhar o traje a raízes reais.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:raizes:2",
+          "nome": "Faixa da Folha Imaginada",
+          "categoria": "adorno",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:raizes:2",
+            "nome": "Retrato que Não Exige Poda"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:raizes:1",
+          "silhueta_editorial": "Motivo foliar assimétrico em suporte independente.",
+          "distribuicao_cromatica": "Terra, verde e cinza claro.",
+          "materiais_candidatos": "Desenho, tecido ou placa inerte.",
+          "uso_proposto": "Adorno opcional ao lado da pessoa.",
+          "notas_para_asset": {
+            "frente": "Motivo foliar assimétrico em suporte independente.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#2E4339",
+              "#8A7251",
+              "#B8B9A1"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:raizes:2",
+            "situacao": "Alguém exige colher folha viva.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:raizes:3",
+          "nome": "Manto do Retorno Aberto",
+          "categoria": "cerimonia",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:raizes:3",
+            "nome": "Moldura do Retorno Incompleto"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:raizes:1",
+          "silhueta_editorial": "Arco incompleto nos ombros ou em suporte separado.",
+          "distribuicao_cromatica": "Verde-escuro, cinza claro e terra.",
+          "materiais_candidatos": "Suporte leve, montagem indefinida.",
+          "uso_proposto": "Encontro pessoal sem obrigação ritual.",
+          "notas_para_asset": {
+            "frente": "Arco incompleto nos ombros ou em suporte separado.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#2E4339",
+              "#8A7251",
+              "#B8B9A1"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:raizes:3",
+            "situacao": "Anfitrião confunde arco com juramento.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "continuidade": "comunidade:lxxix:velorio",
+      "referencia_direcao": "direcao:lxxix:velorio",
+      "paleta_editorial": [
+        "#25252C",
+        "#8E9A9B",
+        "#B6A085"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:velorio:1",
+          "nome": "Maren Botão-de-Aurora",
+          "identidade": "Morta-viva consciente, figurinista (proposta)",
+          "maneirismo": "Pergunta qual estilo a pessoa quer hoje.",
+          "objetivo": "Criar moda além do funerário.",
+          "contradicao": "Despreza alguns estilos nostálgicos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:velorio:1",
+          "nome": "Varn Fivela-de-Outono",
+          "referencia": "comunidade:lxxix:velorio",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:velorio:1",
+          "nome": "Edras Botão-de-Inverno",
+          "referencia": "comunidade:lxxx:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:velorio:1",
+          "nome": "Casaco do Amanhã Escolhido",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:velorio:2",
+            "nome": "Retrato do Amanhã"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:velorio:1",
+          "silhueta_editorial": "Linhas elegantes, barra assimétrica e reparos pontuais.",
+          "distribuicao_cromatica": "Carvão, cinza esverdeado e bege.",
+          "materiais_candidatos": "Tecido candidato.",
+          "uso_proposto": "Moda atual sem função de conservação corporal.",
+          "notas_para_asset": {
+            "frente": "Linhas elegantes, barra assimétrica e reparos pontuais.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#25252C",
+              "#8E9A9B",
+              "#B6A085"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:velorio:1",
+            "situacao": "Parente insiste em manter roupa antiga.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:velorio:2",
+          "nome": "Fivela de Dois Tempos",
+          "categoria": "adorno",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:velorio:1",
+            "nome": "Fivela do Dia Seguinte"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:velorio:1",
+          "silhueta_editorial": "Duas formas geométricas justapostas sem retrato.",
+          "distribuicao_cromatica": "Cinza e bege sobre carvão.",
+          "materiais_candidatos": "Material inerte.",
+          "uso_proposto": "Adorno pessoal, não prova de idade.",
+          "notas_para_asset": {
+            "frente": "Duas formas geométricas justapostas sem retrato.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#25252C",
+              "#8E9A9B",
+              "#B6A085"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:velorio:2",
+            "situacao": "Colecionador quer determinar época de vida pelo estilo.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:velorio:3",
+          "nome": "Veste dos Botões Improváveis",
+          "categoria": "festa",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:velorio:3",
+            "nome": "Caixinha de Botões Improváveis"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:velorio:1",
+          "silhueta_editorial": "Botões decorativos desencontrados em peça de festa.",
+          "distribuicao_cromatica": "Carvão, bege e cinza.",
+          "materiais_candidatos": "Tecido e botões.",
+          "uso_proposto": "Estilo recreativo, sem reduzir moradores a fantasmas.",
+          "notas_para_asset": {
+            "frente": "Botões decorativos desencontrados em peça de festa.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#25252C",
+              "#8E9A9B",
+              "#B6A085"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:velorio:3",
+            "situacao": "Visitante desaprova alegria dos mortos conscientes.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:sombras",
+      "nome": "A Horta das Sombras Curtas",
+      "setor": "Caatinga",
+      "povos_propostos": "Cactáceas sencientes propostas e cuidadores goblins temporários",
+      "continuidade": "comunidade:lxxix:sombras",
+      "referencia_direcao": "direcao:lxxix:sombras",
+      "paleta_editorial": [
+        "#777B45",
+        "#CFAC68",
+        "#C66D55"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:sombras:1",
+          "nome": "Tali Espinho-de-Tecido",
+          "identidade": "Goblin, desenhista de adornos (proposta)",
+          "maneirismo": "Desenha primeiro o espaço livre.",
+          "objetivo": "Respeitar a forma escolhida por cada pessoa vegetal.",
+          "contradicao": "Presume que todos gostam de flores.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:sombras:1",
+          "nome": "Tara Espinho-de-Pausa",
+          "referencia": "comunidade:lxxix:sombras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:sombras:1",
+          "nome": "Tiko Contorno-de-Sol",
+          "referencia": "comunidade:lxxx:sombras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:sombras:1",
+          "nome": "Manto da Sombra Ausente",
+          "categoria": "adorno",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:sombras:1",
+            "nome": "Quadro da Sombra Ausente"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:sombras:1",
+          "silhueta_editorial": "Arco com centro livre, sem contato obrigatório.",
+          "distribuicao_cromatica": "Oliva, ocre e terracota.",
+          "materiais_candidatos": "Suporte inerte independente.",
+          "uso_proposto": "Motivo ao lado de habitante vegetal, se desejado.",
+          "notas_para_asset": {
+            "frente": "Arco com centro livre, sem contato obrigatório.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#777B45",
+              "#CFAC68",
+              "#C66D55"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:sombras:1",
+            "situacao": "Visitante quer encaixá-lo sobre espinhos reais.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:sombras:2",
+          "nome": "Colete do Contorno Vazio",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:sombras:3",
+            "nome": "Cartas de Contornos Vazados"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:sombras:1",
+          "silhueta_editorial": "Borda geométrica e regiões sem ornamento.",
+          "distribuicao_cromatica": "Oliva, terracota e ocre.",
+          "materiais_candidatos": "Tecido para usuário compatível.",
+          "uso_proposto": "Roupa pessoal de cuidador ou outro interessado.",
+          "notas_para_asset": {
+            "frente": "Borda geométrica e regiões sem ornamento.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#777B45",
+              "#CFAC68",
+              "#C66D55"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:sombras:2",
+            "situacao": "Patrono exige emblema de posse.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:sombras:3",
+          "nome": "Flor de Cinco Pétalas Inventadas",
+          "categoria": "festa",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:sombras:2",
+            "nome": "Adorno da Flor Inventada"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:sombras:1",
+          "silhueta_editorial": "Adorno plano de cinco formas fictícias.",
+          "distribuicao_cromatica": "Terracota e ocre, base oliva.",
+          "materiais_candidatos": "Desenho ou peça inerte.",
+          "uso_proposto": "Adorno de festa ou apreciação independente.",
+          "notas_para_asset": {
+            "frente": "Adorno plano de cinco formas fictícias.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#777B45",
+              "#CFAC68",
+              "#C66D55"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:sombras:3",
+            "situacao": "Colecionador pede flor verdadeira.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:areia",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "Caatinga",
+      "povos_propostos": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+      "continuidade": "comunidade:lxxix:areia",
+      "referencia_direcao": "direcao:lxxix:areia",
+      "paleta_editorial": [
+        "#6A4937",
+        "#CEB48A",
+        "#4D7273"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:areia:1",
+          "nome": "Zirr Grão-de-Borda",
+          "identidade": "Insetoide sapiente, artista de contornos (proposta)",
+          "maneirismo": "Confirma o meio expressivo antes de desenhar.",
+          "objetivo": "Criar adornos com pausas marcantes.",
+          "contradicao": "Insiste em padrões difíceis de distinguir.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:areia:1",
+          "nome": "Kesh Intervalo-de-Areia",
+          "referencia": "comunidade:lxxix:areia",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:areia:1",
+          "nome": "Krik Pausa-de-Grão",
+          "referencia": "comunidade:lxxx:areia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:areia:1",
+          "nome": "Placa dos Intervalos Abertos",
+          "categoria": "adorno",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:areia:1",
+            "nome": "Disco dos Intervalos"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:areia:1",
+          "silhueta_editorial": "Marcas irregulares em suporte independente.",
+          "distribuicao_cromatica": "Terra, areia e verde-azulado.",
+          "materiais_candidatos": "Placa inerte sem fixação definida.",
+          "uso_proposto": "Autoexpressão individual.",
+          "notas_para_asset": {
+            "frente": "Marcas irregulares em suporte independente.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#6A4937",
+              "#CEB48A",
+              "#4D7273"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:areia:1",
+            "situacao": "Observador presume casta pela quantidade de marcas.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:areia:2",
+          "nome": "Faixa dos Grãos Desiguais",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:areia:2",
+            "nome": "Placa dos Grãos Desiguais"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:areia:1",
+          "silhueta_editorial": "Segmentos gráficos de relevo e lacunas amplas.",
+          "distribuicao_cromatica": "Areia, terra e verde-azulado.",
+          "materiais_candidatos": "Tecido ou placa se compatível.",
+          "uso_proposto": "Acessório individual, não gramática.",
+          "notas_para_asset": {
+            "frente": "Segmentos gráficos de relevo e lacunas amplas.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#6A4937",
+              "#CEB48A",
+              "#4D7273"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:areia:2",
+            "situacao": "Visitante tenta traduzir o padrão como mensagem.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:areia:3",
+          "nome": "Insígnia dos Quinze Espaços",
+          "categoria": "competicao",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:areia:1",
+            "nome": "Disco dos Intervalos"
+          },
+          "referencia_disputa": {
+            "id": "disputa:lxxxix:areia:1",
+            "nome": "O Encontro dos Quinze Intervalos"
+          },
+          "artesao_candidato": "pessoa:xc:areia:1",
+          "silhueta_editorial": "Quinze pontos em grupos assimétricos.",
+          "distribuicao_cromatica": "Terra, areia e verde-azulado.",
+          "materiais_candidatos": "Representação inerte.",
+          "uso_proposto": "Motivo do Encontro dos Quinze Intervalos.",
+          "notas_para_asset": {
+            "frente": "Quinze pontos em grupos assimétricos.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#6A4937",
+              "#CEB48A",
+              "#4D7273"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:areia:3",
+            "situacao": "Participante interpreta número de pontos como hierarquia.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "Costa Sul",
+      "povos_propostos": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+      "continuidade": "comunidade:lxxix:sobrenomes",
+      "referencia_direcao": "direcao:lxxix:sobrenomes",
+      "paleta_editorial": [
+        "#8F4E41",
+        "#365D63",
+        "#D2BB96"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:sobrenomes:1",
+          "nome": "Gora Bainha-de-Duas-Cores",
+          "identidade": "Orc, costureira (proposta)",
+          "maneirismo": "Propõe dois acabamentos.",
+          "objetivo": "Celebrar gostos familiares sem uniformizar.",
+          "contradicao": "Força reconciliações estéticas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:sobrenomes:1",
+          "nome": "Gara Dois-Contrastes",
+          "referencia": "comunidade:lxxix:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:sobrenomes:1",
+          "nome": "Nara Dois-Retalhos",
+          "referencia": "comunidade:lxxx:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:sobrenomes:1",
+          "nome": "Casaco das Duas Bordas",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:sobrenomes:1",
+            "nome": "Pano das Bordas Diferentes"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:sobrenomes:1",
+          "silhueta_editorial": "Camadas independentes, barra rubra e azulada.",
+          "distribuicao_cromatica": "Bege dominante, rubro e azul-esverdeado.",
+          "materiais_candidatos": "Tecido.",
+          "uso_proposto": "Estilo pessoal sem determinar parentesco.",
+          "notas_para_asset": {
+            "frente": "Camadas independentes, barra rubra e azulada.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#8F4E41",
+              "#365D63",
+              "#D2BB96"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:sobrenomes:1",
+            "situacao": "Visitante atribui genealogia ao desenho.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:sobrenomes:2",
+          "nome": "Faixa sem Sobrenome",
+          "categoria": "adorno",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:sobrenomes:2",
+            "nome": "Medalhão sem Sobrenome"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:sobrenomes:1",
+          "silhueta_editorial": "Duas linhas abertas, sem brasão.",
+          "distribuicao_cromatica": "Azul-esverdeado, bege e rubro.",
+          "materiais_candidatos": "Tecido ou pingente inerte.",
+          "uso_proposto": "Ornamento sem identificação familiar compulsória.",
+          "notas_para_asset": {
+            "frente": "Duas linhas abertas, sem brasão.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#8F4E41",
+              "#365D63",
+              "#D2BB96"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:sobrenomes:2",
+            "situacao": "Parente pede nome não autorizado.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:sobrenomes:3",
+          "nome": "Traje dos Contrastes Independentes",
+          "categoria": "festa",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:sobrenomes:3",
+            "nome": "Caixa dos Presentes sem História"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:sobrenomes:1",
+          "silhueta_editorial": "Duas camadas com acabamentos não pareados.",
+          "distribuicao_cromatica": "Rubro e azul-esverdeado, junções bege.",
+          "materiais_candidatos": "Tecido.",
+          "uso_proposto": "Encontro possível, não traje de casamento.",
+          "notas_para_asset": {
+            "frente": "Duas camadas com acabamentos não pareados.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#8F4E41",
+              "#365D63",
+              "#D2BB96"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:sobrenomes:3",
+            "situacao": "Parentes querem peças diferentes.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "continuidade": "comunidade:lxxix:limo",
+      "referencia_direcao": "direcao:lxxix:limo",
+      "paleta_editorial": [
+        "#241F37",
+        "#52646A",
+        "#9E5A58"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:limo:1",
+          "nome": "Vorr Espiral-de-Pano",
+          "identidade": "Abissal marinho, designer de ornamentos (proposta)",
+          "maneirismo": "Pergunta se o motivo é pessoal ou devocional.",
+          "objetivo": "Criar formas sem fidelidade obrigatória.",
+          "contradicao": "Desconfia de encomendas religiosas voluntárias.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:limo:1",
+          "nome": "Uldra Limo-de-Véu",
+          "referencia": "comunidade:lxxix:limo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:limo:1",
+          "nome": "Odris Espiral-de-Névoa",
+          "referencia": "comunidade:lxxx:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:limo:1",
+          "nome": "Véu das Volutas Suspensas",
+          "categoria": "cerimonia",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:limo:1",
+            "nome": "Espiral sem Altar"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:limo:1",
+          "silhueta_editorial": "Curvas densas e linhas suspensas em representação.",
+          "distribuicao_cromatica": "Violeta-escuro, cinza-azulado e rubro.",
+          "materiais_candidatos": "Suporte inerte conforme ambiente.",
+          "uso_proposto": "Devocional opcional, não liturgia confirmada.",
+          "notas_para_asset": {
+            "frente": "Curvas densas e linhas suspensas em representação.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#241F37",
+              "#52646A",
+              "#9E5A58"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:limo:1",
+            "situacao": "Autoridade exige ornamento como prova de fidelidade.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:limo:2",
+          "nome": "Ornamento das Duas Marés",
+          "categoria": "adorno",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:limo:2",
+            "nome": "Dupla Face de Maré"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:limo:1",
+          "silhueta_editorial": "Duas faces, compacta e aberta.",
+          "distribuicao_cromatica": "Rubro e cinza-azulado sobre violeta.",
+          "materiais_candidatos": "Placa inerte sem fixação definida.",
+          "uso_proposto": "Pertencimentos distintos, não mudança de habitat.",
+          "notas_para_asset": {
+            "frente": "Duas faces, compacta e aberta.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#241F37",
+              "#52646A",
+              "#9E5A58"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:limo:2",
+            "situacao": "Alguém exige escolha de face única.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:limo:3",
+          "nome": "Contorno da Profundidade Inventada",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:limo:3",
+            "nome": "Figuras da Profundidade Inventada"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:limo:1",
+          "silhueta_editorial": "Formas abstratas separadas, suporte livre.",
+          "distribuicao_cromatica": "Violeta, rubro e cinza-azulado.",
+          "materiais_candidatos": "Desenho ou peça inerte.",
+          "uso_proposto": "Estilo pessoal sem roupa universal.",
+          "notas_para_asset": {
+            "frente": "Formas abstratas separadas, suporte livre.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#241F37",
+              "#52646A",
+              "#9E5A58"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:limo:3",
+            "situacao": "Patrono atribui formas a criaturas reais.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "continuidade": "comunidade:lxxix:corais",
+      "referencia_direcao": "direcao:lxxix:corais",
+      "paleta_editorial": [
+        "#245C65",
+        "#75B5AD",
+        "#E2A98A"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:corais:1",
+          "nome": "Lira Ramo-de-Veste",
+          "identidade": "Tritã, ilustradora (proposta)",
+          "maneirismo": "Deixa espaços entre ramos.",
+          "objetivo": "Criar ornamentos sem organismos vivos.",
+          "contradicao": "Recusa por impulso pedidos inofensivos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:corais:1",
+          "nome": "Talen Ramo-de-Areia",
+          "referencia": "comunidade:lxxix:corais",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:corais:1",
+          "nome": "Tir Ramo-de-Sossego",
+          "referencia": "comunidade:lxxx:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:corais:1",
+          "nome": "Manto dos Ramos Livres",
+          "categoria": "cerimonia",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:corais:1",
+            "nome": "Broche do Recife Desenhado"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:corais:1",
+          "silhueta_editorial": "Ramificações espaçadas em superfície independente.",
+          "distribuicao_cromatica": "Azul-petróleo, verde-água e pêssego.",
+          "materiais_candidatos": "Material inerte sem coral.",
+          "uso_proposto": "Apresentação, não insígnia política.",
+          "notas_para_asset": {
+            "frente": "Ramificações espaçadas em superfície independente.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#245C65",
+              "#75B5AD",
+              "#E2A98A"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:corais:1",
+            "situacao": "Colecionador exige coral verdadeiro.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:corais:2",
+          "nome": "Adorno da Água Imaginada",
+          "categoria": "adorno",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:corais:2",
+            "nome": "Moldura de Água Imaginada"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:corais:1",
+          "silhueta_editorial": "Moldura aberta de poucas linhas ramificadas.",
+          "distribuicao_cromatica": "Verde-água, pêssego e azul-petróleo.",
+          "materiais_candidatos": "Placa ou representação inerte.",
+          "uso_proposto": "Ornamento opcional sem flutuabilidade comprovada.",
+          "notas_para_asset": {
+            "frente": "Moldura aberta de poucas linhas ramificadas.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#245C65",
+              "#75B5AD",
+              "#E2A98A"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:corais:2",
+            "situacao": "Pessoa prefere não vestir a moldura.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:corais:3",
+          "nome": "Roseta dos Ramos Separados",
+          "categoria": "competicao",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:corais:3",
+            "nome": "Conjunto dos Ramos Separados"
+          },
+          "referencia_disputa": {
+            "id": "disputa:lxxxix:corais:1",
+            "nome": "A Mostra dos Ramos Econômicos"
+          },
+          "artesao_candidato": "pessoa:xc:corais:1",
+          "silhueta_editorial": "Nove motivos radiais com ramos independentes.",
+          "distribuicao_cromatica": "Pêssego, verde-água e azul-petróleo.",
+          "materiais_candidatos": "Suporte inerte.",
+          "uso_proposto": "Motivo da Mostra dos Ramos, não troféu concedido.",
+          "notas_para_asset": {
+            "frente": "Nove motivos radiais com ramos independentes.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#245C65",
+              "#75B5AD",
+              "#E2A98A"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:corais:3",
+            "situacao": "Organizador exige símbolo de todos inscritos.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:tintas",
+      "nome": "A Vila das Tintas de Polvo",
+      "setor": "Águas Azuis",
+      "povos_propostos": "Polvos inteligentes de sociedade própria, espécie proposta",
+      "continuidade": "comunidade:lxxix:tintas",
+      "referencia_direcao": "direcao:lxxix:tintas",
+      "paleta_editorial": [
+        "#343C63",
+        "#E19A5E",
+        "#A5D2C5"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:tintas:1",
+          "nome": "Oru Borda-de-Traje",
+          "identidade": "Polvo sapiente, artista visual (proposta)",
+          "maneirismo": "Apresenta variantes lado a lado.",
+          "objetivo": "Experimentar sem fixar significado cromático.",
+          "contradicao": "Não escolhe versão final.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:tintas:1",
+          "nome": "Omi Mancha-de-Sol",
+          "referencia": "comunidade:lxxix:tintas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:tintas:1",
+          "nome": "Ilo Borda-de-Sol",
+          "referencia": "comunidade:lxxx:tintas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:tintas:1",
+          "nome": "Traje das Bordas Discordantes",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:tintas:1",
+            "nome": "Quadro de Contrastes Livres"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:tintas:1",
+          "silhueta_editorial": "Campos visuais separados, contorno aberto.",
+          "distribuicao_cromatica": "Azul-violeta, laranja e verde-claro.",
+          "materiais_candidatos": "Representação ou suporte inerte.",
+          "uso_proposto": "Conceito pessoal, não código corporal.",
+          "notas_para_asset": {
+            "frente": "Campos visuais separados, contorno aberto.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#343C63",
+              "#E19A5E",
+              "#A5D2C5"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:tintas:1",
+            "situacao": "Visitante procura tradução definitiva das cores.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:tintas:2",
+          "nome": "Moldura de Contrastes Móveis",
+          "categoria": "adorno",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:tintas:2",
+            "nome": "Moldura das Bordas Soltas"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:tintas:1",
+          "silhueta_editorial": "Dois contornos separados rearranjáveis em conceito.",
+          "distribuicao_cromatica": "Verde-claro e laranja sobre azul-violeta.",
+          "materiais_candidatos": "Placa inerte ou desenho sem mecanismo.",
+          "uso_proposto": "Adorno independente sem manipulação exigida.",
+          "notas_para_asset": {
+            "frente": "Dois contornos separados rearranjáveis em conceito.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#343C63",
+              "#E19A5E",
+              "#A5D2C5"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:tintas:2",
+            "situacao": "Alguém pede pigmento corporal de polvo.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:tintas:3",
+          "nome": "Composição das Três Capas",
+          "categoria": "festa",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:tintas:3",
+            "nome": "Álbum das Versões Discordantes"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:tintas:1",
+          "silhueta_editorial": "Três versões do motivo com aberturas diferentes.",
+          "distribuicao_cromatica": "Uma azul, outra laranja, outra verde.",
+          "materiais_candidatos": "Suporte inerte ou descrição.",
+          "uso_proposto": "Performance de identidade visual.",
+          "notas_para_asset": {
+            "frente": "Três versões do motivo com aberturas diferentes.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#343C63",
+              "#E19A5E",
+              "#A5D2C5"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:tintas:3",
+            "situacao": "Público exige versão autêntica única.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "continuidade": "comunidade:lxxix:mascaras",
+      "referencia_direcao": "direcao:lxxix:mascaras",
+      "paleta_editorial": [
+        "#291F38",
+        "#BDA36C",
+        "#9C445E"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:mascaras:1",
+          "nome": "Sena Avesso-de-Seda",
+          "identidade": "Humana, costureira subjugada (proposta)",
+          "maneirismo": "Mostra junção antes da face polida.",
+          "objetivo": "Preservar autoria e colegas.",
+          "contradicao": "Subestima censura dos patronos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:mascaras:1",
+          "nome": "Rhel Seda-de-Cinza",
+          "referencia": "comunidade:lxxix:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:mascaras:1",
+          "nome": "Vela Agulha-de-Sombra",
+          "referencia": "comunidade:lxxx:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:mascaras:1",
+          "nome": "Traje da Lua de Veludo",
+          "categoria": "prestigio",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:mascaras:1",
+            "nome": "Máscara de Acabamento Duplo"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:mascaras:1",
+          "silhueta_editorial": "Silhueta alongada, gola alta, cauda teatral e máscara assimétrica.",
+          "distribuicao_cromatica": "Violeta profundo, dourado fosco e rubro.",
+          "materiais_candidatos": "Tecido aveludado, aplique e máscara.",
+          "uso_proposto": "Luxo shadow fey sem protocolo oficial.",
+          "notas_para_asset": {
+            "frente": "Silhueta alongada, gola alta, cauda teatral e máscara assimétrica.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#291F38",
+              "#BDA36C",
+              "#9C445E"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:mascaras:1",
+            "situacao": "Nobre reivindica autoria das costureiras.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:mascaras:2",
+          "nome": "Veste do Avesso Assinado",
+          "categoria": "trabalho",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:mascaras:2",
+            "nome": "Bainha de Assinatura Oculta"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:mascaras:1",
+          "silhueta_editorial": "Silhueta compacta, costuras visíveis, bainha interior privada.",
+          "distribuicao_cromatica": "Violeta, rubro nas junções, dourado pontual.",
+          "materiais_candidatos": "Tecido e linhas.",
+          "uso_proposto": "Roupa de costureira com autoria opcional.",
+          "notas_para_asset": {
+            "frente": "Silhueta compacta, costuras visíveis, bainha interior privada.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#291F38",
+              "#BDA36C",
+              "#9C445E"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:mascaras:2",
+            "situacao": "Patrono exige revelar marca privada.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:mascaras:3",
+          "nome": "Leque das Três Reverências",
+          "categoria": "festa",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:mascaras:3",
+            "nome": "Leque sem Audiência"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:mascaras:1",
+          "silhueta_editorial": "Acessório radial, traje alongado de contraste.",
+          "distribuicao_cromatica": "Dourado fosco, violeta e rubro.",
+          "materiais_candidatos": "Suporte dobrável conceitual e tecido.",
+          "uso_proposto": "Figurino de farsa, não emblema de cargo.",
+          "notas_para_asset": {
+            "frente": "Acessório radial, traje alongado de contraste.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#291F38",
+              "#BDA36C",
+              "#9C445E"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:mascaras:3",
+            "situacao": "Autoridade confunde figurino com insígnia.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:cercas",
+      "nome": "Campos das Cercas Relutantes",
+      "setor": "Grama-Cortada",
+      "povos_propostos": "Hobbits herdeiros, agricultores e reparadores de cercas",
+      "continuidade": "comunidade:lxxix:cercas",
+      "referencia_direcao": "direcao:lxxix:cercas",
+      "paleta_editorial": [
+        "#596843",
+        "#BB8655",
+        "#E8D4AB"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:cercas:1",
+          "nome": "Pim Remendo-de-Cerca",
+          "identidade": "Hobbit, reparador de vestes (proposta)",
+          "maneirismo": "Desenha remendo com orgulho.",
+          "objetivo": "Criar moda cotidiana reparável.",
+          "contradicao": "Considera desperdício trocar qualquer peça.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:cercas:1",
+          "nome": "Pella Cerca-de-Riso",
+          "referencia": "comunidade:lxxix:cercas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:cercas:1",
+          "nome": "Bela Tábua-de-Riso",
+          "referencia": "comunidade:lxxx:cercas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:cercas:1",
+          "nome": "Colete dos Remendos Orgulhosos",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:cercas:1",
+            "nome": "Casa de Três Portas Inúteis"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:cercas:1",
+          "silhueta_editorial": "Colete arredondado, barra curta e blocos irregulares.",
+          "distribuicao_cromatica": "Verde-musgo, caramelo e creme.",
+          "materiais_candidatos": "Tecido e retalhos.",
+          "uso_proposto": "Roupa cotidiana sem aparência obrigatória de pobreza.",
+          "notas_para_asset": {
+            "frente": "Colete arredondado, barra curta e blocos irregulares.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#596843",
+              "#BB8655",
+              "#E8D4AB"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:cercas:1",
+            "situacao": "Freguês pede remendos decorativos em veste nova.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:cercas:2",
+          "nome": "Faixa da Ripa Torta",
+          "categoria": "trabalho",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:cercas:3",
+            "nome": "Cercadinho de Bolso"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:cercas:1",
+          "silhueta_editorial": "Segmentos de ripas desalinhadas.",
+          "distribuicao_cromatica": "Caramelo, verde-musgo e creme.",
+          "materiais_candidatos": "Tecido e fecho.",
+          "uso_proposto": "Conceito para reparador sem proteção comprovada.",
+          "notas_para_asset": {
+            "frente": "Segmentos de ripas desalinhadas.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#596843",
+              "#BB8655",
+              "#E8D4AB"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:cercas:2",
+            "situacao": "Cliente toma faixa por habilitação profissional.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:cercas:3",
+          "nome": "Casa de Bolso",
+          "categoria": "festa",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:cercas:1",
+            "nome": "Casa de Três Portas Inúteis"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:cercas:1",
+          "silhueta_editorial": "Adorno de casa impossível e capa curta.",
+          "distribuicao_cromatica": "Creme, caramelo e verde-musgo.",
+          "materiais_candidatos": "Placa inerte ou desenho e tecido.",
+          "uso_proposto": "Traje recreativo sem símbolo de propriedade.",
+          "notas_para_asset": {
+            "frente": "Adorno de casa impossível e capa curta.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#596843",
+              "#BB8655",
+              "#E8D4AB"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:cercas:3",
+            "situacao": "Anfitrião exige sobrenome para participar.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:flores",
+      "nome": "O Jardim das Flores que Escutam",
+      "setor": "Cauda",
+      "povos_propostos": "Plantas conscientes e polinizadores inteligentes propostos",
+      "continuidade": "comunidade:lxxix:flores",
+      "referencia_direcao": "direcao:lxxix:flores",
+      "paleta_editorial": [
+        "#43354D",
+        "#B66B91",
+        "#8DAD83"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:flores:1",
+          "nome": "Feli Broto-de-Ornamento",
+          "identidade": "Polinizadora sapiente proposta, ilustradora (proposta)",
+          "maneirismo": "Pergunta onde o desenho não deve tocar.",
+          "objetivo": "Criar sem coleta de matéria viva.",
+          "contradicao": "Supõe gosto universal por flores.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:flores:1",
+          "nome": "Lira Broto-sem-Moldura",
+          "referencia": "comunidade:lxxix:flores",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:flores:1",
+          "nome": "Piri Voo-de-Rascunho",
+          "referencia": "comunidade:lxxx:flores",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:flores:1",
+          "nome": "Moldura do Centro Livre",
+          "categoria": "adorno",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:flores:1",
+            "nome": "Retrato de Centro Ausente"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:flores:1",
+          "silhueta_editorial": "Arco floral abstrato de centro vazio e apoio independente.",
+          "distribuicao_cromatica": "Violeta, rosa e verde.",
+          "materiais_candidatos": "Suporte inerte sem coleta.",
+          "uso_proposto": "Apresentação opcional sem transformar pessoa em ornamento.",
+          "notas_para_asset": {
+            "frente": "Arco floral abstrato de centro vazio e apoio independente.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#43354D",
+              "#B66B91",
+              "#8DAD83"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:flores:1",
+            "situacao": "Patrono exige preencher centro com pessoa vegetal.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:flores:2",
+          "nome": "Veste das Pétalas Imaginárias",
+          "categoria": "festa",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:flores:3",
+            "nome": "Broche da Flor que Não Foi Colhida"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:flores:1",
+          "silhueta_editorial": "Formas florais em camadas sem contato imposto.",
+          "distribuicao_cromatica": "Rosa, verde e violeta.",
+          "materiais_candidatos": "Tecido ou representação inerte.",
+          "uso_proposto": "Figurino ou adorno por escolha.",
+          "notas_para_asset": {
+            "frente": "Formas florais em camadas sem contato imposto.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#43354D",
+              "#B66B91",
+              "#8DAD83"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:flores:2",
+            "situacao": "Visitante exige pétalas verdadeiras.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:flores:3",
+          "nome": "Jardim de Bolso sem Colheita",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:flores:2",
+            "nome": "Jardim de Bolso Imaginário"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:flores:1",
+          "silhueta_editorial": "Motivos pequenos separados e borda curva.",
+          "distribuicao_cromatica": "Verde, rosa e violeta.",
+          "materiais_candidatos": "Suporte inerte.",
+          "uso_proposto": "Acessório ou quadro pessoal.",
+          "notas_para_asset": {
+            "frente": "Motivos pequenos separados e borda curva.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#43354D",
+              "#B66B91",
+              "#8DAD83"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:flores:3",
+            "situacao": "Artista presume preferência de todos os moradores.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xc:discordia",
+      "nome": "As Salas da Discórdia Azul",
+      "setor": "Cauda",
+      "povos_propostos": "Famílias de meio-demônios, humanos e desertores feéricos",
+      "continuidade": "comunidade:lxxix:discordia",
+      "referencia_direcao": "direcao:lxxix:discordia",
+      "paleta_editorial": [
+        "#30394D",
+        "#A45B55",
+        "#D5C4A6"
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xc:discordia:1",
+          "nome": "Rena Véspera-de-Bainha",
+          "identidade": "Meio-demônio, figurinista (proposta)",
+          "maneirismo": "Evita brasões.",
+          "objetivo": "Oferecer estilos sem revelar ascendência.",
+          "contradicao": "Confunde discrição com gosto universal.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxix:discordia:1",
+          "nome": "Riva Azul-de-Fenda",
+          "referencia": "comunidade:lxxix:discordia",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxx:discordia:1",
+          "nome": "Teren Linha-de-Véspera",
+          "referencia": "comunidade:lxxx:discordia",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "trajes": [
+        {
+          "id": "traje:xc:discordia:1",
+          "nome": "Casaco dos Dois Contornos",
+          "categoria": "cotidiano",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:discordia:1",
+            "nome": "Pingente dos Dois Contornos"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:discordia:1",
+          "silhueta_editorial": "Duas camadas sobrepostas de bordas distintas.",
+          "distribuicao_cromatica": "Azul-acinzentado, rubro e bege.",
+          "materiais_candidatos": "Tecido.",
+          "uso_proposto": "Veste pessoal sem sinal de linhagem ou poder.",
+          "notas_para_asset": {
+            "frente": "Duas camadas sobrepostas de bordas distintas.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#30394D",
+              "#A45B55",
+              "#D5C4A6"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:discordia:1",
+            "situacao": "Observador chama motivo de marca demoníaca.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:discordia:2",
+          "nome": "Faixa da Véspera sem Brasão",
+          "categoria": "viagem",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:discordia:2",
+            "nome": "Pano da Véspera sem Brasão"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:discordia:1",
+          "silhueta_editorial": "Faixa discreta de borda contrastante, sem insígnia.",
+          "distribuicao_cromatica": "Azul-acinzentado, bege e rubro pontual.",
+          "materiais_candidatos": "Tecido.",
+          "uso_proposto": "Acessório de viagem imaginada, não salvo-conduto.",
+          "notas_para_asset": {
+            "frente": "Faixa discreta de borda contrastante, sem insígnia.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#30394D",
+              "#A45B55",
+              "#D5C4A6"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:discordia:2",
+            "situacao": "Autoridade exige brasão para reconhecer pessoa.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "traje:xc:discordia:3",
+          "nome": "Manto das Versões Abertas",
+          "categoria": "cerimonia",
+          "referencia_objeto": {
+            "id": "objeto:lxxx:discordia:3",
+            "nome": "Porta-Retratos de Versões Abertas"
+          },
+          "referencia_disputa": null,
+          "artesao_candidato": "pessoa:xc:discordia:1",
+          "silhueta_editorial": "Dois painéis desiguais, fechamento conceitual.",
+          "distribuicao_cromatica": "Bege e rubro sobre azul-acinzentado.",
+          "materiais_candidatos": "Tecido e fecho inerte.",
+          "uso_proposto": "Apresentação pessoal sem rito.",
+          "notas_para_asset": {
+            "frente": "Dois painéis desiguais, fechamento conceitual.",
+            "perfil": "Manter o motivo dominante legível; encaixe e perfil dependem de referência individual.",
+            "miniatura": "Priorizar contorno e contraste de valor; simplificar detalhes pequenos.",
+            "paleta_editorial": [
+              "#30394D",
+              "#A45B55",
+              "#D5C4A6"
+            ]
+          },
+          "gancho": {
+            "id": "cena:xc:discordia:3",
+            "situacao": "Visitante toma duas faces por prova de ascendência.",
+            "alternativas": [
+              "Consultar a preferência individual e oferecer variante.",
+              "Negociar significado e limites sem impor identidade.",
+              "Adiar ou abandonar a encomenda, preservando desenho se autorizado."
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "fabricacao_confirmada": false,
+          "existencia_confirmada": false,
+          "adequacao_anatomica_confirmada": false,
+          "material_disponivel_confirmado": false,
+          "protecao_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "peso": null,
+          "dimensoes": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:xc:1",
+      "regra": "Silhueta regional é direção artística, não identificação infalível."
+    },
+    {
+      "id": "principio:xc:2",
+      "regra": "Cada pessoa pode escolher estilo diferente."
+    },
+    {
+      "id": "principio:xc:3",
+      "regra": "Não fixar anatomia, gênero, idade, linhagem ou fisiologia pelo traje."
+    },
+    {
+      "id": "principio:xc:4",
+      "regra": "Para não humanoides, suporte independente ou ausência de adorno são alternativas."
+    },
+    {
+      "id": "principio:xc:5",
+      "regra": "Não extrair matéria de seres sapientes ou organismos vivos."
+    },
+    {
+      "id": "principio:xc:6",
+      "regra": "Paleta hexadecimal não prova pigmento disponível."
+    },
+    {
+      "id": "principio:xc:7",
+      "regra": "Traje de trabalho não é EPI nem qualificação."
+    },
+    {
+      "id": "principio:xc:8",
+      "regra": "Prestígio não estabelece autoridade, dívida ou título."
+    },
+    {
+      "id": "principio:xc:9",
+      "regra": "Motivo competitivo não comprova vitória ou filiação."
+    },
+    {
+      "id": "principio:xc:10",
+      "regra": "Abissais marinhos são distintos de demônios; mortos conscientes não são automaticamente exército de Damaris."
+    },
+    {
+      "id": "principio:xc:11",
+      "regra": "Preservar autoria e privacidade sob coerção."
+    },
+    {
+      "id": "principio:xc:12",
+      "regra": "Não exportar preços, efeitos, itens ou assets automaticamente."
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum contrato, concessão, monopólio, título de propriedade, dívida, tributo, moeda, preço, fundo ou instituição jurídica é homologado.",
+    "Nenhuma cena ocorreu e nenhum acordo foi assinado; os arranjos são opções de jogo, não políticas aprovadas.",
+    "Não declarar excedente, abastecimento, moeda, mercado, preço, taxa de câmbio, prazo comercial, rota, monopólio, contrato ou transação como fato a partir de uma hipótese.",
+    "As modalidades são instrumentos de leitura e preparação, não uma sequência evolutiva ou um sistema econômico universal.",
+    "Não presumir que resistência, contrabando ou cooperação tenham ligação operacional entre comunidades. Não mapear refúgios nem confirmar fornecedores clandestinos.",
+    "Não homologar estrada, túnel, ponte, cais, veículo, montaria, embarcação, patrulha, passagem, itinerário ou conexão entre comunidades.",
+    "Não inferir força, velocidade, flutuabilidade, fisiologia, tempo de viagem, distância, capacidade ou segurança pela espécie ou por magia não documentada.",
+    "Nenhuma partida, chegada, avaria, acidente, captura ou entrega ocorreu retroativamente; nenhuma instituição de transporte foi fundada.",
+    "Todas as expressões são formulações editoriais em português, candidatas ao uso; não são traduções literais, gramáticas, dialetos ou idiomas homologados.",
+    "Não presumir alfabetização, língua franca, telepatia, comunicação química ou cromática universal, alcance acústico ou capacidades sensoriais por espécie.",
+    "Nenhum boato, carta, denúncia, transmissão, publicação, punição, acusação ou consenso ocorreu retroativamente. Os casos são cenas condicionais.",
+    "Distinguir informação em circulação de conhecimento comprovado e de segredos de mestre. Nenhum personagem recebe automaticamente conhecimento de cânone oculto.",
+    "Não homologar escola, academia, currículo, título profissional, rito de passagem, guilda, calendário escolar, idade, genealogia ou instituição pedagógica.",
+    "Nenhuma aula, punição, aprendizagem concluída, exercício, brincadeira ou transmissão aconteceu retroativamente.",
+    "Não conceder magia, movimento, proficiência, perícia ou conhecimento de segredo de mestre por meio de uma proposta pedagógica.",
+    "Respeitar diferenças de espécies, ecologias e desenvolvimento sem estabelecer maturação, sentidos ou capacidades universais.",
+    "Nenhum encontro, festa, jogo, romance, amizade, presente, convite, descanso ou vínculo ocorreu retroativamente.",
+    "Somente possibilidades de romance entre adultos; não estabelecer reciprocidade, parentesco, consentimento ou orientação por inferência. Idades numéricas não atribuídas.",
+    "Ficções internas não constituem monstros, mapas, divindades, doutrinas, tecnologias ou acontecimentos da Carcaça.",
+    "Não impor meios sensoriais, espaço de lazer, rotina, calendário, capacidade física ou recursos não confirmados.",
+    "Paletas hexadecimais, silhuetas e texturas são referências curatoriais para assets; não fixam cor de pele, pigmento, anatomia, fisiologia, vestuário obrigatório, arquitetura existente ou linguagem de um povo.",
+    "Nenhuma imagem, asset, modelo 3D, artefato, obra, traje, exposição ou espaço foi produzido ou confirmado neste ciclo.",
+    "Não atribuir significado fixo a cor, ornamento, padrão, expressão ou corpo; não inferir recursos naturais, magia ou propriedades técnicas.",
+    "Abissais marinhos não são demônios do Abismo; mortos conscientes propostos não são automaticamente soldados de Damaris.",
+    "Nenhuma roupa, adorno, uniforme, equipamento ou produção foi confirmada.",
+    "Silhuetas, paletas e notas são direção editorial, não arte final ou anatomia estabelecida.",
+    "Não validar proteção térmica, química, mecânica, respiratória, subaquática, resistência, fixação ou mobilidade.",
+    "Não presumir membros, pele, chifres, decomposição, sentidos ou roupa universal.",
+    "Cores, marcas e brasões não são identificadores infalíveis de origem, casta ou fé."
+  ],
+  "proximo_recorte_sugerido": "Ciclo XCI sugerido: O que o povo constrói — arquitetura cotidiana, interiores, moradias, oficinas, mercados e espaços comunitários, com plantas conceituais, silhuetas arquitetônicas, materiais e necessidades candidatas; sem homologar edifícios, infraestrutura, localização, capacidade ou segurança."
+}

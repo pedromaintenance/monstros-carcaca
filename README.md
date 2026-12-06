@@ -172,6 +172,10 @@ O [manual experimental de jogos](docs/O_QUE_O_POVO_JOGA_CICLO88.md) retoma **16 
 
 O [circuito experimental de disputas](docs/O_QUE_O_POVO_DISPUTA_CICLO89.md) reúne **20 competições candidatas, 40 equipes, 20 troféus, 20 rivalidades e 20 novos competidores**, em quatro formatos. [Dados estruturados](data/propostas/o-que-o-povo-disputa-ciclo89.json). Sem campeões, eventos realizados, apostas ou instituições confirmados. Três checagens pontuais, sem playtest humano.
 
+## Ciclo XC — O que o povo veste
+
+O [catálogo de vestuário e direção visual](docs/O_QUE_O_POVO_VESTE_CICLO90.md) aprofunda **16 comunidades**, com **48 trajes e adornos candidatos, 16 paletas, 16 novos artesãos, 32 retomados e 48 ganchos**. [Dados estruturados](data/propostas/o-que-o-povo-veste-ciclo90.json). Sem homologar fabricação, anatomia, proteção, efeitos, vestimentas oficiais ou assets.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
