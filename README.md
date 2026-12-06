@@ -188,6 +188,10 @@ O [catálogo de interiores e cultura material](docs/O_QUE_O_POVO_GUARDA_CICLO92.
 
 O [catálogo de comércio e trabalho](docs/O_QUE_O_POVO_VENDE_CICLO93.md) reúne **16 catálogos, 48 ofertas candidatas em 6 modalidades, 16 comerciantes inéditos e 16 retomados**, vinculados aos modelos de XCII, trocas de LXXIV e mercados conceituais de XCI. [Dados estruturados](data/propostas/o-que-o-povo-vende-ciclo93.json). Sem preços, estoques, transações, lojas ou transferência de exemplares confirmados.
 
+## Ciclo XCIV — O que o povo precisa
+
+O [manual de demandas e missões](docs/O_QUE_O_POVO_PRECISA_CICLO94.md) reúne **32 demandas em 16 comunidades, 16 solicitantes inéditos, 32 retomados e 96 caminhos de ação**. [Dados estruturados](data/propostas/o-que-o-povo-precisa-ciclo94.json). Cada demanda possui oferta relacionada, alternativa de compra ou não comercial, critério verificável e desfechos parciais ou em aberto; sem pedidos, escassez, preços, entregas ou missões confirmados.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

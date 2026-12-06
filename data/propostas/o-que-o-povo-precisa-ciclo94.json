@@ -1,0 +1,3176 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo94:o-que-o-povo-precisa",
+  "titulo": "Ciclo XCIV — O que o povo precisa",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Demandas e missões condicionais vinculadas a ofertas, com necessidade, viabilidade, ativação e resolução distintas.",
+  "fontes": [
+    "data/propostas/o-que-o-povo-vende-ciclo93.json",
+    "data/propostas/o-que-o-povo-guarda-ciclo92.json",
+    "data/propostas/circulacao-recursos-trocas-credito-ciclo74.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "demandas_candidatas": 32,
+    "missoes_candidatas": 32,
+    "categorias": 6,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 32,
+    "ofertas_referenciadas": 32,
+    "modelos_referenciados": 32,
+    "referencias_trocas": 12,
+    "aderencia_direta": 30,
+    "aderencia_parcial": 2,
+    "alternativas_de_acao": 96,
+    "pedidos_emitidos": 0,
+    "missoes_ativadas": 0,
+    "entregas_confirmadas": 0,
+    "escassez_confirmada": 0
+  },
+  "categorias": [
+    {
+      "id": "trabalho",
+      "descricao": "Meios de trabalho, remuneração e avaliação."
+    },
+    {
+      "id": "reparo",
+      "descricao": "Recuperar função ou substituir mediante avaliação."
+    },
+    {
+      "id": "abastecimento",
+      "descricao": "Materiais, suportes ou alternativas."
+    },
+    {
+      "id": "cuidado",
+      "descricao": "Repouso, acolhimento e adaptação."
+    },
+    {
+      "id": "organizacao",
+      "descricao": "Coordenação de acesso, registros e uso."
+    },
+    {
+      "id": "criacao",
+      "descricao": "Projetos artísticos e circulação autorizada."
+    }
+  ],
+  "prioridades": [
+    {
+      "id": "prioritaria",
+      "descricao": "Antes da atividade afetada, se a condição ocorrer; não indica emergência."
+    },
+    {
+      "id": "programavel",
+      "descricao": "Planejamento conforme recursos; sem data fixada."
+    },
+    {
+      "id": "recreativa",
+      "descricao": "Atividade voluntária sem necessidade essencial presumida."
+    }
+  ],
+  "contagem_por_categoria": {
+    "trabalho": 5,
+    "reparo": 6,
+    "abastecimento": 4,
+    "cuidado": 6,
+    "organizacao": 7,
+    "criacao": 4
+  },
+  "contagem_por_prioridade": {
+    "prioritaria": 11,
+    "programavel": 20,
+    "recreativa": 1
+  },
+  "contagem_por_escopo": {
+    "individual": 11,
+    "coletivo": 21
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:xciv:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "continuidade": "comunidade:xciii:corujas",
+      "referencia_interiores": "comunidade:xcii:corujas",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:corujas:1",
+          "nome": "Teli Bico-de-Lima",
+          "identidade": "Gnomo das rochas, aprendiz de montagem (proposta)",
+          "maneirismo": "Mede maquetes com os dedos.",
+          "objetivo": "Ter bancada para invenções próprias.",
+          "contradicao": "Complica modelos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:corujas:1",
+          "nome": "Bren Bico-de-Troca",
+          "referencia": "comunidade:xciii:corujas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:corujas:1",
+          "nome": "Nilo Bico-de-Formão",
+          "referencia": "comunidade:xcii:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:corujas:1",
+          "nome": "Uma bancada para mãos pequenas",
+          "categoria": "trabalho",
+          "escopo": "individual",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:corujas:1",
+          "necessidade_condicional": "Teli quer uma superfície para montar pequenos ornamentos.",
+          "obstaculo_candidato": "Uma encomenda de aparato pode disputar os materiais compatíveis.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:corujas:1",
+            "nome": "Bancada de montagem por encomenda",
+            "catalogo_id": "catalogo:xciii:corujas",
+            "comerciante_id": "pessoa:xciii:corujas:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Ajuste ao usuário e avaliação antes de fabricar",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:corujas:1:1",
+            "nome": "Bancada das Asas Desiguais",
+            "acesso_original": "trabalho",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:corujas:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Bren e Nilo sobre bancada ajustada; avaliar recursos e necessidades."
+            },
+            {
+              "id": "alternativa:xciv:corujas:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Compartilhar superfície autorizada em horários acordados ou testar maquete."
+            },
+            {
+              "id": "alternativa:xciv:corujas:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Continuar desenho sem prometer instalação."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:corujas:1",
+            "abertura": "Teli quer uma superfície para montar pequenos ornamentos.",
+            "objetivo_verificavel": "Usuário e artífice aceitam solução efetivamente avaliada.",
+            "resultado_parcial_candidato": "Maquete aceita, fabricação pendente.",
+            "resultado_nao_resolvido_candidato": "Continuar desenho sem prometer instalação.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:corujas:2",
+          "nome": "O gaveteiro que não fecha",
+          "categoria": "reparo",
+          "escopo": "coletivo",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:corujas:1",
+          "necessidade_condicional": "Se um gaveteiro apresentar defeito, separar peças continua necessário.",
+          "obstaculo_candidato": "Etiqueta pode indicar condição diferente do conteúdo.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:corujas:2",
+            "nome": "Revisão de gaveteiro",
+            "catalogo_id": "catalogo:xciii:corujas",
+            "comerciante_id": "pessoa:xciii:corujas:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Acesso autorizado; não fornecer conteúdo da guarda",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:corujas:1:2",
+            "nome": "Gaveteiro dos Rebites Improváveis",
+            "acesso_original": "reservado",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:corujas:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Solicitar avaliação autorizada e delimitar acesso."
+            },
+            {
+              "id": "alternativa:xciv:corujas:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Organizar materiais autorizados em recipientes avaliados temporariamente."
+            },
+            {
+              "id": "alternativa:xciv:corujas:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não declarar móvel recuperado."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:corujas:2",
+            "abertura": "Se um gaveteiro apresentar defeito, separar peças continua necessário.",
+            "objetivo_verificavel": "Responsável confirma reparo ou alternativa que conserva função.",
+            "resultado_parcial_candidato": "Defeito descrito, material pendente.",
+            "resultado_nao_resolvido_candidato": "Não declarar móvel recuperado.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "continuidade": "comunidade:xciii:toldas",
+      "referencia_interiores": "comunidade:xcii:toldas",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:toldas:1",
+          "nome": "Rina Retalho-de-Cesto",
+          "identidade": "Goblin artesã e cuidadora (proposta)",
+          "maneirismo": "Compara texturas sem pedir biografias.",
+          "objetivo": "Dividir tarefas sem expor famílias.",
+          "contradicao": "Subestima tempo de remendo.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:toldas:1",
+          "nome": "Jena Retalho-de-Feira",
+          "referencia": "comunidade:xciii:toldas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:toldas:1",
+          "nome": "Vela Retalho-de-Banco",
+          "referencia": "comunidade:xcii:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:toldas:1",
+          "nome": "Um cesto para cada escolha",
+          "categoria": "abastecimento",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:toldas:1",
+          "necessidade_condicional": "Rina quer separar objetos destinados a usos comuns distintos.",
+          "obstaculo_candidato": "Fibra adequada pode faltar; cesto coletivo não está à venda.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:toldas:1",
+            "nome": "Cesto de faixas horizontais",
+            "catalogo_id": "catalogo:xciii:toldas",
+            "comerciante_id": "pessoa:xciii:toldas:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Produzir exemplar independente do cesto coletivo",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:toldas:1:1",
+            "nome": "Cesto das Porções Contestáveis",
+            "acesso_original": "comum",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:toldas:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Jena sobre exemplar independente e origem da fibra."
+            },
+            {
+              "id": "alternativa:xciv:toldas:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Reorganizar recipientes autorizados disponíveis ou usar marcas em suporte comum."
+            },
+            {
+              "id": "alternativa:xciv:toldas:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Manter partilha sem nova classificação."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:toldas:1",
+            "abertura": "Rina quer separar objetos destinados a usos comuns distintos.",
+            "objetivo_verificavel": "Usuários aceitam separação e recursos verificados.",
+            "resultado_parcial_candidato": "Divisão acordada, recipiente pendente.",
+            "resultado_nao_resolvido_candidato": "Manter partilha sem nova classificação.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:toldas:2",
+          "nome": "O remendo que ninguém reconhece",
+          "categoria": "reparo",
+          "escopo": "individual",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:toldas:1",
+          "necessidade_condicional": "Rina quer reparar veste sem anunciar sua origem.",
+          "obstaculo_candidato": "Tecido do escambo pode ser incompatível ou ter autoria não autorizada.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:toldas:2",
+            "nome": "Comparação de remendos",
+            "catalogo_id": "catalogo:xciii:toldas",
+            "comerciante_id": "pessoa:xciii:toldas:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Avaliar tecido e consentir atribuição",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:toldas:1:2",
+            "nome": "Painel dos Remendos de Ensaio",
+            "acesso_original": "trabalho",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:toldas:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Comparar tecidos e negociar remendo discreto com Jena."
+            },
+            {
+              "id": "alternativa:xciv:toldas:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Escolher material alternativo aprovado ou adiar."
+            },
+            {
+              "id": "alternativa:xciv:toldas:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Guardar veste até solução consentida."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:toldas:2",
+            "abertura": "Rina quer reparar veste sem anunciar sua origem.",
+            "objetivo_verificavel": "Reparo avaliado e aceito, sem identidade divulgada.",
+            "resultado_parcial_candidato": "Amostra escolhida, reparo pendente.",
+            "resultado_nao_resolvido_candidato": "Guardar veste até solução consentida.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "continuidade": "comunidade:xciii:no",
+      "referencia_interiores": "comunidade:xcii:no",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:no:1",
+          "nome": "Bela Ponta-de-Mesa",
+          "identidade": "Humana organizadora de trabalho coletivo (proposta)",
+          "maneirismo": "Deixa a última palavra em branco.",
+          "objetivo": "Expor trabalhos sem controle de credores.",
+          "contradicao": "Aceita tarefas demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:no:1",
+          "nome": "Tavi Ponta-de-Oferta",
+          "referencia": "comunidade:xciii:no",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:no:1",
+          "nome": "Demi Ponta-de-Tampo",
+          "referencia": "comunidade:xcii:no",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:no:1",
+          "nome": "Espaço para as mãos anônimas",
+          "categoria": "trabalho",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:no:1",
+          "necessidade_condicional": "Bela quer expor amostras de artesãos voluntários.",
+          "obstaculo_candidato": "Credor quer marcar trabalhos com nomes de devedores.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:no:1",
+            "nome": "Mostruário modular",
+            "catalogo_id": "catalogo:xciii:no",
+            "comerciante_id": "pessoa:xciii:no:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Não vender mostruário coletivo nem revelar cadastro",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:no:1:1",
+            "nome": "Mostruário das Tranças Abertas",
+            "acesso_original": "comum",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:no:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Negociar mostruário modular com Tavi e Demi sem cadastro compulsório."
+            },
+            {
+              "id": "alternativa:xciv:no:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Exibir desenhos autorizados em suporte comum disponível."
+            },
+            {
+              "id": "alternativa:xciv:no:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Adiar ou reduzir mostra."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:no:1",
+            "abertura": "Bela quer expor amostras de artesãos voluntários.",
+            "objetivo_verificavel": "Autores controlam exposição e suporte é avaliado.",
+            "resultado_parcial_candidato": "Amostras escolhidas, suporte indefinido.",
+            "resultado_nao_resolvido_candidato": "Adiar ou reduzir mostra.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:no:2",
+          "nome": "A oficina sem fila infinita",
+          "categoria": "organizacao",
+          "escopo": "coletivo",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:no:1",
+          "necessidade_condicional": "Se solicitações de bancada conflitarem, Bela quer organizar uso.",
+          "obstaculo_candidato": "Fornecedor exige prioridade por material.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:no:3",
+            "nome": "Consulta de organização de oficina",
+            "catalogo_id": "catalogo:xciii:no",
+            "comerciante_id": "pessoa:xciii:no:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Trabalhadores autorizam consulta; sem acesso ao estoque privado",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:no:2:2",
+            "nome": "Estojo das Ferramentas Declaradas",
+            "acesso_original": "trabalho",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:no:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Pedir consulta autorizada e levantar demandas sem dados privados."
+            },
+            {
+              "id": "alternativa:xciv:no:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Acordar turnos voluntários sem contratar consulta."
+            },
+            {
+              "id": "alternativa:xciv:no:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não atribuir horário exclusivo."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:no:2",
+            "abertura": "Se solicitações de bancada conflitarem, Bela quer organizar uso.",
+            "objetivo_verificavel": "Acordo aceito; conflitos remanescentes explícitos.",
+            "resultado_parcial_candidato": "Prioridades propostas, acordo pendente.",
+            "resultado_nao_resolvido_candidato": "Não atribuir horário exclusivo.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "continuidade": "comunidade:xciii:gemas",
+      "referencia_interiores": "comunidade:xcii:gemas",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:gemas:1",
+          "nome": "Tovi Faceta-de-Giz",
+          "identidade": "Svirfneblin ilustrador (proposta)",
+          "maneirismo": "Desenha um triângulo para cada hipótese.",
+          "objetivo": "Expor sem minerais preciosos.",
+          "contradicao": "Esquece gostos por curvas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:gemas:1",
+          "nome": "Bori Faceta-de-Oferta",
+          "referencia": "comunidade:xciii:gemas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:gemas:1",
+          "nome": "Elda Faceta-de-Tampo",
+          "referencia": "comunidade:xcii:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:gemas:1",
+          "nome": "A mesa que cabe no desenho",
+          "categoria": "cuidado",
+          "escopo": "individual",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:gemas:1",
+          "necessidade_condicional": "Tovi deseja adaptar sua superfície de criação.",
+          "obstaculo_candidato": "Espaço e compatibilidade não avaliados.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:gemas:1",
+            "nome": "Mesa de contorno poligonal",
+            "catalogo_id": "catalogo:xciii:gemas",
+            "comerciante_id": "pessoa:xciii:gemas:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Não pressupor extração mineral ou venda da mesa comum",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:gemas:1:1",
+            "nome": "Mesa das Facetas Opacas",
+            "acesso_original": "comum",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:gemas:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Bori e Elda com necessidades autorizadas, sem divulgar galerias reais."
+            },
+            {
+              "id": "alternativa:xciv:gemas:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Testar maquete abstrata ou usar apoio existente autorizado."
+            },
+            {
+              "id": "alternativa:xciv:gemas:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Manter opção anterior somente se adequada."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:gemas:1",
+            "abertura": "Tovi deseja adaptar sua superfície de criação.",
+            "objetivo_verificavel": "Usuário e responsável aprovam solução avaliada.",
+            "resultado_parcial_candidato": "Desenho aceito, encaixe pendente.",
+            "resultado_nao_resolvido_candidato": "Manter opção anterior somente se adequada.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:gemas:2",
+          "nome": "O brilho que não se compra",
+          "categoria": "abastecimento",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:gemas:1",
+          "necessidade_condicional": "Tovi quer tornar desenhos apreciáveis em condições adequadas.",
+          "obstaculo_candidato": "Lanterna ornamental não é fonte de luz comprovada.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:gemas:3",
+            "nome": "Lanterna de faceta ornamental",
+            "catalogo_id": "catalogo:xciii:gemas",
+            "comerciante_id": "pessoa:xciii:gemas:1",
+            "aderencia_editorial": "parcial",
+            "condicao_herdada": "Fonte de iluminação não definida; versão ornamental possível",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:gemas:2:2",
+            "nome": "Lanterna da Faceta Pálida",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:gemas:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Bori e distinguir acabamento de iluminação."
+            },
+            {
+              "id": "alternativa:xciv:gemas:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Escolher outro meio expressivo compatível ou buscar avaliação específica de iluminação."
+            },
+            {
+              "id": "alternativa:xciv:gemas:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Adiar apresentação até condições adequadas."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:gemas:2",
+            "abertura": "Tovi quer tornar desenhos apreciáveis em condições adequadas.",
+            "objetivo_verificavel": "Autores e público apreciam obra em meio verificado, sem brilho inventado.",
+            "resultado_parcial_candidato": "Forma escolhida, iluminação não resolvida.",
+            "resultado_nao_resolvido_candidato": "Adiar apresentação até condições adequadas.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:raizes",
+      "nome": "Oratório das Raízes Sem Nome",
+      "setor": "Ironwood",
+      "povos_propostos": "Elfos, fadas, gnomos e criaturas vegetais sapientes propostas",
+      "continuidade": "comunidade:xciii:raizes",
+      "referencia_interiores": "comunidade:xcii:raizes",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:raizes:1",
+          "nome": "Ari Folha-de-Recanto",
+          "identidade": "Elfo desenhista de suportes (proposta)",
+          "maneirismo": "Aponta o vazio primeiro.",
+          "objetivo": "Criar repouso para pessoas diferentes.",
+          "contradicao": "Prefere curvas desnecessárias.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:raizes:1",
+          "nome": "Nari Folha-de-Feira",
+          "referencia": "comunidade:xciii:raizes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:raizes:1",
+          "nome": "Sela Folha-de-Tampo",
+          "referencia": "comunidade:xcii:raizes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:raizes:1",
+          "nome": "A raiz que não precisa morrer",
+          "categoria": "abastecimento",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:raizes:1",
+          "necessidade_condicional": "Ari busca mesa de encontro sem recorrer a organismo vivo.",
+          "obstaculo_candidato": "Madeira de origem aceitável pode faltar.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:raizes:1",
+            "nome": "Mesa de raiz estilizada",
+            "catalogo_id": "catalogo:xciii:raizes",
+            "comerciante_id": "pessoa:xciii:raizes:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Estrutura independente de árvores vivas",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:raizes:1:1",
+            "nome": "Mesa da Raiz Imaginária",
+            "acesso_original": "comum",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:raizes:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Nari e Sela sobre material de origem verificável."
+            },
+            {
+              "id": "alternativa:xciv:raizes:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Redesenhar em suporte inerte independente ou usar superfície autorizada."
+            },
+            {
+              "id": "alternativa:xciv:raizes:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Realizar encontro em outro meio se disponível."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:raizes:1",
+            "abertura": "Ari busca mesa de encontro sem recorrer a organismo vivo.",
+            "objetivo_verificavel": "Solução compatível e origem verificadas, nenhum organismo incorporado.",
+            "resultado_parcial_candidato": "Modelo aceito, material pendente.",
+            "resultado_nao_resolvido_candidato": "Realizar encontro em outro meio se disponível.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:raizes:2",
+          "nome": "Descanso em outra forma",
+          "categoria": "cuidado",
+          "escopo": "individual",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:raizes:1",
+          "necessidade_condicional": "Pessoa interessada deseja apoio de repouso diferente.",
+          "obstaculo_candidato": "Preferências individuais podem divergir da maquete.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:raizes:3",
+            "nome": "Apoio de repouso ajustado",
+            "catalogo_id": "catalogo:xciii:raizes",
+            "comerciante_id": "pessoa:xciii:raizes:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Verificar compatibilidade individual; sem promessa ergonômica",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:raizes:2:2",
+            "nome": "Almofada do Arco Sereno",
+            "acesso_original": "comum",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:raizes:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Pedir avaliação consentida a Nari sem pressupor anatomia."
+            },
+            {
+              "id": "alternativa:xciv:raizes:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Experimentar outra disposição ou nenhuma peça conforme escolha e avaliação."
+            },
+            {
+              "id": "alternativa:xciv:raizes:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não impor apoio original."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:raizes:2",
+            "abertura": "Pessoa interessada deseja apoio de repouso diferente.",
+            "objetivo_verificavel": "Pessoa aceita opção adequada após verificação.",
+            "resultado_parcial_candidato": "Preferência registrada, adaptação pendente.",
+            "resultado_nao_resolvido_candidato": "Não impor apoio original.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "continuidade": "comunidade:xciii:velorio",
+      "referencia_interiores": "comunidade:xcii:velorio",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:velorio:1",
+          "nome": "Reno Fivela-de-Esboço",
+          "identidade": "Morto-vivo consciente, artista (proposta)",
+          "maneirismo": "Carrega desenho inacabado em propostas.",
+          "objetivo": "Expor obra nova sem biografia compulsória.",
+          "contradicao": "Abandona projetos quando pressionado.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:velorio:1",
+          "nome": "Daro Fivela-de-Feira",
+          "referencia": "comunidade:xciii:velorio",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:velorio:1",
+          "nome": "Lume Fivela-de-Madeira",
+          "referencia": "comunidade:xcii:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:velorio:1",
+          "nome": "Uma moldura para depois",
+          "categoria": "criacao",
+          "escopo": "individual",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:velorio:1",
+          "necessidade_condicional": "Reno quer moldura para imagem ainda não concluída.",
+          "obstaculo_candidato": "Comprador vincula encomenda à identidade anterior do autor.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:velorio:2",
+            "nome": "Moldura vazia personalizada",
+            "catalogo_id": "catalogo:xciii:velorio",
+            "comerciante_id": "pessoa:xciii:velorio:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Consentimento para reproduzir motivo, não retrato pessoal",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:velorio:2:1",
+            "nome": "Moldura do Próximo Retrato",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:velorio:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Daro sobre exemplar independente sem retrato incluído."
+            },
+            {
+              "id": "alternativa:xciv:velorio:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Apresentar obra sem moldura ou em suporte autorizado."
+            },
+            {
+              "id": "alternativa:xciv:velorio:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Obra pode ficar fora da exposição."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:velorio:1",
+            "abertura": "Reno quer moldura para imagem ainda não concluída.",
+            "objetivo_verificavel": "Reno escolhe meio compatível e mantém controle da obra.",
+            "resultado_parcial_candidato": "Moldura desenhada, imagem pendente.",
+            "resultado_nao_resolvido_candidato": "Obra pode ficar fora da exposição.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:velorio:2",
+          "nome": "A mostra de quem mudou de ideia",
+          "categoria": "organizacao",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:velorio:1",
+          "necessidade_condicional": "Reno propõe mostra com possibilidade de retirada de obras.",
+          "obstaculo_candidato": "Patrono exige obras guardadas sem autorização.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:velorio:3",
+            "nome": "Consulta de organização de exposição",
+            "catalogo_id": "catalogo:xciii:velorio",
+            "comerciante_id": "pessoa:xciii:velorio:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Autores escolhem o que expor; obras retiradas não são ofertas",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:velorio:2:2",
+            "nome": "Armário das Versões Retiradas",
+            "acesso_original": "reservado",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:velorio:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Daro e Lume sobre organização e seleção consentida."
+            },
+            {
+              "id": "alternativa:xciv:velorio:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Organizar mostra voluntária sem intermediação comercial."
+            },
+            {
+              "id": "alternativa:xciv:velorio:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não abrir mostra compulsória."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:velorio:2",
+            "abertura": "Reno propõe mostra com possibilidade de retirada de obras.",
+            "objetivo_verificavel": "Autores aprovam seleção e meio; retiradas respeitadas.",
+            "resultado_parcial_candidato": "Seleção aprovada, espaço pendente.",
+            "resultado_nao_resolvido_candidato": "Não abrir mostra compulsória.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "Costa Sul",
+      "povos_propostos": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+      "continuidade": "comunidade:xciii:sobrenomes",
+      "referencia_interiores": "comunidade:xcii:sobrenomes",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:sobrenomes:1",
+          "nome": "Tara Dois-Entalhes",
+          "identidade": "Humana artesã de acabamentos (proposta)",
+          "maneirismo": "Propõe duas cores antes de escolher.",
+          "objetivo": "Manter escolhas domésticas independentes.",
+          "contradicao": "Força simetrias.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:sobrenomes:1",
+          "nome": "Raga Dois-Preços",
+          "referencia": "comunidade:xciii:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:sobrenomes:1",
+          "nome": "Garo Dois-Entalhes",
+          "referencia": "comunidade:xcii:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:sobrenomes:1",
+          "nome": "Duas bordas, uma mesa",
+          "categoria": "cuidado",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:sobrenomes:1",
+          "necessidade_condicional": "Tara quer superfície comum sem transferir pertences de ninguém.",
+          "obstaculo_candidato": "Contribuições desiguais geram possíveis reivindicações de controle.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:sobrenomes:1",
+            "nome": "Mesa de duas bordas",
+            "catalogo_id": "catalogo:xciii:sobrenomes",
+            "comerciante_id": "pessoa:xciii:sobrenomes:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Exemplar novo; não transferir a mesa coletiva",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:sobrenomes:1:1",
+            "nome": "Mesa do Pátio de Duas Bordas",
+            "acesso_original": "comum",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:sobrenomes:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Raga e Garo sobre mesa nova e discutir uso."
+            },
+            {
+              "id": "alternativa:xciv:sobrenomes:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Compartilhar superfícies autorizadas sem compra."
+            },
+            {
+              "id": "alternativa:xciv:sobrenomes:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Manter escolhas independentes."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:sobrenomes:1",
+            "abertura": "Tara quer superfície comum sem transferir pertences de ninguém.",
+            "objetivo_verificavel": "Usuários aceitam uso e solução avaliada sem definir titularidade.",
+            "resultado_parcial_candidato": "Estilo aprovado, uso em negociação.",
+            "resultado_nao_resolvido_candidato": "Manter escolhas independentes.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:sobrenomes:2",
+          "nome": "O brasão que não entrou",
+          "categoria": "reparo",
+          "escopo": "individual",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:sobrenomes:1",
+          "necessidade_condicional": "Tara deseja renovar acabamento de baú sem insígnia.",
+          "obstaculo_candidato": "Parente exige nome não autorizado.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:sobrenomes:2",
+            "nome": "Acabamento de baú sem brasão",
+            "catalogo_id": "catalogo:xciii:sobrenomes",
+            "comerciante_id": "pessoa:xciii:sobrenomes:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Objeto trazido pelo titular autorizado; não inspecionar conteúdo",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:sobrenomes:1:2",
+            "nome": "Baú dos Pertences sem Brasão",
+            "acesso_original": "privado",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:sobrenomes:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Solicitar reparo externo autorizado a Raga sem abrir guarda."
+            },
+            {
+              "id": "alternativa:xciv:sobrenomes:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Manter acabamento ou pedir desenho sem brasão."
+            },
+            {
+              "id": "alternativa:xciv:sobrenomes:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não acrescentar brasão."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:sobrenomes:2",
+            "abertura": "Tara deseja renovar acabamento de baú sem insígnia.",
+            "objetivo_verificavel": "Titular aprova intervenção ou alternativa; conteúdo privado.",
+            "resultado_parcial_candidato": "Amostra aprovada, execução pendente.",
+            "resultado_nao_resolvido_candidato": "Não acrescentar brasão.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "continuidade": "comunidade:xciii:limo",
+      "referencia_interiores": "comunidade:xcii:limo",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:limo:1",
+          "nome": "Vesh Voluta-de-Esboço",
+          "identidade": "Abissal marinho, autor de imagens (proposta)",
+          "maneirismo": "Deixa última curva incompleta.",
+          "objetivo": "Apresentar interpretações sem professá-las.",
+          "contradicao": "Debate motivos decorativos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:limo:1",
+          "nome": "Urr Voluta-de-Oferta",
+          "referencia": "comunidade:xciii:limo",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:limo:1",
+          "nome": "Nesh Voluta-de-Molde",
+          "referencia": "comunidade:xcii:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:limo:1",
+          "nome": "Uma espiral para a assembleia",
+          "categoria": "criacao",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:limo:1",
+          "necessidade_condicional": "Vesh propõe voluta para encontro voluntário.",
+          "obstaculo_candidato": "Facção condiciona presença a leitura religiosa.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:limo:1",
+            "nome": "Placa de voluta aberta",
+            "catalogo_id": "catalogo:xciii:limo",
+            "comerciante_id": "pessoa:xciii:limo:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Meio e material compatíveis ainda por verificar",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:limo:1:1",
+            "nome": "Placa da Espiral Interrompida",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:limo:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Urr e Nesh sobre representação inerte e meio compatível."
+            },
+            {
+              "id": "alternativa:xciv:limo:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Mostrar desenho em meio escolhido ou dispensar placa."
+            },
+            {
+              "id": "alternativa:xciv:limo:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Encontro pode dispensar ornamento."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:limo:1",
+            "abertura": "Vesh propõe voluta para encontro voluntário.",
+            "objetivo_verificavel": "Participantes aceitam apresentação sem adesão compulsória.",
+            "resultado_parcial_candidato": "Motivo escolhido, suporte pendente.",
+            "resultado_nao_resolvido_candidato": "Encontro pode dispensar ornamento.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:limo:2",
+          "nome": "A segunda face que falta",
+          "categoria": "organizacao",
+          "escopo": "coletivo",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:limo:1",
+          "necessidade_condicional": "Vesh deseja apresentar duas interpretações autorizadas.",
+          "obstaculo_candidato": "Patrono quer excluir uma em troca de apoio.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:limo:2",
+            "nome": "Composição de interpretações",
+            "catalogo_id": "catalogo:xciii:limo",
+            "comerciante_id": "pessoa:xciii:limo:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Sem conversão, voto ou publicação compulsória",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:limo:1:2",
+            "nome": "Suporte das Duas Interpretações",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:limo:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Urr sobre composição com créditos consentidos."
+            },
+            {
+              "id": "alternativa:xciv:limo:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Autores apresentam versões separadas sem venda."
+            },
+            {
+              "id": "alternativa:xciv:limo:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não inventar interpretação ausente."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:limo:2",
+            "abertura": "Vesh deseja apresentar duas interpretações autorizadas.",
+            "objetivo_verificavel": "Versões autorizadas apresentadas sem validar verdade sobrenatural.",
+            "resultado_parcial_candidato": "Uma versão autorizada, outra pendente.",
+            "resultado_nao_resolvido_candidato": "Não inventar interpretação ausente.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "continuidade": "comunidade:xciii:corais",
+      "referencia_interiores": "comunidade:xcii:corais",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:corais:1",
+          "nome": "Taren Ramo-de-Esboço",
+          "identidade": "Tritão artista de modelos (proposta)",
+          "maneirismo": "Esboça o vazio entre ramos.",
+          "objetivo": "Expor sem extração viva.",
+          "contradicao": "Desconfia de reproduções legítimas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:corais:1",
+          "nome": "Ira Ramo-de-Oferta",
+          "referencia": "comunidade:xciii:corais",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:corais:1",
+          "nome": "Sarel Ramo-de-Molde",
+          "referencia": "comunidade:xcii:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:corais:1",
+          "nome": "O ramo que basta em desenho",
+          "categoria": "abastecimento",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:corais:1",
+          "necessidade_condicional": "Taren quer suporte radial de apresentação.",
+          "obstaculo_candidato": "Patrono prefere coral vivo e alternativas podem faltar.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:corais:1",
+            "nome": "Composição radial de mesa",
+            "catalogo_id": "catalogo:xciii:corais",
+            "comerciante_id": "pessoa:xciii:corais:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Meio e estabilidade não comprovados",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:corais:1:1",
+            "nome": "Mesa Radial dos Ramos Livres",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:corais:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Negociar com Ira e Sarel composição inerte de origem verificada."
+            },
+            {
+              "id": "alternativa:xciv:corais:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Usar desenho ou suporte independente compatível."
+            },
+            {
+              "id": "alternativa:xciv:corais:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Adiar peça física."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:corais:1",
+            "abertura": "Taren quer suporte radial de apresentação.",
+            "objetivo_verificavel": "Artistas aceitam meio e origem verificados, sem coral vivo.",
+            "resultado_parcial_candidato": "Composição aprovada, suporte pendente.",
+            "resultado_nao_resolvido_candidato": "Adiar peça física.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:corais:2",
+          "nome": "A moldura sem dono de mentira",
+          "categoria": "criacao",
+          "escopo": "individual",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:corais:1",
+          "necessidade_condicional": "Taren procura negociar reprodução de moldura própria.",
+          "obstaculo_candidato": "Intermediário quer crédito exclusivo e guarda sem autorização.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:corais:3",
+            "nome": "Reprodução de moldura aberta",
+            "catalogo_id": "catalogo:xciii:corais",
+            "comerciante_id": "pessoa:xciii:corais:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Autorização expressa de exibir e negociar novo exemplar",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:corais:2:1",
+            "nome": "Moldura da Água sem Reflexo",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:corais:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Ira sobre consignação delimitada, autoria e contrapartida."
+            },
+            {
+              "id": "alternativa:xciv:corais:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Expor reprodução autorizada diretamente ou retirar proposta."
+            },
+            {
+              "id": "alternativa:xciv:corais:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Obra permanece sob controle autorizado."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:corais:2",
+            "abertura": "Taren procura negociar reprodução de moldura própria.",
+            "objetivo_verificavel": "Autor aceita condições explícitas; eventual entrega só vale se ocorrer.",
+            "resultado_parcial_candidato": "Termos discutidos, consignação pendente.",
+            "resultado_nao_resolvido_candidato": "Obra permanece sob controle autorizado.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "continuidade": "comunidade:xciii:mascaras",
+      "referencia_interiores": "comunidade:xcii:mascaras",
+      "referencias_trocas": [
+        {
+          "id": "troca:lxxiv:mascaras:1",
+          "nome": "Agulha em consignação"
+        },
+        {
+          "id": "troca:lxxiv:mascaras:2",
+          "nome": "Marca de autoria negociada"
+        },
+        {
+          "id": "troca:lxxiv:mascaras:3",
+          "nome": "Encomenda com custo visível"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:mascaras:1",
+          "nome": "Mira Avesso-de-Linha",
+          "identidade": "Humana costureira subjugada (proposta)",
+          "maneirismo": "Dobra amostras para mostrar emendas.",
+          "objetivo": "Receber remuneração e crédito pelo trabalho.",
+          "contradicao": "Subestima censura.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:mascaras:1",
+          "nome": "Dessa Linha-de-Oferta",
+          "referencia": "comunidade:xciii:mascaras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:mascaras:1",
+          "nome": "Lena Avesso-de-Marco",
+          "referencia": "comunidade:xcii:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:mascaras:1",
+          "nome": "Um assento que paga as mãos",
+          "categoria": "trabalho",
+          "escopo": "coletivo",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:mascaras:1",
+          "necessidade_condicional": "Mira quer discriminar material e trabalho em encomenda da corte.",
+          "obstaculo_candidato": "Patrono oferece visibilidade em vez de contrapartida.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:mascaras:1",
+            "nome": "Revestimento ornamental de assento",
+            "catalogo_id": "catalogo:xciii:mascaras",
+            "comerciante_id": "pessoa:xciii:mascaras:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Não transferir mobiliário do solar nem confirmar cargo",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:mascaras:1:1",
+            "nome": "Cadeira das Três Reverências",
+            "acesso_original": "condicional",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:mascaras:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Dessa e Lena sobre proposta autorizada sem expor nomes protegidos."
+            },
+            {
+              "id": "alternativa:xciv:mascaras:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Propor desenho simplificado com remuneração ou recusar se houver liberdade."
+            },
+            {
+              "id": "alternativa:xciv:mascaras:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não atribuir dívida ou trabalho realizado."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:mascaras:1",
+            "abertura": "Mira quer discriminar material e trabalho em encomenda da corte.",
+            "objetivo_verificavel": "Condições aceitas livremente pelas trabalhadoras; execução verificada se iniciada.",
+            "resultado_parcial_candidato": "Proposta pronta, remuneração não acordada.",
+            "resultado_nao_resolvido_candidato": "Não atribuir dívida ou trabalho realizado.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:mascaras:2",
+          "nome": "O bastidor antes do baile",
+          "categoria": "reparo",
+          "escopo": "coletivo",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:mascaras:1",
+          "necessidade_condicional": "Se bastidor precisar de revisão, Mira pede avaliação.",
+          "obstaculo_candidato": "Fornecedor condiciona reparo a favor pessoal e prazo do patrono.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:mascaras:3",
+            "nome": "Reparo de bastidor têxtil",
+            "catalogo_id": "catalogo:xciii:mascaras",
+            "comerciante_id": "pessoa:xciii:mascaras:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Responsáveis autorizam acesso; sem promessa de funcionamento",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:mascaras:2:1",
+            "nome": "Bastidor das Costuras Visíveis",
+            "acesso_original": "trabalho",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:mascaras:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Solicitar avaliação e reparo autorizados sem favor compulsório."
+            },
+            {
+              "id": "alternativa:xciv:mascaras:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Adiar apresentação ou redistribuir trabalho consentido em meios avaliados."
+            },
+            {
+              "id": "alternativa:xciv:mascaras:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não operar peça não avaliada."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:mascaras:2",
+            "abertura": "Se bastidor precisar de revisão, Mira pede avaliação.",
+            "objetivo_verificavel": "Responsáveis confirmam reparo avaliado ou alternativa compatível.",
+            "resultado_parcial_candidato": "Avaliação feita, liberação pendente.",
+            "resultado_nao_resolvido_candidato": "Não operar peça não avaliada.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "Thargrid",
+      "povos_propostos": "Gigantes do fogo e anões metalúrgicos propostos, trabalhadores de outras linhagens",
+      "continuidade": "comunidade:xciii:forjas",
+      "referencia_interiores": "comunidade:xcii:forjas",
+      "referencias_trocas": [
+        {
+          "id": "troca:lxxiv:forjas:1",
+          "nome": "Encomenda em duas entregas"
+        },
+        {
+          "id": "troca:lxxiv:forjas:2",
+          "nome": "Troca da peça cansada"
+        },
+        {
+          "id": "troca:lxxiv:forjas:3",
+          "nome": "Crédito de bancada"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:forjas:1",
+          "nome": "Dagna Rebite-de-Giz",
+          "identidade": "Anã registradora de condições (proposta)",
+          "maneirismo": "Separa cartões por estado e dúvida.",
+          "objetivo": "Distinguir orçamento de aprovação.",
+          "contradicao": "Demora a encerrar avaliação inconclusiva.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:forjas:1",
+          "nome": "Kora Rebite-de-Feira",
+          "referencia": "comunidade:xciii:forjas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:forjas:1",
+          "nome": "Hedra Cinza-de-Banco",
+          "referencia": "comunidade:xcii:forjas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:forjas:1",
+          "nome": "O suporte que espera",
+          "categoria": "reparo",
+          "escopo": "coletivo",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:forjas:1",
+          "necessidade_condicional": "Se suporte de peça tiver condição indefinida, Dagna pede avaliação antes do uso.",
+          "obstaculo_candidato": "Mestre pressiona para aceitar orçamento como autorização operacional.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:forjas:2",
+            "nome": "Avaliação de suporte de peça",
+            "catalogo_id": "catalogo:xciii:forjas",
+            "comerciante_id": "pessoa:xciii:forjas:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Sem carga, operação ou segurança presumidas",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:forjas:1:2",
+            "nome": "Suporte da Peça Não Liberada",
+            "acesso_original": "trabalho",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:forjas:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Kora e profissional de competência verificada; manter pendência."
+            },
+            {
+              "id": "alternativa:xciv:forjas:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Replanejar sem suporte se alternativa validada."
+            },
+            {
+              "id": "alternativa:xciv:forjas:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não prosseguir com suporte sem validação."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:forjas:1",
+            "abertura": "Se suporte de peça tiver condição indefinida, Dagna pede avaliação antes do uso.",
+            "objetivo_verificavel": "Responsável competente registra decisão verificável.",
+            "resultado_parcial_candidato": "Avaliação solicitada, suporte pendente.",
+            "resultado_nao_resolvido_candidato": "Não prosseguir com suporte sem validação.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:forjas:2",
+          "nome": "O quadro que diz ainda não",
+          "categoria": "trabalho",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:forjas:1",
+          "necessidade_condicional": "Dagna quer distinguir avaliações pendentes e concluídas.",
+          "obstaculo_candidato": "Patrono pede aprovação pré-preenchida.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:forjas:1",
+            "nome": "Quadro de acompanhamento de avaliação",
+            "catalogo_id": "catalogo:xciii:forjas",
+            "comerciante_id": "pessoa:xciii:forjas:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Não atesta condição de componente",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:forjas:1:1",
+            "nome": "Quadro dos Ensaios Pendentes",
+            "acesso_original": "trabalho",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:forjas:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Encomendar quadro neutro com Kora e Hedra, definir estados sem certificação."
+            },
+            {
+              "id": "alternativa:xciv:forjas:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Usar registro acordado em suporte disponível autorizado."
+            },
+            {
+              "id": "alternativa:xciv:forjas:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Manter registros anteriores sem alterar condição."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:forjas:2",
+            "abertura": "Dagna quer distinguir avaliações pendentes e concluídas.",
+            "objetivo_verificavel": "Equipe distingue estado de evidência; quadro não aprova componentes.",
+            "resultado_parcial_candidato": "Modelo de estados aceito, suporte pendente.",
+            "resultado_nao_resolvido_candidato": "Manter registros anteriores sem alterar condição.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "continuidade": "comunidade:xciii:panela",
+      "referencia_interiores": "comunidade:xcii:panela",
+      "referencias_trocas": [
+        {
+          "id": "troca:lxxiv:panela:1",
+          "nome": "Utensílio em circulação"
+        },
+        {
+          "id": "troca:lxxiv:panela:2",
+          "nome": "Agradecimento não contabilizado"
+        },
+        {
+          "id": "troca:lxxiv:panela:3",
+          "nome": "Reserva para conserto"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:panela:1",
+          "nome": "Bela Tacho-de-Colher",
+          "identidade": "Hobbit anfitriã (proposta)",
+          "maneirismo": "Testa propostas com causos.",
+          "objetivo": "Acolher sem exaurir trabalhadores.",
+          "contradicao": "Oferece ajuda antes de conferir recursos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:panela:1",
+          "nome": "Pim Tacho-de-Feira",
+          "referencia": "comunidade:xciii:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:panela:1",
+          "nome": "Nira Tacho-de-Banco",
+          "referencia": "comunidade:xcii:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:panela:1",
+          "nome": "O banco para uma visita diferente",
+          "categoria": "cuidado",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:panela:1",
+          "necessidade_condicional": "Bela quer avaliar apoio para visitantes com necessidades distintas.",
+          "obstaculo_candidato": "Capacidade e necessidades individuais desconhecidas.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:panela:1",
+            "nome": "Banco arredondado sob medida",
+            "catalogo_id": "catalogo:xciii:panela",
+            "comerciante_id": "pessoa:xciii:panela:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Não vender banco de uso comum nem prometer resistência",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:panela:1:1",
+            "nome": "Banco das Histórias de Chegada",
+            "acesso_original": "comum",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:panela:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Pim e Nira sobre modelo sob medida e avaliar adequação."
+            },
+            {
+              "id": "alternativa:xciv:panela:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Escolher apoio avaliado ou encontro sem assento conforme preferência."
+            },
+            {
+              "id": "alternativa:xciv:panela:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não prometer acomodação inadequada."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:panela:1",
+            "abertura": "Bela quer avaliar apoio para visitantes com necessidades distintas.",
+            "objetivo_verificavel": "Visitantes e anfitriões aceitam solução compatível verificada.",
+            "resultado_parcial_candidato": "Necessidades conhecidas, peça pendente.",
+            "resultado_nao_resolvido_candidato": "Não prometer acomodação inadequada.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:panela:2",
+          "nome": "A tigela que voltou rachada",
+          "categoria": "reparo",
+          "escopo": "individual",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:panela:1",
+          "necessidade_condicional": "Se utensílio apresentar dano, Bela deseja alternativa adequada ao uso.",
+          "obstaculo_candidato": "Escambo envolve recipiente de condição desconhecida.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:panela:2",
+            "nome": "Tigela de motivo de colher",
+            "catalogo_id": "catalogo:xciii:panela",
+            "comerciante_id": "pessoa:xciii:panela:1",
+            "aderencia_editorial": "parcial",
+            "condicao_herdada": "Uso alimentar depende de avaliação",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:panela:2:1",
+            "nome": "Tigela das Porções Inventadas",
+            "acesso_original": "trabalho",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:panela:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Avaliar recipiente oferecido e consultar Pim sobre troca voluntária."
+            },
+            {
+              "id": "alternativa:xciv:panela:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Buscar recipiente autorizado e avaliado ou suspender uso alimentar."
+            },
+            {
+              "id": "alternativa:xciv:panela:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não usar recipiente duvidoso para alimento."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:panela:2",
+            "abertura": "Se utensílio apresentar dano, Bela deseja alternativa adequada ao uso.",
+            "objetivo_verificavel": "Objeto compatível disponibilizado por acordo e avaliação.",
+            "resultado_parcial_candidato": "Alternativa identificada, uso não validado.",
+            "resultado_nao_resolvido_candidato": "Não usar recipiente duvidoso para alimento.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "continuidade": "comunidade:xciii:porto",
+      "referencia_interiores": "comunidade:xcii:porto",
+      "referencias_trocas": [
+        {
+          "id": "troca:lxxiv:porto:1",
+          "nome": "Fibra por reparo de vela"
+        },
+        {
+          "id": "troca:lxxiv:porto:2",
+          "nome": "Pouso sem penhor"
+        },
+        {
+          "id": "troca:lxxiv:porto:3",
+          "nome": "Achado sob guarda"
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:porto:1",
+          "nome": "Tera Casco-de-Acordo",
+          "identidade": "Tortle avaliadora de relatos (proposta)",
+          "maneirismo": "Distingue desenho de mapa.",
+          "objetivo": "Negociar sem histórias falsas de origem.",
+          "contradicao": "Acredita em narradores eloquentes.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:porto:1",
+          "nome": "Zaro Vela-de-Oferta",
+          "referencia": "comunidade:xciii:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:porto:1",
+          "nome": "Naro Casco-de-Tábua",
+          "referencia": "comunidade:xcii:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:porto:1",
+          "nome": "A balança de duas versões",
+          "categoria": "trabalho",
+          "escopo": "coletivo",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:porto:1",
+          "necessidade_condicional": "Tera quer distinguir medidas alegadas das verificadas.",
+          "obstaculo_candidato": "Vendedor apresenta consulta como certificado de calibração.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:porto:2",
+            "nome": "Consulta sobre instrumento de comparação",
+            "catalogo_id": "catalogo:xciii:porto",
+            "comerciante_id": "pessoa:xciii:porto:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Balança não calibrada; nenhuma medida validada",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:porto:2:1",
+            "nome": "Balança das Ofertas Desenhadas",
+            "acesso_original": "trabalho",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:porto:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Solicitar avaliação delimitada a Zaro com responsável competente."
+            },
+            {
+              "id": "alternativa:xciv:porto:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Suspender troca dependente da medida ou usar meio avaliado."
+            },
+            {
+              "id": "alternativa:xciv:porto:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não concluir troca dependente da medida."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:porto:1",
+            "abertura": "Tera quer distinguir medidas alegadas das verificadas.",
+            "objetivo_verificavel": "Método e medida verificados ou negociação independe deles.",
+            "resultado_parcial_candidato": "Consulta feita, medida não validada.",
+            "resultado_nao_resolvido_candidato": "Não concluir troca dependente da medida.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:porto:2",
+          "nome": "A vela de origem incerta",
+          "categoria": "organizacao",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:porto:1",
+          "necessidade_condicional": "Tera propõe suporte para distinguir alegação de evidência de origem.",
+          "obstaculo_candidato": "Intermediário inventa naufrágio para valorizar objeto.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:porto:3",
+            "nome": "Placa de origem declarada",
+            "catalogo_id": "catalogo:xciii:porto",
+            "comerciante_id": "pessoa:xciii:porto:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Distinguir alegação e evidência; nenhuma licença implícita",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:porto:2:2",
+            "nome": "Tabuleta da Origem em Aberto",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:porto:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Zaro sobre placa e autorização; registrar dúvida."
+            },
+            {
+              "id": "alternativa:xciv:porto:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Usar registro acordado sem comprar placa."
+            },
+            {
+              "id": "alternativa:xciv:porto:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Manter origem indefinida."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:porto:2",
+            "abertura": "Tera propõe suporte para distinguir alegação de evidência de origem.",
+            "objetivo_verificavel": "Declaração distingue alegação, evidência e lacuna, sem revelar rota.",
+            "resultado_parcial_candidato": "Ficha pronta, origem não comprovada.",
+            "resultado_nao_resolvido_candidato": "Manter origem indefinida.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "continuidade": "comunidade:xciii:pupilas",
+      "referencia_interiores": "comunidade:xcii:pupilas",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:pupilas:1",
+          "nome": "Skrik Olho-de-Esboço",
+          "identidade": "Kuo-Toa artista (proposta)",
+          "maneirismo": "Desenha pupilas de lado.",
+          "objetivo": "Criar fábula sem transformar riso em blasfêmia.",
+          "contradicao": "Discute críticas por muito tempo.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:pupilas:1",
+          "nome": "Grol Olho-de-Oferta",
+          "referencia": "comunidade:xciii:pupilas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:pupilas:1",
+          "nome": "Krek Olho-de-Molde",
+          "referencia": "comunidade:xcii:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:pupilas:1",
+          "nome": "Uma mesa sem lado certo",
+          "categoria": "organizacao",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:pupilas:1",
+          "necessidade_condicional": "Skrik propõe encontro sem atribuir fé aos lugares.",
+          "obstaculo_candidato": "Facção quer que assento seja confissão.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:pupilas:1",
+            "nome": "Mesa de pupilas divergentes",
+            "catalogo_id": "catalogo:xciii:pupilas",
+            "comerciante_id": "pessoa:xciii:pupilas:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Compatibilidade de meio ainda não avaliada",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:pupilas:1:1",
+            "nome": "Mesa das Pupilas Divergentes",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:pupilas:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Grol e Krek sobre disposição e meio compatível."
+            },
+            {
+              "id": "alternativa:xciv:pupilas:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Escolher disposição sem comprar móvel."
+            },
+            {
+              "id": "alternativa:xciv:pupilas:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Encontro em outro formato voluntário."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:pupilas:1",
+            "abertura": "Skrik propõe encontro sem atribuir fé aos lugares.",
+            "objetivo_verificavel": "Participantes aceitam meio avaliado, posição não implica fé.",
+            "resultado_parcial_candidato": "Diagrama acordado, meio pendente.",
+            "resultado_nao_resolvido_candidato": "Encontro em outro formato voluntário.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:pupilas:2",
+          "nome": "O chapéu que não responde",
+          "categoria": "criacao",
+          "escopo": "individual",
+          "prioridade_editorial": "recreativa",
+          "solicitante_candidato": "pessoa:xciv:pupilas:1",
+          "necessidade_condicional": "Skrik quer vaso cômico para acompanhar fábula.",
+          "obstaculo_candidato": "Comprador deseja versão que alegadamente responda perguntas.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:pupilas:3",
+            "nome": "Vaso de chapéu estilizado",
+            "catalogo_id": "catalogo:xciii:pupilas",
+            "comerciante_id": "pessoa:xciii:pupilas:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Decorativo, sem vedação ou resposta sobrenatural garantida",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:pupilas:2:2",
+            "nome": "Vaso do Chapéu Silencioso",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:pupilas:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Grol sobre reprodução sem promessa de milagre ou vedação."
+            },
+            {
+              "id": "alternativa:xciv:pupilas:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Apresentar desenho ou contar fábula sem objeto."
+            },
+            {
+              "id": "alternativa:xciv:pupilas:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Contar fábula sem vaso."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:pupilas:2",
+            "abertura": "Skrik quer vaso cômico para acompanhar fábula.",
+            "objetivo_verificavel": "Autor aceita representação cômica sem efeito sobrenatural confirmado.",
+            "resultado_parcial_candidato": "Desenho aceito, suporte pendente.",
+            "resultado_nao_resolvido_candidato": "Contar fábula sem vaso.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "Garganta",
+      "povos_propostos": "Gnomos arqueólogos, humanos copistas e guardiões espirituais propostos",
+      "continuidade": "comunidade:xciii:rasuras",
+      "referencia_interiores": "comunidade:xcii:rasuras",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:rasuras:1",
+          "nome": "Nima Margem-de-Giz",
+          "identidade": "Gnoma copista (proposta)",
+          "maneirismo": "Circula lacunas antes de escrever.",
+          "objetivo": "Comparar versões sem apagar dúvida.",
+          "contradicao": "Revisa demais até ficção.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:rasuras:1",
+          "nome": "Teri Margem-de-Feira",
+          "referencia": "comunidade:xciii:rasuras",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:rasuras:1",
+          "nome": "Ira Margem-de-Estojo",
+          "referencia": "comunidade:xcii:rasuras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:rasuras:1",
+          "nome": "A palavra entre duas margens",
+          "categoria": "organizacao",
+          "escopo": "coletivo",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:rasuras:1",
+          "necessidade_condicional": "Nima quer comparar duas versões autorizadas de texto.",
+          "obstaculo_candidato": "Patrono exige completar lacuna como fato e incluir registros reservados.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:rasuras:2",
+            "nome": "Comparação de versões autorizadas",
+            "catalogo_id": "catalogo:xciii:rasuras",
+            "comerciante_id": "pessoa:xciii:rasuras:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Não incluir cópia, publicação ou acesso a registros reservados",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:rasuras:2:1",
+            "nome": "Prancheta das Versões Marcadas",
+            "acesso_original": "trabalho",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:rasuras:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Solicitar comparação delimitada a Teri, verificar autorizações e rotular hipótese."
+            },
+            {
+              "id": "alternativa:xciv:rasuras:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Comparar apenas trechos autorizados sem contratar serviço."
+            },
+            {
+              "id": "alternativa:xciv:rasuras:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Manter questão aberta."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:rasuras:1",
+            "abertura": "Nima quer comparar duas versões autorizadas de texto.",
+            "objetivo_verificavel": "Comparação distingue versões, hipóteses e lacunas sem divulgar fonte privada.",
+            "resultado_parcial_candidato": "Uma versão analisada, outra sem autorização.",
+            "resultado_nao_resolvido_candidato": "Manter questão aberta.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:rasuras:2",
+          "nome": "Um atril para outra leitura",
+          "categoria": "cuidado",
+          "escopo": "individual",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:rasuras:1",
+          "necessidade_condicional": "Nima deseja apoio para outro meio de leitura.",
+          "obstaculo_candidato": "Modelo anterior pode ser incompatível.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:rasuras:1",
+            "nome": "Atril de bordas desiguais",
+            "catalogo_id": "catalogo:xciii:rasuras",
+            "comerciante_id": "pessoa:xciii:rasuras:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Adequar suporte ao meio expressivo escolhido",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:rasuras:1:1",
+            "nome": "Atril da Terceira Mão",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:rasuras:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Teri e Ira sobre atril e meio escolhido."
+            },
+            {
+              "id": "alternativa:xciv:rasuras:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Usar apoio autorizado existente ou apresentação independente."
+            },
+            {
+              "id": "alternativa:xciv:rasuras:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não impor atril convencional."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:rasuras:2",
+            "abertura": "Nima deseja apoio para outro meio de leitura.",
+            "objetivo_verificavel": "Leitor confirma meio compatível avaliado.",
+            "resultado_parcial_candidato": "Meio escolhido, suporte pendente.",
+            "resultado_nao_resolvido_candidato": "Não impor atril convencional.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xciv:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "continuidade": "comunidade:xciii:favor",
+      "referencia_interiores": "comunidade:xcii:favor",
+      "referencias_trocas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xciv:favor:1",
+          "nome": "Elar Broche-de-Giz",
+          "identidade": "Shadow fey requerente (proposta)",
+          "maneirismo": "Propõe sem reverência automática.",
+          "objetivo": "Negociar sem transformar pedido em obrigação.",
+          "contradicao": "Ainda valoriza aparato.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xciii:favor:1",
+          "nome": "Vela Broche-de-Oferta",
+          "referencia": "comunidade:xciii:favor",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:xcii:favor:1",
+          "nome": "Erya Broche-de-Tampo",
+          "referencia": "comunidade:xcii:favor",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "demandas": [
+        {
+          "id": "demanda:xciv:favor:1",
+          "nome": "Dois bancos para uma conversa",
+          "categoria": "cuidado",
+          "escopo": "coletivo",
+          "prioridade_editorial": "programavel",
+          "solicitante_candidato": "pessoa:xciv:favor:1",
+          "necessidade_condicional": "Elar quer opções de assento sem hierarquia obrigatória.",
+          "obstaculo_candidato": "Patrono reserva apoio adequado a aliados.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:favor:1",
+            "nome": "Assento de acabamento equivalente",
+            "catalogo_id": "catalogo:xciii:favor",
+            "comerciante_id": "pessoa:xciii:favor:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Novo desenho sem posição hierárquica obrigatória",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:favor:1:1",
+            "nome": "Banco da Espera Desigual",
+            "acesso_original": "condicional",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:favor:1:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Vela e Erya sobre acabamento equivalente e necessidades."
+            },
+            {
+              "id": "alternativa:xciv:favor:1:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Redefinir conversa em meio compatível sem compra."
+            },
+            {
+              "id": "alternativa:xciv:favor:1:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Encontro pode ser recusado."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:favor:1",
+            "abertura": "Elar quer opções de assento sem hierarquia obrigatória.",
+            "objetivo_verificavel": "Condições aceitas e adequação verificada sem cargo inferido.",
+            "resultado_parcial_candidato": "Desenho acordado, acesso pendente.",
+            "resultado_nao_resolvido_candidato": "Encontro pode ser recusado.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "demanda:xciv:favor:2",
+          "nome": "A proposta que pode ser recusada",
+          "categoria": "organizacao",
+          "escopo": "individual",
+          "prioridade_editorial": "prioritaria",
+          "solicitante_candidato": "pessoa:xciv:favor:1",
+          "necessidade_condicional": "Elar quer comparar encomenda sem aceitar favor automático.",
+          "obstaculo_candidato": "Intermediário interpreta interesse como obrigação.",
+          "oferta_relacionada": {
+            "id": "oferta:xciii:favor:3",
+            "nome": "Consulta de mesa de propostas",
+            "catalogo_id": "catalogo:xciii:favor",
+            "comerciante_id": "pessoa:xciii:favor:1",
+            "aderencia_editorial": "direta",
+            "condicao_herdada": "Nenhuma marca de interesse gera obrigação",
+            "disponibilidade_confirmada": false
+          },
+          "modelo_referencia": {
+            "id": "objeto:xcii:favor:2:1",
+            "nome": "Mesa do Acordo Recusável",
+            "acesso_original": "consentido",
+            "exemplar_transferido": false
+          },
+          "alternativas": [
+            {
+              "id": "alternativa:xciv:favor:2:1",
+              "tipo": "consulta_comercial",
+              "acao": "Consultar Vela e delimitar proposta, aceitação e recusa."
+            },
+            {
+              "id": "alternativa:xciv:favor:2:2",
+              "tipo": "substituicao_ou_solucao_sem_nova_compra",
+              "acao": "Conversar sem contratar serviço ou formalizar promessa."
+            },
+            {
+              "id": "alternativa:xciv:favor:2:3",
+              "tipo": "adiamento_ou_recusa",
+              "acao": "Não criar dívida ou transferência."
+            }
+          ],
+          "missao": {
+            "id": "missao:xciv:favor:2",
+            "abertura": "Elar quer comparar encomenda sem aceitar favor automático.",
+            "objetivo_verificavel": "Requerente compreende alternativas e escolhe livremente.",
+            "resultado_parcial_candidato": "Proposta esclarecida, sem acordo.",
+            "resultado_nao_resolvido_candidato": "Não criar dívida ou transferência.",
+            "criterios_de_ativacao": [
+              "Confirmar condição na cena.",
+              "Obter desejo de ajuda e autorização de intervenção.",
+              "Verificar meio, oferta e recursos antes de prometer entrega."
+            ],
+            "estado": "proposta_nao_ativada",
+            "ocorreu": false,
+            "resultado": null,
+            "recompensa": null,
+            "efeito_mecanico": null
+          },
+          "necessidade_confirmada": false,
+          "escassez_confirmada": false,
+          "pedido_emitido": false,
+          "oferta_aceita": false,
+          "encomenda_confirmada": false,
+          "entrega_confirmada": false,
+          "quantidade": null,
+          "preco": null,
+          "moeda": null,
+          "prazo": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "coordenadas": null,
+      "localizacao": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:xciv:1",
+      "regra": "Distinguir necessidade candidata, demanda expressa, pedido aceito e entrega verificada."
+    },
+    {
+      "id": "principio:xciv:2",
+      "regra": "Necessidade não equivale a capacidade de pagamento."
+    },
+    {
+      "id": "principio:xciv:3",
+      "regra": "Consulta não é contrato, dívida, reserva ou compra."
+    },
+    {
+      "id": "principio:xciv:4",
+      "regra": "Oferta relacionada não assegura solução ou disponibilidade."
+    },
+    {
+      "id": "principio:xciv:5",
+      "regra": "Aderência parcial exige avaliar a lacuna entre oferta e necessidade."
+    },
+    {
+      "id": "principio:xciv:6",
+      "regra": "Considerar reparo, substituição, compartilhamento consentido e adiamento."
+    },
+    {
+      "id": "principio:xciv:7",
+      "regra": "Não obrigar venda de pertences, revelação de segredos ou favores."
+    },
+    {
+      "id": "principio:xciv:8",
+      "regra": "Prioridade editorial não estabelece emergência ou prazo."
+    },
+    {
+      "id": "principio:xciv:9",
+      "regra": "Não presumir escassez, quantidades, preços, moeda, rota ou equivalência."
+    },
+    {
+      "id": "principio:xciv:10",
+      "regra": "Não validar segurança, iluminação, ergonomia ou funcionamento por diálogo."
+    },
+    {
+      "id": "principio:xciv:11",
+      "regra": "Admitir resolução parcial, recusa e demanda aberta."
+    },
+    {
+      "id": "principio:xciv:12",
+      "regra": "Registrar resultados só quando ocorrerem em campanha; não exportar recompensas ou efeitos automaticamente."
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum tribunal ou lei de sucessão unificada para toda a Carcaça.",
+    "Nenhum parentesco biológico entre novos personagens e retomados foi homologado.",
+    "Não presumir criança órfã ou desaparecimento de parentes.",
+    "Não definir idade de maturidade, calendário escolar, regime de guarda ou herança obrigatória por espécie.",
+    "Direito de uso, propriedade e contribuição de trabalho são reivindicações diferentes, não resultados prévios.",
+    "Nenhuma área, produção, rota, conexão física, fonte hídrica, população ou titularidade de terra comprovada.",
+    "A Casa dos Dois Sobrenomes é proposta XLIX e LIV, não cidade consolidada.",
+    "O Refúgio de Garganta não é dependência do templo corrompido.",
+    "Os pactos feéricos podem importar, mas não receberam nova força mágica aqui.",
+    "Não obrigar jovens a servir como pagamento por atos ancestrais.",
+    "Conflitos não ocorreram e desfechos permanecem abertos.",
+    "Não revelar cosmologia primordial ou segredos das campanhas.",
+    "A existência canônica de galerias, cidades e clãs anões não comprova qualquer infraestrutura particular aqui descrita.",
+    "Gigantes de pedra canônicos e elementais minerais propostos não são equivalentes.",
+    "Necessidades biológicas de elementais minerais ainda não são conhecidas; necessidades de visitantes orgânicos não são assumidas como iguais.",
+    "Não presumir que fonte de água é potável, que cavidade tem ventilação adequada ou que um fungo é comestível.",
+    "Nenhum cômodo candidato representa bairro novo ou coordenada no atlas.",
+    "Nenhum número de moradores, consumo, taxa de ar, incidência de doenças ou ciclo de vida foi inventado.",
+    "Trabalho de cuidado não implica submissão a clã, gênero, espécie ou juramento; papéis sociais são passíveis de disputa.",
+    "Nenhuma visita entre comunidades, transporte, passagem ou evento ocorreu.",
+    "Não revelar a história de Kindau ou os segredos de Gualápolis, Jorou, Ulorian e a Lança.",
+    "Grafos de cinco zonas são módulos conceituais para futuros mapas, não plantas dimensionadas, entradas reais ou instruções construtivas.",
+    "Não estabelecer estruturas subaquáticas habitáveis, escavações, fundações, isolamento, saneamento, ventilação ou instalações operacionais.",
+    "Nenhum acesso, propriedade, material, capacidade, construção, manutenção, evento ou asset confirmado.",
+    "Os 64 conceitos são modelos de objetos, não exemplares fabricados ou presentes. As 32 composições referem-se a módulos de arquitetura ainda candidatos.",
+    "Não preencher recipientes, armários, caixas ou registros com recursos, segredos, alimentos ou informações sem autorização específica.",
+    "Não validar mecanismos, ergonomia, segurança, proteção, fontes de iluminação, pressão ou uso subaquático.",
+    "Nenhuma transferência de propriedade, ação, venda, furto, fabricação, instalação ou acesso ocorreu.",
+    "Catálogos e vendedores são propostas; não estabelecem lojas, corporações, licenças, estoques, transações ou comércio existente.",
+    "Os objetos de XCII são referências de modelo: nenhum exemplar privado, comum, reservado ou de trabalho é transferido.",
+    "Contrapartidas são hipóteses negociáveis sem quantidade, preço, equivalência, moeda, prazo, taxa, margem ou capacidade de pagamento estabelecidos.",
+    "Não inferir disponibilidade de matéria-prima, capacidade de produção, mercado, circulação, entrega, segurança ou validade jurídica.",
+    "Demandas são condições de cena, não necessidades atuais comprovadas, escassez ou pedidos emitidos.",
+    "Prioridade editorial não afirma emergência clínica, risco técnico comprovado ou prazo.",
+    "Critérios de resolução são objetivos em jogo; resultados parciais e não resolvidos são possibilidades.",
+    "Sem preço, estoque, rota, recompensa, recursos, transação ou efeito mecânico estabelecidos."
+  ],
+  "proximo_recorte_sugerido": "Ciclo XCV sugerido: O que o povo transforma — cadeias produtivas e de reparo, matérias-primas candidatas, ferramentas, saberes, etapas de trabalho e gargalos; conectar necessidades de XCIV às ofertas de XCIII sem estabelecer reservas, rendimentos, capacidade, instalações ou produção real."
+}
