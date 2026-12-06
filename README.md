@@ -176,6 +176,10 @@ O [circuito experimental de disputas](docs/O_QUE_O_POVO_DISPUTA_CICLO89.md) reú
 
 O [catálogo de vestuário e direção visual](docs/O_QUE_O_POVO_VESTE_CICLO90.md) aprofunda **16 comunidades**, com **48 trajes e adornos candidatos, 16 paletas, 16 novos artesãos, 32 retomados e 48 ganchos**. [Dados estruturados](data/propostas/o-que-o-povo-veste-ciclo90.json). Sem homologar fabricação, anatomia, proteção, efeitos, vestimentas oficiais ou assets.
 
+## Ciclo XCI — O que o povo constrói
+
+O [catálogo de arquitetura conceitual](docs/O_QUE_O_POVO_CONSTROI_CICLO91.md) reúne **32 espaços e plantas funcionais, 160 zonas, 130 adjacências, 16 comunidades, 16 novos projetistas e 19 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-constroi-ciclo91.json). Grafos conectados e verificados, sem confirmar edifícios, localização, acesso físico, engenharia, segurança ou assets.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

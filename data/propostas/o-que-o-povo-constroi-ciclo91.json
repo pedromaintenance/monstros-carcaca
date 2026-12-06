@@ -1,0 +1,4494 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo91:o-que-o-povo-constroi",
+  "titulo": "Ciclo XCI — O que o povo constrói",
+  "data_registro": "2026-12-06",
+  "estado": "proposta_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "criterio": "Arquitetura conceitual com cinco zonas, adjacências, silhuetas, relações de uso, necessidades e conflitos; não cartografia nem engenharia.",
+  "fontes": [
+    "data/propostas/o-que-o-povo-veste-ciclo90.json",
+    "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json",
+    "data/propostas/o-que-o-povo-le-ciclo87.json",
+    "data/propostas/direito-de-ter-um-lar-pertencimento-ciclo67.json",
+    "data/propostas/vida-domestica-cavernas-thargrid-ciclo64.json"
+  ],
+  "totais": {
+    "comunidades_aprofundadas": 16,
+    "espacos_candidatos": 32,
+    "plantas_conceituais": 32,
+    "zonas": 160,
+    "adjacencias": 130,
+    "categorias": 10,
+    "personagens_ineditos": 16,
+    "personagens_retornados": 19,
+    "referencias_domesticas": 3,
+    "cenas_nao_ocorridas": 32,
+    "alternativas_de_acao": 96,
+    "grafos_verificados": 32,
+    "edificios_confirmados": 0,
+    "assets_produzidos": 0
+  },
+  "categorias": [
+    {
+      "id": "moradia",
+      "descricao": "Habitação candidata"
+    },
+    {
+      "id": "oficina",
+      "descricao": "Produção e reparo"
+    },
+    {
+      "id": "mercado",
+      "descricao": "Troca e negociação"
+    },
+    {
+      "id": "comunitario",
+      "descricao": "Convivência"
+    },
+    {
+      "id": "cultural",
+      "descricao": "Exposição e aprendizagem"
+    },
+    {
+      "id": "religioso",
+      "descricao": "Devoção possível"
+    },
+    {
+      "id": "hospitalidade",
+      "descricao": "Recepção e repouso"
+    },
+    {
+      "id": "prestigio",
+      "descricao": "Representação de poder"
+    },
+    {
+      "id": "administrativo",
+      "descricao": "Discussão sem competência jurídica confirmada"
+    },
+    {
+      "id": "arquivo",
+      "descricao": "Consulta e guarda de registros"
+    }
+  ],
+  "contagem_por_categoria": {
+    "moradia": 8,
+    "oficina": 5,
+    "mercado": 2,
+    "comunitario": 3,
+    "cultural": 3,
+    "religioso": 3,
+    "hospitalidade": 3,
+    "prestigio": 2,
+    "administrativo": 1,
+    "arquivo": 2
+  },
+  "comunidades": [
+    {
+      "id": "comunidade:xci:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "Garganta",
+      "povos_propostos": "Goblins fundidores, gnomos das rochas e aves mecânicas não sencientes propostas",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:corujas",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:corujas:1",
+          "nome": "Nara Bico-de-Esquadro",
+          "identidade": "Gnoma das rochas, desenhista de oficinas (proposta)",
+          "maneirismo": "Desenha fachadas de perfil.",
+          "objetivo": "Separar exposição e fabricação.",
+          "contradicao": "Exagera ornamentos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:corujas:1",
+          "nome": "Liri Bico-de-Bainha",
+          "referencia": "comunidade:xc:corujas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:corujas:1",
+          "nome": "Oficina das Asas de Bronze",
+          "categoria": "oficina",
+          "referencia_anterior": {
+            "id": "traje:xc:corujas:1",
+            "nome": "Avental dos Rebites Oblíquos",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:corujas:1",
+          "silhueta_editorial": "Beirais curvos, entrada em bico e placas oblíquas.",
+          "materiais_candidatos": "Pedra, madeira e placas metálicas candidatas.",
+          "paleta_editorial": [
+            "#342D29",
+            "#B68B4E",
+            "#77928B"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:corujas:1:1",
+                "codigo": 1,
+                "nome": "Entrada",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corujas:1:2",
+                "codigo": 2,
+                "nome": "Montagem",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corujas:1:3",
+                "codigo": 3,
+                "nome": "Mesa de desenho",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corujas:1:4",
+                "codigo": 4,
+                "nome": "Guarda de peças",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corujas:1:5",
+                "codigo": 5,
+                "nome": "Pátio de avaliação",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:corujas:1:1",
+                "para": "zona:xci:corujas:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corujas:1:3",
+                "para": "zona:xci:corujas:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corujas:1:2",
+                "para": "zona:xci:corujas:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corujas:1:3",
+                "para": "zona:xci:corujas:1:5",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corujas:1:2",
+                "para": "zona:xci:corujas:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Visita pela mesa de desenho; montagem por acordo.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:corujas:1",
+            "situacao": "Encomenda luxuosa ocupa bancada de reparos.",
+            "elemento_descobrivel_condicional": "Dois desenhos reservam o mesmo banco para usos incompatíveis.",
+            "alternativas": [
+              "Renegociar prioridade",
+              "Dividir horários",
+              "Adiar encomenda"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:corujas:2",
+          "nome": "Casa das Corujas de Janela Torta",
+          "categoria": "moradia",
+          "referencia_anterior": {
+            "id": "traje:xc:corujas:2",
+            "nome": "Colete do Bico Redondo",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:corujas:1",
+          "silhueta_editorial": "Telhado em dois planos, nichos circulares e pálpebras decorativas.",
+          "materiais_candidatos": "Madeira e argila candidatas.",
+          "paleta_editorial": [
+            "#342D29",
+            "#B68B4E",
+            "#77928B"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:corujas:2:1",
+                "codigo": 1,
+                "nome": "Soleira",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corujas:2:2",
+                "codigo": 2,
+                "nome": "Sala comum",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corujas:2:3",
+                "codigo": 3,
+                "nome": "Quarto reservado",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corujas:2:4",
+                "codigo": 4,
+                "nome": "Leitura",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corujas:2:5",
+                "codigo": 5,
+                "nome": "Guarda doméstica",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:corujas:2:1",
+                "para": "zona:xci:corujas:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corujas:2:2",
+                "para": "zona:xci:corujas:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corujas:2:2",
+                "para": "zona:xci:corujas:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corujas:2:2",
+                "para": "zona:xci:corujas:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Quarto e guarda privados.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:corujas:2",
+            "situacao": "Colecionador exige demonstração de autômato que só existe como motivo.",
+            "elemento_descobrivel_condicional": "Janela desenhada com olhos assimétricos.",
+            "alternativas": [
+              "Explicar o ornamento",
+              "Propor maquete inerte",
+              "Recusar demonstração"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "Rio Ancestral",
+      "povos_propostos": "Goblins horticultores, humanos e parentes de fugitivos",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:toldas",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:toldas:1",
+          "nome": "Tero Retalho-de-Viga",
+          "identidade": "Humano, projetista de coberturas (proposta)",
+          "maneirismo": "Compara peças pela possibilidade de troca.",
+          "objetivo": "Criar abrigos reparáveis.",
+          "contradicao": "Subestima a falta de tecidos.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:toldas:1",
+          "nome": "Mara Retalho-de-Sol",
+          "referencia": "comunidade:xc:toldas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:toldas:1",
+          "nome": "Pátio das Toldas Sobrepostas",
+          "categoria": "comunitario",
+          "referencia_anterior": {
+            "id": "traje:xc:toldas:3",
+            "nome": "Capa da Tolda de Duas Faces",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:toldas:1",
+          "silhueta_editorial": "Faixas de cobertura de alturas distintas e emendas ocres.",
+          "materiais_candidatos": "Tecido e suportes não dimensionados.",
+          "paleta_editorial": [
+            "#5D5841",
+            "#BA784F",
+            "#E2CB9A"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:toldas:1:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:toldas:1:2",
+                "codigo": 2,
+                "nome": "Encontro",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:toldas:1:3",
+                "codigo": 3,
+                "nome": "Mesa de partilha",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:toldas:1:4",
+                "codigo": 4,
+                "nome": "Guarda reservada",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:toldas:1:5",
+                "codigo": 5,
+                "nome": "Recanto de reparo",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:toldas:1:1",
+                "para": "zona:xci:toldas:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:toldas:1:2",
+                "para": "zona:xci:toldas:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:toldas:1:3",
+                "para": "zona:xci:toldas:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:toldas:1:2",
+                "para": "zona:xci:toldas:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Convite coletivo, sem divulgar famílias.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:toldas:1",
+            "situacao": "Comprador reivindica exclusividade sobre a partilha.",
+            "elemento_descobrivel_condicional": "Dois modelos reservam a mesma área gráfica para usos distintos.",
+            "alternativas": [
+              "Defender uso comum",
+              "Separar área de troca",
+              "Recusar exclusividade"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:toldas:2",
+          "nome": "Morada da Costura Horizontal",
+          "categoria": "moradia",
+          "referencia_anterior": {
+            "id": "traje:xc:toldas:1",
+            "nome": "Casaco das Margens Costuradas",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:toldas:1",
+          "silhueta_editorial": "Volumes térreos justapostos e painéis de cores descontínuas.",
+          "materiais_candidatos": "Madeira, terra e tecido candidatos.",
+          "paleta_editorial": [
+            "#5D5841",
+            "#BA784F",
+            "#E2CB9A"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:toldas:2:1",
+                "codigo": 1,
+                "nome": "Soleira",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:toldas:2:2",
+                "codigo": 2,
+                "nome": "Convivência",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:toldas:2:3",
+                "codigo": 3,
+                "nome": "Repouso",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:toldas:2:4",
+                "codigo": 4,
+                "nome": "Guarda pessoal",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:toldas:2:5",
+                "codigo": 5,
+                "nome": "Reparo",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:toldas:2:1",
+                "para": "zona:xci:toldas:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:toldas:2:2",
+                "para": "zona:xci:toldas:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:toldas:2:3",
+                "para": "zona:xci:toldas:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:toldas:2:2",
+                "para": "zona:xci:toldas:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Privacidade definida pelos ocupantes.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:toldas:2",
+            "situacao": "Anfitrião exige controlar pertences.",
+            "elemento_descobrivel_condicional": "Painéis móveis na maquete permitem diferentes limites.",
+            "alternativas": [
+              "Consultar moradores",
+              "Separar guardas",
+              "Rejeitar condição"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "Foz",
+      "povos_propostos": "Artesãos goblins, humanos sujeitos a dívidas e antigos trabalhadores escravizados como possibilidade narrativa, sem evento histórico novo confirmado",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:no",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:no:1",
+          "nome": "Jaro Trama-de-Viga",
+          "identidade": "Goblin, projetista coletivo (proposta)",
+          "maneirismo": "Deixa lacunas nos modelos.",
+          "objetivo": "Criar oficinas sem apropriação do trabalho.",
+          "contradicao": "Promete usos simultâneos demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:no:1",
+          "nome": "Daro Nó-de-Bainha",
+          "referencia": "comunidade:xc:no",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:no:1",
+          "nome": "Mercado das Pontas Livres",
+          "categoria": "mercado",
+          "referencia_anterior": {
+            "id": "traje:xc:no:1",
+            "nome": "Faixa das Pontas Livres",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:no:1",
+          "silhueta_editorial": "Módulos desiguais e corredores sugeridos por tranças descontínuas.",
+          "materiais_candidatos": "Madeira e cobertura têxtil candidatas.",
+          "paleta_editorial": [
+            "#51443B",
+            "#B8A37D",
+            "#577B80"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:no:1:1",
+                "codigo": 1,
+                "nome": "Entrada",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:no:1:2",
+                "codigo": 2,
+                "nome": "Ofertas",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:no:1:3",
+                "codigo": 3,
+                "nome": "Mostruário",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:no:1:4",
+                "codigo": 4,
+                "nome": "Guarda de encomendas",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:no:1:5",
+                "codigo": 5,
+                "nome": "Negociação",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:no:1:1",
+                "para": "zona:xci:no:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:no:1:2",
+                "para": "zona:xci:no:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:no:1:3",
+                "para": "zona:xci:no:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:no:1:2",
+                "para": "zona:xci:no:1:5",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:no:1:3",
+                "para": "zona:xci:no:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Uso negociado; nenhuma banca ou preço confirmado.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:no:1",
+            "situacao": "Credor quer cobrar pela circulação.",
+            "elemento_descobrivel_condicional": "O modelo não possui barreiras de brasão.",
+            "alternativas": [
+              "Consultar artesãos",
+              "Separar circulação e cobrança",
+              "Suspender proposta"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:no:2",
+          "nome": "Oficina dos Nós Independentes",
+          "categoria": "oficina",
+          "referencia_anterior": {
+            "id": "traje:xc:no:2",
+            "nome": "Colete do Nó Aberto",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:no:1",
+          "silhueta_editorial": "Painéis separados por juntas visualmente abertas.",
+          "materiais_candidatos": "Madeira e fibras candidatas.",
+          "paleta_editorial": [
+            "#51443B",
+            "#B8A37D",
+            "#577B80"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:no:2:1",
+                "codigo": 1,
+                "nome": "Recepção",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:no:2:2",
+                "codigo": 2,
+                "nome": "Bancada comum",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:no:2:3",
+                "codigo": 3,
+                "nome": "Mesa individual",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:no:2:4",
+                "codigo": 4,
+                "nome": "Guarda de materiais",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:no:2:5",
+                "codigo": 5,
+                "nome": "Pausa",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:no:2:1",
+                "para": "zona:xci:no:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:no:2:2",
+                "para": "zona:xci:no:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:no:2:2",
+                "para": "zona:xci:no:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:no:2:2",
+                "para": "zona:xci:no:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Materiais sob autorização; pausa sem favor obrigatório.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:no:2",
+            "situacao": "Fornecedor exige identificar trabalhadores por dívida.",
+            "elemento_descobrivel_condicional": "Registro de materiais não exige genealogia.",
+            "alternativas": [
+              "Separar registros",
+              "Negociar acesso",
+              "Recusar lista pública"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "Thargrid",
+      "povos_propostos": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:gemas",
+      "referencias_domesticas": [
+        {
+          "fonte": "data/propostas/vida-domestica-cavernas-thargrid-ciclo64.json",
+          "id": "comunidade:lxiv:gemas",
+          "modelo_domestico": "Pequenas câmaras svirfneblin podem acolher parentes, aprendizes e sobreviventes sem que o enclave tenha de divulgar a localização de seus acessos. Morar com sigilo não elimina disputas de espaço, privacidade e cuidado."
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:gemas:1",
+          "nome": "Drel Faceta-de-Arco",
+          "identidade": "Svirfneblin, desenhista de câmaras (proposta)",
+          "maneirismo": "Faz maquetes opacas.",
+          "objetivo": "Conciliar privacidade e convivência.",
+          "contradicao": "Confunde simetria com praticidade.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:gemas:1",
+          "nome": "Sira Faceta-de-Pano",
+          "referencia": "comunidade:xc:gemas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:gemas:1",
+          "nome": "Câmara das Facetas Veladas",
+          "categoria": "moradia",
+          "referencia_anterior": {
+            "id": "traje:xc:gemas:1",
+            "nome": "Casaco das Facetas Foscas",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:gemas:1",
+          "silhueta_editorial": "Volumes poligonais compactos e nichos foscos.",
+          "materiais_candidatos": "Rocha e divisórias candidatas.",
+          "paleta_editorial": [
+            "#222C3A",
+            "#716F8E",
+            "#C0B8AC"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:gemas:1:1",
+                "codigo": 1,
+                "nome": "Soleira abstrata",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:gemas:1:2",
+                "codigo": 2,
+                "nome": "Câmara comum",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:gemas:1:3",
+                "codigo": 3,
+                "nome": "Repouso reservado",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:gemas:1:4",
+                "codigo": 4,
+                "nome": "Guarda pessoal",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:gemas:1:5",
+                "codigo": 5,
+                "nome": "Aprendizagem",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:gemas:1:1",
+                "para": "zona:xci:gemas:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:gemas:1:2",
+                "para": "zona:xci:gemas:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:gemas:1:3",
+                "para": "zona:xci:gemas:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:gemas:1:2",
+                "para": "zona:xci:gemas:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Sem divulgação de entrada real.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:gemas:1",
+            "situacao": "Visitante exige cópia da posição de quartos reais.",
+            "elemento_descobrivel_condicional": "Módulo fictício não reproduz galeria.",
+            "alternativas": [
+              "Mostrar modelo genérico",
+              "Preservar sigilo",
+              "Adaptar somente função"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:gemas:2",
+          "nome": "Galeria dos Três Relevos",
+          "categoria": "cultural",
+          "referencia_anterior": {
+            "id": "traje:xc:gemas:3",
+            "nome": "Gola dos Três Relevos",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:gemas:1",
+          "silhueta_editorial": "Três volumes angulares e superfícies sem brilho.",
+          "materiais_candidatos": "Rocha e suportes inertes candidatos.",
+          "paleta_editorial": [
+            "#222C3A",
+            "#716F8E",
+            "#C0B8AC"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:gemas:2:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:gemas:2:2",
+                "codigo": 2,
+                "nome": "Exposição",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:gemas:2:3",
+                "codigo": 3,
+                "nome": "Mesa de criação",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:gemas:2:4",
+                "codigo": 4,
+                "nome": "Guarda de obras",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:gemas:2:5",
+                "codigo": 5,
+                "nome": "Observação",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:gemas:2:1",
+                "para": "zona:xci:gemas:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:gemas:2:2",
+                "para": "zona:xci:gemas:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:gemas:2:3",
+                "para": "zona:xci:gemas:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:gemas:2:2",
+                "para": "zona:xci:gemas:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Guarda não pública, exposição autorizada.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:gemas:2",
+            "situacao": "Patrono exige gemas preciosas.",
+            "elemento_descobrivel_condicional": "Os relevos são motivos desenhados, não minério.",
+            "alternativas": [
+              "Exibir desenhos",
+              "Negociar suporte",
+              "Recusar extração"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:raizes",
+      "nome": "Oratório das Raízes Sem Nome",
+      "setor": "Ironwood",
+      "povos_propostos": "Elfos, fadas, gnomos e criaturas vegetais sapientes propostas",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:raizes",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:raizes:1",
+          "nome": "Mira Raiz-de-Arco",
+          "identidade": "Elfa, projetista de recantos (proposta)",
+          "maneirismo": "Desenha ao redor de vazios.",
+          "objetivo": "Preservar habitantes vegetais.",
+          "contradicao": "Prefere curvas desnecessárias.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:raizes:1",
+          "nome": "Elen Raiz-de-Costura",
+          "referencia": "comunidade:xc:raizes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:raizes:1",
+          "nome": "Casa do Tronco Não Ferido",
+          "categoria": "moradia",
+          "referencia_anterior": {
+            "id": "traje:xc:raizes:1",
+            "nome": "Veste das Raízes Interrompidas",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:raizes:1",
+          "silhueta_editorial": "Volumes curvos ao redor de vazio preservado, sem incorporar árvore viva.",
+          "materiais_candidatos": "Madeira de origem verificável e suportes independentes candidatos.",
+          "paleta_editorial": [
+            "#2E4339",
+            "#8A7251",
+            "#B8B9A1"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:raizes:1:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:raizes:1:2",
+                "codigo": 2,
+                "nome": "Convivência",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:raizes:1:3",
+                "codigo": 3,
+                "nome": "Recanto reservado",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:raizes:1:4",
+                "codigo": 4,
+                "nome": "Área de objetos",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:raizes:1:5",
+                "codigo": 5,
+                "nome": "Espaço preservado",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:raizes:1:1",
+                "para": "zona:xci:raizes:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:raizes:1:2",
+                "para": "zona:xci:raizes:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:raizes:1:3",
+                "para": "zona:xci:raizes:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:raizes:1:2",
+                "para": "zona:xci:raizes:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "O espaço preservado é relação visual, não trânsito confirmado.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:raizes:1",
+            "situacao": "Patrono quer raiz viva na parede.",
+            "elemento_descobrivel_condicional": "O vazio da maquete tem função sem ser matéria-prima.",
+            "alternativas": [
+              "Mudar contorno",
+              "Consultar habitantes",
+              "Recusar incorporação"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:raizes:2",
+          "nome": "Oratório do Arco Incompleto",
+          "categoria": "religioso",
+          "referencia_anterior": {
+            "id": "traje:xc:raizes:3",
+            "nome": "Manto do Retorno Aberto",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:raizes:1",
+          "silhueta_editorial": "Arcos separados e contorno aberto, motivos foliares.",
+          "materiais_candidatos": "Suportes inertes e tecido candidatos.",
+          "paleta_editorial": [
+            "#2E4339",
+            "#8A7251",
+            "#B8B9A1"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:raizes:2:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:raizes:2:2",
+                "codigo": 2,
+                "nome": "Encontro",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:raizes:2:3",
+                "codigo": 3,
+                "nome": "Contemplação",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:raizes:2:4",
+                "codigo": 4,
+                "nome": "Mesa de motivos",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:raizes:2:5",
+                "codigo": 5,
+                "nome": "Pausa",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:raizes:2:1",
+                "para": "zona:xci:raizes:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:raizes:2:2",
+                "para": "zona:xci:raizes:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:raizes:2:2",
+                "para": "zona:xci:raizes:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:raizes:2:2",
+                "para": "zona:xci:raizes:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Devoção voluntária.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:raizes:2",
+            "situacao": "Anfitrião exige crença para acessar melhor lugar.",
+            "elemento_descobrivel_condicional": "Dois modelos permitem reunião sem altar.",
+            "alternativas": [
+              "Propor outro encontro",
+              "Discutir acesso",
+              "Recusar exigência"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "Eldroth",
+      "povos_propostos": "Mortos-vivos conscientes propostos, diferentes do exército de Damaris até decisão",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:velorio",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:velorio:1",
+          "nome": "Vira Fivela-de-Arco",
+          "identidade": "Morta-viva consciente, desenhista de interiores (proposta)",
+          "maneirismo": "Pergunta sobre projetos futuros.",
+          "objetivo": "Criar habitação além de túmulo.",
+          "contradicao": "Rejeita nostalgia cedo demais.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:velorio:1",
+          "nome": "Maren Botão-de-Aurora",
+          "referencia": "comunidade:xc:velorio",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:velorio:1",
+          "nome": "Casa das Molduras Vazias",
+          "categoria": "moradia",
+          "referencia_anterior": {
+            "id": "traje:xc:velorio:1",
+            "nome": "Casaco do Amanhã Escolhido",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:velorio:1",
+          "silhueta_editorial": "Fachada sóbria, molduras ornamentais e volumes desiguais.",
+          "materiais_candidatos": "Pedra, madeira e tecido candidatos.",
+          "paleta_editorial": [
+            "#25252C",
+            "#8E9A9B",
+            "#B6A085"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:velorio:1:1",
+                "codigo": 1,
+                "nome": "Soleira",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:velorio:1:2",
+                "codigo": 2,
+                "nome": "Sala de criação",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:velorio:1:3",
+                "codigo": 3,
+                "nome": "Recanto reservado",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:velorio:1:4",
+                "codigo": 4,
+                "nome": "Guarda pessoal",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:velorio:1:5",
+                "codigo": 5,
+                "nome": "Galeria de projetos",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:velorio:1:1",
+                "para": "zona:xci:velorio:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:velorio:1:2",
+                "para": "zona:xci:velorio:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:velorio:1:3",
+                "para": "zona:xci:velorio:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:velorio:1:2",
+                "para": "zona:xci:velorio:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Projetos expostos por escolha; sem inspeção corporal.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:velorio:1",
+            "situacao": "Visitante pretende converter casa em memorial funerário.",
+            "elemento_descobrivel_condicional": "Uma moldura vazia espera obra futura.",
+            "alternativas": [
+              "Consultar gosto",
+              "Oferecer outro motivo",
+              "Limitar visita"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:velorio:2",
+          "nome": "Salão dos Amanhãs",
+          "categoria": "cultural",
+          "referencia_anterior": {
+            "id": "traje:xc:velorio:3",
+            "nome": "Veste dos Botões Improváveis",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:velorio:1",
+          "silhueta_editorial": "Nicho central vazio, painéis de carvão e bege.",
+          "materiais_candidatos": "Suportes inertes candidatos.",
+          "paleta_editorial": [
+            "#25252C",
+            "#8E9A9B",
+            "#B6A085"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:velorio:2:1",
+                "codigo": 1,
+                "nome": "Entrada",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:velorio:2:2",
+                "codigo": 2,
+                "nome": "Mostra",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:velorio:2:3",
+                "codigo": 3,
+                "nome": "Mesa de projetos",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:velorio:2:4",
+                "codigo": 4,
+                "nome": "Guarda privada",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:velorio:2:5",
+                "codigo": 5,
+                "nome": "Pausa",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:velorio:2:1",
+                "para": "zona:xci:velorio:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:velorio:2:2",
+                "para": "zona:xci:velorio:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:velorio:2:3",
+                "para": "zona:xci:velorio:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:velorio:2:2",
+                "para": "zona:xci:velorio:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Autores decidem versões expostas.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:velorio:2",
+            "situacao": "Colecionador exige biografia anterior dos artistas.",
+            "elemento_descobrivel_condicional": "Etiqueta contém título, não identidade anterior.",
+            "alternativas": [
+              "Expor sem biografia",
+              "Consultar autor",
+              "Retirar obra"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "Costa Sul",
+      "povos_propostos": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:sobrenomes",
+      "referencias_domesticas": [
+        {
+          "fonte": "data/propostas/direito-de-ter-um-lar-pertencimento-ciclo67.json",
+          "id": "comunidade:lxvii:sobrenomes",
+          "arranjos": [
+            {
+              "id": "arranjo:lxvii:sobrenomes:1",
+              "nome": "Pátio das duas linhagens"
+            },
+            {
+              "id": "arranjo:lxvii:sobrenomes:2",
+              "nome": "Horta de fruto contestado"
+            }
+          ]
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:sobrenomes:1",
+          "nome": "Dara Dois-Umbrais",
+          "identidade": "Orc, desenhista doméstica (proposta)",
+          "maneirismo": "Apresenta duas alternativas de entrada.",
+          "objetivo": "Conciliar uso comum e privacidade.",
+          "contradicao": "Confunde equilíbrio visual com acordo.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:sobrenomes:1",
+          "nome": "Gora Bainha-de-Duas-Cores",
+          "referencia": "comunidade:xc:sobrenomes",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:sobrenomes:1",
+          "nome": "Casa do Pátio Compartilhado",
+          "categoria": "moradia",
+          "referencia_anterior": {
+            "id": "traje:xc:sobrenomes:1",
+            "nome": "Casaco das Duas Bordas",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:sobrenomes:1",
+          "silhueta_editorial": "Dois volumes desiguais voltados a um pátio, bordas rubras e azuis.",
+          "materiais_candidatos": "Terra, pedra e madeira candidatas.",
+          "paleta_editorial": [
+            "#8F4E41",
+            "#365D63",
+            "#D2BB96"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:sobrenomes:1:1",
+                "codigo": 1,
+                "nome": "Pátio",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:sobrenomes:1:2",
+                "codigo": 2,
+                "nome": "Sala A",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:sobrenomes:1:3",
+                "codigo": 3,
+                "nome": "Recanto reservado A",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:sobrenomes:1:4",
+                "codigo": 4,
+                "nome": "Sala B",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:sobrenomes:1:5",
+                "codigo": 5,
+                "nome": "Recanto reservado B",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:sobrenomes:1:1",
+                "para": "zona:xci:sobrenomes:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:sobrenomes:1:2",
+                "para": "zona:xci:sobrenomes:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:sobrenomes:1:1",
+                "para": "zona:xci:sobrenomes:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:sobrenomes:1:4",
+                "para": "zona:xci:sobrenomes:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Cada núcleo decide acesso privado; pátio negociado.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:sobrenomes:1",
+            "situacao": "Quem oferece ferramentas reivindica comando.",
+            "elemento_descobrivel_condicional": "Duas plantas têm guardas privadas diferentes.",
+            "alternativas": [
+              "Distinguir uso e contribuição",
+              "Redesenhar",
+              "Adiar acordo"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:sobrenomes:2",
+          "nome": "Casa de Reparos sem Brasão",
+          "categoria": "oficina",
+          "referencia_anterior": {
+            "id": "traje:xc:sobrenomes:2",
+            "nome": "Faixa sem Sobrenome",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:sobrenomes:1",
+          "silhueta_editorial": "Dois frontões distintos, pórtico comum sem insígnia.",
+          "materiais_candidatos": "Madeira e materiais inertes candidatos.",
+          "paleta_editorial": [
+            "#8F4E41",
+            "#365D63",
+            "#D2BB96"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:sobrenomes:2:1",
+                "codigo": 1,
+                "nome": "Entrada",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:sobrenomes:2:2",
+                "codigo": 2,
+                "nome": "Mesa comum",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:sobrenomes:2:3",
+                "codigo": 3,
+                "nome": "Bancada A",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:sobrenomes:2:4",
+                "codigo": 4,
+                "nome": "Bancada B",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:sobrenomes:2:5",
+                "codigo": 5,
+                "nome": "Guarda comum",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:sobrenomes:2:1",
+                "para": "zona:xci:sobrenomes:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:sobrenomes:2:2",
+                "para": "zona:xci:sobrenomes:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:sobrenomes:2:2",
+                "para": "zona:xci:sobrenomes:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:sobrenomes:2:2",
+                "para": "zona:xci:sobrenomes:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Uso negociado, sem título de terra.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:sobrenomes:2",
+            "situacao": "Parente vincula ferramentas a sobrenome.",
+            "elemento_descobrivel_condicional": "Registro de contribuição não decide herança.",
+            "alternativas": [
+              "Mediar uso",
+              "Separar guarda",
+              "Manter disputa aberta"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Abissais marinhos e descendentes anfíbios em transformação",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:limo",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:limo:1",
+          "nome": "Ulda Espiral-de-Arco",
+          "identidade": "Abissal marinha, artista de volumes (proposta)",
+          "maneirismo": "Desenha curvas abertas.",
+          "objetivo": "Criar espaço devocional sem voto obrigatório.",
+          "contradicao": "Desconfia de pedidos religiosos voluntários.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:limo:1",
+          "nome": "Vorr Espiral-de-Pano",
+          "referencia": "comunidade:xc:limo",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:limo:1",
+          "nome": "Átrio das Volutas Imersas",
+          "categoria": "religioso",
+          "referencia_anterior": {
+            "id": "traje:xc:limo:1",
+            "nome": "Véu das Volutas Suspensas",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:limo:1",
+          "silhueta_editorial": "Arcos espirais densos, abside irregular e fundo rubro sugerido.",
+          "materiais_candidatos": "Rocha e suportes inertes; adequação ao meio desconhecida.",
+          "paleta_editorial": [
+            "#241F37",
+            "#52646A",
+            "#9E5A58"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:limo:1:1",
+                "codigo": 1,
+                "nome": "Limiar simbólico",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:limo:1:2",
+                "codigo": 2,
+                "nome": "Assembleia",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:limo:1:3",
+                "codigo": 3,
+                "nome": "Recanto devocional",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:limo:1:4",
+                "codigo": 4,
+                "nome": "Mesa de interpretações",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:limo:1:5",
+                "codigo": 5,
+                "nome": "Pausa",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:limo:1:1",
+                "para": "zona:xci:limo:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:limo:1:2",
+                "para": "zona:xci:limo:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:limo:1:2",
+                "para": "zona:xci:limo:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:limo:1:2",
+                "para": "zona:xci:limo:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Meio de acesso a verificar; devoção opcional.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:limo:1",
+            "situacao": "Autoridade exige adesão religiosa para passagem.",
+            "elemento_descobrivel_condicional": "Assembleia e devoção são funções distintas no esquema.",
+            "alternativas": [
+              "Negociar acesso",
+              "Representar encontro em outro meio",
+              "Recusar voto"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:limo:2",
+          "nome": "Câmara das Duas Marés",
+          "categoria": "moradia",
+          "referencia_anterior": {
+            "id": "traje:xc:limo:2",
+            "nome": "Ornamento das Duas Marés",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:limo:1",
+          "silhueta_editorial": "Volumes encaixados, face densa e face aberta.",
+          "materiais_candidatos": "Rocha e divisórias candidatas, sem pressão ou vedação validadas.",
+          "paleta_editorial": [
+            "#241F37",
+            "#52646A",
+            "#9E5A58"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:limo:2:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:limo:2:2",
+                "codigo": 2,
+                "nome": "Área comum",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:limo:2:3",
+                "codigo": 3,
+                "nome": "Recanto privado",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:limo:2:4",
+                "codigo": 4,
+                "nome": "Guarda",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:limo:2:5",
+                "codigo": 5,
+                "nome": "Encontro em meio indefinido",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:limo:2:1",
+                "para": "zona:xci:limo:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:limo:2:2",
+                "para": "zona:xci:limo:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:limo:2:3",
+                "para": "zona:xci:limo:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:limo:2:2",
+                "para": "zona:xci:limo:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Não presume acesso anfíbio ou mudança entre ar e água.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:limo:2",
+            "situacao": "Visitante exige escolher um habitat.",
+            "elemento_descobrivel_condicional": "Duas versões do módulo não determinam meio.",
+            "alternativas": [
+              "Consultar preferência",
+              "Escolher representação",
+              "Adiar encontro"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "Águas Azuis",
+      "povos_propostos": "Tritões e Sereias com autoridades separadas",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:corais",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:corais:1",
+          "nome": "Tessa Ramo-de-Arco",
+          "identidade": "Tritã, desenhista de espaços (proposta)",
+          "maneirismo": "Traça ramos sem fechar o centro.",
+          "objetivo": "Criar recintos sem coral vivo.",
+          "contradicao": "Cautelosa até com matéria inerte.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:corais:1",
+          "nome": "Lira Ramo-de-Veste",
+          "referencia": "comunidade:xc:corais",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:corais:1",
+          "nome": "Pavilhão dos Ramos Inertes",
+          "categoria": "comunitario",
+          "referencia_anterior": {
+            "id": "traje:xc:corais:1",
+            "nome": "Manto dos Ramos Livres",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:corais:1",
+          "silhueta_editorial": "Volumes radiais interrompidos e centro aberto.",
+          "materiais_candidatos": "Suportes minerais não vivos candidatos.",
+          "paleta_editorial": [
+            "#245C65",
+            "#75B5AD",
+            "#E2A98A"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:corais:1:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corais:1:2",
+                "codigo": 2,
+                "nome": "Assembleia",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corais:1:3",
+                "codigo": 3,
+                "nome": "Discussão",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corais:1:4",
+                "codigo": 4,
+                "nome": "Apresentação",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corais:1:5",
+                "codigo": 5,
+                "nome": "Espaço preservado",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:corais:1:1",
+                "para": "zona:xci:corais:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corais:1:2",
+                "para": "zona:xci:corais:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corais:1:2",
+                "para": "zona:xci:corais:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corais:1:2",
+                "para": "zona:xci:corais:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Compatibilidade de meio a verificar.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:corais:1",
+            "situacao": "Colecionador exige coral vivo no teto.",
+            "elemento_descobrivel_condicional": "Modelo usa desenhos de ramos sem organismos.",
+            "alternativas": [
+              "Substituir material",
+              "Consultar afetados",
+              "Abandonar intervenção"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:corais:2",
+          "nome": "Galeria da Roseta Aberta",
+          "categoria": "cultural",
+          "referencia_anterior": {
+            "id": "traje:xc:corais:3",
+            "nome": "Roseta dos Ramos Separados",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:corais:1",
+          "silhueta_editorial": "Nove motivos em círculo descontínuo, sem recife construído.",
+          "materiais_candidatos": "Representações inertes candidatas.",
+          "paleta_editorial": [
+            "#245C65",
+            "#75B5AD",
+            "#E2A98A"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:corais:2:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corais:2:2",
+                "codigo": 2,
+                "nome": "Exposição",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corais:2:3",
+                "codigo": 3,
+                "nome": "Mesa de composição",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corais:2:4",
+                "codigo": 4,
+                "nome": "Guarda",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:corais:2:5",
+                "codigo": 5,
+                "nome": "Observação",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:corais:2:1",
+                "para": "zona:xci:corais:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corais:2:2",
+                "para": "zona:xci:corais:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corais:2:3",
+                "para": "zona:xci:corais:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:corais:2:2",
+                "para": "zona:xci:corais:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Exposição por escolha do artista.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:corais:2",
+            "situacao": "Organizador exige símbolo competitivo de todos.",
+            "elemento_descobrivel_condicional": "Roseta independe de filiação.",
+            "alternativas": [
+              "Oferecer variantes",
+              "Separar mostra e torneio",
+              "Recusar imposição"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "Shadar",
+      "povos_propostos": "Costureiras subjugadas, figurinistas e especialistas em glamour",
+      "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+      "continuidade": "comunidade:xc:mascaras",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:mascaras:1",
+          "nome": "Nira Avesso-de-Arco",
+          "identidade": "Humana subjugada, desenhista de interiores (proposta)",
+          "maneirismo": "Mostra o bastidor primeiro.",
+          "objetivo": "Criar lugar de trabalho fora da lógica da corte.",
+          "contradicao": "Subestima censura.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:xc:mascaras:1",
+          "nome": "Sena Avesso-de-Seda",
+          "referencia": "comunidade:xc:mascaras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:mascaras:1",
+          "nome": "Solar da Lua de Veludo",
+          "categoria": "prestigio",
+          "referencia_anterior": {
+            "id": "traje:xc:mascaras:1",
+            "nome": "Traje da Lua de Veludo",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:mascaras:1",
+          "silhueta_editorial": "Fachada alongada, arcos ogivais assimétricos, violeta e dourado.",
+          "materiais_candidatos": "Pedra, tecido e revestimentos candidatos.",
+          "paleta_editorial": [
+            "#291F38",
+            "#BDA36C",
+            "#9C445E"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:mascaras:1:1",
+                "codigo": 1,
+                "nome": "Pórtico",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:mascaras:1:2",
+                "codigo": 2,
+                "nome": "Audiência",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:mascaras:1:3",
+                "codigo": 3,
+                "nome": "Galeria de aparato",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:mascaras:1:4",
+                "codigo": 4,
+                "nome": "Antecâmara de trabalho",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:mascaras:1:5",
+                "codigo": 5,
+                "nome": "Recanto reservado",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:mascaras:1:1",
+                "para": "zona:xci:mascaras:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:mascaras:1:2",
+                "para": "zona:xci:mascaras:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:mascaras:1:2",
+                "para": "zona:xci:mascaras:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:mascaras:1:4",
+                "para": "zona:xci:mascaras:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Acesso e autoridade não homologados.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:mascaras:1",
+            "situacao": "Patrono quer relegar trabalhadores à entrada de serviço.",
+            "elemento_descobrivel_condicional": "A planta evidencia contraste entre representação e bastidor.",
+            "alternativas": [
+              "Discutir circulação digna",
+              "Redesenhar separação",
+              "Recusar protocolo"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:mascaras:2",
+          "nome": "Ateliê do Avesso Visível",
+          "categoria": "oficina",
+          "referencia_anterior": {
+            "id": "traje:xc:mascaras:2",
+            "nome": "Veste do Avesso Assinado",
+            "fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json"
+          },
+          "projetista_candidato": "pessoa:xci:mascaras:1",
+          "silhueta_editorial": "Volumes compactos, emendas aparentes e vitrine assimétrica.",
+          "materiais_candidatos": "Madeira, pedra e tecido candidatos.",
+          "paleta_editorial": [
+            "#291F38",
+            "#BDA36C",
+            "#9C445E"
+          ],
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:mascaras:2:1",
+                "codigo": 1,
+                "nome": "Recepção",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:mascaras:2:2",
+                "codigo": 2,
+                "nome": "Mesa de desenho",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:mascaras:2:3",
+                "codigo": 3,
+                "nome": "Costura",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:mascaras:2:4",
+                "codigo": 4,
+                "nome": "Guarda de autoria",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:mascaras:2:5",
+                "codigo": 5,
+                "nome": "Pausa",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:mascaras:2:1",
+                "para": "zona:xci:mascaras:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:mascaras:2:2",
+                "para": "zona:xci:mascaras:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:mascaras:2:3",
+                "para": "zona:xci:mascaras:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:mascaras:2:2",
+                "para": "zona:xci:mascaras:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Autoria reservada, descanso não condicionado a favor.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:mascaras:2",
+            "situacao": "Patrono quer controlar o recanto de pausa.",
+            "elemento_descobrivel_condicional": "Pausa ligada à mesa comum, não ao gabinete.",
+            "alternativas": [
+              "Separar descanso de autorização",
+              "Proteger autoria",
+              "Adiar proposta"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "Thargrid",
+      "povos_propostos": "Gigantes do fogo e anões metalúrgicos propostos, trabalhadores de outras linhagens",
+      "fonte": "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json",
+      "continuidade": "comunidade:lxxii:forjas",
+      "referencias_domesticas": [
+        {
+          "fonte": "data/propostas/vida-domestica-cavernas-thargrid-ciclo64.json",
+          "id": "comunidade:lxiv:forjas",
+          "modelo_domestico": "Oficinas de metalurgia têm trabalhadores e famílias de diferentes tamanhos; o lugar de trabalho não vira automaticamente dormitório de aprendizes. A distinção entre jornada, descanso e cuidado pode ser um direito disputado."
+        }
+      ],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:forjas:1",
+          "nome": "Bera Cinza-de-Arco",
+          "identidade": "Anã, projetista de oficinas (proposta)",
+          "maneirismo": "Marca necessidades antes de paredes.",
+          "objetivo": "Separar repouso de trabalho.",
+          "contradicao": "Quer resolver tudo numa planta.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:forjas:1",
+          "nome": "Dorma Cinza-da-Válvula",
+          "referencia": "comunidade:lxxii:forjas",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:forjas:2",
+          "nome": "Havron Malha-Curta",
+          "referencia": "comunidade:lxxii:forjas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:forjas:1",
+          "nome": "Oficina do Ar Não Medido",
+          "categoria": "oficina",
+          "referencia_anterior": {
+            "id": "espaco:lxxii:forjas:1",
+            "nome": "Marcação do Ar Disputado",
+            "fonte": "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json"
+          },
+          "projetista_candidato": "pessoa:xci:forjas:1",
+          "silhueta_editorial": "Volumes pesados separados por área de inspeção abstrata, sem dutos.",
+          "materiais_candidatos": "Pedra e metal candidatos, sem especificação térmica.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:forjas:1:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:forjas:1:2",
+                "codigo": 2,
+                "nome": "Planejamento",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:forjas:1:3",
+                "codigo": 3,
+                "nome": "Trabalho condicional",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:forjas:1:4",
+                "codigo": 4,
+                "nome": "Inspeção",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:forjas:1:5",
+                "codigo": 5,
+                "nome": "Guarda de peças",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:forjas:1:1",
+                "para": "zona:xci:forjas:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:forjas:1:2",
+                "para": "zona:xci:forjas:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:forjas:1:2",
+                "para": "zona:xci:forjas:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:forjas:1:3",
+                "para": "zona:xci:forjas:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Trabalho depende de condições verificadas.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:forjas:1",
+            "situacao": "Mestre quer alojar aprendizes junto ao trabalho.",
+            "elemento_descobrivel_condicional": "Repouso fica fora do módulo.",
+            "alternativas": [
+              "Rever uso",
+              "Exigir avaliação do meio",
+              "Não instalar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:forjas:2",
+          "nome": "Casa do Turno Encerrado",
+          "categoria": "moradia",
+          "referencia_anterior": {
+            "id": "espaco:lxxii:forjas:2",
+            "nome": "Banco da Escória com Origem",
+            "fonte": "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json"
+          },
+          "projetista_candidato": "pessoa:xci:forjas:1",
+          "silhueta_editorial": "Volume doméstico compacto, recanto visualmente separado.",
+          "materiais_candidatos": "Rocha e divisórias candidatas, sem isolamento validado.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:forjas:2:1",
+                "codigo": 1,
+                "nome": "Soleira",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:forjas:2:2",
+                "codigo": 2,
+                "nome": "Convivência",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:forjas:2:3",
+                "codigo": 3,
+                "nome": "Repouso",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:forjas:2:4",
+                "codigo": 4,
+                "nome": "Guarda pessoal",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:forjas:2:5",
+                "codigo": 5,
+                "nome": "Mesa de cuidado",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:forjas:2:1",
+                "para": "zona:xci:forjas:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:forjas:2:2",
+                "para": "zona:xci:forjas:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:forjas:2:3",
+                "para": "zona:xci:forjas:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:forjas:2:2",
+                "para": "zona:xci:forjas:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Sem acesso real à forja definido.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:forjas:2",
+            "situacao": "Mestre transforma cama em favor condicionado à jornada.",
+            "elemento_descobrivel_condicional": "Maquete distingue repouso e bancada.",
+            "alternativas": [
+              "Separar moradia e serviço",
+              "Negociar acesso",
+              "Proteger recusa"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "Grama-Cortada",
+      "povos_propostos": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+      "fonte": "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json",
+      "continuidade": "comunidade:lxxii:panela",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:panela:1",
+          "nome": "Bela Tacho-de-Viga",
+          "identidade": "Hobbit, desenhista de pousos (proposta)",
+          "maneirismo": "Começa pelo banco.",
+          "objetivo": "Criar hospedagem sem exaurir anfitriões.",
+          "contradicao": "Esquece guardas.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:panela:1",
+          "nome": "Lina Cesto-Lavado",
+          "referencia": "comunidade:lxxii:panela",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:panela:2",
+          "nome": "Nebo Banco-Torto",
+          "referencia": "comunidade:lxxii:panela",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:panela:1",
+          "nome": "Pousada das Duas Soleiras",
+          "categoria": "hospitalidade",
+          "referencia_anterior": {
+            "id": "espaco:lxxii:panela:1",
+            "nome": "Mesa do que Ainda Pode Ser Usado",
+            "fonte": "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json"
+          },
+          "projetista_candidato": "pessoa:xci:panela:1",
+          "silhueta_editorial": "Fachada arredondada, dois volumes e motivos de panela.",
+          "materiais_candidatos": "Madeira, argila e tecido candidatos.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:panela:1:1",
+                "codigo": 1,
+                "nome": "Entrada",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:panela:1:2",
+                "codigo": 2,
+                "nome": "Recepção",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:panela:1:3",
+                "codigo": 3,
+                "nome": "Convivência",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:panela:1:4",
+                "codigo": 4,
+                "nome": "Quarto de visitante",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:panela:1:5",
+                "codigo": 5,
+                "nome": "Guarda do anfitrião",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:panela:1:1",
+                "para": "zona:xci:panela:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:panela:1:2",
+                "para": "zona:xci:panela:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:panela:1:2",
+                "para": "zona:xci:panela:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:panela:1:3",
+                "para": "zona:xci:panela:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Hospedagem por acordo, guarda privada.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:panela:1",
+            "situacao": "Visitante exige acesso a pertences.",
+            "elemento_descobrivel_condicional": "Quarto de visita separado da guarda pessoal.",
+            "alternativas": [
+              "Consultar anfitrião",
+              "Oferecer outro encontro",
+              "Recusar acesso"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:panela:2",
+          "nome": "Salão da Panela em Repouso",
+          "categoria": "hospitalidade",
+          "referencia_anterior": {
+            "id": "espaco:lxxii:panela:2",
+            "nome": "Pátio do Descanso dos Cozinheiros",
+            "fonte": "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json"
+          },
+          "projetista_candidato": "pessoa:xci:panela:1",
+          "silhueta_editorial": "Beirais baixos, mesas e nichos laterais.",
+          "materiais_candidatos": "Madeira e suportes inertes candidatos.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:panela:2:1",
+                "codigo": 1,
+                "nome": "Entrada",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:panela:2:2",
+                "codigo": 2,
+                "nome": "Encontro",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:panela:2:3",
+                "codigo": 3,
+                "nome": "Preparação condicional",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:panela:2:4",
+                "codigo": 4,
+                "nome": "Pausa de trabalhadores",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:panela:2:5",
+                "codigo": 5,
+                "nome": "Guarda de utensílios",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:panela:2:1",
+                "para": "zona:xci:panela:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:panela:2:2",
+                "para": "zona:xci:panela:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:panela:2:3",
+                "para": "zona:xci:panela:2:5",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:panela:2:2",
+                "para": "zona:xci:panela:2:4",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Alimentos, água e fogo não confirmados.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:panela:2",
+            "situacao": "Freguês exige atendimento durante pausa.",
+            "elemento_descobrivel_condicional": "Pausa é função própria.",
+            "alternativas": [
+              "Negociar horários",
+              "Oferecer encontro sem comida",
+              "Encerrar atendimento"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "Ilhas da Costa Sul",
+      "povos_propostos": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "fonte": "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json",
+      "continuidade": "comunidade:lxxii:porto",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:porto:1",
+          "nome": "Tora Casco-de-Viga",
+          "identidade": "Tortle, desenhista marítimo (proposta)",
+          "maneirismo": "Separa terra e água no papel.",
+          "objetivo": "Criar encontro sem prometer embarque.",
+          "contradicao": "Confunde vista imaginária e sítio.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxii:porto:1",
+          "nome": "Nerka Vela-Curta",
+          "referencia": "comunidade:lxxii:porto",
+          "novo_acontecimento_confirmado": false
+        },
+        {
+          "id": "pessoa:lxxii:porto:2",
+          "nome": "Liri Areia-Marcada",
+          "referencia": "comunidade:lxxii:porto",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:porto:1",
+          "nome": "Casa do Banco de Retorno",
+          "categoria": "hospitalidade",
+          "referencia_anterior": {
+            "id": "espaco:lxxii:porto:1",
+            "nome": "Bancada do Cabo que Ainda Serve",
+            "fonte": "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json"
+          },
+          "projetista_candidato": "pessoa:xci:porto:1",
+          "silhueta_editorial": "Frontão irregular, pórtico amplo e velas de giz.",
+          "materiais_candidatos": "Madeira e pedra candidatas.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:porto:1:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:porto:1:2",
+                "codigo": 2,
+                "nome": "Recepção",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:porto:1:3",
+                "codigo": 3,
+                "nome": "Sala de relatos",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:porto:1:4",
+                "codigo": 4,
+                "nome": "Quarto reservado",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:porto:1:5",
+                "codigo": 5,
+                "nome": "Guarda",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:porto:1:1",
+                "para": "zona:xci:porto:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:porto:1:2",
+                "para": "zona:xci:porto:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:porto:1:2",
+                "para": "zona:xci:porto:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:porto:1:4",
+                "para": "zona:xci:porto:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Não indica porto operante ou rota.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:porto:1",
+            "situacao": "Mercador exige depoimento em troca de abrigo.",
+            "elemento_descobrivel_condicional": "Banco de relatos pode ficar vazio.",
+            "alternativas": [
+              "Separar relato e abrigo",
+              "Preservar privacidade",
+              "Recusar troca"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:porto:2",
+          "nome": "Mercado das Velas Desenhadas",
+          "categoria": "mercado",
+          "referencia_anterior": {
+            "id": "espaco:lxxii:porto:2",
+            "nome": "Praça do Detrito Não Reclamado",
+            "fonte": "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json"
+          },
+          "projetista_candidato": "pessoa:xci:porto:1",
+          "silhueta_editorial": "Módulos em forma de velas, sem cais desenhado.",
+          "materiais_candidatos": "Tecido e madeira candidatos.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:porto:2:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:porto:2:2",
+                "codigo": 2,
+                "nome": "Ofertas",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:porto:2:3",
+                "codigo": 3,
+                "nome": "Avaliação",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:porto:2:4",
+                "codigo": 4,
+                "nome": "Guarda condicional",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:porto:2:5",
+                "codigo": 5,
+                "nome": "Mesa de divergências",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:porto:2:1",
+                "para": "zona:xci:porto:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:porto:2:2",
+                "para": "zona:xci:porto:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:porto:2:3",
+                "para": "zona:xci:porto:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:porto:2:2",
+                "para": "zona:xci:porto:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Não presume venda ou mercadoria.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:porto:2",
+            "situacao": "Vendedor alega licença marítima por desenho.",
+            "elemento_descobrivel_condicional": "Maquete não contém canal ou cais.",
+            "alternativas": [
+              "Distinguir símbolo de licença",
+              "Verificar origem",
+              "Suspender negociação"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "Mar de Sangue",
+      "povos_propostos": "Kuo-Toa com diferentes facções de fé",
+      "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json",
+      "continuidade": "comunidade:lxxxvii:pupilas",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:pupilas:1",
+          "nome": "Kru Olho-de-Arco",
+          "identidade": "Kuo-Toa, desenhista de salas (proposta)",
+          "maneirismo": "Orienta olhos em direções distintas.",
+          "objetivo": "Criar reunião sem fé compulsória.",
+          "contradicao": "Transforma desacordo em debate.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvii:pupilas:1",
+          "nome": "Grell Olho-de-Página",
+          "referencia": "comunidade:lxxxvii:pupilas",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:pupilas:1",
+          "nome": "Tribunal dos Reflexos Incompletos",
+          "categoria": "administrativo",
+          "referencia_anterior": {
+            "id": "obra:lxxxvii:pupilas:1",
+            "nome": "O Olho que Processou o Próprio Reflexo",
+            "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json"
+          },
+          "projetista_candidato": "pessoa:xci:pupilas:1",
+          "silhueta_editorial": "Volumes concêntricos interrompidos e nichos de olhos.",
+          "materiais_candidatos": "Rocha e suportes inertes candidatos.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:pupilas:1:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:pupilas:1:2",
+                "codigo": 2,
+                "nome": "Assembleia",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:pupilas:1:3",
+                "codigo": 3,
+                "nome": "Mesa de versões",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:pupilas:1:4",
+                "codigo": 4,
+                "nome": "Recanto reservado",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:pupilas:1:5",
+                "codigo": 5,
+                "nome": "Pausa",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:pupilas:1:1",
+                "para": "zona:xci:pupilas:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:pupilas:1:2",
+                "para": "zona:xci:pupilas:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:pupilas:1:3",
+                "para": "zona:xci:pupilas:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:pupilas:1:2",
+                "para": "zona:xci:pupilas:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Sem competência jurídica ou meio confirmado.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:pupilas:1",
+            "situacao": "Facção quer usar posição como prova de fé.",
+            "elemento_descobrivel_condicional": "Não há lugar de condenado no esquema.",
+            "alternativas": [
+              "Oferecer disposição alternativa",
+              "Separar fé e relato",
+              "Adiar encontro"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:pupilas:2",
+          "nome": "Santuário do Olho sem Pupila",
+          "categoria": "religioso",
+          "referencia_anterior": {
+            "id": "obra:lxxxvii:pupilas:2",
+            "nome": "O Chapéu das Mil Respostas",
+            "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json"
+          },
+          "projetista_candidato": "pessoa:xci:pupilas:1",
+          "silhueta_editorial": "Arco circular incompleto, cavidade escura pictórica.",
+          "materiais_candidatos": "Rocha e ornamentos inertes candidatos.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:pupilas:2:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:pupilas:2:2",
+                "codigo": 2,
+                "nome": "Encontro",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:pupilas:2:3",
+                "codigo": 3,
+                "nome": "Recanto devocional",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:pupilas:2:4",
+                "codigo": 4,
+                "nome": "Mesa de imagens",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:pupilas:2:5",
+                "codigo": 5,
+                "nome": "Pausa",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:pupilas:2:1",
+                "para": "zona:xci:pupilas:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:pupilas:2:2",
+                "para": "zona:xci:pupilas:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:pupilas:2:2",
+                "para": "zona:xci:pupilas:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:pupilas:2:2",
+                "para": "zona:xci:pupilas:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Rito opcional, sem milagre confirmado.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:pupilas:2",
+            "situacao": "Pregador alega que arquitetura comprova sua leitura.",
+            "elemento_descobrivel_condicional": "Motivo é inspiração de fábula.",
+            "alternativas": [
+              "Comparar leituras",
+              "Separar arte e culto",
+              "Recusar adesão"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "Garganta",
+      "povos_propostos": "Gnomos arqueólogos, humanos copistas e guardiões espirituais propostos",
+      "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json",
+      "continuidade": "comunidade:lxxxvii:rasuras",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:rasuras:1",
+          "nome": "Nela Margem-de-Viga",
+          "identidade": "Gnoma, desenhista de arquivos (proposta)",
+          "maneirismo": "Deixa lacunas nas maquetes.",
+          "objetivo": "Conciliar dúvida e consulta.",
+          "contradicao": "Cataloga até rascunhos privados.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvii:rasuras:1",
+          "nome": "Vira Margem-de-Lua",
+          "referencia": "comunidade:lxxxvii:rasuras",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:rasuras:1",
+          "nome": "Biblioteca das Três Mãos",
+          "categoria": "arquivo",
+          "referencia_anterior": {
+            "id": "obra:lxxxvii:rasuras:1",
+            "nome": "O Manuscrito da Terceira Mão",
+            "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json"
+          },
+          "projetista_candidato": "pessoa:xci:rasuras:1",
+          "silhueta_editorial": "Volumes paralelos, margens de pedra desenhadas.",
+          "materiais_candidatos": "Madeira, pedra e suportes de registro candidatos.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:rasuras:1:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:rasuras:1:2",
+                "codigo": 2,
+                "nome": "Consulta",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:rasuras:1:3",
+                "codigo": 3,
+                "nome": "Comparação",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:rasuras:1:4",
+                "codigo": 4,
+                "nome": "Guarda autorizada",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:rasuras:1:5",
+                "codigo": 5,
+                "nome": "Discussão",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:rasuras:1:1",
+                "para": "zona:xci:rasuras:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:rasuras:1:2",
+                "para": "zona:xci:rasuras:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:rasuras:1:3",
+                "para": "zona:xci:rasuras:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:rasuras:1:2",
+                "para": "zona:xci:rasuras:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Acervo e alfabetização não presumidos.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:rasuras:1",
+            "situacao": "Patrono exige preencher lacunas como fato.",
+            "elemento_descobrivel_condicional": "Excerto literário marcado como ficção.",
+            "alternativas": [
+              "Preservar lacunas",
+              "Comparar versões",
+              "Retirar texto mal rotulado"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:rasuras:2",
+          "nome": "Casa das Margens Reservadas",
+          "categoria": "arquivo",
+          "referencia_anterior": {
+            "id": "obra:lxxxvii:rasuras:2",
+            "nome": "Pequeno Tratado da Palavra Ausente",
+            "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json"
+          },
+          "projetista_candidato": "pessoa:xci:rasuras:1",
+          "silhueta_editorial": "Pequenas câmaras com linhas interrompidas.",
+          "materiais_candidatos": "Pedra e divisórias candidatas.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:rasuras:2:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:rasuras:2:2",
+                "codigo": 2,
+                "nome": "Mesa de leitura",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:rasuras:2:3",
+                "codigo": 3,
+                "nome": "Guarda de versões",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:rasuras:2:4",
+                "codigo": 4,
+                "nome": "Recanto de cópia",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:rasuras:2:5",
+                "codigo": 5,
+                "nome": "Discussão",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:rasuras:2:1",
+                "para": "zona:xci:rasuras:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:rasuras:2:2",
+                "para": "zona:xci:rasuras:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:rasuras:2:2",
+                "para": "zona:xci:rasuras:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:rasuras:2:4",
+                "para": "zona:xci:rasuras:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Consulta e reprodução têm autorizações distintas.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:rasuras:2",
+            "situacao": "Copista quer publicar identidades sem autorização.",
+            "elemento_descobrivel_condicional": "Modelo separa guarda e cópia sem mecanismos confirmados.",
+            "alternativas": [
+              "Consultar autores",
+              "Propor variante anônima autorizada",
+              "Não divulgar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    },
+    {
+      "id": "comunidade:xci:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "Shadar",
+      "povos_propostos": "Nobres shadow fey, servidores e requerentes",
+      "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json",
+      "continuidade": "comunidade:lxxxvii:favor",
+      "referencias_domesticas": [],
+      "personagens_novos": [
+        {
+          "id": "pessoa:xci:favor:1",
+          "nome": "Arel Broche-de-Arco",
+          "identidade": "Shadow fey, desenhista de residências (proposta)",
+          "maneirismo": "Compara entradas comuns e solenes.",
+          "objetivo": "Reduzir humilhação de requerentes.",
+          "contradicao": "Ainda valoriza hierarquia estética.",
+          "idade": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "personagens_retornados": [
+        {
+          "id": "pessoa:lxxxvii:favor:1",
+          "nome": "Ema Bainha-de-Letra",
+          "referencia": "comunidade:lxxxvii:favor",
+          "novo_acontecimento_confirmado": false
+        }
+      ],
+      "espacos": [
+        {
+          "id": "espaco:xci:favor:1",
+          "nome": "Palacete das Reverências Longas",
+          "categoria": "prestigio",
+          "referencia_anterior": {
+            "id": "obra:lxxxvii:favor:1",
+            "nome": "Carta a um Senhor que Nunca Responde",
+            "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json"
+          },
+          "projetista_candidato": "pessoa:xci:favor:1",
+          "silhueta_editorial": "Fachada alta, pórticos sucessivos e ornamentação alongada.",
+          "materiais_candidatos": "Pedra, metal decorativo e tecido candidatos.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:favor:1:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:favor:1:2",
+                "codigo": 2,
+                "nome": "Espera",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:favor:1:3",
+                "codigo": 3,
+                "nome": "Audiência",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:favor:1:4",
+                "codigo": 4,
+                "nome": "Galeria de aparato",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:favor:1:5",
+                "codigo": 5,
+                "nome": "Antecâmara de servidores",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:favor:1:1",
+                "para": "zona:xci:favor:1:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:favor:1:2",
+                "para": "zona:xci:favor:1:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:favor:1:3",
+                "para": "zona:xci:favor:1:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:favor:1:2",
+                "para": "zona:xci:favor:1:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Sem protocolo jurídico confirmado.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:favor:1",
+            "situacao": "Nobre quer transformar espera em reverência obrigatória.",
+            "elemento_descobrivel_condicional": "Uma alternativa de disposição elimina eixo cerimonial compulsório.",
+            "alternativas": [
+              "Propor acesso comum",
+              "Separar audiência e favor",
+              "Desistir da encomenda"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        },
+        {
+          "id": "espaco:xci:favor:2",
+          "nome": "Casa do Favor Recusável",
+          "categoria": "comunitario",
+          "referencia_anterior": {
+            "id": "obra:lxxxvii:favor:2",
+            "nome": "A Aritmética da Gratidão",
+            "fonte": "data/propostas/o-que-o-povo-le-ciclo87.json"
+          },
+          "projetista_candidato": "pessoa:xci:favor:1",
+          "silhueta_editorial": "Duas salas visualmente equivalentes, pórtico sem brasão.",
+          "materiais_candidatos": "Madeira e pedra candidatas.",
+          "paleta_editorial": null,
+          "planta_conceitual": {
+            "tipo": "grafo_funcional_nao_cartografico",
+            "zonas": [
+              {
+                "id": "zona:xci:favor:2:1",
+                "codigo": 1,
+                "nome": "Limiar",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:favor:2:2",
+                "codigo": 2,
+                "nome": "Conversa comum",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:favor:2:3",
+                "codigo": 3,
+                "nome": "Recanto reservado",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:favor:2:4",
+                "codigo": 4,
+                "nome": "Mesa de propostas",
+                "existencia_confirmada": false
+              },
+              {
+                "id": "zona:xci:favor:2:5",
+                "codigo": 5,
+                "nome": "Pausa",
+                "existencia_confirmada": false
+              }
+            ],
+            "adjacencias": [
+              {
+                "de": "zona:xci:favor:2:1",
+                "para": "zona:xci:favor:2:2",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:favor:2:2",
+                "para": "zona:xci:favor:2:3",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:favor:2:2",
+                "para": "zona:xci:favor:2:4",
+                "passagem_fisica_confirmada": false
+              },
+              {
+                "de": "zona:xci:favor:2:2",
+                "para": "zona:xci:favor:2:5",
+                "passagem_fisica_confirmada": false
+              }
+            ],
+            "escala": null,
+            "orientacao": null,
+            "dimensoes": null,
+            "entrada_real_confirmada": false
+          },
+          "acesso_candidato": "Recusa possível; sem contrato estabelecido.",
+          "necessidades_a_verificar": [
+            "Disponibilidade e origem de materiais",
+            "Compatibilidade do ambiente, manutenção e acesso",
+            "Acordo entre usuários e trabalhadores"
+          ],
+          "gancho": {
+            "id": "cena:xci:favor:2",
+            "situacao": "Patrono exige promessa escrita de visitante.",
+            "elemento_descobrivel_condicional": "Maquete admite conversa sem mesa de propostas.",
+            "alternativas": [
+              "Separar conversa e promessa",
+              "Consultar participantes",
+              "Encerrar"
+            ],
+            "ocorreu": false,
+            "desfecho": null
+          },
+          "existencia_confirmada": false,
+          "construcao_confirmada": false,
+          "engenharia_validada": false,
+          "seguranca_confirmada": false,
+          "infraestrutura_confirmada": false,
+          "capacidade": null,
+          "localizacao": null,
+          "coordenadas": null,
+          "propriedade_confirmada": false,
+          "efeito_magico_confirmado": false,
+          "efeito_mecanico": null,
+          "asset_produzido": false,
+          "aprovacao_autoral": false
+        }
+      ],
+      "aprovacao_autoral": false,
+      "altera_canon": false,
+      "localizacao": null,
+      "coordenadas": null,
+      "populacao": null,
+      "contato_externo_confirmado": false
+    }
+  ],
+  "checagens_de_grafo": [
+    {
+      "planta": "Oficina das Asas de Bronze",
+      "zonas": 5,
+      "conexoes": 5,
+      "conectado": true
+    },
+    {
+      "planta": "Casa das Corujas de Janela Torta",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Pátio das Toldas Sobrepostas",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Morada da Costura Horizontal",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Mercado das Pontas Livres",
+      "zonas": 5,
+      "conexoes": 5,
+      "conectado": true
+    },
+    {
+      "planta": "Oficina dos Nós Independentes",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Câmara das Facetas Veladas",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Galeria dos Três Relevos",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Casa do Tronco Não Ferido",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Oratório do Arco Incompleto",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Casa das Molduras Vazias",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Salão dos Amanhãs",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Casa do Pátio Compartilhado",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Casa de Reparos sem Brasão",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Átrio das Volutas Imersas",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Câmara das Duas Marés",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Pavilhão dos Ramos Inertes",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Galeria da Roseta Aberta",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Solar da Lua de Veludo",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Ateliê do Avesso Visível",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Oficina do Ar Não Medido",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Casa do Turno Encerrado",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Pousada das Duas Soleiras",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Salão da Panela em Repouso",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Casa do Banco de Retorno",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Mercado das Velas Desenhadas",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Tribunal dos Reflexos Incompletos",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Santuário do Olho sem Pupila",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Biblioteca das Três Mãos",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Casa das Margens Reservadas",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Palacete das Reverências Longas",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    },
+    {
+      "planta": "Casa do Favor Recusável",
+      "zonas": 5,
+      "conexoes": 4,
+      "conectado": true
+    }
+  ],
+  "principios": [
+    {
+      "id": "principio:xci:1",
+      "regra": "Grafo funcional não é planta cartográfica ou projeto executivo."
+    },
+    {
+      "id": "principio:xci:2",
+      "regra": "Adjacência não comprova passagem, porta, corredor ou rota externa."
+    },
+    {
+      "id": "principio:xci:3",
+      "regra": "Distinguir fachada, função, acesso, trabalho e propriedade."
+    },
+    {
+      "id": "principio:xci:4",
+      "regra": "Não inferir estabilidade, pressão, vedação, ventilação, incêndio, iluminação, água, energia ou acústica."
+    },
+    {
+      "id": "principio:xci:5",
+      "regra": "Não presumir capacidade, dimensão, custo ou população."
+    },
+    {
+      "id": "principio:xci:6",
+      "regra": "Não incorporar organismos vivos ou seres sapientes como materiais; preferir representação inerte."
+    },
+    {
+      "id": "principio:xci:7",
+      "regra": "Não presumir anatomia, metabolismo, meio respiratório ou acesso entre ar e água."
+    },
+    {
+      "id": "principio:xci:8",
+      "regra": "Separar descanso, cuidado e guarda privada de obrigação laboral ou religiosa."
+    },
+    {
+      "id": "principio:xci:9",
+      "regra": "Preservar privacidade de refúgios e trabalhadores subjugados."
+    },
+    {
+      "id": "principio:xci:10",
+      "regra": "Abissais marinhos distintos de demônios; mortos conscientes distintos do exército de Damaris até decisão."
+    },
+    {
+      "id": "principio:xci:11",
+      "regra": "Não homologar instituição, mercado, templo, arquivo ou oficina operante."
+    },
+    {
+      "id": "principio:xci:12",
+      "regra": "Não exportar mapas, tiles, assets ou efeitos automaticamente."
+    }
+  ],
+  "limites": [
+    "Não equiparar sistemas propostos a infraestrutura construída, funcional, segura, testada ou mantida.",
+    "Nenhum dado quantitativo de volume, capacidade, temperatura, potabilidade, corrente, qualidade ou durabilidade foi inferido.",
+    "Não criar dutos, redes de saneamento, energia, cais, cisternas, fontes, canais, galerias, rotas ou mercados por descrição.",
+    "Não tratar água de irrigação purificada em Portomonte como água adequada ao consumo.",
+    "Não atribuir efeitos de neutralização de contaminantes a fungos, água do mar, cinzas ou magia não documentada.",
+    "Não definir metabolismo, comunicação universal ou extração consentida de corais, polvos, miconídeos e demais seres sapientes.",
+    "Não confundir Abismo demoníaco com habitantes abissais marinhos ou outras cosmologias.",
+    "Nenhum incêndio, desastre, despejo, colapso, contaminação ou resgate ocorreu retroativamente.",
+    "Todas as comunidades e personagens continuam candidatos, sem alteração de mapa, cânone, criaturas ou campanhas.",
+    "Não expor identidades, rotas de refugiados nem segredos de Gualápolis, Ulorian, Jorou, Lança e Arquivo.",
+    "O Tarô temporal importado de Peren é interpretativo, não calendário de turnos, inspeções ou marés.",
+    "A priorização por necessidade não elimina consulta a trabalhadores, moradores e pessoas afetadas.",
+    "Nenhum tribunal ou lei de sucessão unificada para toda a Carcaça.",
+    "Nenhum parentesco biológico entre novos personagens e retomados foi homologado.",
+    "Não presumir criança órfã ou desaparecimento de parentes.",
+    "Não definir idade de maturidade, calendário escolar, regime de guarda ou herança obrigatória por espécie.",
+    "Direito de uso, propriedade e contribuição de trabalho são reivindicações diferentes, não resultados prévios.",
+    "Nenhuma área, produção, rota, conexão física, fonte hídrica, população ou titularidade de terra comprovada.",
+    "A Casa dos Dois Sobrenomes é proposta XLIX e LIV, não cidade consolidada.",
+    "O Refúgio de Garganta não é dependência do templo corrompido.",
+    "Os pactos feéricos podem importar, mas não receberam nova força mágica aqui.",
+    "Não obrigar jovens a servir como pagamento por atos ancestrais.",
+    "Conflitos não ocorreram e desfechos permanecem abertos.",
+    "Não revelar cosmologia primordial ou segredos das campanhas.",
+    "A existência canônica de galerias, cidades e clãs anões não comprova qualquer infraestrutura particular aqui descrita.",
+    "Gigantes de pedra canônicos e elementais minerais propostos não são equivalentes.",
+    "Necessidades biológicas de elementais minerais ainda não são conhecidas; necessidades de visitantes orgânicos não são assumidas como iguais.",
+    "Não presumir que fonte de água é potável, que cavidade tem ventilação adequada ou que um fungo é comestível.",
+    "Nenhum cômodo candidato representa bairro novo ou coordenada no atlas.",
+    "Nenhum número de moradores, consumo, taxa de ar, incidência de doenças ou ciclo de vida foi inventado.",
+    "Trabalho de cuidado não implica submissão a clã, gênero, espécie ou juramento; papéis sociais são passíveis de disputa.",
+    "Nenhuma visita entre comunidades, transporte, passagem ou evento ocorreu.",
+    "Não revelar a história de Kindau ou os segredos de Gualápolis, Jorou, Ulorian e a Lança.",
+    "Grafos de cinco zonas são módulos conceituais para futuros mapas, não plantas dimensionadas, entradas reais ou instruções construtivas.",
+    "Não estabelecer estruturas subaquáticas habitáveis, escavações, fundações, isolamento, saneamento, ventilação ou instalações operacionais.",
+    "Nenhum acesso, propriedade, material, capacidade, construção, manutenção, evento ou asset confirmado."
+  ],
+  "proximo_recorte_sugerido": "Ciclo XCII sugerido: O que o povo guarda — interiores e cultura material doméstica: móveis, recipientes, iluminação conceitual, objetos de trabalho, decoração, armazenamento e pertences pessoais, com arranjos de ambientes, relações de uso e ganchos de descoberta; sem homologar fabricação, estoques, recursos, propriedades ou mecanismos."
+}
