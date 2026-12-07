@@ -224,6 +224,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Laboratório narrativo v0.2](exemplos/laboratorio-narrativo-cii.html) · [Motor de memória](src/carcaca-narrative-memory.mjs) · [Documentação](docs/O_QUE_O_POVO_LEMBRA_CICLO102.md) · [Manifesto](data/propostas/o-que-o-povo-lembra-ciclo102.json). **32 trilhas, até 32 ramos por memória, 82 verificações aprovadas em JavaScript V8.** Importação CI/CII por replay, salvamento local explícito, comparação de ramificações e consequências hipotéticas. Sem alteração do cânone ou integração ao ledger de campanha.
 
+## Ciclo CIII — O que o povo conecta
+
+[Laboratório narrativo v0.3](exemplos/laboratorio-narrativo-ciii.html) · [Motor de continuidade](src/carcaca-narrative-continuity.mjs) · [Documentação](docs/O_QUE_O_POVO_CONECTA_CICLO103.md) · [Manifesto](data/propostas/o-que-o-povo-conecta-ciclo103.json). **24 vínculos candidatos (16 locais, 8 regionais), até 32 sessões e 64 propostas, 70 verificações aprovadas em V8.** Revisão explícita, referências entre sessões e importação validada de quadro; sem propagação de efeitos ou alterações no cânone.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

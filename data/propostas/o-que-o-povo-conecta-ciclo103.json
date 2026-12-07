@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo103:o-que-o-povo-conecta",
+  "titulo": "Ciclo CIII — O que o povo conecta",
+  "data_registro": "2026-12-07",
+  "estado": "prototipo_experimental_nao_homologado",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "dba0d9491b304bcb7b8b19dbaba19fafdc55f281",
+  "fontes": [
+    "src/carcaca-narrative.mjs",
+    "src/carcaca-narrative-memory.mjs",
+    "exemplos/laboratorio-narrativo-cii.html",
+    "data/propostas/a-carcaca-em-movimento-ciclo100.json",
+    "data/propostas/o-que-o-povo-reaproveita-ciclo96.json"
+  ],
+  "artefatos": {
+    "motor": "src/carcaca-narrative-continuity.mjs",
+    "interface": "exemplos/laboratorio-narrativo-ciii.html",
+    "testes": "tests/carcaca-narrative-continuity.test.mjs",
+    "documentacao": "docs/O_QUE_O_POVO_CONECTA_CICLO103.md"
+  },
+  "totais": {
+    "comunidades": 16,
+    "trilhas": 32,
+    "vinculos_locais": 16,
+    "vinculos_regionais": 8,
+    "limite_sessoes": 32,
+    "limite_propostas": 64,
+    "testes_executados_v8": 70,
+    "testes_aprovados_v8": 70,
+    "novos_npcs": 0
+  },
+  "vinculos": [
+    {
+      "id": "vinculo:ciii:local:corujas",
+      "tipo": "oficio",
+      "escopo": "local",
+      "origem": "trilha:c:corujas:1",
+      "destino": "trilha:c:corujas:2",
+      "demanda_origem": "demanda:xciv:corujas:1",
+      "demanda_destino": "demanda:xciv:corujas:2",
+      "referencia_anterior": null,
+      "possibilidade": "O desenho de uma bancada pode orientar avaliação do gaveteiro; não comprova disponibilidade de ferragens nem recuperação.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:toldas",
+      "tipo": "material",
+      "escopo": "local",
+      "origem": "trilha:c:toldas:2",
+      "destino": "trilha:c:toldas:1",
+      "demanda_origem": "demanda:xciv:toldas:2",
+      "demanda_destino": "demanda:xciv:toldas:1",
+      "referencia_anterior": null,
+      "possibilidade": "Retalhos avaliados podem sugerir alternativas de separação, sem presumir adequação à cestaria ou propriedade.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:no",
+      "tipo": "organizacao",
+      "escopo": "local",
+      "origem": "trilha:c:no:2",
+      "destino": "trilha:c:no:1",
+      "demanda_origem": "demanda:xciv:no:2",
+      "demanda_destino": "demanda:xciv:no:1",
+      "referencia_anterior": null,
+      "possibilidade": "Um acordo de uso de bancada pode orientar a preparação de módulos, sem conferir prioridade, crédito ou direito automático.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:gemas",
+      "tipo": "oficio",
+      "escopo": "local",
+      "origem": "trilha:c:gemas:1",
+      "destino": "trilha:c:gemas:2",
+      "demanda_origem": "demanda:xciv:gemas:1",
+      "demanda_destino": "demanda:xciv:gemas:2",
+      "referencia_anterior": null,
+      "possibilidade": "Ensaios de superfícies opacas podem informar a apresentação de ornamentos; não demonstram emissão luminosa.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:raizes",
+      "tipo": "material",
+      "escopo": "local",
+      "origem": "trilha:c:raizes:1",
+      "destino": "trilha:c:raizes:2",
+      "demanda_origem": "demanda:xciv:raizes:1",
+      "demanda_destino": "demanda:xciv:raizes:2",
+      "referencia_anterior": null,
+      "possibilidade": "A avaliação de origem de suportes inertes pode orientar escolha de outro apoio; adequação individual precisa de avaliação própria.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:velorio",
+      "tipo": "autoria",
+      "escopo": "local",
+      "origem": "trilha:c:velorio:1",
+      "destino": "trilha:c:velorio:2",
+      "demanda_origem": "demanda:xciv:velorio:1",
+      "demanda_destino": "demanda:xciv:velorio:2",
+      "referencia_anterior": null,
+      "possibilidade": "O consentimento sobre uma moldura pode suscitar revisão da seleção de obras; autorização de suporte não inclui imagem.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:sobrenomes",
+      "tipo": "guarda",
+      "escopo": "local",
+      "origem": "trilha:c:sobrenomes:1",
+      "destino": "trilha:c:sobrenomes:2",
+      "demanda_origem": "demanda:xciv:sobrenomes:1",
+      "demanda_destino": "demanda:xciv:sobrenomes:2",
+      "referencia_anterior": null,
+      "possibilidade": "O diálogo sobre acabamentos independentes pode informar negociação de baú particular, sem transferir direitos ou acesso ao conteúdo.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:limo",
+      "tipo": "autoria",
+      "escopo": "local",
+      "origem": "trilha:c:limo:1",
+      "destino": "trilha:c:limo:2",
+      "demanda_origem": "demanda:xciv:limo:1",
+      "demanda_destino": "demanda:xciv:limo:2",
+      "referencia_anterior": null,
+      "possibilidade": "A escolha de meio para a voluta pode suscitar apresentação de versões separadas, sem implicar devoção ou permissão de atribuição.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:corais",
+      "tipo": "material",
+      "escopo": "local",
+      "origem": "trilha:c:corais:1",
+      "destino": "trilha:c:corais:2",
+      "demanda_origem": "demanda:xciv:corais:1",
+      "demanda_destino": "demanda:xciv:corais:2",
+      "referencia_anterior": null,
+      "possibilidade": "Uma composição inerte pode inspirar suporte de reprodução; verificar origem, meio e autorização sem extrair coral vivo.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:mascaras",
+      "tipo": "trabalho",
+      "escopo": "local",
+      "origem": "trilha:c:mascaras:2",
+      "destino": "trilha:c:mascaras:1",
+      "demanda_origem": "demanda:xciv:mascaras:2",
+      "demanda_destino": "demanda:xciv:mascaras:1",
+      "referencia_anterior": null,
+      "possibilidade": "Avaliação de bastidor pode afetar planejamento de revestimentos; não implica liberação, trabalho gratuito ou prazo.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:forjas",
+      "tipo": "informacao",
+      "escopo": "local",
+      "origem": "trilha:c:forjas:1",
+      "destino": "trilha:c:forjas:2",
+      "demanda_origem": "demanda:xciv:forjas:1",
+      "demanda_destino": "demanda:xciv:forjas:2",
+      "referencia_anterior": null,
+      "possibilidade": "Uma decisão de condição específica pode orientar campos do quadro; o quadro não libera componentes nem substitui parecer.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:panela",
+      "tipo": "cuidado",
+      "escopo": "local",
+      "origem": "trilha:c:panela:2",
+      "destino": "trilha:c:panela:1",
+      "demanda_origem": "demanda:xciv:panela:2",
+      "demanda_destino": "demanda:xciv:panela:1",
+      "referencia_anterior": null,
+      "possibilidade": "A discussão sobre adequação de utensílios pode motivar consulta a visitantes sobre apoio, sem concluir aptidão de bancos.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:porto",
+      "tipo": "informacao",
+      "escopo": "local",
+      "origem": "trilha:c:porto:1",
+      "destino": "trilha:c:porto:2",
+      "demanda_origem": "demanda:xciv:porto:1",
+      "demanda_destino": "demanda:xciv:porto:2",
+      "referencia_anterior": null,
+      "possibilidade": "Distinguir avaliação e recebimento pode orientar separação entre relato e evidência de origem, sem certificar procedência.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:pupilas",
+      "tipo": "liberdade",
+      "escopo": "local",
+      "origem": "trilha:c:pupilas:1",
+      "destino": "trilha:c:pupilas:2",
+      "demanda_origem": "demanda:xciv:pupilas:1",
+      "demanda_destino": "demanda:xciv:pupilas:2",
+      "referencia_anterior": null,
+      "possibilidade": "Um acordo de disposição sem hierarquia pode inspirar apresentação da fábula, sem obrigar crença ou comprovar profecia.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:rasuras",
+      "tipo": "informacao",
+      "escopo": "local",
+      "origem": "trilha:c:rasuras:1",
+      "destino": "trilha:c:rasuras:2",
+      "demanda_origem": "demanda:xciv:rasuras:1",
+      "demanda_destino": "demanda:xciv:rasuras:2",
+      "referencia_anterior": null,
+      "possibilidade": "A comparação autorizada pode orientar escolha de suporte de leitura, sem conceder acesso a textos privados.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:local:favor",
+      "tipo": "liberdade",
+      "escopo": "local",
+      "origem": "trilha:c:favor:2",
+      "destino": "trilha:c:favor:1",
+      "demanda_origem": "demanda:xciv:favor:2",
+      "demanda_destino": "demanda:xciv:favor:1",
+      "referencia_anterior": null,
+      "possibilidade": "Uma proposta recusável pode orientar negociação de assentos, sem gerar dívida, favor, título ou privilégio.",
+      "condicao": "Revisão explícita pelo mestre, autorização e evidência pertinente ao novo cenário.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:regional:1",
+      "tipo": "material",
+      "escopo": "regional",
+      "origem": "trilha:c:corujas:1",
+      "destino": "trilha:c:no:1",
+      "demanda_origem": "demanda:xciv:corujas:1",
+      "demanda_destino": "demanda:xciv:no:1",
+      "referencia_anterior": "comparacao:xcvi:1",
+      "possibilidade": "Aparas de madeira avaliadas → Madeira candidata para componentes de mostruário",
+      "condicao": "Verificar dimensões, integridade, origem e consentimento; não assumir intercambialidade. Verificar autorização, meio e viabilidade; não pressupor contato ou transferência.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:regional:2",
+      "tipo": "material",
+      "escopo": "regional",
+      "origem": "trilha:c:toldas:2",
+      "destino": "trilha:c:mascaras:1",
+      "demanda_origem": "demanda:xciv:toldas:2",
+      "demanda_destino": "demanda:xciv:mascaras:1",
+      "referencia_anterior": "comparacao:xcvi:2",
+      "possibilidade": "Retalhos têxteis avaliados → Amostras de acabamento",
+      "condicao": "Verificar compatibilidade e autoria; não revelar identidade. Verificar autorização, meio e viabilidade; não pressupor contato ou transferência.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:regional:3",
+      "tipo": "material",
+      "escopo": "regional",
+      "origem": "trilha:c:gemas:1",
+      "destino": "trilha:c:corais:1",
+      "demanda_origem": "demanda:xciv:gemas:1",
+      "demanda_destino": "demanda:xciv:corais:1",
+      "referencia_anterior": "comparacao:xcvi:3",
+      "possibilidade": "Fragmentos minerais não vivos avaliados → Maquetes de composição radial",
+      "condicao": "Verificar adequação ao meio; não assumir transporte ou uso subaquático. Verificar autorização, meio e viabilidade; não pressupor contato ou transferência.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:regional:4",
+      "tipo": "material",
+      "escopo": "regional",
+      "origem": "trilha:c:raizes:1",
+      "destino": "trilha:c:rasuras:2",
+      "demanda_origem": "demanda:xciv:raizes:1",
+      "demanda_destino": "demanda:xciv:rasuras:2",
+      "referencia_anterior": "comparacao:xcvi:4",
+      "possibilidade": "Aparas de madeira de origem verificável → Maquetes de atril",
+      "condicao": "Conferir origem, encaixe e finalidade. Verificar autorização, meio e viabilidade; não pressupor contato ou transferência.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:regional:5",
+      "tipo": "material",
+      "escopo": "regional",
+      "origem": "trilha:c:velorio:1",
+      "destino": "trilha:c:corais:2",
+      "demanda_origem": "demanda:xciv:velorio:1",
+      "demanda_destino": "demanda:xciv:corais:2",
+      "referencia_anterior": "comparacao:xcvi:5",
+      "possibilidade": "Bordas de moldura avaliadas → Desenho de suporte de reprodução",
+      "condicao": "Verificar autorização de titular e compatibilidade. Verificar autorização, meio e viabilidade; não pressupor contato ou transferência.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:regional:6",
+      "tipo": "material",
+      "escopo": "regional",
+      "origem": "trilha:c:sobrenomes:1",
+      "destino": "trilha:c:favor:1",
+      "demanda_origem": "demanda:xciv:sobrenomes:1",
+      "demanda_destino": "demanda:xciv:favor:1",
+      "referencia_anterior": "comparacao:xcvi:6",
+      "possibilidade": "Componentes de acabamento avaliados → Amostras de acabamento de assento",
+      "condicao": "Não presumir capacidade de carga ou propriedade. Verificar autorização, meio e viabilidade; não pressupor contato ou transferência.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:regional:7",
+      "tipo": "informacao",
+      "escopo": "regional",
+      "origem": "trilha:c:forjas:2",
+      "destino": "trilha:c:porto:2",
+      "demanda_origem": "demanda:xciv:forjas:2",
+      "demanda_destino": "demanda:xciv:porto:2",
+      "referencia_anterior": "comparacao:xcvi:7",
+      "possibilidade": "Estrutura de registro de estados → Modelo de registro de procedência",
+      "condicao": "Transferir somente estrutura abstrata autorizada, não registros privados. Verificar autorização, meio e viabilidade; não pressupor contato ou transferência.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    },
+    {
+      "id": "vinculo:ciii:regional:8",
+      "tipo": "informacao",
+      "escopo": "regional",
+      "origem": "trilha:c:limo:2",
+      "destino": "trilha:c:rasuras:1",
+      "demanda_origem": "demanda:xciv:limo:2",
+      "demanda_destino": "demanda:xciv:rasuras:1",
+      "referencia_anterior": "comparacao:xcvi:8",
+      "possibilidade": "Estrutura de comparação de versões → Método de comparação autorizado",
+      "condicao": "Não transmitir conteúdo religioso ou textual sem autorização. Verificar autorização, meio e viabilidade; não pressupor contato ou transferência.",
+      "contato_confirmado": false,
+      "efeito_automatico": false
+    }
+  ],
+  "testes": [
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:corujas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:toldas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:no",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:gemas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:raizes",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:velorio",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:sobrenomes",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:limo",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:corais",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:mascaras",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:forjas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:panela",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:porto",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:pupilas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:rasuras",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:local:favor",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:regional:1",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:regional:2",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:regional:3",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:regional:4",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:regional:5",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:regional:6",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:regional:7",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo completo vinculo:ciii:regional:8",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C Uma maquete antes da bancada",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C O remendo sem biografia",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C A bancada com duas filas",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C A mostra sem luz",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C O ramo de origem incerta",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C A exposição que aceita a retirada",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C O recibo que não abre o baú",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C A voluta ainda não recebida",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C Os ramos ficam no desenho",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C A remuneração sob ameaça",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C O suporte continua pendente",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C A tigela que não serve alimento",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C A medida fora da troca",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C O chapéu sem profecia",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C Uma lacuna que permanece",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C A consulta recusável",
+      "passou": true
+    },
+    {
+      "nome": "Quadro vazio válido",
+      "passou": true
+    },
+    {
+      "nome": "Imutabilidade",
+      "passou": true
+    },
+    {
+      "nome": "Aceite não modifica snapshot",
+      "passou": true
+    },
+    {
+      "nome": "Pendente não é elegível",
+      "passou": true
+    },
+    {
+      "nome": "Aceita somente no destino",
+      "passou": true
+    },
+    {
+      "nome": "Sessão não pode citar pendência",
+      "passou": true
+    },
+    {
+      "nome": "Sessão não pode citar proposta rejeitada",
+      "passou": true
+    },
+    {
+      "nome": "Referência de destino incorreta",
+      "passou": true
+    },
+    {
+      "nome": "Referência duplicada",
+      "passou": true
+    },
+    {
+      "nome": "Proposta duplicada",
+      "passou": true
+    },
+    {
+      "nome": "Sessão inexistente",
+      "passou": true
+    },
+    {
+      "nome": "Origem incompatível",
+      "passou": true
+    },
+    {
+      "nome": "Origem em andamento",
+      "passou": true
+    },
+    {
+      "nome": "Origem não ativada",
+      "passou": true
+    },
+    {
+      "nome": "Sessão vazia recusada",
+      "passou": true
+    },
+    {
+      "nome": "Revisão final não sobrescreve",
+      "passou": true
+    },
+    {
+      "nome": "Revisão sem justificativa",
+      "passou": true
+    },
+    {
+      "nome": "Canon recusado",
+      "passou": true
+    },
+    {
+      "nome": "Snapshot adulterado recusado",
+      "passou": true
+    },
+    {
+      "nome": "Ordem de evento adulterada",
+      "passou": true
+    },
+    {
+      "nome": "Referência futura recusada",
+      "passou": true
+    },
+    {
+      "nome": "Tipo de evento desconhecido",
+      "passou": true
+    },
+    {
+      "nome": "Campo extra recusado",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo desconhecido",
+      "passou": true
+    },
+    {
+      "nome": "Nota longa recusada",
+      "passou": true
+    },
+    {
+      "nome": "Limite de 32 sessões",
+      "passou": true
+    },
+    {
+      "nome": "Arquivo excessivo",
+      "passou": true
+    },
+    {
+      "nome": "JSON inválido",
+      "passou": true
+    },
+    {
+      "nome": "Paridade HTML e vínculos",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe de interface",
+      "passou": true
+    }
+  ],
+  "limites": [
+    "Quadro de sessões separado da memória CII; exportação e salvamento separados. Não há autosave, sincronização ou autenticação criptográfica.",
+    "Aceite de uma proposta permite citação explícita como contexto, não altera estado de destino, não autoriza acesso, não cria dependência obrigatória nem comprova transferência.",
+    "Revisões finais são imutáveis no quadro; nenhuma função de exclusão ou correção retroativa de eventos; exportar e iniciar outro quadro para explorar versões.",
+    "Vínculos locais são propostas novas; os regionais derivam das comparações XCVI, não rotas nem contatos existentes.",
+    "Testes executados em JavaScript V8, com compilação sintática da interface; não foram executados Node.js, navegador real ou playtest nesta sessão.",
+    "Não altera arquivos CI/CII, ledger, cânone, campanhas, regras DW/D&D ou economia numérica."
+  ],
+  "proximo_recorte_sugerido": "Ciclo CIV — O que o povo acompanha: painel de demandas e continuidade por comunidade, filtros de pendências, estados de sessões e propostas, exportação de resumo para o mestre e verificações de consistência; sem economia numérica ou integração automática ao cânone."
+}
