@@ -212,6 +212,10 @@ O [catálogo de modelos documentais](docs/O_QUE_O_POVO_REGISTRA_CICLO98.md) reú
 
 O [catálogo de contendas e mediação](docs/O_QUE_O_POVO_CONTESTA_CICLO99.md) reúne **32 casos, 96 hipóteses, 64 pistas, 96 desfechos condicionais, 16 novos mediadores e 32 retomados**. [Dados estruturados](data/propostas/o-que-o-povo-contesta-ciclo99.json). 10 testes sintéticos; referências a XCVIII e XCIV validadas, sem culpa, lei, punição, conflito ocorrido ou reparação confirmados.
 
+## Ciclo C — A Carcaça em movimento
+
+O [dossiê integrado do centésimo ciclo](docs/A_CARCACA_EM_MOVIMENTO_CICLO100.md) audita **9 ciclos, 16 comunidades, 32 trilhas e 2342 identificadores de definição**. [Índice em JSON](data/propostas/a-carcaca-em-movimento-ciclo100.json). 3851 verificações estruturais, 0 divergências nesse recorte e 16 cenários sintéticos. Lacunas e referências externas discriminadas; nenhuma homologação ou evento novo.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
