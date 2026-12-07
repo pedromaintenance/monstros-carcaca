@@ -1,0 +1,611 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo122:o-que-o-povo-leva-consigo",
+  "titulo": "Ciclo CXXII — O que o povo leva consigo",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "08cb607138750dd8358bebebebede74c0b79617e",
+  "fontes": [
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/cultura-popular-festas-satira-ciclo70.json",
+    "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+    "data/propostas/o-que-o-povo-veste-ciclo90.json",
+    "data/propostas/o-que-o-povo-guarda-ciclo92.json",
+    "data/propostas/a-beleza-do-estranho-ciclo79.json",
+    "data/propostas/o-que-permanece-quando-a-casa-desaparece-ciclo121.json"
+  ],
+  "criterio": "Biografias sociais possíveis de objetos anteriores e novos candidatos; não fichas de equipamento, inventário, tesouro ou transações confirmadas. Cada biografia é um recorte que pode ser usado independentemente.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "novas_comunidades": 0,
+    "personagens_retomados": 6,
+    "personagens_novos": 0,
+    "biografias": 8,
+    "objetos_retomados": 5,
+    "objetos_novos": 3,
+    "vinculos_objeto_pessoa": 16,
+    "cenas": 4,
+    "caminhos": 16,
+    "momentos_biografia": 6,
+    "questoes_autoria": 8,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:lv:05",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "grama",
+      "continuidades": [
+        "comunidade:lxx:panela",
+        "comunidade:xcii:panela"
+      ],
+      "fontes": [
+        "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+        "data/propostas/cultura-popular-festas-satira-ciclo70.json",
+        "data/propostas/o-que-o-povo-guarda-ciclo92.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Hobbits anfitriões, cozinheiros e viajantes ocasionais",
+        "conflito": "A obrigação social de hospedar pode recair sobre quem não controla a comida ou as camas.",
+        "dependencias": "A panela depende de combustível, água adequada, ingredientes e pessoas que cultivam, transportam, cozinham e lavam. Não há colheita, banquete anual ou estoque garantido."
+      },
+      "abertura": "Loru não pergunta o que a viajante trouxe de longe. Pergunta se o objeto que ela carrega precisa de conserto. Mina reconhece o desenho de uma velha colher, mas não se lembra de quem a fez. Nira coloca sobre o banco uma pequena peça de tecido. É a indicação de que quem trabalhou na cozinha está em repouso. Alguém tenta transformá-la em bandeira de festa; alguém prefere que a festa espere.",
+      "tese": "A fama de hospitalidade é produzida por quem cultiva, transporta, prepara, limpa e repara, não pela mera existência de uma panela. A cultura portátil pode transportar habilidades e maneiras de repartir tempo e trabalho; não cria provisões. Uma ferramenta familiar pode preservar técnicas sem obrigar seus usuários a reproduzir a vida de seus antepassados.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxx:panela:1",
+          "nome": "Mina Pão-de-Vez",
+          "identidade": "Cozinheira hobbit candidata",
+          "interesse_original": "Criar celebrações em que o cuidado com convidados seja repartido.",
+          "contradicao_original": "Tem medo de negar um pedido e perder amizade de famílias antigas.",
+          "papel_neste_recorte": "Mina discute o uso dos utensílios e o reconhecimento de quem prepara e limpa."
+        },
+        {
+          "ref": "pessoa:lxx:panela:2",
+          "nome": "Loru Panela-Emendada",
+          "identidade": "Reparador hobbit candidato e contador de anedotas",
+          "interesse_original": "Consertar utensílios antes de inventar pratos extravagantes.",
+          "contradicao_original": "Sua sátira sobre anfitriões pode humilhar trabalhadores em vez de criticar a obrigação social.",
+          "papel_neste_recorte": "Loru avalia reparos, narra usos possíveis e distingue piada de cobrança."
+        },
+        {
+          "ref": "pessoa:xcii:panela:1",
+          "nome": "Nira Tacho-de-Banco",
+          "identidade": "Hobbit, artesã de mobiliário doméstico (proposta)",
+          "interesse_original": "Criar objetos acolhedores e fáceis de reparar.",
+          "contradicao_original": "Adiciona bolsos até em mesas.",
+          "papel_neste_recorte": "Nira propõe representações e adaptação de objetos sem garantir sua fabricação ou condição."
+        }
+      ],
+      "objetos": [
+        {
+          "categoria": "utensílio",
+          "biografia": "Uma tigela de preparação pode ser reconhecida por marcas deixadas em seus usos; o mestre pode escolher uma história de reparo, sem pressupor que já exista ou esteja apta para alimento.",
+          "trabalho": "Obter argila apropriada, conformar, tratar e conservar requer materiais e trabalho; processo e disponibilidade não definidos.",
+          "circulacao": "Pode ser emprestada durante preparação ou levada a outro espaço somente se autorizada e transportável.",
+          "transmissao": "Marcas podem servir de ponto de partida para contar como alguém aprendeu a preparar uma refeição; não equivalem a medidas padronizadas.",
+          "contradicao": "Quem anuncia um banquete pode exigir que a tigela e seu usuário estejam disponíveis.",
+          "limite": "Não confirmar uso alimentar, volume, segurança, conteúdo ou autoria.",
+          "pessoas": [
+            "pessoa:lxx:panela:1",
+            "pessoa:xcii:panela:1"
+          ],
+          "nome": "Tigela das Porções Inventadas",
+          "referencia": {
+            "id": "objeto:xcii:panela:2:1",
+            "nome": "Tigela das Porções Inventadas"
+          },
+          "material": "Argila candidata",
+          "aparencia": "Volume oval com pequenas marcas de colher",
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "fabricacao_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "portabilidade_verificada": false,
+          "id": "cxxii:panela:biografia:1",
+          "referencia_fonte": "data/propostas/o-que-o-povo-guarda-ciclo92.json",
+          "transferencia_confirmada": false
+        },
+        {
+          "categoria": "tecido de trabalho",
+          "biografia": "O pano candidato indica pausa quando o significado é combinado. Dobras, remendos e usos anteriores podem tornar-se motivo de conversa sem constituir registro histórico comprovado.",
+          "trabalho": "Produzir, lavar e remendar tecido exige insumos e tempo, inclusive de quem cuida da cozinha.",
+          "circulacao": "Pode acompanhar trabalhadores a outro espaço, por escolha; não se torna insígnia de autoridade.",
+          "transmissao": "Ensinar o significado da pausa junto de uma brincadeira rítmica com panos inertes, retomando LXX.",
+          "contradicao": "Um anfitrião tenta usar o pano como decoração enquanto ignora o descanso que ele representa.",
+          "limite": "Não é código universal, proteção ou autorização automática.",
+          "pessoas": [
+            "pessoa:lxx:panela:1",
+            "pessoa:lxx:panela:2"
+          ],
+          "nome": "Pano do Banco em Pausa",
+          "referencia": {
+            "id": "objeto:xcii:panela:2:2",
+            "nome": "Pano do Banco em Pausa"
+          },
+          "material": "Tecido",
+          "aparencia": "Pano de borda arredondada e motivo de panela fechada",
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "fabricacao_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "portabilidade_verificada": false,
+          "id": "cxxii:panela:biografia:2",
+          "referencia_fonte": "data/propostas/o-que-o-povo-guarda-ciclo92.json",
+          "transferencia_confirmada": false
+        },
+        {
+          "nome": "Colher das Receitas Inacabadas",
+          "categoria": "ferramenta herdável",
+          "material": "Madeira ou outro material compatível, a definir.",
+          "aparencia": "Colher de cabo com marcas irregulares e uma área deliberadamente sem ornamento.",
+          "biografia": "Uma pessoa pode receber a colher junto de uma receita que ainda deseja transformar. As marcas não precisam representar ingredientes; podem lembrar quem ensinou um gesto.",
+          "trabalho": "Conformação e conservação dependem de ferramentas, material adequado e conhecimento local.",
+          "circulacao": "Oferta, empréstimo ou herança são possibilidades distintas; receber a colher não obriga a preparar comida para terceiros.",
+          "transmissao": "O aprendiz descreve o gesto aprendido e escolhe uma variante própria, sem provar capacidade ou reproduzir receita inexistente.",
+          "contradicao": "Um parente exige que o objeto seja usado somente na receita antiga, apesar da falta de um ingrediente.",
+          "limite": "Sem alimento, técnica sanitária, propriedade ou herança confirmada.",
+          "pessoas": [
+            "pessoa:lxx:panela:2",
+            "pessoa:lxx:panela:1"
+          ],
+          "referencia": null,
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "fabricacao_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "portabilidade_verificada": false,
+          "id": "cxxii:panela:biografia:3",
+          "referencia_fonte": null,
+          "transferencia_confirmada": false
+        },
+        {
+          "nome": "Carretel do Refrão que Falta",
+          "categoria": "brinquedo e instrumento rítmico",
+          "material": "Carretel inerte e tecido, se disponíveis.",
+          "aparencia": "Pequeno rolo com marcas alternadas, concebido para ser manipulado ou apenas observado.",
+          "biografia": "Em uma roda opcional, cada pessoa pode propor uma pausa ou um ritmo. O objeto guarda a ideia de um refrão aberto, não uma canção que todos precisem conhecer.",
+          "trabalho": "A preparação depende de material inerte adequado; brincar exige tempo livre, inclusive para quem trabalhou.",
+          "circulacao": "Pode ser cedido a quem deseja continuar a brincadeira, sem exigir apresentação.",
+          "transmissao": "Ensinar por repetição, relato, gesto ou observação; cada pessoa pode inventar outro final.",
+          "contradicao": "Um organizador exige a participação de todos para demonstrar alegria comunitária.",
+          "limite": "Não garantir som, segurança, idade de uso, instrumento musical formal ou idioma comum.",
+          "pessoas": [
+            "pessoa:xcii:panela:1",
+            "pessoa:lxx:panela:2"
+          ],
+          "referencia": null,
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "fabricacao_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "portabilidade_verificada": false,
+          "id": "cxxii:panela:biografia:4",
+          "referencia_fonte": null,
+          "transferencia_confirmada": false
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "A colher que não obriga o jantar",
+          "premissa": "Uma pessoa recebe a Colher das Receitas Inacabadas, e um parente interpreta a oferta como compromisso de cozinhar na próxima celebração. Mina conhece a limitação das provisões; Loru pergunta qual foi o acordo.",
+          "escolhas": [
+            [
+              "Distinguir oferta de obrigação",
+              "Pode esclarecer o acordo, sem presumir dívida."
+            ],
+            [
+              "Conferir recursos e disponibilidade de trabalho",
+              "Pode reduzir ou suspender a celebração, sem criar alimento."
+            ],
+            [
+              "Propor uma receita diferente ou atividade sem comida",
+              "Depende de vontade e recursos; não impõe trabalho."
+            ],
+            [
+              "Recusar ou adiar",
+              "O objeto não se torna automaticamente propriedade de quem fez a cobrança."
+            ]
+          ],
+          "id": "cxxii:panela:cena:1",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "titulo": "O pano que ninguém deixou repousar",
+          "premissa": "Um anfitrião usa o Pano do Banco em Pausa como adorno de uma festa. Quem trabalha na cozinha reclama que perdeu a oportunidade de descansar. Nira propõe outra representação.",
+          "escolhas": [
+            [
+              "Consultar o significado com os trabalhadores",
+              "Pode esclarecer um uso acordado ou divergência."
+            ],
+            [
+              "Reorganizar tempo e tarefas com consentimento",
+              "Pode permitir descanso se houver pessoas e meios disponíveis."
+            ],
+            [
+              "Usar outro tecido ou representação",
+              "Depende de material autorizado; não confirma posse."
+            ],
+            [
+              "Manter a divergência e suspender a atividade",
+              "Não estabelece que festa ou trabalho ocorrerão."
+            ]
+          ],
+          "id": "cxxii:panela:cena:2",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "perguntas": [
+        "Quais materiais e ofícios realmente estão disponíveis no Pouso?",
+        "Como uma família distingue presente, empréstimo, herança e obrigação de hospitalidade?",
+        "Quais práticas de ritmo e contação de histórias podem ser reconhecidas sem universalizar uma cultura hobbit?",
+        "Como se reparte o tempo livre entre anfitriões, cozinheiros e visitantes?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "deslocamento_confirmado": false
+    },
+    {
+      "ref": "povoamento:liv:06",
+      "origem": "povoamento:xlix:costa:02",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "costa",
+      "continuidades": [
+        "comunidade:lxxix:sobrenomes",
+        "comunidade:lxxx:sobrenomes",
+        "comunidade:xc:sobrenomes"
+      ],
+      "fontes": [
+        "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+        "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+        "data/propostas/o-que-o-povo-veste-ciclo90.json",
+        "data/propostas/a-beleza-do-estranho-ciclo79.json"
+      ],
+      "base_anterior": {
+        "habitantes": "linhagens orcs e humanas de parentesco misto, com crianças de ambos os povos",
+        "conflito": "Crianças de família orc-humana são pressionadas a responder por ataques atribuídos a parentes distantes.",
+        "dependencias": "horticultura e criação pequena condicionadas a água, terra e forragem ainda desconhecidas"
+      },
+      "abertura": "Duas cores aparecem na borda do tecido. Uma visitante pergunta a qual família pertence cada uma. Gora responde que a pessoa que pediu o casaco gostava de ambas. Nara abre uma caixa de pequenos objetos e fecha uma divisória antes que alguém faça outra pergunta. Elio observa um medalhão sem brasão. Nada ali explica sozinho o sobrenome de seu usuário. E talvez seja exatamente essa a intenção.",
+      "tese": "A cultura material de famílias orcs-humanas pode conservar diferenças, combinações e escolhas individuais sem converter estética em genealogia obrigatória. Objetos guardam lembranças, mas também podem não carregar história pública. A fabricação de um adorno não confirma linhagem, culpa ou aliança. A tradição é disputada por quem faz, usa, guarda e transmite, não apenas por quem reivindica autoridade ancestral.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxx:sobrenomes:1",
+          "nome": "Nara Dois-Retalhos",
+          "identidade": "Humana candidata, colecionadora doméstica",
+          "interesse_original": "Ter objetos que não sejam prova de parentesco.",
+          "contradicao_original": "Exagera origens quando se empolga.",
+          "papel_neste_recorte": "Nara discute a possibilidade de receber e guardar objetos sem exigir narrativa."
+        },
+        {
+          "ref": "pessoa:xc:sobrenomes:1",
+          "nome": "Gora Bainha-de-Duas-Cores",
+          "identidade": "Orc, costureira (proposta)",
+          "interesse_original": "Celebrar gostos familiares sem uniformizar.",
+          "contradicao_original": "Força reconciliações estéticas.",
+          "papel_neste_recorte": "Gora negocia alterações estéticas e reconhece a liberdade de escolher acabamentos sem impor reconciliação."
+        },
+        {
+          "ref": "pessoa:lxxix:sobrenomes:2",
+          "nome": "Elio Bainha-de-Mar",
+          "identidade": "Humano candidato, apreciador de retratos",
+          "interesse_original": "Ser reconhecido por estilo próprio.",
+          "papel_neste_recorte": "Elio pode defender a escolha de ornamento sem identificação familiar; nenhuma posse ou gesto anterior é presumido."
+        }
+      ],
+      "objetos": [
+        {
+          "categoria": "utensílio têxtil",
+          "biografia": "A proposta LXXX liga as duas bordas a uma possibilidade de gosto pessoal. Em mesa, um remendo pode acrescentar outra cor; não se declara que o pano atravessou guerras ou pertenceu a uma família.",
+          "trabalho": "Tecido, linha, tempo de costura e manutenção precisam existir; não deduzir origem pela cor.",
+          "circulacao": "Pode acompanhar um usuário, ser emprestado ou ficar em espaço doméstico por acordo.",
+          "transmissao": "Uma pessoa pode ensinar acabamento sem ensinar genealogia, e outra pode reinterpretar a combinação.",
+          "contradicao": "Alguém deseja retirar uma das bordas para declarar fidelidade familiar.",
+          "limite": "Sem uso sanitário, linhagem, posse, valor ou fabricação comprovados.",
+          "pessoas": [
+            "pessoa:xc:sobrenomes:1",
+            "pessoa:lxxx:sobrenomes:1"
+          ],
+          "nome": "Pano das Bordas Diferentes",
+          "referencia": {
+            "id": "objeto:lxxx:sobrenomes:1",
+            "nome": "Pano das Bordas Diferentes"
+          },
+          "material": "Tecido e linha",
+          "aparencia": "Pano com borda rubra e outra azul-esverdeada.",
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "fabricacao_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "portabilidade_verificada": false,
+          "id": "cxxii:sobrenomes:biografia:1",
+          "referencia_fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+          "transferencia_confirmada": false
+        },
+        {
+          "categoria": "adorno",
+          "biografia": "O medalhão sem brasão já é uma possibilidade de gosto individual. Pode ser apresentado como presente escolhido ou objeto sem história divulgada, jamais como prova de rompimento familiar.",
+          "trabalho": "Metal ou madeira inerte e técnica compatível permanecem hipóteses; nenhum ofício exclusivo é atribuído a povo.",
+          "circulacao": "Pode permanecer com seu usuário ou ser cedido por escolha; não é título hereditário.",
+          "transmissao": "A ausência de brasão pode inspirar uma conversa sobre o direito de criar forma sem nome.",
+          "contradicao": "Um parente quer inscrever o nome que considera legítimo, e interpreta a recusa como traição.",
+          "limite": "Sem emblema, culpa coletiva, identidade, proteção ou propriedade confirmados.",
+          "pessoas": [
+            "pessoa:lxxix:sobrenomes:2",
+            "pessoa:lxxx:sobrenomes:1"
+          ],
+          "nome": "Medalhão sem Sobrenome",
+          "referencia": {
+            "id": "objeto:lxxx:sobrenomes:2",
+            "nome": "Medalhão sem Sobrenome"
+          },
+          "material": "Metal ou madeira inerte",
+          "aparencia": "Pequeno medalhão sem brasão, duas linhas livres.",
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "fabricacao_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "portabilidade_verificada": false,
+          "id": "cxxii:sobrenomes:biografia:2",
+          "referencia_fonte": "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+          "transferencia_confirmada": false
+        },
+        {
+          "categoria": "vestimenta",
+          "aparencia": "Camadas independentes, barra rubra e azulada.",
+          "biografia": "O casaco retoma a direção das bordas diferentes. Uma variante com remendo pode representar adaptação ao usuário atual, sem fixar memória de deslocamento ou ascendência.",
+          "trabalho": "Corte, costura, ajuste e conservação dependem de tecido, instrumentos e corpo; nenhuma adequação anatômica é homologada.",
+          "circulacao": "Pode ser ajustado, emprestado ou legado se houver acordo; o uso não comprova filiação.",
+          "transmissao": "Ensinar duas possibilidades de acabamento e deixar a escolha em aberto.",
+          "contradicao": "Gora deseja combinar estilos e pode acabar impondo uma simetria que o usuário não quer.",
+          "limite": "Sem proteção, tamanho, posse, preço ou traje oficial.",
+          "pessoas": [
+            "pessoa:xc:sobrenomes:1",
+            "pessoa:lxxix:sobrenomes:2"
+          ],
+          "nome": "Casaco das Duas Bordas",
+          "referencia": {
+            "id": "traje:xc:sobrenomes:1",
+            "nome": "Casaco das Duas Bordas"
+          },
+          "material": "Tecido.",
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "fabricacao_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "portabilidade_verificada": false,
+          "id": "cxxii:sobrenomes:biografia:3",
+          "referencia_fonte": "data/propostas/o-que-o-povo-veste-ciclo90.json",
+          "transferencia_confirmada": false
+        },
+        {
+          "nome": "Livro Dobrável das Três Versões",
+          "categoria": "memória e aprendizagem",
+          "material": "Papel, tecido ou placas inertes pequenas, se disponíveis.",
+          "aparencia": "Suporte dobrável com duas áreas de relato e outra reservada a dúvidas ou silêncio.",
+          "biografia": "Um mesmo objeto pode motivar duas histórias incompatíveis. Uma terceira área preserva a opção de não contar, sem exigir uma síntese ou definir culpados.",
+          "trabalho": "Preparar e conservar suporte depende de material, acesso à expressão e trabalho de registro consentido.",
+          "circulacao": "Pode ser guardado, levado ou exibido apenas dentro do acordo de quem participa; portabilidade não autoriza publicação.",
+          "transmissao": "Aprender a distinguir observação, testemunho e criação; não impor escrita a quem prefere outro meio.",
+          "contradicao": "Uma pessoa deseja transformar relato de parentesco em prova de responsabilidade por atos de outros membros da família.",
+          "limite": "Sem alfabetização, arquivo oficial, herança, culpa ou ocorrência confirmada.",
+          "pessoas": [
+            "pessoa:lxxx:sobrenomes:1",
+            "pessoa:lxxix:sobrenomes:2"
+          ],
+          "referencia": null,
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "fabricacao_confirmada": false,
+          "efeito_mecanico": null,
+          "preco": null,
+          "portabilidade_verificada": false,
+          "id": "cxxii:sobrenomes:biografia:4",
+          "referencia_fonte": null,
+          "transferencia_confirmada": false
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "A borda que queriam cortar",
+          "premissa": "Um parente pede a Gora que retire uma das bordas de um casaco candidato. O usuário não concorda com a interpretação familiar das cores. Nara questiona se o objeto precisa provar alguma história.",
+          "escolhas": [
+            [
+              "Consultar a preferência do usuário",
+              "Pode distinguir gosto, memória e expectativa familiar."
+            ],
+            [
+              "Oferecer variante sem alterar o original",
+              "Se material e consentimento existirem, pode preservar escolhas distintas."
+            ],
+            [
+              "Debater a interpretação sem exigir declaração de ascendência",
+              "Pode revelar divergência sem determinar genealogia."
+            ],
+            [
+              "Recusar ou suspender o serviço",
+              "Nenhum corte ou ruptura familiar é automático."
+            ]
+          ],
+          "id": "cxxii:sobrenomes:cena:1",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "titulo": "A história que o medalhão não contou",
+          "premissa": "Um visitante interpreta a ausência de brasão como abandono de uma linhagem e exige que Elio explique sua escolha. O Livro Dobrável pode servir como suporte voluntário, sem confirmar que exista ou seja utilizado.",
+          "escolhas": [
+            [
+              "Defender a possibilidade de não responder",
+              "Preserva escolha sem atribuir culpa."
+            ],
+            [
+              "Ouvir relatos voluntários e distingui-los de fatos",
+              "Pode manter versões incompatíveis sem forçar conclusão."
+            ],
+            [
+              "Separar ornamento de prova de parentesco",
+              "Não determina herança ou filiação."
+            ],
+            [
+              "Encerrar a conversa ou negociar outra forma de encontro",
+              "Nenhum pertencimento ou direito é automaticamente perdido."
+            ]
+          ],
+          "id": "cxxii:sobrenomes:cena:2",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "perguntas": [
+        "Quais tecidos, madeiras, metais e técnicas existem efetivamente no recorte costeiro?",
+        "Que significados de cor e forma são escolhas individuais, convenções familiares ou práticas coletivas?",
+        "Como se reconhecem ofertas, heranças e custódia de objetos sem transformar parentesco em propriedade?",
+        "Quais relações entre famílias e grupos da Caatinga são documentadas, e quais permanecem apenas propostas?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "deslocamento_confirmado": false
+    }
+  ],
+  "momentos_biografia": {
+    "tipo": "guia_em_prosa_nao_sequencial",
+    "momentos": [
+      {
+        "nome": "Produção",
+        "pergunta": "Quem disponibiliza material, conhecimento e tempo?",
+        "limite": "Não deduzir disponibilidade ou fabricação."
+      },
+      {
+        "nome": "Uso",
+        "pergunta": "Quem utiliza, conserva e depende do objeto?",
+        "limite": "Não presumir propriedade, segurança ou efeito."
+      },
+      {
+        "nome": "Reparo",
+        "pergunta": "Quem pode modificar e quem suporta o custo?",
+        "limite": "Não confundir reparabilidade com técnica validada."
+      },
+      {
+        "nome": "Circulação",
+        "pergunta": "É presente, empréstimo, custódia ou herança?",
+        "limite": "Não presumir transferência, rota ou dívida."
+      },
+      {
+        "nome": "Memória",
+        "pergunta": "Quem deseja narrar ou omitir a história?",
+        "limite": "Não converter relato em prova automática."
+      },
+      {
+        "nome": "Transformação",
+        "pergunta": "O objeto pode ganhar nova função, ser recusado ou permanecer guardado?",
+        "limite": "Não impor tradição, continuidade ou descarte."
+      }
+    ]
+  },
+  "comparacao": {
+    "tipo": "analitica_sem_contato_confirmado",
+    "texto": "No Pouso, utensílios e brinquedos evidenciam o trabalho que sustenta a hospitalidade e a festa; na Casa, tecido, ornamento e memória evidenciam disputas sobre pertencimento e representação. A circulação de objetos não implica contato entre os povos, transmissão cultural comprovada ou rota."
+  },
+  "guardas": [
+    "Não atribuir todos os costumes a hobbits, orcs ou humanos por ascendência.",
+    "Não confundir objeto possível com exemplar existente, fabricação, posse, preço, herança ou transferência.",
+    "Não declarar alimento, água, fogo, tecido, ferramenta, técnica segura ou portabilidade disponíveis.",
+    "Não presumir que um motivo estético identifica genealogia, facção ou culpa.",
+    "Não estabelecer deslocamentos, rotas ou contato entre as comunidades.",
+    "Nenhum efeito mágico, regra, estatística de equipamento, asset ou nova localidade.",
+    "Sem playtest, validação material ou revisão exaustiva de todas as versões dos objetos."
+  ],
+  "testes": [
+    {
+      "nome": "Comunidades anteriores preservadas",
+      "passou": true
+    },
+    {
+      "nome": "Continuidade de Grama e Costa",
+      "passou": true
+    },
+    {
+      "nome": "Não repetir CXXI",
+      "passou": true
+    },
+    {
+      "nome": "Seis personagens reaproveitados com IDs originais",
+      "passou": true
+    },
+    {
+      "nome": "Oito biografias, cinco objetos retomados e três novos",
+      "passou": true
+    },
+    {
+      "nome": "Referências exatas a XCII, LXXX e XC",
+      "passou": true
+    },
+    {
+      "nome": "Sem duplicar objeto anterior",
+      "passou": true
+    },
+    {
+      "nome": "16 vínculos objeto-pessoa no próprio recorte",
+      "passou": true
+    },
+    {
+      "nome": "Cada biografia contém trabalho, circulação e transmissão",
+      "passou": true
+    },
+    {
+      "nome": "Sem posse, fabricação, preço, transferência ou efeito confirmados",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas não ocorridas e 16 alternativas",
+      "passou": true
+    },
+    {
+      "nome": "Doze identificadores locais únicos",
+      "passou": true
+    },
+    {
+      "nome": "Sem localização, população ou deslocamento estabelecidos",
+      "passou": true
+    },
+    {
+      "nome": "Seis momentos e oito perguntas autorais",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXIII — O que se aprende quando ninguém manda: retomar duas comunidades já propostas, uma de Thargrid e outra da Garganta, com foco em oficinas, aprendizagem intergeracional, prazer de criar e autonomia do trabalho. Recuperar personagens e práticas dos ciclos LXXVII e seguintes antes de expandir; produzir cenas de mestre, não um sistema de progressão."
+}
