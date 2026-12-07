@@ -1,0 +1,372 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo102:o-que-o-povo-lembra",
+  "titulo": "Ciclo CII — O que o povo lembra",
+  "data_registro": "2026-12-07",
+  "estado": "prototipo_experimental_nao_homologado",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "1eddf57c140c57fa69059ad1b92a3025857033e6",
+  "fontes": [
+    "src/carcaca-narrative.mjs",
+    "exemplos/laboratorio-narrativo-ci.html",
+    "data/propostas/a-carcaca-em-movimento-ciclo100.json"
+  ],
+  "artefatos": {
+    "motor": "src/carcaca-narrative-memory.mjs",
+    "interface": "exemplos/laboratorio-narrativo-cii.html",
+    "testes": "tests/carcaca-narrative-memory.test.mjs",
+    "documentacao": "docs/O_QUE_O_POVO_LEMBRA_CICLO102.md"
+  },
+  "totais": {
+    "comunidades": 16,
+    "trilhas": 32,
+    "importacoes_ci_testadas": 32,
+    "regressoes_ciclo_c": 16,
+    "testes_executados_isolate": 82,
+    "testes_aprovados_isolate": 82,
+    "limite_ramos": 32,
+    "novos_npcs": 0
+  },
+  "testes": [
+    {
+      "nome": "Importação CI: trilha:c:corujas:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:corujas:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:toldas:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:toldas:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:no:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:no:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:gemas:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:gemas:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:raizes:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:raizes:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:velorio:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:velorio:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:sobrenomes:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:sobrenomes:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:limo:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:limo:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:corais:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:corais:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:mascaras:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:mascaras:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:forjas:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:forjas:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:panela:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:panela:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:porto:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:porto:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:pupilas:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:pupilas:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:rasuras:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:rasuras:2",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:favor:1",
+      "passou": true
+    },
+    {
+      "nome": "Importação CI: trilha:c:favor:2",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: Uma maquete antes da bancada",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: O remendo sem biografia",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: A bancada com duas filas",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: A mostra sem luz",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: O ramo de origem incerta",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: A exposição que aceita a retirada",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: O recibo que não abre o baú",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: A voluta ainda não recebida",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: Os ramos ficam no desenho",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: A remuneração sob ameaça",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: O suporte continua pendente",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: A tigela que não serve alimento",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: A medida fora da troca",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: O chapéu sem profecia",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: Uma lacuna que permanece",
+      "passou": true
+    },
+    {
+      "nome": "Replay C: A consulta recusável",
+      "passou": true
+    },
+    {
+      "nome": "Exportar e restaurar memória CII",
+      "passou": true
+    },
+    {
+      "nome": "Ordem de campos JSON irrelevante",
+      "passou": true
+    },
+    {
+      "nome": "Resultado adulterado recusado",
+      "passou": true
+    },
+    {
+      "nome": "Descrição adulterada recusada",
+      "passou": true
+    },
+    {
+      "nome": "Ordem adulterada recusada",
+      "passou": true
+    },
+    {
+      "nome": "Trilha inexistente recusada",
+      "passou": true
+    },
+    {
+      "nome": "Histórico impossível recusado",
+      "passou": true
+    },
+    {
+      "nome": "Envelope canônico recusado",
+      "passou": true
+    },
+    {
+      "nome": "Evento real recusado",
+      "passou": true
+    },
+    {
+      "nome": "Versão desconhecida recusada",
+      "passou": true
+    },
+    {
+      "nome": "Campo extra recusado",
+      "passou": true
+    },
+    {
+      "nome": "JSON inválido recusado",
+      "passou": true
+    },
+    {
+      "nome": "Arquivo acima do limite recusado",
+      "passou": true
+    },
+    {
+      "nome": "Captura não modifica memória anterior",
+      "passou": true
+    },
+    {
+      "nome": "Retomar prefixo preserva ramo",
+      "passou": true
+    },
+    {
+      "nome": "Retomar zero escolhas",
+      "passou": true
+    },
+    {
+      "nome": "Retomar além do histórico recusado",
+      "passou": true
+    },
+    {
+      "nome": "Comparação local e comercial",
+      "passou": true
+    },
+    {
+      "nome": "Comparação idêntica",
+      "passou": true
+    },
+    {
+      "nome": "Comparação de prefixo",
+      "passou": true
+    },
+    {
+      "nome": "Comparação de trilhas distintas recusada",
+      "passou": true
+    },
+    {
+      "nome": "Consequências não canônicas",
+      "passou": true
+    },
+    {
+      "nome": "Proteção não significa acordo",
+      "passou": true
+    },
+    {
+      "nome": "Recebimento não confirma demanda",
+      "passou": true
+    },
+    {
+      "nome": "Remoção de ramo imutável",
+      "passou": true
+    },
+    {
+      "nome": "ID duplicado recusado",
+      "passou": true
+    },
+    {
+      "nome": "Ramo adulterado recusado",
+      "passou": true
+    },
+    {
+      "nome": "Nota longa recusada",
+      "passou": true
+    },
+    {
+      "nome": "Nome vazio recusado",
+      "passou": true
+    },
+    {
+      "nome": "Limite de ramos",
+      "passou": true
+    },
+    {
+      "nome": "Memória canônica recusada",
+      "passou": true
+    },
+    {
+      "nome": "Trocar ativo preserva snapshots",
+      "passou": true
+    },
+    {
+      "nome": "Paridade HTML: módulo e dados",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe do script de interface",
+      "passou": true
+    }
+  ],
+  "limites": [
+    "Testes do código-fonte executados em JavaScript V8; suíte Node e interface real em navegador não executadas nesta sessão.",
+    "Ramos são snapshots independentes, não árvore persistente com genealogia global; comparação apenas da mesma trilha.",
+    "Salvamento manual localStorage pode ser bloqueado pelo navegador em file://; JSON é alternativa. Sem autosave, sincronização ou proteção criptográfica.",
+    "Validação por replay garante coerência com regras, não autenticidade, veracidade ou integridade criptográfica; dados não são canonizados.",
+    "Notas livres não alteram o motor nem produzem consequências entre trilhas. Nenhuma integração ao ledger de campanha, DW/D&D ou economia quantitativa."
+  ],
+  "proximo_recorte_sugerido": "Ciclo CIII — O que o povo conecta: quadro de sessões e consequências propostas entre trilhas, vínculos explícitos entre demandas, notas de continuidade e revisão pelo mestre; sem propagar efeitos ao cânone ou ao ledger automaticamente."
+}
