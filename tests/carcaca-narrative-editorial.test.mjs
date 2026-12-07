@@ -1,0 +1,35 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import * as editorial from "../src/carcaca-narrative-editorial.mjs";
+import * as chronicle from "../src/carcaca-narrative-chronicle.mjs";
+import * as critical from "../src/carcaca-narrative-critical.mjs";
+import * as investigation from "../src/carcaca-narrative-investigation.mjs";
+import * as consolidation from "../src/carcaca-narrative-consolidation.mjs";
+const h=readFileSync(new URL("../exemplos/laboratorio-narrativo-cxiii.html",import.meta.url),"utf8");
+const extract=(id,json=false)=>h.split(json?'<script type="application/json" id="'+id+'">':'<script id="'+id+'">\n')[1].split("</script>")[0];
+const catalog=JSON.parse(extract("catalogo",true)),links=JSON.parse(extract("links-ciii",true));
+function workspaceChecks(api,catalog,links){
+ const {consolidatedExample,newChronicle,createEditorialWorkspace,validateEditorialWorkspace,parseEditorialWorkspace,investigationApproaches,investigationOptions}=api;
+ const e=consolidatedExample(catalog,links),b=e.diario.base,cd={titulo:"Em edição",pergunta:"",nota:"nota",lacunas:"linha\nincompleta",registros:[{...b.questions[0].registros[0]}]},id={alvo:{questao_id:b.plans[0].questao_id,origem:b.plans[0].origem,indice:b.plans[0].indice,texto:b.plans[0].texto},gancho:"rascunho",interesses:"",riscos:"",criterio:"",caminhos:Object.keys(investigationApproaches).map((tipo,i)=>({tipo,selected:i===0,alvo:"",obstaculo:"",alternativa:""}))},w=createEditorialWorkspace(b.book,catalog,b.questions,b.plans,cd,id);
+ const rows=[],test=(nome,f)=>{try{f();rows.push({nome,passou:true})}catch(e){rows.push({nome,passou:false,erro:String(e)})}},ok=x=>{if(!x)throw Error("assertion")},eq=(a,b)=>ok(JSON.stringify(a)===JSON.stringify(b)),throws=f=>{let t=false;try{f()}catch{t=true}ok(t)},val=x=>validateEditorialWorkspace(x,catalog);
+ test("Round-trip de oficina completa",()=>eq(parseEditorialWorkspace(JSON.stringify(w),catalog),w));
+ test("Questões e roteiros preservados",()=>{eq(w.questoes,b.questions);eq(w.roteiros,b.plans);eq(w.cronica,b.book)});
+ test("Rascunhos incompletos preservados",()=>{eq(w.rascunho_critico,cd);eq(w.rascunho_investigacao,id)});
+ test("Oficina vazia restaurável",()=>{const x=createEditorialWorkspace(newChronicle(),catalog,[],[],{titulo:"",pergunta:"",nota:"",lacunas:"",registros:[]},{...id,alvo:null},);eq(val(x),x)});
+ test("Questão sem roteiro restaurável",()=>eq(val({...w,roteiros:[]}).roteiros,[]));
+ test("Plano sem questão recusado",()=>throws(()=>val({...w,questoes:[]})));
+ test("Alvo deslocado recusado",()=>throws(()=>val({...w,rascunho_investigacao:{...id,alvo:{...id.alvo,texto:"Outra"}}})));
+ test("Pergunta sugerida restaurável",()=>{const q=investigationOptions(b.book,catalog,b.questions)[0],a=q.alvos.find(x=>x.origem==="pergunta_sugerida");ok(a);eq(val({...w,rascunho_investigacao:{...id,alvo:{questao_id:q.questao_id,...a}}}).rascunho_investigacao.alvo.texto,a.texto)});
+ test("Registro inexistente ou duplicado recusado",()=>{throws(()=>val({...w,rascunho_critico:{...cd,registros:[{...cd.registros[0],id:"registro-99"}]}}));throws(()=>val({...w,rascunho_critico:{...cd,registros:[cd.registros[0],cd.registros[0]]}}))});
+ test("Caminho adulterado recusado",()=>{throws(()=>val({...w,rascunho_investigacao:{...id,caminhos:id.caminhos.slice(0,3)}}));throws(()=>val({...w,rascunho_investigacao:{...id,caminhos:id.caminhos.map(a=>({...a,selected:1}))}}))});
+ test("Campos extras e limites recusados",()=>{throws(()=>val({...w,extra:true}));throws(()=>val({...w,rascunho_critico:{...cd,nota:"x".repeat(1001)}}));throws(()=>parseEditorialWorkspace(" ".repeat(2000001),catalog))});
+ test("Canonização recusada em ambas as camadas",()=>{throws(()=>val({...w,canon:true}));throws(()=>val({...w,cronica:{...w.cronica,canon:true}}))});
+ test("Relatórios e formatos antigos não confundidos",()=>{for(const x of [e.cronica,e.caderno,e.investigacao,e.diario,e.transmissao])throws(()=>val(x))});
+ test("Imutabilidade da entrada e de saídas",()=>{const before=JSON.stringify([b,cd,id,w]);const r=val(w);r.rascunho_critico.registros[0].posicao="mudou";r.questoes[0].titulo="mudou";eq(JSON.stringify([b,cd,id,w]),before)});
+ test("Limites de seleção",()=>{throws(()=>val({...w,questoes:Array(17).fill(b.questions[0])}));throws(()=>val({...w,roteiros:Array(9).fill(b.plans[0])}))});
+ return rows;
+}
+const native={...editorial,...chronicle,...critical,...investigation,...consolidation};
+const embedded=new Function(["motor-ci","motor-cii","motor-ciii","motor-civ","motor-cv","motor-cvi","motor-cvii","motor-cviii","motor-cix","motor-cx","motor-cxi","motor-cxiii"].map(id=>extract(id)).join("\n")+"\nreturn {consolidatedExample,newChronicle,chronicleRecord,chronicleSession,buildCriticalNotebook,buildInvestigation,investigationOptions,investigationApproaches,validateEditorialWorkspace,createEditorialWorkspace,parseEditorialWorkspace};")();
+for(const [label,api] of [["ESM",native],["HTML",embedded]])for(const r of workspaceChecks(api,catalog,links))test(label+" "+r.nome,()=>assert.equal(r.passou,true,r.erro));

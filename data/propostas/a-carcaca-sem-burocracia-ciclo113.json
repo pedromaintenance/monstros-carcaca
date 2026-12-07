@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo113:a-carcaca-sem-burocracia",
+  "titulo": "Ciclo CXIII — A Carcaça sem burocracia",
+  "data_registro": "2026-12-07",
+  "estado": "prototipo_experimental_nao_homologado",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "5ac9df4d7485d1ee2b255d7aa4b7c6422d1f89d8",
+  "artefatos": {
+    "interface": "exemplos/laboratorio-narrativo-cxiii.html",
+    "validador": "src/carcaca-narrative-editorial.mjs",
+    "testes": "tests/carcaca-narrative-editorial.test.mjs",
+    "documentacao": "docs/A_CARCACA_SEM_BUROCRACIA_CICLO113.md"
+  },
+  "totais": {
+    "testes_executados_v8": 37,
+    "testes_aprovados_v8": 37,
+    "novos_motores_simulacao": 0,
+    "playtest_humano_executado": false,
+    "node_real_executado": false,
+    "navegador_real_executado": false
+  },
+  "ci_anterior": {
+    "run_id": 47755215531,
+    "job_id": 146416895963,
+    "atlas_aprovados": 126,
+    "atlas_falhas": 5,
+    "publicacao": "pulada"
+  },
+  "testes": [
+    {
+      "nome": "Round-trip de oficina completa",
+      "passou": true
+    },
+    {
+      "nome": "Questões e roteiros preservados",
+      "passou": true
+    },
+    {
+      "nome": "Rascunhos incompletos preservados",
+      "passou": true
+    },
+    {
+      "nome": "Oficina vazia restaurável",
+      "passou": true
+    },
+    {
+      "nome": "Questão sem roteiro restaurável",
+      "passou": true
+    },
+    {
+      "nome": "Plano sem questão recusado",
+      "passou": true
+    },
+    {
+      "nome": "Alvo deslocado recusado",
+      "passou": true
+    },
+    {
+      "nome": "Pergunta sugerida restaurável",
+      "passou": true
+    },
+    {
+      "nome": "Registro inexistente ou duplicado recusado",
+      "passou": true
+    },
+    {
+      "nome": "Caminho adulterado recusado",
+      "passou": true
+    },
+    {
+      "nome": "Campos extras e limites recusados",
+      "passou": true
+    },
+    {
+      "nome": "Canonização recusada em ambas as camadas",
+      "passou": true
+    },
+    {
+      "nome": "Relatórios e formatos antigos não confundidos",
+      "passou": true
+    },
+    {
+      "nome": "Imutabilidade da entrada e de saídas",
+      "passou": true
+    },
+    {
+      "nome": "Limites de seleção",
+      "passou": true
+    },
+    {
+      "nome": "Motores CI–CXI preservados",
+      "passou": true
+    },
+    {
+      "nome": "Paridade do módulo editorial",
+      "passou": true
+    },
+    {
+      "nome": "Restaurar valida antes de substituir",
+      "passou": true
+    },
+    {
+      "nome": "Fonte repetida opcional e limpeza na troca de sessão",
+      "passou": true
+    },
+    {
+      "nome": "IDs e âncoras únicos",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-ci\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe CI",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cii\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"ui-cii\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-ciii\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-civ\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cv\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"ui-ciii\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cvi\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cvii\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cviii\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cix\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cx\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cxiii\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"ui-cvi\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cxi\"",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe  id=\"ui-cxi\"",
+      "passou": true
+    }
+  ]
+}

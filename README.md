@@ -264,6 +264,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Laboratório v1.2 experimental](exemplos/laboratorio-narrativo-cxii.html) · [Roteiro e critérios](docs/A_CARCACA_A_MESA_CICLO112.md) · [Ficha de playtest](exemplos/cxii-ficha-playtest.json) · [Sonda de navegador](tests/run-carcaca-narrative-browser.mjs) · [Manifesto](data/propostas/a-carcaca-a-mesa-ciclo112.json). **10 critérios de aceitação, 63 verificações aprovadas em V8.** Proteção de rascunhos antes de mudanças CVI/CVII, roteiro humano e sonda preparada, não executada em navegador nesta sessão. Playtest não realizado; sem novos motores ou mudança de cânone.
 
+## Ciclo CXIII — A Carcaça sem burocracia
+
+[Laboratório v1.3 experimental](exemplos/laboratorio-narrativo-cxiii.html) · [Oficina editorial](src/carcaca-narrative-editorial.mjs) · [Documentação](docs/A_CARCACA_SEM_BUROCRACIA_CICLO113.md) · [Manifesto](data/propostas/a-carcaca-sem-burocracia-ciclo113.json). **37 verificações aprovadas em V8.** Recuperação conjunta CVI–CVIII e rascunhos, atalhos e repetição opcional de fonte, sem backup geral ou novos motores. CI anterior falhou no atlas (126/131); playtest pendente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
