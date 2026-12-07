@@ -27,6 +27,25 @@ async function browserChecks(){
  await test("CIX: tentativa e achado via formulário",async()=>{set("dia-kind","tentativa");set("dia-f-route","documental");set("dia-f-source","Ficha");set("dia-f-text","Consulta");set("dia-f-state","consultada");set("dia-f-limits","Cópia");click("dia-add");set("dia-kind","achado");set("dia-f-attempt","diario-1");set("dia-f-state","documento");set("dia-f-source","Ficha");set("dia-f-text","Marca declarada");set("dia-f-limits","Original ausente");click("dia-add");ok((await exported("dia-export")).eventos.length===2);});
  await test("CX: revisão exige ressalva",async()=>{click("tx-start");set("tx-item","diario-2");set("tx-decision","candidata");set("tx-reason","Revisão");click("tx-review");ok((await exported("tx-export")).revisoes.length===0);set("tx-caveat","Não confirma autenticidade");click("tx-review");ok((await exported("tx-json")).contribuicoes.length===1);});
  await test("CIX e CX: importar, salvar e restaurar integrais",async()=>{await imp("dia-import",e.diario);eq(await exported("dia-export"),e.diario);click("dia-save");await imp("tx-import",e.transmissao);eq(await exported("tx-export"),e.transmissao);click("tx-save");click("dia-restore");click("tx-restore");eq(await exported("dia-export"),e.diario);eq(await exported("tx-export"),e.transmissao);});
+ if(document.getElementById("editorial-panel")){
+ await test("CXIII: oficina recupera questões e rascunhos sem alterar CIX/CX",async()=>{
+  await imp("chr-import",e.cronica);
+  set("crit-title","Questão de teste");set("crit-question","Qual a finalidade?");set("crit-record","registro-2");click("crit-add");set("crit-gaps","Conferir ficha");click("crit-save-question");
+  set("inv-question","questao-1");set("inv-gap","0");$("inv-routes").querySelector("input[type=checkbox]").click();click("inv-add");
+  set("crit-title","Rascunho incompleto");set("crit-record","registro-3");click("crit-add");set("inv-hook","Gancho ainda em edição");
+  const before=await exported("ed-export"),diaryBefore=await exported("dia-export"),txBefore=await exported("tx-export");
+  ok(before.questoes.length===1&&before.roteiros.length===1&&before.rascunho_critico.titulo==="Rascunho incompleto"&&before.rascunho_investigacao.gancho==="Gancho ainda em edição");
+  click("ed-save");set("crit-title","Alteração local");allow=false;try{click("ed-restore");ok($("crit-title").value==="Alteração local");}finally{allow=true;}
+  click("ed-restore");eq(await exported("ed-export"),before);
+  await imp("ed-import",before);eq(await exported("ed-export"),before);
+  eq(await exported("dia-export"),diaryBefore);eq(await exported("tx-export"),txBefore);
+  await imp("ed-import",{...before,canon:true});eq(await exported("ed-export"),before);
+ });
+ await test("CXIII: repetição de fonte opt-in e troca de sessão",async()=>{
+  await imp("chr-import",e.cronica);set("chr-session","cronica-sessao-1");set("chr-kind","testemunho");set("chr-source","Fonte fictícia");set("chr-text","Primeiro relato");$("chr-repeat-source").click();click("chr-record-add");ok($("chr-kind").value==="testemunho"&&$("chr-source").value==="Fonte fictícia"&&$("chr-text").value==="");
+  set("chr-title","Outra sessão");set("chr-nature","exercicio");click("chr-session-add");ok(!$("chr-repeat-source").checked&&$("chr-kind").value===""&&$("chr-source").value==="");
+ });
+ }
  await test("Sem transbordamento horizontal da página",()=>ok(document.documentElement.scrollWidth<=innerWidth+2,"scrollWidth="+document.documentElement.scrollWidth+" viewport="+innerWidth));
  }finally{window.confirm=original.confirm;URL.createObjectURL=original.create;HTMLAnchorElement.prototype.click=original.anchor;}
  return out;

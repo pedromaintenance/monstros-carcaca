@@ -73,7 +73,7 @@ test("Revisão autoral: ancoragem temática não equivale a macro povoado",()=>{
  assert.match(audit,/id="audit-density"/);
  assert.match(audit,/145–205 localidades e ilhas a estruturar/);
  assert.match(audit,/nenhuma macrorregião pode ser declarada concluída em densidade de povoamento/);
- assert.match(audit,/não uma contagem de localidades existentes/);
+ assert.match(audit.replace(/<\/?strong>/g,""),/não uma contagem de localidades existentes/);
  assert.equal((audit.match(/class="audit-density-grid"/g)||[]).length,1);
  assert.equal((audit.match(/class="audit-region" data-readiness=/g)||[]).length,11);
 });

@@ -72,7 +72,7 @@ test("XLVIII: auditoria não transforma menções de povos em censo taxonômico"
 test("XLVIII: corrupção da fonte, contagem ou estado é recusada",()=>{
  const clone=structuredClone;
  const deny=(label,fn,re)=>{
-   const sources=[config,horizon,inventory,l1,l2,l3,l4].map(clone);
+   const sources=[config,horizon,inventory,l1,l2,l3,l4].map(value=>clone(value));
    fn(...sources);
    assert.throws(()=>build(...sources),re,label);
  };
@@ -86,8 +86,8 @@ test("XLVIII: corrupção da fonte, contagem ou estado é recusada",()=>{
  deny("duplicar nomes entre lotes",(_,b,c,d,e)=>e.assentamentos[0].nome=d.assentamentos[0].nome,/duplicada/);
  deny("repetir ID",(_,b,c,d,e)=>e.assentamentos[0].id=d.assentamentos[0].id,/duplicada/);
  deny("habitat vira vila",(_,b,c,d,e)=>e.habitats[0].conta_como_assentamento=true,/contado como comunidade/);
- deny("ilha vira vila",(_,b,c,d,e,f,g)=>g.ilhas[0].conta_como_assentamento=true,/ilhas geográficas/);
- deny("ilha vira canônica",(_,b,c,d,e,f,g)=>g.ilhas[0].prova_ilha_existente=true,/ilhas geográficas/);
+ deny("ilha vira vila",(_,b,c,d,e,f,g)=>g.ilhas[0].conta_como_assentamento=true,/Ilhas geográficas indevidamente convertidas em localidades aprovadas/);
+ deny("ilha vira canônica",(_,b,c,d,e,f,g)=>g.ilhas[0].prova_ilha_existente=true,/Ilhas geográficas indevidamente convertidas em localidades aprovadas/);
  deny("faltam frentes",a=>a.frentes.pop(),/frentes da macroescala/);
  deny("falta registro formal",(_,b,c)=>c.registros_formais.pop(),/contagem incoerente/);
  deny("falta habitat",(_,b,c,d,e,f)=>f.habitats.pop(),/contagem incoerente/);

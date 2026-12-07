@@ -268,6 +268,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Laboratório v1.3 experimental](exemplos/laboratorio-narrativo-cxiii.html) · [Oficina editorial](src/carcaca-narrative-editorial.mjs) · [Documentação](docs/A_CARCACA_SEM_BUROCRACIA_CICLO113.md) · [Manifesto](data/propostas/a-carcaca-sem-burocracia-ciclo113.json). **37 verificações aprovadas em V8.** Recuperação conjunta CVI–CVIII e rascunhos, atalhos e repetição opcional de fonte, sem backup geral ou novos motores. CI anterior falhou no atlas (126/131); playtest pendente.
 
+## Ciclo CXIV — A Carcaça confiável
+
+[Diagnóstico técnico](docs/A_CARCACA_CONFIAVEL_CICLO114.md) · [Manifesto](data/propostas/a-carcaca-confiavel-ciclo114.json). Correções da suíte do atlas sem alterar validadores; gatilho Pages ampliado; CI narrativo independente para Node e Chrome (CXII/CXIII). 69 mutações inspecionadas em V8, todas rejeitadas. Resultado oficial depende dos workflows do commit; playtest humano pendente.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

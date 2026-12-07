@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo114:a-carcaca-confiavel",
+  "titulo": "Ciclo CXIV — A Carcaça confiável",
+  "data_registro": "2026-12-07",
+  "estado": "correcao_tecnica_pendente_ci",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "c0f89ded89b2be1f23735e0ec552981908dbdd2f",
+  "ci_anterior": {
+    "run_id": 47756364136,
+    "job_id": 146420536006,
+    "atlas_total": 131,
+    "atlas_aprovados": 126,
+    "atlas_falhas": 5
+  },
+  "diagnostico": {
+    "mutacoes_executadas_v8": 69,
+    "mutacoes_rejeitadas": 69,
+    "expectativas_divergentes": 5,
+    "validadores_modificados": 0,
+    "testes_mutacao_adicionados": 1
+  },
+  "inspecoes": [
+    {
+      "name": "Mesma quantidade de mutações em tests/atlas-chronocartography.test.mjs",
+      "passou": true
+    },
+    {
+      "name": "Mesma quantidade de mutações em tests/atlas-readiness.test.mjs",
+      "passou": true
+    },
+    {
+      "name": "Mesma quantidade de mutações em tests/atlas-settlement-density.test.mjs",
+      "passou": true
+    },
+    {
+      "name": "Mesma quantidade de mutações em tests/atlas-settlement-inventory.test.mjs",
+      "passou": true
+    },
+    {
+      "name": "Mesma quantidade de mutações em tests/atlas-settlement-marine-tail.test.mjs",
+      "passou": true
+    },
+    {
+      "name": "Sintaxe sonda de navegador",
+      "passou": true
+    },
+    {
+      "name": "Sintaxe executor",
+      "passou": true
+    },
+    {
+      "name": "CI executa Node e navegador sem continue-on-error",
+      "passou": true
+    },
+    {
+      "name": "Pages mantém testes existentes e amplia gatilho",
+      "passou": true
+    }
+  ],
+  "playtest_humano_executado": false
+}

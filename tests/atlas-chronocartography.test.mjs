@@ -43,7 +43,8 @@ test("Atlas XL: 711, 983, 984 e 999 distinguem os sítios e não afirmam passage
 });
 test("Atlas XL: rejeita soberanias, eventos e polos retroprojetados ou inventados",()=>{
  assert.throws(()=>build(change(x=>x.aprovacao_autoral=true)),/salvaguarda autoral/);
- assert.throws(()=>build(change(x=>x.fases[0].geometria={lat:0})),/fronteiras ou datas/);
+ assert.throws(()=>build(change(x=>x.fases[0].geometria={lat:0})),/Geometria não autorizada na cronocartografia/);
+ assert.throws(()=>build(change(x=>x.fases[0].geometria={tipo:"poligono"})),/Fase com fronteiras ou datas inválidas/);
  assert.throws(()=>build(change(x=>x.fases[1].inicio_ec=500)),/sobreposição ou lacuna/);
  assert.throws(()=>build(change(x=>x.eventos[0].fronteira_confirmada=true)),/convertido em soberania/);
  assert.throws(()=>build(change(x=>x.eventos[0].leitura_por_setor.garganta="ocupacao")),/0 EC não é/);

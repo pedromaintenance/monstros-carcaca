@@ -1,0 +1,52 @@
+name: Validar laboratório narrativo da Carcaça
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/carcaca-narrative*.mjs'
+      - 'tests/carcaca-narrative*'
+      - 'tests/run-carcaca-narrative-browser.mjs'
+      - 'exemplos/laboratorio-narrativo-*.html'
+      - '.github/workflows/validar-laboratorio-narrativo.yml'
+  pull_request:
+    paths:
+      - 'src/carcaca-narrative*.mjs'
+      - 'tests/carcaca-narrative*'
+      - 'tests/run-carcaca-narrative-browser.mjs'
+      - 'exemplos/laboratorio-narrativo-*.html'
+      - '.github/workflows/validar-laboratorio-narrativo.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Executar suíte narrativa ESM
+        run: node --test tests/carcaca-narrative*.test.mjs
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        cycle: [cxii, cxiii]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Localizar Chrome do runner
+        run: |
+          command -v google-chrome
+          google-chrome --version
+          echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
+      - name: Executar sonda em desktop e celular
+        env:
+          CARCACA_LAB_CYCLE: ${{ matrix.cycle }}
+        run: node tests/run-carcaca-narrative-browser.mjs

@@ -60,7 +60,7 @@ test("Povoamento: validação nega canonização, cidades fictícias e estatíst
  fail("aprovação",a=>{a.aprovacao_autoral=true},/proteção autoral/);
  fail("registro duplicado",a=>{a.lugares_catalogados[0].id=a.lugares_catalogados[1].id},/Identificador/);
  fail("semente virou vila",a=>{a.sementes_narrativas[0].conta_como_assentamento=true},/indevidamente contado/);
- fail("espécie virou vila",a=>{a.criaturas_ecologicas_propostas[0].conta_como_assentamento=true},/indevidamente contado/);
+ fail("espécie virou vila",a=>{a.criaturas_ecologicas_propostas[0].conta_como_assentamento=true},/Espécie ecológica indevidamente contada como assentamento/);
  fail("aprovada via contagem",a=>{a.comunidades_novas_propostas[0].conta_como_aprovado=true},/Proposta aprovada/);
  fail("coordenadas",(_,b)=>{b.assentamentos[0].geometria={lat:1}},/coordenadas/);
  fail("população fictícia",(_,b)=>{b.assentamentos[0].populacao=900},/coordenadas/);
