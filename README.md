@@ -272,6 +272,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Diagnóstico técnico](docs/A_CARCACA_CONFIAVEL_CICLO114.md) · [Manifesto](data/propostas/a-carcaca-confiavel-ciclo114.json). Correções da suíte do atlas sem alterar validadores; gatilho Pages ampliado; CI narrativo independente para Node e Chrome (CXII/CXIII). 69 mutações inspecionadas em V8, todas rejeitadas. Resultado oficial depende dos workflows do commit; playtest humano pendente.
 
+## Ciclo CXV — A Carcaça validada
+
+[Auditoria transversal](docs/A_CARCACA_VALIDADA_CICLO115.md) · [Índice estruturado](data/propostas/a-carcaca-validada-ciclo115.json). **109 números de ciclo identificados, 11 setores, 49 comunidades candidatas nos dossiês LII–LV, 16 no laboratório e 16 verificações em V8.** Prioridade: Caatinga e Cauda. Sem canonização ou novos motores.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

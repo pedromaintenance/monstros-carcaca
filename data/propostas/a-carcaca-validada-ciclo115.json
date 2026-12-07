@@ -1,0 +1,1884 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo115:a-carcaca-validada",
+  "titulo": "Ciclo CXV — A Carcaça validada",
+  "data_registro": "2026-12-07",
+  "estado": "auditoria_editorial_nao_homologada",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "524efbdc5caac13616d402e95dcaa42a18929ab5",
+  "escopo": "Índice de títulos do README e inspeção de 15 fontes adicionais; não inventário exaustivo.",
+  "fontes": [
+    "README.md",
+    "data/atlas/macrorregioes-carcaca.json",
+    "site/atlas/index.html",
+    "exemplos/laboratorio-narrativo-cxiii.html",
+    "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/atlas/viabilidade-material-costa-ciclo50.json",
+    "data/propostas/a-carcaca-em-movimento-ciclo100.json",
+    "dist/carcaca/settlements.json",
+    "dist/carcaca/creatures.json",
+    "data/worldbuilding/cosmologia-primordial-kindau-ubiaca-v0.3.1.json",
+    "data/worldbuilding/gualapolis-shadar-lanca-perdicao-v1.json",
+    "data/atlas/matriz-topologica-ciclo37.json",
+    "data/atlas/horizonte-povoamento-macro.json"
+  ],
+  "indice_ciclos": {
+    "ciclos_distintos": 109,
+    "entradas": 118,
+    "sem_titulo_inequivoco": [
+      1,
+      2,
+      4,
+      14,
+      31
+    ],
+    "registros": [
+      {
+        "ciclo": 3,
+        "titulo": "Povoamento III — fronteira Caatinga/Costa Sul",
+        "referencias": [
+          "docs/FRONTEIRA_CAATINGA_COSTA_SUL.md"
+        ]
+      },
+      {
+        "ciclo": 5,
+        "titulo": "Ecossistema de assentamentos (M3, ciclo 5)",
+        "referencias": []
+      },
+      {
+        "ciclo": 5,
+        "titulo": "Povoamento V — Ecologia política do Mar de Sangue",
+        "referencias": [
+          "docs/MAR_SANGUE_ECOLOGIA_POLITICA_CICLO5.md"
+        ]
+      },
+      {
+        "ciclo": 6,
+        "titulo": "Ilhas e cenários DW — Ciclo 6",
+        "referencias": [
+          "docs/COMUNIDADES_INSULARES_E_CENARIOS.md"
+        ]
+      },
+      {
+        "ciclo": 6,
+        "titulo": "Povoamento VI — Diplomacia submersa e sucessões",
+        "referencias": [
+          "docs/MAR_SANGUE_DIPLOMACIA_CICLO6.md"
+        ]
+      },
+      {
+        "ciclo": 7,
+        "titulo": "Ciclo 7 — Cadeia material e história local de campanha",
+        "referencias": [
+          "docs/REDE_MATERIAL_E_ESTADO_DE_CAMPANHA.md"
+        ]
+      },
+      {
+        "ciclo": 7,
+        "titulo": "Povoamento VII — Economia material do Mar de Sangue",
+        "referencias": [
+          "docs/MAR_SANGUE_ECONOMIA_CICLO7.md"
+        ]
+      },
+      {
+        "ciclo": 8,
+        "titulo": "Ciclo 8 — Balanços materiais sem inventar valores",
+        "referencias": [
+          "docs/BALANCOS_E_PRESSOES_ECOLOGICAS.md"
+        ]
+      },
+      {
+        "ciclo": 8,
+        "titulo": "Povoamento VIII — Costa Sul sob pressão do Mar de Sangue",
+        "referencias": [
+          "docs/COSTA_SUL_PRESSAO_MAR_SANGUE_CICLO8.md"
+        ]
+      },
+      {
+        "ciclo": 9,
+        "titulo": "M3 — Ciclo 9: capacidade de suporte ecológico",
+        "referencias": [
+          "docs/CAPACIDADE_DE_SUPORTE.md"
+        ]
+      },
+      {
+        "ciclo": 9,
+        "titulo": "Povoamento IX — Garganta e Rio Ancestral sob ocupação",
+        "referencias": [
+          "docs/GARGANTA_RIO_ANCESTRAL_POVOAMENTO_CICLO9.md"
+        ]
+      },
+      {
+        "ciclo": 10,
+        "titulo": "Ciclo 10 — Infraestrutura material com evidência",
+        "referencias": []
+      },
+      {
+        "ciclo": 10,
+        "titulo": "Povoamento X — Thargrid, uma sociedade livre sob ameaça",
+        "referencias": [
+          "docs/THARGRID_RESISTENCIA_POVOAMENTO_CICLO10.md"
+        ]
+      },
+      {
+        "ciclo": 11,
+        "titulo": "M3, ciclo 11 — Caatinga e dinâmicas de guerra",
+        "referencias": [
+          "docs/DINAMICAS_TERRITORIAIS_ALEM_SUL.md"
+        ]
+      },
+      {
+        "ciclo": 11,
+        "titulo": "Povoamento XI — Ironwood e Eldroth",
+        "referencias": [
+          "docs/IRONWOOD_ELDROTH_POVOAMENTO_CICLO11.md"
+        ]
+      },
+      {
+        "ciclo": 12,
+        "titulo": "M3 — Ciclo 12: dossiês regionais",
+        "referencias": [
+          "docs/DOSSIES_REGIONAIS_M3.md"
+        ]
+      },
+      {
+        "ciclo": 12,
+        "titulo": "Ciclo XII — Ecologia Monstruosa de Eldroth e Ironwood",
+        "referencias": [
+          "docs/ECOLOGIA_MONSTRUOSA_ELDROTH_CICLO12.md"
+        ]
+      },
+      {
+        "ciclo": 13,
+        "titulo": "Ciclo 13 — Fila de curadoria vinculada aos dossiês",
+        "referencias": [
+          "docs/FILA_CURADORIA_M3.md"
+        ]
+      },
+      {
+        "ciclo": 13,
+        "titulo": "Ciclo XIII — Fichas mecânicas DW de Eldroth",
+        "referencias": [
+          "docs/FICHAS_DW_ELDROTH_CICLO13.md"
+        ]
+      },
+      {
+        "ciclo": 15,
+        "titulo": "Ciclo XV — Eldroth antes da conquista",
+        "referencias": [
+          "docs/ELDROTH_PRECONQUISTA_CICLO15.md",
+          "data/worldbuilding/eldroth-preconquista-ciclo15.json"
+        ]
+      },
+      {
+        "ciclo": 16,
+        "titulo": "Ciclo XVI — A ocupação de Eldroth por Sylara",
+        "referencias": [
+          "docs/ELDROTH_SOB_SYLARA_CICLO16.md",
+          "data/worldbuilding/eldroth-ocupacao-sylara-ciclo16.json"
+        ]
+      },
+      {
+        "ciclo": 17,
+        "titulo": "Ciclo XVII — Vandar e a política dos mortos",
+        "referencias": [
+          "docs/VANDAR_POLITICA_DOS_MORTOS_CICLO17.md",
+          "data/worldbuilding/vandar-politica-dos-mortos-ciclo17.json"
+        ]
+      },
+      {
+        "ciclo": 18,
+        "titulo": "Ciclo XVIII — Ironwood, sociedade e resistência",
+        "referencias": [
+          "docs/IRONWOOD_SOCIEDADE_RESISTENCIA_CICLO18.md",
+          "data/worldbuilding/ironwood-sociedade-resistencia-ciclo18.json"
+        ]
+      },
+      {
+        "ciclo": 19,
+        "titulo": "Ciclo XIX — Mesa de revisão autoral do atlas",
+        "referencias": [
+          "docs/MESA_REVISAO_AUTORAL_CICLO19.md",
+          "data/worldbuilding/revisao-autoral-atlas-ciclo19.json"
+        ]
+      },
+      {
+        "ciclo": 20,
+        "titulo": "Ciclo XX — Grama-Cortada: uma sociedade além da guerra",
+        "referencias": [
+          "docs/GRAMA_CORTADA_COTIDIANO_CICLO20.md",
+          "data/worldbuilding/grama-cortada-cotidiano-ciclo20.json"
+        ]
+      },
+      {
+        "ciclo": 21,
+        "titulo": "Ciclo XXI — Os Gnomos da Carcaça",
+        "referencias": [
+          "docs/CULTURAS_GNOMICAS_CICLO21.md",
+          "data/worldbuilding/culturas-gnomicas-ciclo21.json"
+        ]
+      },
+      {
+        "ciclo": 22,
+        "titulo": "Ciclo XXII — Meio-Demônios: famílias e escolhas além do sangue",
+        "referencias": [
+          "docs/MEIO_DEMONIOS_SOCIEDADES_CICLO22.md",
+          "data/worldbuilding/meio-demonios-sociedades-ciclo22.json"
+        ]
+      },
+      {
+        "ciclo": 23,
+        "titulo": "Ciclo XXIII — A Caatinga habitada: água, trabalho e memória",
+        "referencias": [
+          "docs/CAATINGA_VIDA_CIVIL_CICLO23.md",
+          "data/worldbuilding/caatinga-vida-civil-ciclo23.json"
+        ]
+      },
+      {
+        "ciclo": 24,
+        "titulo": "Ciclo XXIV — Cultura civil da Costa Sul",
+        "referencias": [
+          "docs/COSTA_SUL_VIDA_CIVIL_CICLO24.md"
+        ]
+      },
+      {
+        "ciclo": 25,
+        "titulo": "Ciclo XXV — O milagre e a cidade: Portomonte",
+        "referencias": [
+          "docs/PORTOMONTE_TEMPLO_GOVERNO_CICLO25.md"
+        ]
+      },
+      {
+        "ciclo": 26,
+        "titulo": "Ciclo XXVI — revisão autoral de Portomonte",
+        "referencias": [
+          "docs/REVISAO_AUTORAL_PORTOMONTE_CICLO26.md"
+        ]
+      },
+      {
+        "ciclo": 27,
+        "titulo": "Ciclo XXVII — A cidade sobre a memória afogada",
+        "referencias": [
+          "docs/FOZ_SHADAR_MEMORIA_CICLO27.md"
+        ]
+      },
+      {
+        "ciclo": 28,
+        "titulo": "Ciclo XXVIII — O rio que alimenta a tirania",
+        "referencias": [
+          "docs/RIO_DRAKPORT_CICLO28.md"
+        ]
+      },
+      {
+        "ciclo": 29,
+        "titulo": "Ciclo XXIX — O Templo da Lua e Severina Shadowbloom",
+        "referencias": [
+          "docs/TEMPLO_LUA_SEVERINA_CICLO29.md"
+        ]
+      },
+      {
+        "ciclo": 30,
+        "titulo": "Ciclo XXX — Kit do Mestre: investigar sem decretar",
+        "referencias": [
+          "docs/KIT_MESTRE_RIO_ANCESTRAL_CICLO30.md",
+          "data/mesa/rio-ancestral-kit-mestre-ciclo30.json"
+        ]
+      },
+      {
+        "ciclo": 32,
+        "titulo": "Atlas macrorregional — explorar o continente antes dos detalhes (Ciclo XXXII)",
+        "referencias": [
+          "docs/ATLAS_MACROREGIONAL_CICLO32.md",
+          "data/atlas/macrorregioes-carcaca.json"
+        ]
+      },
+      {
+        "ciclo": 33,
+        "titulo": "Atlas Macro — Redes de poder e cronologia (Ciclo XXXIII)",
+        "referencias": [
+          "docs/ATLAS_REDES_HISTORICAS_CICLO33.md",
+          "data/atlas/redes-historicas-ciclo33.json"
+        ]
+      },
+      {
+        "ciclo": 34,
+        "titulo": "Atlas da Carcaça — Geografia física de Golzdov (Ciclo XXXIV)",
+        "referencias": [
+          "docs/ATLAS_GEOGRAFIA_FISICA_CICLO34.md",
+          "data/atlas/geografia-fisica-ciclo34.json"
+        ]
+      },
+      {
+        "ciclo": 35,
+        "titulo": "Atlas Continental — Macropaisagens e habitats (Ciclo XXXV)",
+        "referencias": [
+          "docs/ATLAS_MACROAMBIENTES_CICLO35.md",
+          "data/atlas/macroambientes-ciclo35.json"
+        ]
+      },
+      {
+        "ciclo": 36,
+        "titulo": "Ciclo XXXVI — Interfaces continentais, contatos e limites",
+        "referencias": [
+          "docs/ATLAS_INTERFACES_CONTINENTAIS_CICLO36.md",
+          "data/atlas/interfaces-continentais-ciclo36.json"
+        ]
+      },
+      {
+        "ciclo": 37,
+        "titulo": "Ciclo XXXVII — Oficina de topologia continental",
+        "referencias": [
+          "docs/ATLAS_MATRIZ_TOPOLOGICA_CICLO37.md",
+          "data/atlas/matriz-topologica-ciclo37.json"
+        ]
+      },
+      {
+        "ciclo": 38,
+        "titulo": "Ciclo XXXVIII — Carta continental de Golzdov",
+        "referencias": [
+          "docs/ATLAS_CARTA_CARTOGRAFICA_CICLO38.md",
+          "data/atlas/carta-cartografica-ciclo38.json"
+        ]
+      },
+      {
+        "ciclo": 39,
+        "titulo": "Ciclo XXXIX — Águas de Golzdov e hidrografia macro",
+        "referencias": [
+          "docs/ATLAS_HIDROGRAFIA_CONTINENTAL_CICLO39.md",
+          "data/atlas/hidrografia-continental-ciclo39.json"
+        ]
+      },
+      {
+        "ciclo": 40,
+        "titulo": "Ciclo XL — Cronocartografia do poder",
+        "referencias": [
+          "docs/ATLAS_CRONOCARTOGRAFIA_CICLO40.md",
+          "data/atlas/cronocartografia-ciclo40.json"
+        ]
+      },
+      {
+        "ciclo": 41,
+        "titulo": "Ciclo XLI — Circulação material e dependências continentais",
+        "referencias": [
+          "docs/ATLAS_CIRCULACAO_MATERIAL_CICLO41.md",
+          "data/atlas/circulacao-material-ciclo41.json"
+        ]
+      },
+      {
+        "ciclo": 42,
+        "titulo": "Ciclo XLII — Dependências e vulnerabilidades continentais",
+        "referencias": [
+          "docs/ATLAS_DEPENDENCIAS_VULNERABILIDADES_CICLO42.md",
+          "data/atlas/dependencias-vulnerabilidades-ciclo42.json"
+        ]
+      },
+      {
+        "ciclo": 43,
+        "titulo": "Ciclo XLIII — Auditoria regional para decisão de aprofundamento",
+        "referencias": [
+          "docs/ATLAS_AUDITORIA_PRONTIDAO_CICLO43.md"
+        ]
+      },
+      {
+        "ciclo": 44,
+        "titulo": "Ciclo XLIV — Primeiro recenseamento de povoamento e assentamentos de criaturas",
+        "referencias": [
+          "docs/ATLAS_INVENTARIO_POVOAMENTO_CICLO44.md",
+          "data/atlas/inventario-povoamento-ciclo44.json",
+          "data/propostas/povoamento-criaturas-lote01.json"
+        ]
+      },
+      {
+        "ciclo": 45,
+        "titulo": "Ciclo XLV — Rio Ancestral e Eldroth: segundo lote de povoamento",
+        "referencias": [
+          "docs/ATLAS_POVOAMENTO_RIO_ELDROTH_CICLO45.md",
+          "data/propostas/povoamento-regional-lote02-ciclo45.json"
+        ]
+      },
+      {
+        "ciclo": 46,
+        "titulo": "Ciclo XLVI — Caatinga, Garganta, Thargrid e Ironwood",
+        "referencias": [
+          "docs/ATLAS_POVOAMENTO_QUATRO_FRENTES_CICLO46.md",
+          "data/propostas/povoamento-quatro-frentes-ciclo46.json"
+        ]
+      },
+      {
+        "ciclo": 47,
+        "titulo": "Ciclo XLVII — Arquipélagos, cidades submarinas e Cauda",
+        "referencias": [
+          "docs/ATLAS_ARQUIPELAGOS_MARES_CAUDA_CICLO47.md",
+          "data/propostas/povoamento-insular-submerso-cauda-ciclo47.json"
+        ]
+      },
+      {
+        "ciclo": 48,
+        "titulo": "Ciclo XLVIII — Auditoria transversal de densidade, diversidade e fontes",
+        "referencias": [
+          "docs/ATLAS_AUDITORIA_DENSIDADE_CICLO48.md",
+          "data/atlas/auditoria-povoamento-transversal-ciclo48.json"
+        ]
+      },
+      {
+        "ciclo": 49,
+        "titulo": "Ciclo XLIX — Costa Sul continental: economia, sociedades e ecologia",
+        "referencias": [
+          "docs/ATLAS_COSTA_CONTINENTAL_CICLO49.md",
+          "data/propostas/povoamento-costa-continental-ciclo49.json"
+        ]
+      },
+      {
+        "ciclo": 50,
+        "titulo": "Ciclo L — Viabilidade material de Portomonte e da Costa Sul",
+        "referencias": [
+          "docs/ATLAS_VIABILIDADE_COSTA_CICLO50.md",
+          "data/atlas/viabilidade-material-costa-ciclo50.json"
+        ]
+      },
+      {
+        "ciclo": 51,
+        "titulo": "Ciclo LI — Decisões autorais sobre Deméter e Portomonte",
+        "referencias": [
+          "docs/ATLAS_DEMETER_PORTOMONTE_CICLO51.md",
+          "data/atlas/portomonte-demeter-decisoes-ciclo51.json"
+        ]
+      },
+      {
+        "ciclo": 52,
+        "titulo": "Ciclo LII — Garganta, Rio Ancestral e Foz",
+        "referencias": [
+          "docs/POVOAMENTO_ECOLOGIA_EIXO_GARGANTA_RIO_FOZ_CICLO52.md",
+          "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json"
+        ]
+      },
+      {
+        "ciclo": 53,
+        "titulo": "Ciclo LIII — Thargrid, Ironwood e Eldroth",
+        "referencias": [
+          "docs/POVOAMENTO_ECOLOGIA_THARGRID_IRONWOOD_ELDROTH_CICLO53.md",
+          "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json"
+        ]
+      },
+      {
+        "ciclo": 54,
+        "titulo": "Ciclo LIV — Caatinga, Costa Sul e os dois mares",
+        "referencias": [
+          "docs/POVOAMENTO_ECOLOGIA_ALEM_SUL_CICLO54.md",
+          "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json"
+        ]
+      },
+      {
+        "ciclo": 55,
+        "titulo": "Ciclo LV — Shadar-Riverie, Grama-Cortada e a Cauda",
+        "referencias": [
+          "docs/POVOAMENTO_SHADAR_GRAMA_CAUDA_CICLO55.md",
+          "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json"
+        ]
+      },
+      {
+        "ciclo": 56,
+        "titulo": "Ciclo LVI — Microterritórios de trabalho, água e ecologia",
+        "referencias": [
+          "docs/MICROTERRITORIOS_OFICIOS_ECOLOGIA_CICLO56.md",
+          "data/propostas/microterritorios-oficios-ecologia-ciclo56.json"
+        ]
+      },
+      {
+        "ciclo": 57,
+        "titulo": "Ciclo LVII — A Carcaça Selvagem",
+        "referencias": [
+          "docs/CARCACA_SELVAGEM_HABITATS_SAZONALIDADE_CICLO57.md",
+          "data/propostas/carcaca-selvagem-habitats-sazonalidade-ciclo57.json"
+        ]
+      },
+      {
+        "ciclo": 58,
+        "titulo": "Ciclo LVIII — Redes de Vida: Caatinga, Rio Ancestral e Eldroth",
+        "referencias": [
+          "docs/REDES_DE_VIDA_ECOSSISTEMAS_CICLO58.md",
+          "data/propostas/redes-de-vida-ecossistemas-ciclo58.json"
+        ]
+      },
+      {
+        "ciclo": 59,
+        "titulo": "Ciclo LIX — Civilizações sob as Águas",
+        "referencias": [
+          "docs/CIVILIZACOES_SUBMERSAS_MAR_SANGUE_AGUAS_AZUIS_CICLO59.md",
+          "data/propostas/civilizacoes-submersas-mar-sangue-aguas-azuis-ciclo59.json"
+        ]
+      },
+      {
+        "ciclo": 60,
+        "titulo": "Ciclo LX — Pinças de Ônix e Tintas de Polvo",
+        "referencias": [
+          "docs/SOCIEDADES_PINCAS_ONIX_TINTAS_POLVO_CICLO60.md",
+          "data/propostas/sociedades-pincas-onix-tintas-polvo-ciclo60.json"
+        ]
+      },
+      {
+        "ciclo": 61,
+        "titulo": "Ciclo LXI — Gigantes e pedra senciente de Thargrid",
+        "referencias": [
+          "docs/SOCIEDADES_GIGANTES_MINERAIS_THARGRID_CICLO61.md",
+          "data/propostas/sociedades-gigantes-minerais-thargrid-ciclo61.json"
+        ]
+      },
+      {
+        "ciclo": 62,
+        "titulo": "Ciclo LXII — A política da forja e dos juramentos",
+        "referencias": [
+          "docs/ENGENHARIA_POLITICA_DA_FORJA_THARGRID_CICLO62.md",
+          "data/propostas/engenharia-politica-da-forja-thargrid-ciclo62.json"
+        ]
+      },
+      {
+        "ciclo": 63,
+        "titulo": "Ciclo LXIII — O pão sob a montanha",
+        "referencias": [
+          "docs/ABASTECIMENTO_SOB_A_MONTANHA_CICLO63.md",
+          "data/propostas/abastecimento-sob-a-montanha-ciclo63.json"
+        ]
+      },
+      {
+        "ciclo": 64,
+        "titulo": "Ciclo LXIV — A vida dentro da montanha",
+        "referencias": [
+          "docs/VIDA_DOMESTICA_CAVERNAS_THARGRID_CICLO64.md",
+          "data/propostas/vida-domestica-cavernas-thargrid-ciclo64.json"
+        ]
+      },
+      {
+        "ciclo": 65,
+        "titulo": "Ciclo LXV — Os filhos da montanha",
+        "referencias": [
+          "docs/FILHOS_DA_MONTANHA_APRENDIZAGEM_CICLO65.md",
+          "data/propostas/filhos-da-montanha-aprendizagem-ciclo65.json"
+        ]
+      },
+      {
+        "ciclo": 66,
+        "titulo": "Ciclo LXVI — Os filhos do exílio",
+        "referencias": [
+          "docs/FILHOS_DO_EXILIO_MEMORIA_PERTENCIMENTO_CICLO66.md",
+          "data/propostas/filhos-do-exilio-memoria-pertencimento-ciclo66.json"
+        ]
+      },
+      {
+        "ciclo": 67,
+        "titulo": "Ciclo LXVII — O direito de ter um lar",
+        "referencias": [
+          "docs/DIREITO_DE_TER_UM_LAR_PERTENCIMENTO_CICLO67.md",
+          "data/propostas/direito-de-ter-um-lar-pertencimento-ciclo67.json"
+        ]
+      },
+      {
+        "ciclo": 68,
+        "titulo": "Ciclo LXVIII — Os que sustentam a vida",
+        "referencias": [
+          "docs/OS_QUE_SUSTENTAM_A_VIDA_CUIDADO_CICLO68.md",
+          "data/propostas/os-que-sustentam-a-vida-cuidado-ciclo68.json"
+        ]
+      },
+      {
+        "ciclo": 69,
+        "titulo": "Ciclo LXIX — A memória dos mortos",
+        "referencias": [
+          "docs/MEMORIA_DOS_MORTOS_RITOS_E_HERANCA_CICLO69.md",
+          "data/propostas/memoria-dos-mortos-ritos-heranca-ciclo69.json"
+        ]
+      },
+      {
+        "ciclo": 70,
+        "titulo": "Ciclo LXX — A Carcaça também celebra",
+        "referencias": [
+          "docs/CULTURA_POPULAR_FESTAS_SATIRA_CICLO70.md",
+          "data/propostas/cultura-popular-festas-satira-ciclo70.json"
+        ]
+      },
+      {
+        "ciclo": 71,
+        "titulo": "Ciclo LXXI — As ruas têm seus próprios artistas",
+        "referencias": [
+          "docs/ARTISTAS_OFICIOS_MERCADOS_E_DESCANSO_CICLO71.md",
+          "data/propostas/artistas-oficios-mercados-descanso-ciclo71.json"
+        ]
+      },
+      {
+        "ciclo": 72,
+        "titulo": "Ciclo LXXII — Quem mantém a Carcaça funcionando?",
+        "referencias": [
+          "docs/SERVICOS_INVISIVEIS_INFRAESTRUTURA_CICLO72.md",
+          "data/propostas/servicos-invisiveis-infraestrutura-ciclo72.json"
+        ]
+      },
+      {
+        "ciclo": 73,
+        "titulo": "Ciclo LXXIII — A quem pertence o que mantém todos vivos?",
+        "referencias": [
+          "docs/PROPRIEDADE_INFRAESTRUTURA_ACESSO_COLETIVO_CICLO73.md",
+          "data/propostas/propriedade-infraestrutura-acesso-coletivo-ciclo73.json"
+        ]
+      },
+      {
+        "ciclo": 74,
+        "titulo": "Ciclo LXXIV — O que circula entre os povos",
+        "referencias": [
+          "docs/CIRCULACAO_RECURSOS_TROCAS_CREDITO_CICLO74.md",
+          "data/propostas/circulacao-recursos-trocas-credito-ciclo74.json"
+        ]
+      },
+      {
+        "ciclo": 75,
+        "titulo": "Ciclo LXXV — Os que carregam o mundo",
+        "referencias": [
+          "docs/OS_QUE_CARREGAM_O_MUNDO_CICLO75.md",
+          "data/propostas/os-que-carregam-o-mundo-ciclo75.json"
+        ]
+      },
+      {
+        "ciclo": 76,
+        "titulo": "Ciclo LXXVI — A palavra em trânsito",
+        "referencias": [
+          "docs/A_PALAVRA_EM_TRANSITO_CICLO76.md",
+          "data/propostas/a-palavra-em-transito-ciclo76.json"
+        ]
+      },
+      {
+        "ciclo": 77,
+        "titulo": "Ciclo LXXVII — O que se aprende e o que se ensina",
+        "referencias": [
+          "docs/O_QUE_SE_APRENDE_E_ENSINA_CICLO77.md",
+          "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json"
+        ]
+      },
+      {
+        "ciclo": 78,
+        "titulo": "Ciclo LXXVIII — O tempo que nos pertence",
+        "referencias": [
+          "docs/O_TEMPO_QUE_NOS_PERTENCE_CICLO78.md",
+          "data/propostas/o-tempo-que-nos-pertence-ciclo78.json"
+        ]
+      },
+      {
+        "ciclo": 79,
+        "titulo": "Ciclo LXXIX — A beleza do estranho",
+        "referencias": [
+          "docs/A_BELEZA_DO_ESTRANHO_CICLO79.md",
+          "data/propostas/a-beleza-do-estranho-ciclo79.json"
+        ]
+      },
+      {
+        "ciclo": 80,
+        "titulo": "Ciclo LXXX — Inventário das pequenas maravilhas",
+        "referencias": [
+          "docs/INVENTARIO_PEQUENAS_MARAVILHAS_CICLO80.md",
+          "data/propostas/inventario-pequenas-maravilhas-ciclo80.json"
+        ]
+      },
+      {
+        "ciclo": 81,
+        "titulo": "Ciclo LXXXI — As mesas da Carcaça",
+        "referencias": [
+          "docs/AS_MESAS_DA_CARCACA_CICLO81.md",
+          "data/propostas/as-mesas-da-carcaca-ciclo81.json"
+        ]
+      },
+      {
+        "ciclo": 82,
+        "titulo": "Ciclo LXXXII — O estranho à porta",
+        "referencias": [
+          "docs/O_ESTRANHO_A_PORTA_CICLO82.md",
+          "data/propostas/o-estranho-a-porta-ciclo82.json"
+        ]
+      },
+      {
+        "ciclo": 83,
+        "titulo": "Ciclo LXXXIII — O que o povo teme",
+        "referencias": [
+          "docs/O_QUE_O_POVO_TEME_CICLO83.md",
+          "data/propostas/o-que-o-povo-teme-ciclo83.json"
+        ]
+      },
+      {
+        "ciclo": 84,
+        "titulo": "Ciclo LXXXIV — O que o povo espera",
+        "referencias": [
+          "docs/O_QUE_O_POVO_ESPERA_CICLO84.md",
+          "data/propostas/o-que-o-povo-espera-ciclo84.json"
+        ]
+      },
+      {
+        "ciclo": 85,
+        "titulo": "Ciclo LXXXV — O que o povo canta",
+        "referencias": [
+          "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+          "data/propostas/o-que-o-povo-canta-ciclo85.json"
+        ]
+      },
+      {
+        "ciclo": 86,
+        "titulo": "Ciclo LXXXVI — O que o povo encena",
+        "referencias": [
+          "docs/O_QUE_O_POVO_ENCENA_CICLO86.md",
+          "data/propostas/o-que-o-povo-encena-ciclo86.json"
+        ]
+      },
+      {
+        "ciclo": 87,
+        "titulo": "Ciclo LXXXVII — O que o povo lê",
+        "referencias": [
+          "docs/O_QUE_O_POVO_LE_CICLO87.md",
+          "data/propostas/o-que-o-povo-le-ciclo87.json"
+        ]
+      },
+      {
+        "ciclo": 88,
+        "titulo": "Ciclo LXXXVIII — O que o povo joga",
+        "referencias": [
+          "docs/O_QUE_O_POVO_JOGA_CICLO88.md",
+          "data/propostas/o-que-o-povo-joga-ciclo88.json"
+        ]
+      },
+      {
+        "ciclo": 89,
+        "titulo": "Ciclo LXXXIX — O que o povo disputa",
+        "referencias": [
+          "docs/O_QUE_O_POVO_DISPUTA_CICLO89.md",
+          "data/propostas/o-que-o-povo-disputa-ciclo89.json"
+        ]
+      },
+      {
+        "ciclo": 90,
+        "titulo": "Ciclo XC — O que o povo veste",
+        "referencias": [
+          "docs/O_QUE_O_POVO_VESTE_CICLO90.md",
+          "data/propostas/o-que-o-povo-veste-ciclo90.json"
+        ]
+      },
+      {
+        "ciclo": 91,
+        "titulo": "Ciclo XCI — O que o povo constrói",
+        "referencias": [
+          "docs/O_QUE_O_POVO_CONSTROI_CICLO91.md",
+          "data/propostas/o-que-o-povo-constroi-ciclo91.json"
+        ]
+      },
+      {
+        "ciclo": 92,
+        "titulo": "Ciclo XCII — O que o povo guarda",
+        "referencias": [
+          "docs/O_QUE_O_POVO_GUARDA_CICLO92.md",
+          "data/propostas/o-que-o-povo-guarda-ciclo92.json"
+        ]
+      },
+      {
+        "ciclo": 93,
+        "titulo": "Ciclo XCIII — O que o povo vende",
+        "referencias": [
+          "docs/O_QUE_O_POVO_VENDE_CICLO93.md",
+          "data/propostas/o-que-o-povo-vende-ciclo93.json"
+        ]
+      },
+      {
+        "ciclo": 94,
+        "titulo": "Ciclo XCIV — O que o povo precisa",
+        "referencias": [
+          "docs/O_QUE_O_POVO_PRECISA_CICLO94.md",
+          "data/propostas/o-que-o-povo-precisa-ciclo94.json"
+        ]
+      },
+      {
+        "ciclo": 95,
+        "titulo": "Ciclo XCV — O que o povo transforma",
+        "referencias": [
+          "docs/O_QUE_O_POVO_TRANSFORMA_CICLO95.md",
+          "data/propostas/o-que-o-povo-transforma-ciclo95.json"
+        ]
+      },
+      {
+        "ciclo": 96,
+        "titulo": "Ciclo XCVI — O que o povo reaproveita",
+        "referencias": [
+          "docs/O_QUE_O_POVO_REAPROVEITA_CICLO96.md",
+          "data/propostas/o-que-o-povo-reaproveita-ciclo96.json"
+        ]
+      },
+      {
+        "ciclo": 97,
+        "titulo": "Ciclo XCVII — O que o povo transporta",
+        "referencias": [
+          "docs/O_QUE_O_POVO_TRANSPORTA_CICLO97.md",
+          "data/propostas/o-que-o-povo-transporta-ciclo97.json"
+        ]
+      },
+      {
+        "ciclo": 98,
+        "titulo": "Ciclo XCVIII — O que o povo registra",
+        "referencias": [
+          "docs/O_QUE_O_POVO_REGISTRA_CICLO98.md",
+          "data/propostas/o-que-o-povo-registra-ciclo98.json"
+        ]
+      },
+      {
+        "ciclo": 99,
+        "titulo": "Ciclo XCIX — O que o povo contesta",
+        "referencias": [
+          "docs/O_QUE_O_POVO_CONTESTA_CICLO99.md",
+          "data/propostas/o-que-o-povo-contesta-ciclo99.json"
+        ]
+      },
+      {
+        "ciclo": 100,
+        "titulo": "Ciclo C — A Carcaça em movimento",
+        "referencias": [
+          "docs/A_CARCACA_EM_MOVIMENTO_CICLO100.md",
+          "data/propostas/a-carcaca-em-movimento-ciclo100.json"
+        ]
+      },
+      {
+        "ciclo": 101,
+        "titulo": "Ciclo CI — O que o povo decide",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-ci.html",
+          "src/carcaca-narrative.mjs",
+          "docs/O_QUE_O_POVO_DECIDE_CICLO101.md",
+          "data/propostas/o-que-o-povo-decide-ciclo101.json"
+        ]
+      },
+      {
+        "ciclo": 102,
+        "titulo": "Ciclo CII — O que o povo lembra",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cii.html",
+          "src/carcaca-narrative-memory.mjs",
+          "docs/O_QUE_O_POVO_LEMBRA_CICLO102.md",
+          "data/propostas/o-que-o-povo-lembra-ciclo102.json"
+        ]
+      },
+      {
+        "ciclo": 103,
+        "titulo": "Ciclo CIII — O que o povo conecta",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-ciii.html",
+          "src/carcaca-narrative-continuity.mjs",
+          "docs/O_QUE_O_POVO_CONECTA_CICLO103.md",
+          "data/propostas/o-que-o-povo-conecta-ciclo103.json"
+        ]
+      },
+      {
+        "ciclo": 104,
+        "titulo": "Ciclo CIV — O que o povo acompanha",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-civ.html",
+          "src/carcaca-narrative-dashboard.mjs",
+          "docs/O_QUE_O_POVO_ACOMPANHA_CICLO104.md",
+          "data/propostas/o-que-o-povo-acompanha-ciclo104.json"
+        ]
+      },
+      {
+        "ciclo": 105,
+        "titulo": "Ciclo CV — O que o povo ainda precisa",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cv.html",
+          "src/carcaca-narrative-preparation.mjs",
+          "docs/O_QUE_O_POVO_AINDA_PRECISA_CICLO105.md",
+          "data/propostas/o-que-o-povo-ainda-precisa-ciclo105.json"
+        ]
+      },
+      {
+        "ciclo": 106,
+        "titulo": "Ciclo CVI — O que o povo conta",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cvi.html",
+          "src/carcaca-narrative-chronicle.mjs",
+          "docs/O_QUE_O_POVO_CONTA_CICLO106.md",
+          "data/propostas/o-que-o-povo-conta-ciclo106.json"
+        ]
+      },
+      {
+        "ciclo": 107,
+        "titulo": "Ciclo CVII — O que o povo disputa",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cvii.html",
+          "src/carcaca-narrative-critical.mjs",
+          "docs/O_QUE_O_POVO_DISPUTA_CICLO107.md",
+          "data/propostas/o-que-o-povo-disputa-ciclo107.json"
+        ]
+      },
+      {
+        "ciclo": 108,
+        "titulo": "Ciclo CVIII — O que o povo investiga",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cviii.html",
+          "src/carcaca-narrative-investigation.mjs",
+          "docs/O_QUE_O_POVO_INVESTIGA_CICLO108.md",
+          "data/propostas/o-que-o-povo-investiga-ciclo108.json"
+        ]
+      },
+      {
+        "ciclo": 109,
+        "titulo": "Ciclo CIX — O que o povo descobre",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cix.html",
+          "src/carcaca-narrative-diary.mjs",
+          "docs/O_QUE_O_POVO_DESCOBRE_CICLO109.md",
+          "data/propostas/o-que-o-povo-descobre-ciclo109.json"
+        ]
+      },
+      {
+        "ciclo": 110,
+        "titulo": "Ciclo CX — O que o povo transmite",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cx.html",
+          "src/carcaca-narrative-transmission.mjs",
+          "docs/O_QUE_O_POVO_TRANSMITE_CICLO110.md",
+          "data/propostas/o-que-o-povo-transmite-ciclo110.json"
+        ]
+      },
+      {
+        "ciclo": 111,
+        "titulo": "Ciclo CXI — A Carcaça em transformação",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cxi.html",
+          "exemplos/cxi-ficha-das-aparas.md",
+          "docs/A_CARCACA_EM_TRANSFORMACAO_CICLO111.md",
+          "data/propostas/a-carcaca-em-transformacao-ciclo111.json"
+        ]
+      },
+      {
+        "ciclo": 112,
+        "titulo": "Ciclo CXII — A Carcaça à mesa",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cxii.html",
+          "docs/A_CARCACA_A_MESA_CICLO112.md",
+          "exemplos/cxii-ficha-playtest.json",
+          "tests/run-carcaca-narrative-browser.mjs",
+          "data/propostas/a-carcaca-a-mesa-ciclo112.json"
+        ]
+      },
+      {
+        "ciclo": 113,
+        "titulo": "Ciclo CXIII — A Carcaça sem burocracia",
+        "referencias": [
+          "exemplos/laboratorio-narrativo-cxiii.html",
+          "src/carcaca-narrative-editorial.mjs",
+          "docs/A_CARCACA_SEM_BUROCRACIA_CICLO113.md",
+          "data/propostas/a-carcaca-sem-burocracia-ciclo113.json"
+        ]
+      },
+      {
+        "ciclo": 114,
+        "titulo": "Ciclo CXIV — A Carcaça confiável",
+        "referencias": [
+          "docs/A_CARCACA_CONFIAVEL_CICLO114.md",
+          "data/propostas/a-carcaca-confiavel-ciclo114.json"
+        ]
+      }
+    ]
+  },
+  "camadas": {
+    "autorais": [
+      {
+        "fonte": "data/worldbuilding/cosmologia-primordial-kindau-ubiaca-v0.3.1.json",
+        "estado": "verdade_cosmologica_autoral_documentada_nao_integrada_aos_indices_canonicos",
+        "acesso": "segredo_de_mestre"
+      },
+      {
+        "fonte": "data/worldbuilding/gualapolis-shadar-lanca-perdicao-v1.json",
+        "estado": "confirmado_pelo_autor",
+        "acesso": "segredo_de_mestre"
+      }
+    ],
+    "curadoria": {
+      "assentamentos": 3,
+      "criaturas": 7,
+      "nao_censo": true
+    },
+    "propostas": {
+      "marco_l": {
+        "comunidades": 96,
+        "habitats": 42
+      },
+      "lii_lv": {
+        "comunidades": 49,
+        "retomadas": 42,
+        "novas": 7,
+        "aprovadas": 0
+      },
+      "nao_somar_recortes": true
+    },
+    "ferramentas": {
+      "comunidades": 16,
+      "trilhas": 32,
+      "vinculos": 24,
+      "playtest_humano": false
+    }
+  },
+  "regional": [
+    {
+      "id": "garganta",
+      "titulo": "O Crânio e a Garganta",
+      "cobertura_historica": "intermediaria",
+      "parecer_xliii": "local",
+      "ancoras": 2,
+      "pendencias_historicas": [
+        "Identificar outras cidades e minas do extremo leste sem presumir que façam parte de Garganta.",
+        "Situar Dunhaven e Harlowe em uma hierarquia territorial verificável, sem inferir coordenadas.",
+        "Determinar áreas de vestígios Yokai e suas relações com as escavações existentes."
+      ],
+      "dossies": 4,
+      "laboratorio": 2,
+      "trilhas": 4
+    },
+    {
+      "id": "rio",
+      "titulo": "O Eixo do Rio Ancestral",
+      "cobertura_historica": "intermediaria",
+      "parecer_xliii": "condicionado",
+      "ancoras": 3,
+      "pendencias_historicas": [
+        "Localizar comunidades fluviais e seus limites de jurisdição.",
+        "Não posicionar a ilha do Templo da Lua em um trecho específico sem fonte.",
+        "Distinguir rotas de comércio comprovadas de cobranças e travessias hipotéticas."
+      ],
+      "dossies": 4,
+      "laboratorio": 1,
+      "trilhas": 2
+    },
+    {
+      "id": "costa",
+      "titulo": "Costa Sul e Mar de Sangue",
+      "cobertura_historica": "densa",
+      "parecer_xliii": "local",
+      "ancoras": 5,
+      "pendencias_historicas": [
+        "Individualizar ilhas e cidades submarinas, sem tratá-las como um único assentamento.",
+        "Nomear assentamentos menores, cultivos e portos somente após revisão de fonte.",
+        "Não inferir água potável para consumo humano a partir de purificação agrícola."
+      ],
+      "dossies": 8,
+      "laboratorio": 4,
+      "trilhas": 8
+    },
+    {
+      "id": "caatinga",
+      "titulo": "Caatinga do Além Sul",
+      "cobertura_historica": "inicial",
+      "parecer_xliii": "condicionado",
+      "ancoras": 1,
+      "pendencias_historicas": [
+        "Nenhuma cidade individual consta no recorte canônico do catálogo.",
+        "Distinguir os grupos envolvidos em conflitos das culturas orcs em geral.",
+        "Definir, mediante aprovação, posição das fontes de água e passagens propostas."
+      ],
+      "dossies": 4,
+      "laboratorio": 0,
+      "trilhas": 0
+    },
+    {
+      "id": "eldroth",
+      "titulo": "Eldroth e Vandar",
+      "cobertura_historica": "intermediaria",
+      "parecer_xliii": "local",
+      "ancoras": 2,
+      "pendencias_historicas": [
+        "Não equiparar todo microespaço hipotético de Eldroth a assentamento existente.",
+        "Separar o território de Eldroth de Ironwood e da autoridade de Thargrid.",
+        "Individualizar refúgios e rotas de resistência sem revelar um sistema imaginado de coordenadas."
+      ],
+      "dossies": 4,
+      "laboratorio": 1,
+      "trilhas": 2
+    },
+    {
+      "id": "thargrid",
+      "titulo": "Montanhas de Thargrid e Ironwood",
+      "cobertura_historica": "intermediaria",
+      "parecer_xliii": "local",
+      "ancoras": 4,
+      "pendencias_historicas": [
+        "Não confundir aliança militar com unificação de jurisdição entre Ironwood e Thargrid.",
+        "Individualizar aldeias livres, sem pressupor quantidades ou locais definidos.",
+        "Distinguir os assentamentos da montanha dos postos rangers na floresta."
+      ],
+      "dossies": 8,
+      "laboratorio": 3,
+      "trilhas": 6
+    },
+    {
+      "id": "foz",
+      "titulo": "A Foz e o Abismo",
+      "cobertura_historica": "densa",
+      "parecer_xliii": "condicionado",
+      "ancoras": 5,
+      "pendencias_historicas": [
+        "Revisar a relação espacial contraditória entre Gualápolis, Boca do Abismo e Shadar-Riverie.",
+        "Não confundir incursões demoníacas com povos abissais marinhos.",
+        "Individualizar assentamentos civis e pontos defensivos sem antecipar desfechos da guerra."
+      ],
+      "dossies": 3,
+      "laboratorio": 1,
+      "trilhas": 2
+    },
+    {
+      "id": "shadar",
+      "titulo": "Shadar-Riverie e a aristocracia",
+      "cobertura_historica": "inicial",
+      "parecer_xliii": "macro",
+      "ancoras": 1,
+      "pendencias_historicas": [
+        "Resolver a topologia que sobrepõe Shadar-Riverie à antiga Gualápolis em trecho do manuscrito.",
+        "Separar autoridade da Casa Shayr de instituições não demonstradas.",
+        "Registrar bairros e assentamentos associados somente após evidência ou aprovação."
+      ],
+      "dossies": 2,
+      "laboratorio": 2,
+      "trilhas": 4
+    },
+    {
+      "id": "grama",
+      "titulo": "Condado de Grama-Cortada",
+      "cobertura_historica": "inicial",
+      "parecer_xliii": "macro",
+      "ancoras": 1,
+      "pendencias_historicas": [
+        "Definir posição do condado no continente sem inferência cartográfica.",
+        "Individualizar aldeias e redes agrícolas sem inventar cidades canônicas.",
+        "Distinguir estruturas tradicionais de governos formais não estabelecidos."
+      ],
+      "dossies": 4,
+      "laboratorio": 1,
+      "trilhas": 2
+    },
+    {
+      "id": "cauda",
+      "titulo": "Cauda e Templo do Crepúsculo",
+      "cobertura_historica": "inicial",
+      "parecer_xliii": "condicionado",
+      "ancoras": 1,
+      "pendencias_historicas": [
+        "Não inventar uma cidade ou economia ao redor do Templo do Crepúsculo.",
+        "Individualizar estruturas adjacentes e corredores de acesso com futura autoria.",
+        "Registrar a passagem a partir da foz sem inferir a existência de ponte ou rota aberta."
+      ],
+      "dossies": 4,
+      "laboratorio": 0,
+      "trilhas": 0
+    },
+    {
+      "id": "azuis",
+      "titulo": "Águas azuis e fronteira marítima",
+      "cobertura_historica": "inicial",
+      "parecer_xliii": "condicionado",
+      "ancoras": 1,
+      "pendencias_historicas": [
+        "Nenhuma cidade azul individual está localizada ou nomeada nesta versão.",
+        "Definir alcance variável da fronteira sem coordenadas ou uma linha cartográfica inventada.",
+        "Diferenciar presença de povos marinhos de governos únicos ou alianças universais."
+      ],
+      "dossies": 4,
+      "laboratorio": 1,
+      "trilhas": 2
+    }
+  ],
+  "comunidades_dossies": [
+    {
+      "id": "ciclo52:comunidade:g-vigia",
+      "nome": "A Vigia das Mandíbulas Vazias",
+      "origem": "povoamento:xlvi:garganta-entorno:01",
+      "setor_original": "garganta",
+      "setor": "garganta",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:g-conclave",
+      "nome": "O Conclave das Letras Rasuradas",
+      "origem": "povoamento:xlvi:garganta-entorno:02",
+      "setor_original": "garganta",
+      "setor": "garganta",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:g-corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "origem": "povoamento:xlvi:garganta-entorno:03",
+      "setor_original": "garganta",
+      "setor": "garganta",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:g-refugio",
+      "nome": "O Refúgio da Chama Apagada",
+      "origem": "povoamento:xlvi:garganta-entorno:05",
+      "setor_original": "garganta",
+      "setor": "garganta",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:r-porto",
+      "nome": "Porto dos Três Fios",
+      "origem": "povoamento:xlv:15",
+      "setor_original": "rio",
+      "setor": "rio",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:r-greda",
+      "nome": "Assembleia da Greda Escura",
+      "origem": "povoamento:xlv:16",
+      "setor_original": "rio",
+      "setor": "rio",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:r-sinos",
+      "nome": "Casa dos Sinos sem Badalo",
+      "origem": "povoamento:xlv:17",
+      "setor_original": "rio",
+      "setor": "rio",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:r-toldas",
+      "nome": "As Toldas da Última Colheita",
+      "origem": "povoamento:xlv:22",
+      "setor_original": "rio",
+      "setor": "rio",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:f-sinais",
+      "nome": "Pouso dos Sinais de Queda",
+      "origem": null,
+      "setor_original": "foz",
+      "setor": "foz",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:f-cooperativa",
+      "nome": "Cooperativa do Nó Desfeito",
+      "origem": null,
+      "setor_original": "foz",
+      "setor": "foz",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "ciclo52:comunidade:f-conchas",
+      "nome": "Círculo das Conchas Sonoras",
+      "origem": null,
+      "setor_original": "foz",
+      "setor": "foz",
+      "ciclo": 52,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:01",
+      "nome": "Salão do Juramento de Cinza",
+      "origem": "povoamento:xlvi:thargrid-montanhas:01",
+      "setor_original": "thargrid",
+      "setor": "thargrid",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:02",
+      "nome": "As Forjas de Cinza Fria",
+      "origem": "povoamento:xlvi:thargrid-montanhas:03",
+      "setor_original": "thargrid",
+      "setor": "thargrid",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:03",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "origem": "povoamento:xlvi:thargrid-montanhas:04",
+      "setor_original": "thargrid",
+      "setor": "thargrid",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:04",
+      "nome": "A Vila da Pedra que Respira",
+      "origem": "povoamento:xlvi:thargrid-montanhas:06",
+      "setor_original": "thargrid",
+      "setor": "thargrid",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:05",
+      "nome": "Bosque da Hospitalidade Estreita",
+      "origem": "povoamento:xlvi:ironwood:01",
+      "setor_original": "ironwood",
+      "setor": "thargrid",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:06",
+      "nome": "O Ninho dos Relâmpagos Mudos",
+      "origem": "povoamento:xlvi:ironwood:04",
+      "setor_original": "ironwood",
+      "setor": "thargrid",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:07",
+      "nome": "Oratório das Raízes Sem Nome",
+      "origem": "povoamento:xlvi:ironwood:05",
+      "setor_original": "ironwood",
+      "setor": "thargrid",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:08",
+      "nome": "A Vila das Bandeiras Viradas",
+      "origem": "povoamento:xlvi:ironwood:06",
+      "setor_original": "ironwood",
+      "setor": "thargrid",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:09",
+      "nome": "O Casulo das Sete Vigílias",
+      "origem": "povoamento:xlv:26",
+      "setor_original": "eldroth",
+      "setor": "eldroth",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:10",
+      "nome": "Horta dos Anéis de Cinza",
+      "origem": "povoamento:xlv:27",
+      "setor_original": "eldroth",
+      "setor": "eldroth",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:11",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "origem": "povoamento:xlv:30",
+      "setor_original": "eldroth",
+      "setor": "eldroth",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liii:12",
+      "nome": "Sala de Vigília das Ervas sem Sombra",
+      "origem": "povoamento:xlv:32",
+      "setor_original": "eldroth",
+      "setor": "eldroth",
+      "ciclo": 53,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:01",
+      "nome": "Conselho das Sete Cumbucas",
+      "origem": "povoamento:xlvi:caatinga:01",
+      "setor_original": "caatinga",
+      "setor": "caatinga",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:02",
+      "nome": "Canto dos Cascos Sem Rei",
+      "origem": "povoamento:xlvi:caatinga:02",
+      "setor_original": "caatinga",
+      "setor": "caatinga",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:03",
+      "nome": "A Horta das Sombras Curtas",
+      "origem": "povoamento:xlvi:caatinga:03",
+      "setor_original": "caatinga",
+      "setor": "caatinga",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:04",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "origem": "povoamento:xlvi:caatinga:05",
+      "setor_original": "caatinga",
+      "setor": "caatinga",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:05",
+      "nome": "Os Terraços do Sal Cego",
+      "origem": "povoamento:xlix:costa:01",
+      "setor_original": "costa",
+      "setor": "costa",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:06",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "origem": "povoamento:xlix:costa:02",
+      "setor_original": "costa",
+      "setor": "costa",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:07",
+      "nome": "A Vigia da Praia Sem Sinos",
+      "origem": "povoamento:xlix:costa:04",
+      "setor_original": "costa",
+      "setor": "costa",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:08",
+      "nome": "Mosteiro dos Registros de Vento",
+      "origem": "comunidade:xlvii:ilha:01",
+      "setor_original": "ilhas",
+      "setor": "costa",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:09",
+      "nome": "Porto da Trégua Quebrada",
+      "origem": "comunidade:xlvii:ilha:03",
+      "setor_original": "ilhas",
+      "setor": "costa",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:10",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "origem": "comunidade:xlvii:submersa:01",
+      "setor_original": "mar_sangue",
+      "setor": "costa",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:11",
+      "nome": "Catedral do Limo Paciente",
+      "origem": "comunidade:xlvii:submersa:02",
+      "setor_original": "mar_sangue",
+      "setor": "costa",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:12",
+      "nome": "O Mercado de Vozes Afundadas",
+      "origem": "comunidade:xlvii:submersa:06",
+      "setor_original": "mar_sangue",
+      "setor": "costa",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:13",
+      "nome": "Conselho dos Corais Livres",
+      "origem": "comunidade:xlvii:submersa:07",
+      "setor_original": "azuis",
+      "setor": "azuis",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:14",
+      "nome": "Biblioteca das Espumas Silenciosas",
+      "origem": "comunidade:xlvii:submersa:08",
+      "setor_original": "azuis",
+      "setor": "azuis",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:15",
+      "nome": "A Vila das Tintas de Polvo",
+      "origem": "comunidade:xlvii:submersa:10",
+      "setor_original": "azuis",
+      "setor": "azuis",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:liv:16",
+      "nome": "Jardim das Canções Recuperadas",
+      "origem": "comunidade:xlvii:submersa:11",
+      "setor_original": "azuis",
+      "setor": "azuis",
+      "ciclo": 54,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:01",
+      "nome": "As Salas do Favor Não Pago",
+      "origem": "povoamento-proposto:salas-de-protocolo",
+      "setor_original": "shadar",
+      "setor": "shadar",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:02",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "origem": "povoamento-proposto:ateliê-das-mascaras",
+      "setor_original": "shadar",
+      "setor": "shadar",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:03",
+      "nome": "Vila das Despensas Miúdas",
+      "origem": null,
+      "setor_original": "grama",
+      "setor": "grama",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:04",
+      "nome": "Campos das Cercas Relutantes",
+      "origem": null,
+      "setor_original": "grama",
+      "setor": "grama",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:05",
+      "nome": "Pouso da Panela Retornada",
+      "origem": null,
+      "setor_original": "grama",
+      "setor": "grama",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:06",
+      "nome": "Vila das Histórias Cruzadas",
+      "origem": null,
+      "setor_original": "grama",
+      "setor": "grama",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:07",
+      "nome": "O Pátio dos Servidores sem Sombra",
+      "origem": "comunidade:xlvii:cauda:01",
+      "setor_original": "cauda",
+      "setor": "cauda",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:08",
+      "nome": "A Oficina das Costelas Negadas",
+      "origem": "comunidade:xlvii:cauda:02",
+      "setor_original": "cauda",
+      "setor": "cauda",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:09",
+      "nome": "O Jardim das Flores que Escutam",
+      "origem": "comunidade:xlvii:cauda:06",
+      "setor_original": "cauda",
+      "setor": "cauda",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    },
+    {
+      "id": "povoamento:lv:10",
+      "nome": "As Salas da Discórdia Azul",
+      "origem": "comunidade:xlvii:cauda:08",
+      "setor_original": "cauda",
+      "setor": "cauda",
+      "ciclo": 55,
+      "aprovacao_autoral": false
+    }
+  ],
+  "comunidades_laboratorio": [
+    {
+      "id": "indice:c:corujas",
+      "nome": "A Aldeia das Corujas de Bronze",
+      "setor": "garganta",
+      "setor_original": "Garganta",
+      "trilhas": 2,
+      "correspondencia_nominal": "ciclo52:comunidade:g-corujas"
+    },
+    {
+      "id": "indice:c:toldas",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "rio",
+      "setor_original": "Rio Ancestral",
+      "trilhas": 2,
+      "correspondencia_nominal": "ciclo52:comunidade:r-toldas"
+    },
+    {
+      "id": "indice:c:no",
+      "nome": "Cooperativa do Nó Desfeito",
+      "setor": "foz",
+      "setor_original": "Foz",
+      "trilhas": 2,
+      "correspondencia_nominal": "ciclo52:comunidade:f-cooperativa"
+    },
+    {
+      "id": "indice:c:gemas",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "thargrid",
+      "setor_original": "Thargrid",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:liii:03"
+    },
+    {
+      "id": "indice:c:raizes",
+      "nome": "Oratório das Raízes Sem Nome",
+      "setor": "thargrid",
+      "setor_original": "Ironwood",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:liii:07"
+    },
+    {
+      "id": "indice:c:velorio",
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "setor": "eldroth",
+      "setor_original": "Eldroth",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:liii:11"
+    },
+    {
+      "id": "indice:c:sobrenomes",
+      "nome": "A Casa dos Dois Sobrenomes",
+      "setor": "costa",
+      "setor_original": "Costa Sul",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:liv:06"
+    },
+    {
+      "id": "indice:c:limo",
+      "nome": "Catedral do Limo Paciente",
+      "setor": "costa",
+      "setor_original": "Mar de Sangue",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:liv:11"
+    },
+    {
+      "id": "indice:c:corais",
+      "nome": "Conselho dos Corais Livres",
+      "setor": "azuis",
+      "setor_original": "Águas Azuis",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:liv:13"
+    },
+    {
+      "id": "indice:c:mascaras",
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "setor": "shadar",
+      "setor_original": "Shadar",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:lv:02"
+    },
+    {
+      "id": "indice:c:forjas",
+      "nome": "As Forjas de Cinza Fria",
+      "setor": "thargrid",
+      "setor_original": "Thargrid",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:liii:02"
+    },
+    {
+      "id": "indice:c:panela",
+      "nome": "Pouso da Panela Retornada",
+      "setor": "grama",
+      "setor_original": "Grama-Cortada",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:lv:05"
+    },
+    {
+      "id": "indice:c:porto",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "costa",
+      "setor_original": "Ilhas da Costa Sul",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:liv:09"
+    },
+    {
+      "id": "indice:c:pupilas",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "costa",
+      "setor_original": "Mar de Sangue",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:liv:10"
+    },
+    {
+      "id": "indice:c:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "garganta",
+      "setor_original": "Garganta",
+      "trilhas": 2,
+      "correspondencia_nominal": "ciclo52:comunidade:g-conclave"
+    },
+    {
+      "id": "indice:c:favor",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "shadar",
+      "setor_original": "Shadar",
+      "trilhas": 2,
+      "correspondencia_nominal": "povoamento:lv:01"
+    }
+  ],
+  "prioridades": [
+    {
+      "prioridade": "P0",
+      "tema": "Autoridade editorial",
+      "acao": "Separar documentos autorais, curadoria, propostas e exercícios; revisão por entidade e campo."
+    },
+    {
+      "prioridade": "P1",
+      "tema": "Caatinga e Cauda",
+      "acao": "Retomar duas comunidades existentes, uma de cada setor, em prosa jogável."
+    },
+    {
+      "prioridade": "P1",
+      "tema": "Shadar, Grama e Foz",
+      "acao": "Reconciliar pareceres históricos com decisões autorais posteriores; manter questões topológicas abertas."
+    },
+    {
+      "prioridade": "P1",
+      "tema": "Portomonte",
+      "acao": "Retomar sete decisões LI, sem presumir água potável ou excedente."
+    },
+    {
+      "prioridade": "P2",
+      "tema": "Repertório cultural",
+      "acao": "Reutilizar LVI–XCIX e índice C; não duplicar personagens."
+    },
+    {
+      "prioridade": "P2",
+      "tema": "Laboratório",
+      "acao": "Manter CXIII como referência experimental, medir uso e playtest antes de ampliar."
+    }
+  ],
+  "ci_cxiv": {
+    "commit": "524efbdc5caac13616d402e95dcaa42a18929ab5",
+    "execucoes": [
+      47757359990,
+      47757359997,
+      47757360083
+    ],
+    "narrativa": 848,
+    "atlas": 131,
+    "cliente": 92,
+    "chrome": 76,
+    "pages": "sucesso"
+  },
+  "limites": [
+    "Não medir maturidade por contagem.",
+    "Pareceres macro históricos, não recalculados.",
+    "Correspondência nominal não funde entidades.",
+    "Ironwood agregado a Thargrid só para leitura; ilhas e Mar de Sangue agregados à Costa Sul sem jurisdição inferida.",
+    "Não medir uso sem observação.",
+    "Recortes sobrepostos."
+  ],
+  "testes": [
+    {
+      "nome": "11 setores, 26 âncoras",
+      "passou": true
+    },
+    {
+      "nome": "Parecer 4 local/5 condicionado/2 macro",
+      "passou": true
+    },
+    {
+      "nome": "49 candidatas distintas sem aprovação",
+      "passou": true
+    },
+    {
+      "nome": "42 retomadas e sete novas",
+      "passou": true
+    },
+    {
+      "nome": "Setores mapeados",
+      "passou": true
+    },
+    {
+      "nome": "16 correspondências nominais",
+      "passou": true
+    },
+    {
+      "nome": "32 trilhas e 24 vínculos",
+      "passou": true
+    },
+    {
+      "nome": "Contagens regionais fecham",
+      "passou": true
+    },
+    {
+      "nome": "96 propostas e 42 habitats no marco L",
+      "passou": true
+    },
+    {
+      "nome": "Índice C: 9 dossiês e 2342 IDs",
+      "passou": true
+    },
+    {
+      "nome": "3 registros formais de assentamento e 7 criaturas",
+      "passou": true
+    },
+    {
+      "nome": "Camadas autorais reservadas",
+      "passou": true
+    },
+    {
+      "nome": "8 decisões topológicas pendentes no XXXVII",
+      "passou": true
+    },
+    {
+      "nome": "10 frentes flexíveis sem contagem aprovada",
+      "passou": true
+    },
+    {
+      "nome": "Caatinga e Cauda fora do laboratório",
+      "passou": true
+    },
+    {
+      "nome": "Lacunas de indexação preservadas",
+      "passou": true
+    }
+  ]
+}
