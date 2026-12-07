@@ -260,6 +260,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Laboratório narrativo v1.1 experimental](exemplos/laboratorio-narrativo-cxi.html) · [Exemplo completo](exemplos/cxi-ficha-das-aparas.md) · [Documentação](docs/A_CARCACA_EM_TRANSFORMACAO_CICLO111.md) · [Manifesto](data/propostas/a-carcaca-em-transformacao-ciclo111.json). **Dez módulos consolidados, 24 vínculos verificados, 96 verificações aprovadas em V8.** Navegação ordenada, exemplo CI–CX reproduzível, compatibilidade de arquivos e paridade; sem alteração do cânone ou novos motores de simulação.
 
+## Ciclo CXII — A Carcaça à mesa
+
+[Laboratório v1.2 experimental](exemplos/laboratorio-narrativo-cxii.html) · [Roteiro e critérios](docs/A_CARCACA_A_MESA_CICLO112.md) · [Ficha de playtest](exemplos/cxii-ficha-playtest.json) · [Sonda de navegador](tests/run-carcaca-narrative-browser.mjs) · [Manifesto](data/propostas/a-carcaca-a-mesa-ciclo112.json). **10 critérios de aceitação, 63 verificações aprovadas em V8.** Proteção de rascunhos antes de mudanças CVI/CVII, roteiro humano e sonda preparada, não executada em navegador nesta sessão. Playtest não realizado; sem novos motores ou mudança de cânone.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

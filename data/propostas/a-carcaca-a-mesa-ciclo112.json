@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo112:a-carcaca-a-mesa",
+  "titulo": "Ciclo CXII — A Carcaça à mesa",
+  "data_registro": "2026-12-07",
+  "estado": "prototipo_experimental_nao_homologado",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "3b4df2311f7c3d070d2b8072b949a8b7651ac7bf",
+  "artefatos": {
+    "interface": "exemplos/laboratorio-narrativo-cxii.html",
+    "ficha": "exemplos/cxii-ficha-playtest.json",
+    "documentacao": "docs/A_CARCACA_A_MESA_CICLO112.md",
+    "sonda": "tests/carcaca-narrative-browser-probe.js",
+    "runner": "tests/run-carcaca-narrative-browser.mjs"
+  },
+  "totais": {
+    "criterios": 10,
+    "prioridade_p0": 5,
+    "testes_executados_v8": 63,
+    "testes_aprovados_v8": 63,
+    "playtest_humano_executado": false,
+    "node_real_executado": false,
+    "navegador_real_executado": false,
+    "novos_motores": 0
+  },
+  "testes": [
+    {
+      "nome": "CI → CII: importação legado",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "CII: dois ramos contraditórios",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "CIII: sessão, proposta, revisão e citação",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "CIV: painel não duplica proposta",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "CV: bases explícitas",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "CVI: transição escrita, natureza e revisão",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "CVII: fontes conflitantes, uma reservada",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "CVIII: lacuna e caminhos sem evidência",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "CIX: replay, recusa e fechamento parcial",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "CX: replay, ressalvas e questão transmitida",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Snapshots congelados e não canônicos",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Relatórios não são arquivos integrais",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Reprodução determinística",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Markdown completo",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:corujas",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:toldas",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:no",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:gemas",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:raizes",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:velorio",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:sobrenomes",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:limo",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:corais",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:mascaras",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:forjas",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:panela",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:porto",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:pupilas",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:rasuras",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:local:favor",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:regional:1",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:regional:2",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:regional:3",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:regional:4",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:regional:5",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:regional:6",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:regional:7",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Continuidade integrada vinculo:ciii:regional:8",
+      "passou": true,
+      "ambiente": "HTML/V8"
+    },
+    {
+      "nome": "Motores CI–CXI intactos",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Confirmação anterior à atribuição CVI",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Proteção na adição, remoção e edição de questão",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Rascunhos de investigação considerados",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Confirmação na substituição CVI",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-ci\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe CI",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cii\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"ui-cii\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-ciii\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-civ\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cv\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"ui-ciii\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cvi\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cvii\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cviii\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cix\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cx\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"ui-cvi\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"motor-cxi\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe  id=\"ui-cxi\"",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe da sonda de navegador",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Sintaxe do runner Node (corpo assíncrono)",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Ficha sem resultado inventado",
+      "passou": true,
+      "ambiente": "V8"
+    },
+    {
+      "nome": "Critérios únicos e bloqueadores",
+      "passou": true,
+      "ambiente": "V8"
+    }
+  ]
+}
