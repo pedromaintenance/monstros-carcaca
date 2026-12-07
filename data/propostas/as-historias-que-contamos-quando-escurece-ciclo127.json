@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo127:as-historias-que-contamos-quando-escurece",
+  "titulo": "Ciclo CXXVII — As histórias que contamos quando escurece",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "ff91eb3ec2c36a538e795d325e6b9554606a4a72",
+  "fontes": [
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+    "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+    "data/propostas/as-cidades-que-nossos-corpos-constroem-ciclo119.json",
+    "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json"
+  ],
+  "criterio": "Antologia de horror intradiegético original; nenhuma narrativa é testemunho ou indício de ameaça real. Intensidade editorial 2: assombro e desconforto; 3: perda de identidade e angústia cósmica. Não é escala mecânica.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "narradores_retomados": 8,
+    "contos": 4,
+    "variantes": 2,
+    "figuras_ficcionais": 8,
+    "refraes": 2,
+    "cenas": 4,
+    "escolhas": 16,
+    "novos_npcs": 0,
+    "novas_especies": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:lv:01",
+      "origem": "povoamento-proposto:salas-de-protocolo",
+      "nome": "As Salas do Favor Não Pago",
+      "setor": "shadar",
+      "continuidade": [
+        "comunidade:lxxvii:favor",
+        "comunidade:lxxviii:favor"
+      ],
+      "base_anterior": {
+        "contradicao": "O cerimonial depende de trabalho subjugado. Concessões informais podem tornar-se dívidas impagáveis."
+      },
+      "eixo": "O horror de uma sociedade cerimonial pode surgir da distância entre a linguagem cortês e a experiência de quem depende dos favores. As duas ficções propostas fazem o protocolo adquirir uma vida impossível. Nenhuma regra descrita é etiqueta real de Shadar.",
+      "abertura": "Vaela anuncia uma comédia, mas pede que ninguém ria antes da última frase. Lino deixa o desenho de lado. Dina pergunta se o convidado da história realmente existe. Sael responde que não, embora já conheça a sensação de esperar numa sala em que ninguém pronuncia seu nome.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:favor:1",
+          "nome": "Sael Broche-de-Pergunta",
+          "identidade": "Shadow fey candidato, tutor de protocolo",
+          "papel": "Sael pode narrar com solenidade exagerada, tornando o absurdo inicialmente plausível."
+        },
+        {
+          "ref": "pessoa:lxxvii:favor:2",
+          "nome": "Dina Bainha-de-Promessa",
+          "identidade": "Servidora humana candidata, aprendiz de redação",
+          "papel": "Dina pode dar voz à protagonista que percebe a armadilha tarde demais."
+        },
+        {
+          "ref": "pessoa:lxxviii:favor:1",
+          "nome": "Vaela Broche-de-Papel",
+          "identidade": "Shadow fey candidata adulta, apreciadora de comédias de etiqueta",
+          "papel": "Vaela pode oferecer a versão satírica, sem garantir que toda plateia a considere inofensiva."
+        },
+        {
+          "ref": "pessoa:lxxviii:favor:2",
+          "nome": "Lino Punho-de-Verso",
+          "identidade": "Servidor humano candidato adulto, desenhista amador",
+          "papel": "Lino pode contar a história dos retratos, usando descrições em vez de imagens reais."
+        }
+      ],
+      "contos": [
+        {
+          "id": "cxxvii:favor:conto:1",
+          "titulo": "A cadeira que agradecia",
+          "tom": "horror social e gótico",
+          "intensidade_editorial": 2,
+          "narradores": [
+            "pessoa:lxxvii:favor:1",
+            "pessoa:lxxviii:favor:1"
+          ],
+          "figuras": [
+            {
+              "id": "cxxvii:favor:conto:1:figura:1",
+              "nome": "O Anfitrião de Luvas Vazias",
+              "descricao": "Personagem que oferece um assento impossível.",
+              "existencia_confirmada": false
+            },
+            {
+              "id": "cxxvii:favor:conto:1:figura:2",
+              "nome": "A Cadeira Agradecida",
+              "descricao": "Objeto de uma fábula de dívida interminável.",
+              "existencia_confirmada": false
+            }
+          ],
+          "texto": "Num palácio que jamais teve nome, havia uma cadeira que agradecia por tudo.\n\nUma costureira chegou certa noite, com os pés doloridos. O anfitrião, de luvas tão compridas que escondiam as mãos, ofereceu-lhe um assento.\n\n— Não custa nada.\n\nQuando ela se sentou, a cadeira sussurrou:\n\n— Muito obrigada.\n\nA costureira riu. Ao levantar-se, ouviu a voz novamente.\n\n— Muito obrigada por aceitar.\n\nNa manhã seguinte, encontrou uma pequena cadeira no lugar de seu banco de trabalho. A voz agradeceu quando ela pegou a agulha. Agradeceu quando parou para comer. Agradeceu quando tentou dormir.\n\nCada agradecimento acrescentava uma perna à cadeira.\n\nAo terceiro encontro, o móvel já tinha tantas pernas que ocupava o aposento inteiro. A costureira mal encontrava lugar para os próprios pés.\n\nVoltou ao palácio.\n\n— Quero devolver o favor.\n\n— Qual favor? — perguntou o anfitrião.\n\nEla apontou para o móvel.\n\n— Esse.\n\n— Minha querida, eu apenas lhe ofereci um lugar para sentar.\n\nA costureira percebeu que a cadeira não tinha assento. Nunca tivera. Todas aquelas pernas sustentavam um espaço vazio.\n\nEla saiu do palácio sem se despedir. Em casa, a voz agradeceu pela última vez.\n\nNa manhã seguinte, restava somente o banco antigo.\n\nMas sob ele, havia uma etiqueta escrita com a letra da costureira:\n\n“Ofereço a quem estiver cansado.”\n\nEla arrancou a etiqueta. Não se lembrava de tê-la escrito.\n\nÀ noite, alguém bateu à porta e perguntou se podia descansar. A costureira abriu.\n\nA história termina antes de sabermos o que ela respondeu.",
+          "variante": {
+            "titulo": "A cadeira sem ninguém",
+            "texto": "Uma versão mais amarga diz que a costureira nunca voltou ao palácio. Quando a cadeira encheu o quarto, ela deixou tudo para trás. Anos depois, no palácio sem nome, o anfitrião ofereceu aos visitantes um banco coberto por um pano. Dizia que pertencera a uma pessoa muito generosa. Debaixo do pano, milhares de pernas se moviam, procurando um chão que não existia. Uma visitante perguntou o preço do assento. O anfitrião respondeu que não custava nada. Desta vez, ninguém se sentou. O banco agradeceu mesmo assim.",
+            "mudanca": "A saída individual não dissolve a instituição imaginária; final mais sombrio.",
+            "id": "cxxvii:favor:conto:1:variante",
+            "texto_completo": true
+          },
+          "tipo": "ficcao_intradiegetica_candidata",
+          "texto_completo": true,
+          "tradicao_confirmada": false,
+          "ameaca_real_confirmada": false,
+          "narracao_ocorrida": false
+        },
+        {
+          "id": "cxxvii:favor:conto:2",
+          "titulo": "O retrato que chegava primeiro",
+          "tom": "horror psicológico e identidade",
+          "intensidade_editorial": 3,
+          "narradores": [
+            "pessoa:lxxvii:favor:2",
+            "pessoa:lxxviii:favor:2"
+          ],
+          "figuras": [
+            {
+              "id": "cxxvii:favor:conto:2:figura:1",
+              "nome": "O Retratista sem Reflexo",
+              "descricao": "Artista imaginário cuja obra antecipa o retratado.",
+              "existencia_confirmada": false
+            },
+            {
+              "id": "cxxvii:favor:conto:2:figura:2",
+              "nome": "A Mulher de Moldura Dupla",
+              "descricao": "Protagonista anônima, sem relação com NPCs.",
+              "existencia_confirmada": false
+            }
+          ],
+          "texto": "Uma mulher encomendou um retrato para lembrar de como era antes de aprender a sorrir em audiências.\n\nO retratista não pediu que posasse. Mostrou-lhe uma pintura já pronta: nela, a mulher sorria diante de uma porta vermelha.\n\n— Nunca estive nessa sala.\n\n— Ainda não — disse ele.\n\nEla levou o retrato para casa. No dia seguinte, foi convidada a entrar numa sala de porta vermelha. Lembrou-se da pintura e decidiu não sorrir. Dentro da sala, contudo, todos começaram a rir antes que ela dissesse alguma coisa. Quando saiu, o retrato havia mudado. Agora mostrava seu rosto sério.\n\nDurante semanas, a pintura aparecia em lugares aos quais ela pretendia ir. Sempre chegava antes.\n\nDecidiu fazer algo que jamais fizera: ficar em casa e passar a tarde desenhando uma paisagem sem pessoas.\n\nNa parede, o retrato se tornou uma paisagem sem pessoas.\n\nA mulher levou o quadro ao retratista e exigiu que o destruísse. Ele apontou para a moldura.\n\n— O que a senhora quer destruir?\n\nDentro dela havia uma segunda moldura. E outra. E outra, cada vez menor. No centro, uma pequena figura segurava um pincel.\n\nA mulher cobriu a pintura e voltou para casa. Naquela noite, sonhou que era uma pequena figura pintando uma mulher de tamanho natural.\n\nQuando acordou, encontrou uma tela em branco.\n\nPela primeira vez, não sabia o que aconteceria.\n\nE chorou de alívio.\n\nDo outro lado da tela, alguém também chorava.",
+          "variante": null,
+          "tipo": "ficcao_intradiegetica_candidata",
+          "texto_completo": true,
+          "tradicao_confirmada": false,
+          "ameaca_real_confirmada": false,
+          "narracao_ocorrida": false
+        }
+      ],
+      "refrão": {
+        "titulo": "A cortesia do corredor",
+        "texto": "Quem me chamou não disse o nome.\nQuem me recebeu não abriu a mão.\nDeixei meu riso sobre a mesa.\nLevei comigo a interrogação.",
+        "id": "cxxvii:favor:verso:1",
+        "melodia": null,
+        "tradicao_confirmada": false
+      },
+      "cenas": [
+        {
+          "titulo": "O último agradecimento",
+          "premissa": "Vaela termina a história da cadeira. Dina oferece outro final, em que a costureira volta a encontrar a pessoa cansada.",
+          "opcoes": [
+            "Contar um final esperançoso.",
+            "Escolher a variante mais amarga.",
+            "Discutir a imagem da cadeira como metáfora.",
+            "Encerrar a ficção sem procurar o palácio."
+          ],
+          "id": "cxxvii:favor:cena:1",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "titulo": "A tela em branco",
+          "premissa": "Lino oferece a história do retrato e convida alguém a imaginar o que apareceria na última tela.",
+          "opcoes": [
+            "Descrever uma imagem impossível.",
+            "Deixar a tela vazia.",
+            "Perguntar ao narrador se há outra versão.",
+            "Mudar de assunto ou descansar."
+          ],
+          "id": "cxxvii:favor:cena:2",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": []
+    },
+    {
+      "ref": "povoamento:liii:06",
+      "origem": "povoamento:xlvi:ironwood:04",
+      "nome": "O Ninho dos Relâmpagos Mudos",
+      "setor": "ironwood",
+      "continuidade": [
+        "comunidade:lxxvii:relampagos",
+        "comunidade:lxxviii:relampagos",
+        "worldbuilding:ciclo119:as-cidades-que-nossos-corpos-constroem"
+      ],
+      "base_anterior": {
+        "materialidade": "Ninhos propostos de corvídeos inteligentes; dieta, número de filhotes e migração ainda ignorados.",
+        "pratica_cultural_candidata": "Assembleias das aves priorizam cuidado com jovens e memória do território, sem subordinação a rangers.",
+        "conflito_material": "Batedores querem usar indivíduos como correio sem sua autorização."
+      },
+      "eixo": "Para os corvídeos inteligentes e guardiões feéricos propostos, abrigo, memória e percepção do espaço podem inspirar medos que não dependem de um humano caminhando na floresta. A arquitetura de CXIX serve como contexto, não como mapa de assombrações. Os contos imaginam perda de referência e vastidão impossível, sem afirmar fenômeno ambiental real.",
+      "abertura": "Rakk começa a descrever um lugar onde os ramos nunca terminam. Karr pergunta se algum bando realmente viu aquilo. — Nenhum. É por isso que posso terminar a história como quiser. Leth prefere a versão mais curta. Vessa pergunta se os demais querem ouvir o final ou deixar a floresta imaginária sem resposta.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:relampagos:1",
+          "nome": "Karr Pena-de-Dúvida",
+          "identidade": "Corvídeo inteligente candidato, narrador de observações",
+          "papel": "Karr pode contar o primeiro relato em tom de observação, sem apresentar coordenadas ou memória real."
+        },
+        {
+          "ref": "pessoa:lxxvii:relampagos:2",
+          "nome": "Vessa Folha-em-Voo",
+          "identidade": "Guardiã feérica candidata, mediadora de aprendizagem",
+          "papel": "Vessa pode escolher a intensidade conforme o interesse dos ouvintes, sem falar por todos."
+        },
+        {
+          "ref": "pessoa:lxxviii:relampagos:1",
+          "nome": "Rakk Pena-de-Fábula",
+          "identidade": "Corvídeo inteligente candidato, inventor de mundos imaginários",
+          "papel": "Rakk pode narrar o segundo conto, cujo horizonte não cabe em qualquer mapa."
+        },
+        {
+          "ref": "pessoa:lxxviii:relampagos:2",
+          "nome": "Leth Bruma-de-Folha",
+          "identidade": "Pessoa feérica candidata adulta, apreciadora de jogos narrativos",
+          "papel": "Leth pode oferecer finais alternativos, incluindo o retorno ao aconchego."
+        }
+      ],
+      "contos": [
+        {
+          "id": "cxxvii:relampagos:conto:1",
+          "titulo": "O ramo que lembrava de todos",
+          "tom": "horror de floresta e perda de identidade",
+          "intensidade_editorial": 2,
+          "narradores": [
+            "pessoa:lxxvii:relampagos:1",
+            "pessoa:lxxviii:relampagos:2"
+          ],
+          "figuras": [
+            {
+              "id": "cxxvii:relampagos:conto:1:figura:1",
+              "nome": "A Ave de Nome Desfeito",
+              "descricao": "Protagonista corvídea exclusivamente literária.",
+              "existencia_confirmada": false
+            },
+            {
+              "id": "cxxvii:relampagos:conto:1:figura:2",
+              "nome": "O Ramo Recordador",
+              "descricao": "Ramo fantástico que devolve lembranças de outras vidas.",
+              "existencia_confirmada": false
+            }
+          ],
+          "texto": "Num bosque inventado, uma ave encontrou um ramo onde podia descansar sem sentir o próprio cansaço.\n\nAssim que se acomodou, lembrou-se de um ninho que nunca conhecera. Lembrou-se de uma história que ninguém lhe contara. Lembrou-se de ter saudades de uma pessoa cujo nome não sabia.\n\nVoltou ao ramo no encontro seguinte. Desta vez, recordou-se de uma tempestade que jamais vira e de um companheiro que nunca existira.\n\n— Que espécie de memória é essa? — perguntou a ave.\n\nO ramo respondeu com a voz dela:\n\n— A sua.\n\nA ave tentou contar as lembranças a seus companheiros. A cada relato, esquecia um detalhe de sua própria vida. Esqueceu uma piada, depois um rosto, depois o modo como gostava de repousar. Os companheiros perceberam que ela começava a narrar a vida de outra pessoa como se fosse a sua.\n\n— Conte-nos alguma coisa que ainda não aconteceu — sugeriu um deles.\n\nA ave inventou uma história sobre um fruto que queria tornar-se estrela. Os companheiros acrescentaram um final absurdo. Riram.\n\nO ramo não soube repetir a história.\n\nA ave inventou outra. Dessa vez, o ramo estalou e devolveu uma única lembrança: o som da risada.\n\nA ave nunca mais procurou aquele ramo. No entanto, sempre que seus companheiros contavam a fábula do fruto, alguém se lembrava de uma versão diferente.\n\nE, em algumas noites, a ave tinha saudades de uma pessoa que talvez fosse ela mesma.\n\nNão sabia se aquela saudade lhe pertencia. Sabia apenas que havia alguém ao seu lado para ouvir uma história nova.",
+          "variante": {
+            "titulo": "O ramo que ficou sem história",
+            "mudanca": "Versão em que a ave escolhe não recuperar o passado; o assombro permanece.",
+            "texto": "A ave regressou uma última vez ao ramo recordador. Pediu que lhe devolvesse sua primeira lembrança. O ramo ofereceu uma floresta inteira. Pediu seu nome. O ramo ofereceu centenas. A ave então contou uma história inventada, tão breve que consistia apenas numa pergunta: “E depois?” O ramo repetiu os nomes, as florestas e as lembranças, mas não conseguiu responder. A ave partiu para juntar-se aos companheiros. Não recuperou tudo o que perdera. Ainda assim, quando alguém perguntou seu nome, ela escolheu um. O ramo continuou contando histórias para uma floresta que já não sabia escutá-lo.",
+            "id": "cxxvii:relampagos:conto:1:variante",
+            "texto_completo": true
+          },
+          "tipo": "ficcao_intradiegetica_candidata",
+          "texto_completo": true,
+          "tradicao_confirmada": false,
+          "ameaca_real_confirmada": false,
+          "narracao_ocorrida": false
+        },
+        {
+          "id": "cxxvii:relampagos:conto:2",
+          "titulo": "O céu debaixo do último ninho",
+          "tom": "horror cósmico e espacial",
+          "intensidade_editorial": 3,
+          "narradores": [
+            "pessoa:lxxvii:relampagos:2",
+            "pessoa:lxxviii:relampagos:1"
+          ],
+          "figuras": [
+            {
+              "id": "cxxvii:relampagos:conto:2:figura:1",
+              "nome": "O Contador dos Céus",
+              "descricao": "Narrador fictício que tenta enumerar horizontes.",
+              "existencia_confirmada": false
+            },
+            {
+              "id": "cxxvii:relampagos:conto:2:figura:2",
+              "nome": "O Outro Firmamento",
+              "descricao": "Imagem impossível, sem existência cosmológica.",
+              "existencia_confirmada": false
+            }
+          ],
+          "texto": "Dizem, dentro de uma história que ninguém testemunhou, que certa ave encontrou um céu debaixo de um ninho.\n\nNão era reflexo. As estrelas lá embaixo moviam-se quando as de cima permaneciam imóveis.\n\nA ave chamou o Contador dos Céus. Ele observou o firmamento inferior e anunciou que contaria quantos horizontes havia.\n\nContou um. Contou dois. Ao chegar ao terceiro, percebeu que estava contando também os céus que imaginara enquanto contava.\n\n— Precisamos de outra maneira de olhar.\n\nA ave fechou os olhos. Continuou percebendo, na história, o brilho impossível por trás das pálpebras. O Contador descreveu uma estrela; a estrela assumiu a forma de sua descrição. Ele tentou não pensar em forma alguma.\n\nO céu ficou vazio.\n\nDurante um instante, pareceu que o vazio estava esperando que alguém o imaginasse.\n\nA ave inventou um pequeno abrigo. O Contador acrescentou um companheiro. O firmamento debaixo deles tornou-se uma floresta de incontáveis abrigos, cada um contendo duas figuras que observavam um céu abaixo.\n\nEm um daqueles abrigos, uma figura olhou para cima.\n\nO Contador parou de contar.\n\nOs dois regressaram ao lugar em que haviam iniciado a história. O ninho continuava ali. Havia apenas um céu visível.\n\n— Quantos encontramos? — perguntou a ave.\n\n— Nenhum que eu saiba descrever.\n\nMuito tempo depois, o Contador contou a fábula a outras pessoas. Ao terminar, pediu que ninguém imaginasse o que havia sob o chão.\n\nMas o pedido já era uma imagem.\n\nE a última frase da história, dizem seus narradores inventados, nunca é a última que se imagina.",
+          "variante": null,
+          "tipo": "ficcao_intradiegetica_candidata",
+          "texto_completo": true,
+          "tradicao_confirmada": false,
+          "ameaca_real_confirmada": false,
+          "narracao_ocorrida": false
+        }
+      ],
+      "refrão": {
+        "titulo": "Os horizontes que sobram",
+        "texto": "Um ramo para o repouso.\nUm céu para recordar.\nSe houver outro atrás dos olhos,\nnão preciso enumerar.",
+        "id": "cxxvii:relampagos:verso:1",
+        "melodia": null,
+        "tradicao_confirmada": false
+      },
+      "cenas": [
+        {
+          "titulo": "Uma história nova para o ramo",
+          "premissa": "Rakk pede que os ouvintes inventem a história que o ramo não consegue repetir.",
+          "opcoes": [
+            "Contar uma fábula breve.",
+            "Escolher a versão melancólica.",
+            "Imaginar outra maneira de recuperar uma lembrança.",
+            "Deixar a ficção terminar sem resposta."
+          ],
+          "id": "cxxvii:relampagos:cena:1",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "titulo": "Quantos céus cabem num conto?",
+          "premissa": "Karr ou Vessa oferece a narrativa do firmamento e pergunta se a plateia prefere preservar o mistério.",
+          "opcoes": [
+            "Inventar uma imagem impossível.",
+            "Escolher uma explicação poética, não factual.",
+            "Encerrar antes do último parágrafo.",
+            "Voltar a uma história leve."
+          ],
+          "id": "cxxvii:relampagos:cena:2",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": []
+    }
+  ],
+  "uso_mesa": [
+    "Anunciar a história como ficção local candidata; escolher intensidade conforme a mesa.",
+    "Ler o texto inteiro ou usar a variante independente. Se desejar interromper, não punir personagens nem exigir explicação.",
+    "Se o mestre desejar transformar uma imagem em gancho, formular uma ocorrência separada, sem presumir que a criatura do conto exista.",
+    "Não entregar aos jogadores localização, rito, cosmologia secreta ou ameaça real com base no conto."
+  ],
+  "guardas": [
+    "Nenhum fenômeno, monstro, rito, dívida, protocolo, palácio, árvore, horizonte, viagem ou evento confirmado.",
+    "O Outro Firmamento não descreve cosmologia primordial, planos, Abismo ou Vazio; nenhuma revelação de mestre.",
+    "Nenhuma capacidade corvídea, feérica ou propriedade ambiental é homologada.",
+    "Os refrães não são feitiços ou códigos de reconhecimento.",
+    "As figuras são exclusivamente literárias; nenhuma estatística de criatura ou regra.",
+    "Sem playtest, leitura externa, auditoria integral de nomes ou homologação autoral."
+  ],
+  "testes": [
+    {
+      "nome": "Continuidade LV/LIII, LXXVII e LXXVIII",
+      "passou": true
+    },
+    {
+      "nome": "Fontes sem aprovação",
+      "passou": true
+    },
+    {
+      "nome": "Contexto CXIX do Ninho preservado",
+      "passou": true
+    },
+    {
+      "nome": "Comunidades distintas de CXXVI",
+      "passou": true
+    },
+    {
+      "nome": "Oito narradores anteriores com IDs originais",
+      "passou": true
+    },
+    {
+      "nome": "Narradores vinculados ao próprio recorte",
+      "passou": true
+    },
+    {
+      "nome": "Quatro contos completos de pelo menos 150 palavras",
+      "passou": true
+    },
+    {
+      "nome": "Duas variantes completas distintas com pelo menos 70 palavras",
+      "passou": true
+    },
+    {
+      "nome": "Dois graus editoriais de horror",
+      "passou": true
+    },
+    {
+      "nome": "Oito figuras exclusivamente literárias",
+      "passou": true
+    },
+    {
+      "nome": "Dois refrães originais de quatro versos",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas opcionais e dezesseis escolhas",
+      "passou": true
+    },
+    {
+      "nome": "20 IDs locais únicos",
+      "passou": true
+    },
+    {
+      "nome": "Sem ameaça, tradição, narração ou geografia homologada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXVIII — O palco e a máscara: transformar a ficção popular em cultura teatral de duas comunidades propostas de Cauda e Thargrid, retomando artistas e objetos anteriores; produzir duas peças breves completas, máscaras cenográficas e variantes de encenação, sem canonizar apresentações ou criar novos motores."
+}

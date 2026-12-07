@@ -320,6 +320,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Antologia de ficção intradiegética](docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md) · [Dados estruturados](data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json). Retoma Mosteiro dos Registros de Vento e Tribunal das Pupilas Viradas: **4 contos completos, 2 variantes completas, 2 cantigas, 8 figuras exclusivamente ficcionais, 8 narradores retomados e 4 cenas opcionais com 16 escolhas**. 14 verificações estruturais em V8. Nenhuma criatura, tradição, performance, novo NPC, motor ou acontecimento canonizado.
 
+## Ciclo CXXVII — As histórias que contamos quando escurece
+
+[Antologia de horror intradiegético](docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md) · [Dados estruturados](data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json). Retoma Salas do Favor Não Pago e Ninho dos Relâmpagos Mudos: **4 contos completos, 2 variantes integrais, 2 refrães, 8 narradores retomados, 8 figuras exclusivamente literárias, 4 cenas e 16 opções**. 14 verificações estruturais em V8. Sem novos NPCs, monstros, fatos, motores ou revelações cosmológicas.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
