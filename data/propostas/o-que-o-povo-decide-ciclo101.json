@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo101:o-que-o-povo-decide",
+  "titulo": "Ciclo CI — O que o povo decide",
+  "data_registro": "2026-12-07",
+  "estado": "prototipo_experimental_nao_homologado",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "5e0c8729e3e8f21807a04cfee3ae2b2165ed9507",
+  "fontes": [
+    "data/propostas/a-carcaca-em-movimento-ciclo100.json",
+    "data/propostas/o-que-o-povo-precisa-ciclo94.json",
+    "data/propostas/o-que-o-povo-contesta-ciclo99.json",
+    "data/propostas/o-que-o-povo-transforma-ciclo95.json",
+    "data/propostas/o-que-o-povo-transporta-ciclo97.json"
+  ],
+  "artefatos": {
+    "motor": "src/carcaca-narrative.mjs",
+    "interface": "exemplos/laboratorio-narrativo-ci.html",
+    "testes": "tests/carcaca-narrative.test.mjs",
+    "documentacao": "docs/O_QUE_O_POVO_DECIDE_CICLO101.md"
+  },
+  "totais": {
+    "comunidades": 16,
+    "trilhas": 32,
+    "testes_executados_isolate": 92,
+    "testes_aprovados_isolate": 92,
+    "regressoes_ciclo_c": 16,
+    "novos_npcs": 0
+  },
+  "testes": [
+    {
+      "nome": "Cobertura: 16 comunidades e 32 trilhas",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: Uma maquete antes da bancada",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: O remendo sem biografia",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: A bancada com duas filas",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: A mostra sem luz",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: O ramo de origem incerta",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: A exposição que aceita a retirada",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: O recibo que não abre o baú",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: A voluta ainda não recebida",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: Os ramos ficam no desenho",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: A remuneração sob ameaça",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: O suporte continua pendente",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: A tigela que não serve alimento",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: A medida fora da troca",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: O chapéu sem profecia",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: Uma lacuna que permanece",
+      "passou": true
+    },
+    {
+      "nome": "Regressão C: A consulta recusável",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:corujas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:corujas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:corujas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:corujas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:toldas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:toldas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:toldas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:toldas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:no:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:no:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:no:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:no:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:gemas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:gemas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:gemas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:gemas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:raizes:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:raizes:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:raizes:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:raizes:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:velorio:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:velorio:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:velorio:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:velorio:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:sobrenomes:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:sobrenomes:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:sobrenomes:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:sobrenomes:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:limo:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:limo:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:limo:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:limo:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:corais:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:corais:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:corais:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:corais:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:mascaras:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:mascaras:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:mascaras:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:mascaras:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:forjas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:forjas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:forjas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:forjas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:panela:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:panela:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:panela:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:panela:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:porto:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:porto:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:porto:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:porto:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:pupilas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:pupilas:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:pupilas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:pupilas:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:rasuras:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:rasuras:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:rasuras:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:rasuras:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:favor:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:favor:1",
+      "passou": true
+    },
+    {
+      "nome": "Caminho local: trilha:c:favor:2",
+      "passou": true
+    },
+    {
+      "nome": "Caminho comercial: trilha:c:favor:2",
+      "passou": true
+    },
+    {
+      "nome": "Imutabilidade",
+      "passou": true
+    },
+    {
+      "nome": "Rejeitar salto de etapa",
+      "passou": true
+    },
+    {
+      "nome": "Rejeitar troca de trilha",
+      "passou": true
+    },
+    {
+      "nome": "Rejeitar escolha após encerramento",
+      "passou": true
+    },
+    {
+      "nome": "Recusar exportação de estado adulterado",
+      "passou": true
+    },
+    {
+      "nome": "Proteção prevalece sobre negociação",
+      "passou": true
+    },
+    {
+      "nome": "Adiar sem ativar compra",
+      "passou": true
+    },
+    {
+      "nome": "Receber não satisfaz automaticamente",
+      "passou": true
+    },
+    {
+      "nome": "Replay determinístico e desfazer",
+      "passou": true
+    },
+    {
+      "nome": "Recebimento pendente interrompe resolução",
+      "passou": true
+    },
+    {
+      "nome": "Paridade do HTML com módulo e catálogo",
+      "passou": true
+    }
+  ],
+  "limites": [
+    "Testes JavaScript executados no ambiente de autoria, não em Node ou navegador; suíte Node publicada para reprodução.",
+    "Sem playtest, sem motor de economia numérica, sem integração com ledger de campanha, sem lançamento em GitHub Pages.",
+    "Escolhas são confirmações do mestre em simulação, não validações físicas ou fatos. O caminho local pode exigir transferência; decisão separada.",
+    "Dossiês e índice são somente leitura; não altera fontes, DW/D&D ou cânone."
+  ],
+  "proximo_recorte_sugerido": "Ciclo CII — O que o povo lembra: importação validada e replay de históricos simulados, salvamento local opt-in, comparação de ramificações e registro de consequências narrativas sem integração automática ao ledger de campanha."
+}

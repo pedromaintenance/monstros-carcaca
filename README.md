@@ -216,6 +216,10 @@ O [catálogo de contendas e mediação](docs/O_QUE_O_POVO_CONTESTA_CICLO99.md) r
 
 O [dossiê integrado do centésimo ciclo](docs/A_CARCACA_EM_MOVIMENTO_CICLO100.md) audita **9 ciclos, 16 comunidades, 32 trilhas e 2342 identificadores de definição**. [Índice em JSON](data/propostas/a-carcaca-em-movimento-ciclo100.json). 3851 verificações estruturais, 0 divergências nesse recorte e 16 cenários sintéticos. Lacunas e referências externas discriminadas; nenhuma homologação ou evento novo.
 
+## Ciclo CI — O que o povo decide
+
+Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-narrativo-ci.html), [módulo reutilizável](src/carcaca-narrative.mjs), [documentação](docs/O_QUE_O_POVO_DECIDE_CICLO101.md) e [manifesto](data/propostas/o-que-o-povo-decide-ciclo101.json). **32 trilhas, 16 comunidades, 92 verificações aprovadas no ambiente JavaScript de autoria**. Escolhas, replay, desfazer e exportação de simulação não canônica. Sem integração automática a campanhas ou economia numérica.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
