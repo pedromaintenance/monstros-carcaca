@@ -308,6 +308,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de aprendizagem e criação livre](docs/O_QUE_SE_APRENDE_QUANDO_NINGUEM_MANDA_CICLO123.md) · [Dados estruturados](data/propostas/o-que-se-aprende-quando-ninguem-manda-ciclo123.json). Retoma Vila da Pedra que Respira e Conclave das Letras Rasuradas: **4 personagens, 6 práticas de LXXVII, 6 exercícios criativos, 4 espaços, 2 instituições candidatas, 4 cenas e 16 alternativas**. 12 verificações estruturais em V8. Sem novas localidades, personagens, técnicas homologadas, motores ou canonização.
 
+## Ciclo CXXIV — O tempo que pertence ao povo
+
+[Dossiê de lazer, alegria e convivência](docs/O_TEMPO_QUE_PERTENCE_AO_POVO_CICLO124.md) · [Dados estruturados](data/propostas/o-tempo-que-pertence-ao-povo-ciclo124.json). Retoma Círculo das Conchas Sonoras e Canto dos Cascos Sem Rei: **4 personagens, 2 brincadeiras LXXVII retomadas, 4 novas, 4 expressões artísticas, 2 encontros, 4 espaços e 4 cenas de convivência com 16 alternativas**. 13 verificações estruturais em V8. Sem novos assentamentos, personagens, calendário, motores ou fatos canônicos.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

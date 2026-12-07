@@ -1,0 +1,533 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo124:o-tempo-que-pertence-ao-povo",
+  "titulo": "Ciclo CXXIV — O tempo que pertence ao povo",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "7fe4cd9eee0b06385b9a7cab3ba7a38fba0e5fb3",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+    "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+    "data/propostas/o-que-se-aprende-quando-ninguem-manda-ciclo123.json"
+  ],
+  "criterio": "Lazer, humor, descanso e convivência em duas comunidades previamente propostas. Jogos são interações ficcionais opcionais, não sistemas de resolução, desafios físicos ou festivais homologados. O LXX foi consultado para selecionar comunidades; não continha estas duas no recorte de festas.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "personagens_retomados": 4,
+    "personagens_novos": 0,
+    "jogos": 6,
+    "brincadeiras_retomadas": 2,
+    "brincadeiras_novas": 4,
+    "expressoes_artisticas": 4,
+    "encontros": 2,
+    "espacos": 4,
+    "cenas": 4,
+    "caminhos": 16,
+    "condicoes_encontro": 6,
+    "questoes_autoria": 8,
+    "principios": 6,
+    "novas_comunidades": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "nome": "Círculo das Conchas Sonoras",
+      "ref": "ciclo52:comunidade:f-conchas",
+      "origem": null,
+      "setor": "foz",
+      "fontes": [
+        "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Colônia proposta de moluscos anfíbios sapientes, com visitantes de outros povos somente se a ecologia permitir",
+        "habitar": "Comunidade em substrato úmido do setor da Foz ainda não localizado; depende de condições de água e alimentação não estudadas.",
+        "organizacao": "Ressonâncias coletivas representam acordos; interpretar um padrão acústico como consentimento requer intérpretes reconhecidos pelos próprios moradores.",
+        "cultura": "Memória é mantida em sequências de vibrações entre conchas vivas, sem declarar que isso traduza inscrições Yokai ou segredos da Biblioteca.",
+        "conflito": "Mercadores querem vender conchas como instrumentos raros, sem reconhecer que cada concha pode ser parte do próprio corpo de alguém."
+      },
+      "abertura": "Olo propõe uma história tão curta que termina antes de alguém perceber que começou. Viri oferece uma pausa. Outra pessoa inventa um final em que a lua se esqueceu de subir e precisou pedir ajuda a uma pedrinha. Quando o visitante pergunta qual era a resposta certa, Olo responde, por um meio de expressão combinado, que a graça estava precisamente em não haver uma. Depois, os moradores deixam o intervalo durar um pouco mais: nem toda pausa precisa ser preenchida.",
+      "vida": "Uma comunidade capaz de produzir e perceber ressonâncias pode explorar ritmo, silêncio, repetição, surpresa e diferenças de interpretação como prazeres próprios. A percepção exata, a anatomia e a expressão de humor permanecem hipóteses. Um encontro pode combinar modalidades acessíveis, inclusive relato, gestos ou representações inertes, sem obrigar todos a emitir sons. Concha viva não é instrumento disponível; a expressão corporal pode ser arte de quem a realiza, nunca autorização para uso por terceiros. O lazer também pode ser permanecer junto sem produzir mensagem alguma.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:conchas:1",
+          "nome": "Viri Concha-de-Intervalo",
+          "identidade": "Molusco anfíbio sapiente candidato, mediador de memória",
+          "objetivo_original": "Preservar relatos sem se tornar sua única autoridade.",
+          "contradicao_original": "Evita toda repetição mesmo quando autorizada.",
+          "papel_neste_recorte": "Viri Concha-de-Intervalo pode experimentar ouvir uma versão deliberadamente transformada de um relato fictício, sem exigir reprodução fiel. Sua cautela se torna humor quando decide inventar uma pausa exagerada."
+        },
+        {
+          "ref": "pessoa:lxxvii:conchas:2",
+          "nome": "Olo Ressonância-Primeira",
+          "identidade": "Molusco anfíbio sapiente candidato, aprendiz de interpretação",
+          "objetivo_original": "Criar uma história própria.",
+          "contradicao_original": "Confunde repetição familiar com entendimento de todos.",
+          "papel_neste_recorte": "Olo Ressonância-Primeira pode compor uma narrativa original, convidar outra pessoa a inventar final diferente e descobrir que a graça não precisa ser compartilhada por todos."
+        }
+      ],
+      "jogos": [
+        {
+          "nome": "Eco de versões — finais impossíveis",
+          "referencia_brincadeira": "brincadeira:lxxvii:conchas:1",
+          "tipo": "narrativa coletiva",
+          "convite": "Alguém oferece um relato inventado e curto; outra pessoa deseja transformá-lo.",
+          "como": "Cada participante escolhe repetir, alterar ou apenas ouvir. Uma versão pode terminar em surpresa, outra em absurdo; ninguém precisa adivinhar o original.",
+          "prazer": "Perceber como uma pequena mudança altera toda a história e rir de interpretações inesperadas.",
+          "variacao": "Duas pessoas podem apresentar finais independentes em modalidades distintas; o grupo escolhe ouvir ambos.",
+          "materiais": "Tempo e meio de expressão acordado; suportes são opcionais.",
+          "limite": "Não reproduzir mensagem privada, nem afirmar ressonância, semântica ou tradução universal.",
+          "id": "cxxiv:conchas:jogo:1",
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A pausa mais comprida",
+          "tipo": "jogo de atenção",
+          "convite": "Viri oferece um intervalo deliberado entre duas expressões inventadas.",
+          "como": "Cada pessoa escolhe quando retomar sua participação, pedir outra forma de interação ou não responder. O humor pode surgir de uma retomada inesperada; não há eliminação.",
+          "prazer": "A expectativa e a surpresa, inclusive o prazer de não preencher cada silêncio.",
+          "variacao": "Alternar relato e gesto combinado em vez de som; nenhuma pessoa é obrigada a permanecer imóvel ou em silêncio.",
+          "materiais": "Condições de repouso e percepção compatíveis.",
+          "limite": "Não medir duração, capacidade respiratória, resistência ou consentimento pela ausência de resposta.",
+          "id": "cxxiv:conchas:jogo:2",
+          "referencia_brincadeira": null,
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O coral das palavras emprestadas",
+          "tipo": "composição improvisada",
+          "convite": "Uma pessoa sugere uma expressão fictícia e outra oferece uma variação voluntária.",
+          "como": "Compor pequenos motivos por repetição, alteração ou contraste em modalidade acessível; autor pode escolher que seu motivo não seja repetido.",
+          "prazer": "Construir uma composição sem partitura fixa, com espaço para sons, gestos, silêncios ou descrição.",
+          "variacao": "Composição solo ou troca de histórias em vez de coro, se preferido.",
+          "materiais": "Apenas meios consentidos; instrumentos inertes opcionais e não comprovados.",
+          "limite": "Não tratar corpos como instrumentos, não homologar idioma, frequência, acústica ou instrumento físico.",
+          "id": "cxxiv:conchas:jogo:3",
+          "referencia_brincadeira": null,
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "artes": [
+        {
+          "nome": "Pequenas histórias de fundo",
+          "forma": "Narrativas breves em que lugares e criaturas inventados assumem papéis absurdos.",
+          "exemplo": "A lua perdeu o caminho e pediu licença à pedrinha. A pedrinha disse que só conhecia o caminho de ficar.",
+          "nota": "Ficção local candidata, não cosmologia ou comportamento real do ambiente.",
+          "id": "cxxiv:conchas:arte:1",
+          "realizada": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Motivos que terminam diferente",
+          "forma": "Criações expressivas com uma parte repetida e uma alteração voluntária, transmitidas somente por autorização.",
+          "exemplo": "Um motivo de chegada seguido por uma pausa e um final novo, descrito em vez de reproduzido.",
+          "nota": "Sem notação musical ou tradução de sinais naturais.",
+          "id": "cxxiv:conchas:arte:2",
+          "realizada": false,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "encontro": {
+        "nome": "A Roda dos Finais Inesperados",
+        "descricao": "Um pequeno encontro opcional reúne histórias fictícias, jogos de percepção e momentos de repouso. Pode ocorrer sem visitantes, sem espetáculo público e sem data fixa. Participantes escolhem o que compartilhar; a roda pode terminar quando alguém prefere descansar.",
+        "condicoes": [
+          "Ambiente compatível com moradores e eventuais visitantes, ainda indefinido.",
+          "Tempo de descanso e cuidado, sem suspender necessidades vitais.",
+          "Meio de expressão acordado e permissão para repetir criações."
+        ],
+        "id": "cxxiv:conchas:encontro:1",
+        "ocorreu": false,
+        "data": null,
+        "frequencia": null,
+        "estado": "proposta_nao_canonica"
+      },
+      "espacos": [
+        {
+          "nome": "O Intervalo das Histórias",
+          "uso": "Lugar candidato de convivência em que pausa e presença têm valor próprio.",
+          "id": "cxxiv:conchas:espaco:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A Margem das Formas Inventadas",
+          "uso": "Espaço candidato para improvisações e representações sem utilizar corpos ou habitat como matéria-prima.",
+          "id": "cxxiv:conchas:espaco:2",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "A lua que pediu licença",
+          "tom": "cômico",
+          "premissa": "Olo começa uma história impossível; Viri propõe um final inesperadamente absurdo. Um visitante é convidado a acrescentar uma frase ou gesto em canal acordado.",
+          "escolhas": [
+            [
+              "Inventar outro final",
+              "O grupo pode rir, estranhar ou preferir as versões anteriores."
+            ],
+            [
+              "Pedir que alguém conte a história de outro modo",
+              "Pode surgir nova composição, se houver vontade."
+            ],
+            [
+              "Oferecer uma história própria",
+              "Pode iniciar uma troca de ficções sem exigir relato pessoal."
+            ],
+            [
+              "Apenas acompanhar",
+              "A roda pode continuar sem atribuir significado à ausência de resposta."
+            ]
+          ],
+          "id": "cxxiv:conchas:cena:1",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "titulo": "Um motivo para dois",
+          "tom": "afetuoso",
+          "premissa": "Duas pessoas desejam experimentar uma composição juntas, mas cada uma prefere um ritmo ou meio de expressão diferente. Nenhum conflito de propriedade é necessário.",
+          "escolhas": [
+            [
+              "Alternar motivos",
+              "Pode produzir contraste apreciado pelos participantes."
+            ],
+            [
+              "Experimentar composição em paralelo",
+              "Cada pessoa pode manter seu estilo."
+            ],
+            [
+              "Pedir ajuda de Viri ou Olo",
+              "Pode surgir outra forma, se ambos estiverem dispostos."
+            ],
+            [
+              "Descansar ou escolher outra atividade",
+              "A composição pode ficar inacabada sem penalidade."
+            ]
+          ],
+          "id": "cxxiv:conchas:cena:2",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "perguntas": [
+        "Quais modalidades de percepção e expressão tornam possíveis essas práticas?",
+        "Como moradores reconhecem humor, convite e recusa em diferentes canais?",
+        "Que condições de água, alimento e repouso permitem encontros sem inventar ecologia?",
+        "Quais práticas de ressonância podem ser escolhidas como expressão artística, sem transformar conchas vivas em instrumentos?"
+      ],
+      "continuidade": "comunidade:lxxvii:conchas",
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "calendario_confirmado": false
+    },
+    {
+      "nome": "Canto dos Cascos Sem Rei",
+      "ref": "povoamento:liv:02",
+      "origem": "povoamento:xlvi:caatinga:02",
+      "setor": "caatinga",
+      "fontes": [
+        "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+        "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Centauros viajantes propostos, orcs e criadores de animais ainda não identificados",
+        "habitar": "Abrigos temporários e pátio comum que não pressupõem estrada ou ponto fixo",
+        "organizacao": "Pacto entre bandos sem chefe vitalício, negociado em assembleia sazonal",
+        "cultura": "Pactos de passagem poderiam ser renovados a cada encontro, sem chefia vitalícia.",
+        "conflito": "Alguns viajantes desejam repouso em terras cultivadas; outros receiam tributo perpétuo."
+      },
+      "abertura": "Grom desenha no chão uma criatura de seis patas que, segundo ele, inventou uma maneira de carregar o próprio rabo sem precisar carregá-lo. Sera pergunta se o desenho é um mapa. Ele garante que é a única estrada que conhece que chega exatamente onde começou. Alguém propõe uma segunda criatura ainda mais absurda. Por um instante, não há assembleia de passagem nem discussão sobre arreios. Há somente pessoas contentes de ter terminado o trabalho, contando uma mentira que todos sabem ser mentira.",
+      "vida": "Entre bandos itinerantes propostos, encontros temporários podem oferecer prazer em rever pessoas, inventar histórias, descansar, ouvir música e aprender movimentos ou formas por curiosidade. O ritmo de deslocamento não precisa definir toda identidade centaura; orcs e outros moradores podem ter formas próprias de participar. Competições amistosas podem valorizar imaginação, destreza de representação ou humor em vez de força, velocidade, resistência ou posse de animais. Não presumir que um centauro seja montaria, que todo participante possa correr ou que exista local seguro para corrida. A festa pode ser uma conversa breve em vez de grande espetáculo.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:cascos:1",
+          "nome": "Sera Casco-de-Vento",
+          "identidade": "Centaura candidata, tutora de acordos de passagem",
+          "objetivo_original": "Ensinar a negociar sem fundar chefia permanente.",
+          "contradicao_original": "Desconfia até de coordenação temporária necessária.",
+          "papel_neste_recorte": "Sera Casco-de-Vento pode propor uma brincadeira de revezamento sem transformar coordenação temporária em comando; tem espaço para rir de sua própria mania de reformular ordens."
+        },
+        {
+          "ref": "pessoa:lxxvii:cascos:2",
+          "nome": "Grom Couro-Torto",
+          "identidade": "Orc candidato, aprendiz adulto de arreios",
+          "objetivo_original": "Fazer trabalho que respeite corpos diferentes.",
+          "contradicao_original": "Às vezes aceita encomenda sem verificar finalidade.",
+          "papel_neste_recorte": "Grom Couro-Torto pode inventar formas de adornar objetos inertes e criaturas fictícias absurdas, sem produzir uma encomenda ou ajustar equipamento real."
+        }
+      ],
+      "jogos": [
+        {
+          "nome": "As três propostas de passagem — o caminho impossível",
+          "referencia_brincadeira": "brincadeira:lxxvii:cascos:1",
+          "tipo": "improvisação cômica",
+          "convite": "Três pessoas aceitam interpretar anfitrião, viajante e observador de um lugar completamente inventado.",
+          "como": "O anfitrião inventa uma condição absurda para a visita; o viajante oferece uma alternativa igualmente absurda; o observador acrescenta uma reviravolta. Depois trocam papéis, se desejado.",
+          "prazer": "Brincar com negociação e imaginação sem assumir pacto real.",
+          "variacao": "Uma pessoa pode narrar todos os papéis ou apenas ouvir.",
+          "materiais": "Tempo e meio de expressão disponível; nenhum mapa real.",
+          "limite": "Sem rota, destino, recurso, autoridade ou pacto efetivo; não tornar brincadeira em prova de fidelidade.",
+          "id": "cxxiv:cascos:jogo:1",
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O desenho que ganhou pernas",
+          "tipo": "desafio de desenho e narrativa",
+          "convite": "Grom oferece uma forma incompleta, como criatura ou ferramenta impossível.",
+          "como": "Cada pessoa pode acrescentar uma parte ou descrever uma versão independente. Ao final, inventam usos deliberadamente impossíveis, sem construir objeto funcional.",
+          "prazer": "Surpresa estética, pequenas rivalidades de imaginação e histórias engraçadas.",
+          "variacao": "Desenhar por descrição oral, gesto ou suporte inerte; não há julgamento por técnica de desenho.",
+          "materiais": "Suporte autorizado e removível se disponível, ou apenas relato.",
+          "limite": "Não fabricar arreios reais, marcar território, danificar substrato ou provar técnica.",
+          "id": "cxxiv:cascos:jogo:2",
+          "referencia_brincadeira": null,
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O compasso sem chegada",
+          "tipo": "ritmo e movimento opcional",
+          "convite": "Uma pessoa sugere um ritmo que outras podem acompanhar, variar ou apenas apreciar.",
+          "como": "Alternar cadências por voz, gesto ou objetos inertes autorizados. Se alguém desejar movimento, adapta-o ao próprio corpo e espaço disponível, sem disputa de velocidade.",
+          "prazer": "Perceber uma cadência coletiva que pode se desfazer e recomeçar sem vencedor.",
+          "variacao": "Acompanhamento sentado, parado ou por relato; a composição também pode ser individual.",
+          "materiais": "Espaço e condições compatíveis; nenhum instrumento ou animal necessário.",
+          "limite": "Não estabelecer marcha obrigatória, performance física segura, anatomia, ritmo militar ou idioma.",
+          "id": "cxxiv:cascos:jogo:3",
+          "referencia_brincadeira": null,
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "artes": [
+        {
+          "nome": "Cantigas de chegada que não chegaram",
+          "forma": "Versos inventados sobre destinos absurdos e pequenos contratempos fictícios.",
+          "exemplo": "Fui procurar a sombra comprida / levei uma sombra no bolso / quando cheguei à sombra comprida / descobri que o bolso era torto.",
+          "nota": "Versos originais candidatos, não canção tradicional homologada; melodia em aberto.",
+          "id": "cxxiv:cascos:arte:1",
+          "realizada": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Adornos que não precisam servir",
+          "forma": "Desenhos de formas, laços ou ornamentos imaginados em suportes opcionais.",
+          "exemplo": "Um desenho de fivela que parece uma ave dormindo ao contrário, sem função mecânica pretendida.",
+          "nota": "Sem fabricação, material, ajuste corporal, proteção ou uso comprovados.",
+          "id": "cxxiv:cascos:arte:2",
+          "realizada": false,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "encontro": {
+        "nome": "O Encontro das Histórias que Sobram",
+        "descricao": "Encontro temporário candidato quando pessoas dispõem de tempo e condições de repouso. Pode incluir histórias curtas, desenhos e composições rítmicas, sem competição obrigatória. Um bando pode apenas observar ou não participar. Não é assembleia sazonal, festival anual ou ponto de encontro mapeado.",
+        "condicoes": [
+          "Água, abrigo, alimento e repouso dependem de disponibilidade real na cena.",
+          "Cuidado de animais e pessoas não pode ser presumido concluído ou transferido a outros por decreto.",
+          "Meios inertes autorizados e espaço compatível, sem exigir deslocamento ou esforço físico."
+        ],
+        "id": "cxxiv:cascos:encontro:1",
+        "ocorreu": false,
+        "data": null,
+        "frequencia": null,
+        "estado": "proposta_nao_canonica"
+      },
+      "espacos": [
+        {
+          "nome": "Pátio dos Caminhos Inventados",
+          "uso": "Área temporária candidata de brincadeira e narrativa, sem mapa ou localização.",
+          "id": "cxxiv:cascos:espaco:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Sombra das Conversas que Ficam",
+          "uso": "Local de repouso e convivência se houver condições ambientais; não pressupõe árvore, sombra permanente ou abrigo.",
+          "id": "cxxiv:cascos:espaco:2",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "A criatura que carregava o próprio rabo",
+          "tom": "cômico",
+          "premissa": "Grom oferece um desenho absurdo. Sera inventa uma explicação ainda mais absurda. Os aventureiros podem apresentar suas próprias criaturas fictícias.",
+          "escolhas": [
+            [
+              "Adicionar uma parte impossível",
+              "O desenho pode mudar de forma de maneira divertida."
+            ],
+            [
+              "Contar a aventura fictícia da criatura",
+              "Pode abrir uma sequência de histórias sem efeito na cronologia."
+            ],
+            [
+              "Propor um desenho independente",
+              "O grupo pode apreciar versões sem escolher vencedor."
+            ],
+            [
+              "Observar e descansar",
+              "Nenhum dever de participar ou explicar a recusa."
+            ]
+          ],
+          "id": "cxxiv:cascos:cena:1",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "titulo": "O verso que ninguém sabia terminar",
+          "tom": "amistoso",
+          "premissa": "Alguém começa uma cantiga inventada, esquece o último verso de propósito ou por distração, e convida o grupo a criar finais alternativos. Sera sugere que nenhum seja oficial.",
+          "escolhas": [
+            [
+              "Improvisar um verso",
+              "Pode gerar uma nova versão e risadas, conforme reações."
+            ],
+            [
+              "Oferecer um ritmo ou gesto",
+              "Pode acompanhar sem impor palavras."
+            ],
+            [
+              "Convidar outra pessoa a terminar",
+              "Somente se ela desejar participar."
+            ],
+            [
+              "Deixar a cantiga inacabada",
+              "A pausa pode ser o próprio final."
+            ]
+          ],
+          "id": "cxxiv:cascos:cena:2",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "perguntas": [
+        "Quais formas de mobilidade, expressão e descanso são possíveis para centauros e outros moradores?",
+        "Quais materiais e ofícios permitem adornos e instrumentos, se escolhidos?",
+        "Como encontros temporários podem ocorrer sem inventar calendário, recursos, rota ou território?",
+        "Quais tradições dos bandos são compartilhadas ou divergentes, sem universalizar cultura centaura ou orc?"
+      ],
+      "continuidade": "comunidade:lxxvii:cascos",
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "calendario_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "nome": "A alegria pode ser finalidade",
+      "descricao": "Uma cena de convivência pode terminar em riso, repouso ou criação sem produzir missão."
+    },
+    {
+      "nome": "Participação não é dever",
+      "descricao": "Ouvir, observar, propor e recusar são possibilidades equivalentes."
+    },
+    {
+      "nome": "Corpos diferentes, prazeres diferentes",
+      "descricao": "Adaptar expressão e movimento sem presumir capacidade ou padronizar cultura."
+    },
+    {
+      "nome": "O tempo livre tem condições materiais",
+      "descricao": "Considerar quem ainda precisa trabalhar ou cuidar, sem converter cada festa em conflito."
+    },
+    {
+      "nome": "A rivalidade pode ser afetuosa",
+      "descricao": "Disputas de imaginação podem acabar em várias versões, sem prêmio, humilhação ou hierarquia."
+    },
+    {
+      "nome": "Ficção dentro da ficção",
+      "descricao": "Uma história inventada por um personagem não se transforma em fato histórico do cenário."
+    }
+  ],
+  "comparacao": {
+    "tipo": "analitica_sem_contato_confirmado",
+    "texto": "O Círculo explora pausa, ressonância e variação narrativa; os Cascos exploram improvisação, desenhos e cadências. Nenhum sentido é obrigatório, nenhum povo é reduzido à sua anatomia, e nenhuma prática pressupõe contato ou origem comum."
+  },
+  "guardas": [
+    "Não estabelecer fisiologia, significado de vibrações, capacidade respiratória, alcance, movimento ou anatomia funcional.",
+    "Concha viva não é instrumento inerte; centauro não é montaria por ascendência.",
+    "Não exigir esforço físico, prova de resistência, silêncio, relato de origem ou trabalho para participar.",
+    "Não afirmar recursos, instrumentos, alimentos, água, instalações, segurança ou meios de expressão disponíveis.",
+    "Encontros não são calendário, pacto, viagem, rota, história ocorrida ou instituição canônica.",
+    "Versos e histórias são criações ficcionais propostas, não fatos cosmológicos nem língua oficial.",
+    "Não acrescentar regras de RPG, benefícios, prêmios, novos personagens formais, espécies ou localidades.",
+    "Sem playtest, validação de segurança ou revisão integral de todos os dossiês."
+  ],
+  "testes": [
+    {
+      "nome": "Referências LII, LIV e XLVI verificadas",
+      "passou": true
+    },
+    {
+      "nome": "Comunidades e fontes não homologadas",
+      "passou": true
+    },
+    {
+      "nome": "Setores e nomes preservados",
+      "passou": true
+    },
+    {
+      "nome": "Sem repetição do CXXIII",
+      "passou": true
+    },
+    {
+      "nome": "Quatro personagens com IDs originais",
+      "passou": true
+    },
+    {
+      "nome": "Duas brincadeiras LXXVII retomadas",
+      "passou": true
+    },
+    {
+      "nome": "Seis jogos, quatro expressões e dois encontros",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas com quatro alternativas e sem conflito obrigatório",
+      "passou": true
+    },
+    {
+      "nome": "20 IDs locais únicos",
+      "passou": true
+    },
+    {
+      "nome": "Quatro espaços, seis condições de encontro e oito perguntas",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma arte ou brincadeira realizada",
+      "passou": true
+    },
+    {
+      "nome": "Sem calendário, localização, população ou rota",
+      "passou": true
+    },
+    {
+      "nome": "Seis princípios sem mecânica",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXV — Os amores e as amizades que nos sustentam: aprofundar vínculos escolhidos, afetos, intimidade cotidiana, amizade e convivência entre gerações em duas comunidades propostas ainda a selecionar nos ciclos anteriores. Recuperar personagens e relações já registradas, explorar cenas afetuosas e pequenos desacordos sem definir casamentos, descendências, relações ou acontecimentos de campanha."
+}
