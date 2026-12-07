@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo104:o-que-o-povo-acompanha",
+  "titulo": "Ciclo CIV — O que o povo acompanha",
+  "data_registro": "2026-12-07",
+  "estado": "prototipo_experimental_nao_homologado",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "4427ab2c8d38f054a2dc5700407cc8970a8e8309",
+  "fontes": [
+    "exemplos/laboratorio-narrativo-ciii.html",
+    "src/carcaca-narrative-memory.mjs",
+    "src/carcaca-narrative-continuity.mjs"
+  ],
+  "artefatos": {
+    "motor": "src/carcaca-narrative-dashboard.mjs",
+    "interface": "exemplos/laboratorio-narrativo-civ.html",
+    "testes": "tests/carcaca-narrative-dashboard.test.mjs",
+    "documentacao": "docs/O_QUE_O_POVO_ACOMPANHA_CICLO104.md"
+  },
+  "totais": {
+    "comunidades": 16,
+    "trilhas": 32,
+    "vinculos": 24,
+    "testes_executados_v8": 68,
+    "testes_aprovados_v8": 68,
+    "novos_npcs": 0
+  },
+  "testes": [
+    {
+      "nome": "Quadro vazio",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:corujas",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:toldas",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:no",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:gemas",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:raizes",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:velorio",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:sobrenomes",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:limo",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:corais",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:mascaras",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:forjas",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:panela",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:porto",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:pupilas",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:rasuras",
+      "passou": true
+    },
+    {
+      "nome": "Cobertura indice:c:favor",
+      "passou": true
+    },
+    {
+      "nome": "Estado vazio",
+      "passou": true
+    },
+    {
+      "nome": "Estado protecao",
+      "passou": true
+    },
+    {
+      "nome": "Estado nao_ativada",
+      "passou": true
+    },
+    {
+      "nome": "Estado atendimento_sintetico",
+      "passou": true
+    },
+    {
+      "nome": "Estado resolucao_parcial",
+      "passou": true
+    },
+    {
+      "nome": "Estado protecao_sem_mediacao_imposta",
+      "passou": true
+    },
+    {
+      "nome": "Estado acesso_restrito",
+      "passou": true
+    },
+    {
+      "nome": "Estado divergencia_pendente",
+      "passou": true
+    },
+    {
+      "nome": "Estado oferta_pendente",
+      "passou": true
+    },
+    {
+      "nome": "Estado solucao_pendente",
+      "passou": true
+    },
+    {
+      "nome": "Estado impasse_ou_proposta",
+      "passou": true
+    },
+    {
+      "nome": "Estado acordo_sem_execucao",
+      "passou": true
+    },
+    {
+      "nome": "Estado recebimento_pendente",
+      "passou": true
+    },
+    {
+      "nome": "Estado adiada_ou_recusada",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:corujas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:toldas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:no",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:gemas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:raizes",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:velorio",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:sobrenomes",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:limo",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:corais",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:mascaras",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:forjas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:panela",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:porto",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:pupilas",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:rasuras",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:local:favor",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:regional:1",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:regional:2",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:regional:3",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:regional:4",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:regional:5",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:regional:6",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:regional:7",
+      "passou": true
+    },
+    {
+      "nome": "Vínculo vinculo:ciii:regional:8",
+      "passou": true
+    },
+    {
+      "nome": "Último snapshot não apaga anteriores",
+      "passou": true
+    },
+    {
+      "nome": "Contagem global sem duplicação",
+      "passou": true
+    },
+    {
+      "nome": "Conservação das classes",
+      "passou": true
+    },
+    {
+      "nome": "Rejeitada não é citável",
+      "passou": true
+    },
+    {
+      "nome": "Filtros de pendência",
+      "passou": true
+    },
+    {
+      "nome": "Combinação filtros",
+      "passou": true
+    },
+    {
+      "nome": "Busca sem acento",
+      "passou": true
+    },
+    {
+      "nome": "Sem correspondência",
+      "passou": true
+    },
+    {
+      "nome": "Filtros inválidos",
+      "passou": true
+    },
+    {
+      "nome": "Resumo filtrado e não canônico",
+      "passou": true
+    },
+    {
+      "nome": "Quadro e catálogo não alterados",
+      "passou": true
+    },
+    {
+      "nome": "Quadro adulterado recusado",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe UI CIV",
+      "passou": true
+    }
+  ]
+}

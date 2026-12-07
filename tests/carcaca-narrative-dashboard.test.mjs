@@ -1,0 +1,38 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import * as core from "../src/carcaca-narrative.mjs";
+import * as memory from "../src/carcaca-narrative-memory.mjs";
+import * as board from "../src/carcaca-narrative-continuity.mjs";
+import * as dashboard from "../src/carcaca-narrative-dashboard.mjs";
+const read=p=>readFileSync(new URL("../"+p,import.meta.url),"utf8");
+const html=read("exemplos/laboratorio-narrativo-civ.html");
+const extract=id=>JSON.parse(html.split('<script type="application/json" id="'+id+'">')[1].split("</script>")[0]);
+function dashboardChecks(api,catalog,links){
+ const {buildDashboard,filterDashboard,exportDashboard,snapshotStatus,newBoard,recordSession,proposeContinuity,reviewContinuity,replay,exportScenario,findTrail}=api;
+ const results=[],test=(nome,fn)=>{try{fn();results.push({nome,passou:true})}catch(e){results.push({nome,passou:false,erro:String(e)})}},ok=(v)=>{if(!v)throw Error("assertion")},eq=(a,b)=>ok(JSON.stringify(a)===JSON.stringify(b)),throws=fn=>{let t=false;try{fn()}catch{t=true}ok(t)};
+ const sim=(id,a)=>{const t=findTrail(catalog,id);return exportScenario(replay(t,a),t)};
+ const full=["ativar","livre","autorizar","local","conferir","validar_solucao","acordar","sem_transferencia","executar","atender"];
+ const L=links[0],empty=newBoard(),A=sim(L.origem,full),B=sim(L.destino,full),s=recordSession(empty,A,"Origem","",[],catalog,links),p=proposeContinuity(s,"sessao-1",L.id,"Hipótese",catalog,links),r=reviewContinuity(p,"proposta-2","aceita","Aceite",catalog,links),done=recordSession(r,B,"Destino","",["proposta-2"],catalog,links);
+ const dash=b=>buildDashboard(b,catalog,links),D=dash(done),row=(d,id)=>d.comunidades.flatMap(c=>c.trilhas).find(t=>t.id===id);
+ test("Quadro vazio",()=>{const d=dash(empty);ok(d.comunidades.length===16&&d.indicadores.trilhas===32&&d.indicadores.sem_registro===32&&d.indicadores.sessoes===0)});
+ for(const c of catalog.comunidades)test("Cobertura "+c.id,()=>{const d=dash(empty),v=filterDashboard(d,{comunidade:c.id});eq(v.trilhas.map(t=>t.id),c.trilhas.map(t=>t.id));ok(v.trilhas.every(t=>t.status==="sem_registro"))});
+ const cases=[["sem_registro",null],["em_andamento",{etapa:"protecao",resultado:null}],["nao_ativada",{etapa:"encerrado",resultado:"nao_ativada"}],["atendida",{etapa:"encerrado",resultado:"atendimento_sintetico"}],["parcial",{etapa:"encerrado",resultado:"resolucao_parcial"}],...["protecao_sem_mediacao_imposta","acesso_restrito","divergencia_pendente","oferta_pendente","solucao_pendente","impasse_ou_proposta","acordo_sem_execucao","recebimento_pendente","adiada_ou_recusada"].map(resultado=>["pendente",{etapa:"encerrado",resultado}])];
+ for(const [k,v] of cases)test("Estado "+(v?.resultado||v?.etapa||"vazio"),()=>eq(snapshotStatus(v),k));
+ for(const l of links)test("Vínculo "+l.id,()=>{let b=recordSession(empty,sim(l.origem,full),"Origem","",[],catalog,links);b=proposeContinuity(b,"sessao-1",l.id,"Hipótese",catalog,links);let d=dash(b);ok(d.indicadores.propostas===1&&d.indicadores.revisao_pendente===1&&row(d,l.origem).saida.includes("proposta-2")&&row(d,l.destino).entrada.includes("proposta-2"));b=reviewContinuity(b,"proposta-2","aceita","Aceite",catalog,links);d=dash(b);ok(d.indicadores.aceitas_sem_citacao===1&&row(d,l.destino).status==="sem_registro");b=recordSession(b,sim(l.destino,full),"Destino","",["proposta-2"],catalog,links);d=dash(b);ok(d.indicadores.aceitas_citadas===1&&d.indicadores.aceitas_sem_citacao===0);eq(d.propostas[0].citada_em,["sessao-4"]);});
+ test("Último snapshot não apaga anteriores",()=>{const b=recordSession(s,sim(L.origem,["ativar","proteger"]),"Outro ramo","",[],catalog,links),d=dash(b);ok(row(d,L.origem).status==="pendente"&&row(d,L.origem).sessoes.length===2&&row(d,L.origem).sessoes[0].status==="atendida")});
+ test("Contagem global sem duplicação",()=>{ok(D.indicadores.propostas===1&&D.indicadores.sessoes===2&&D.indicadores.atendida===2&&D.indicadores.sem_registro===30)});
+ test("Conservação das classes",()=>{const i=D.indicadores;eq(i.trilhas,i.sem_registro+i.em_andamento+i.nao_ativada+i.atendida+i.parcial+i.pendente);eq(i.propostas,i.revisao_pendente+i.aceitas+i.rejeitadas);eq(i.aceitas,i.aceitas_sem_citacao+i.aceitas_citadas)});
+ test("Rejeitada não é citável",()=>{const d=dash(reviewContinuity(p,"proposta-2","rejeitada","Não",catalog,links));ok(d.indicadores.rejeitadas===1&&filterDashboard(d,{proposta:"rejeitada"}).propostas.length===1&&filterDashboard(d,{proposta:"citada"}).propostas.length===0)});
+ test("Filtros de pendência",()=>{ok(filterDashboard(dash(p),{proposta:"pendente"}).trilhas.length===2&&filterDashboard(dash(r),{proposta:"sem_citacao"}).propostas.length===1&&filterDashboard(D,{proposta:"sem_citacao"}).propostas.length===0)});
+ test("Combinação filtros",()=>{const c=row(D,L.origem).comunidade_id;ok(filterDashboard(D,{comunidade:c,status:"atendida",proposta:"citada",busca:row(D,L.origem).nome}).trilhas.length===1)});
+ test("Busca sem acento",()=>{const name=row(D,L.origem).nome;ok(filterDashboard(D,{busca:name.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase()}).trilhas.some(t=>t.id===L.origem))});
+ test("Sem correspondência",()=>eq(filterDashboard(D,{busca:"__nao_existe__"}),{trilhas:[],propostas:[]}));
+ test("Filtros inválidos",()=>{throws(()=>filterDashboard(D,{status:"x"}));throws(()=>filterDashboard(D,{comunidade:"x"}));throws(()=>filterDashboard(D,{proposta:"x"}))});
+ test("Resumo filtrado e não canônico",()=>{const e=exportDashboard(D,{status:"atendida"});ok(e.canon===false&&e.campanha_real===false&&e.trilhas.length===2&&e.indicadores_globais.trilhas===32&&e.formato!=="carcaca-continuidades-ciii")});
+ test("Quadro e catálogo não alterados",()=>{const b=JSON.stringify(done),c=JSON.stringify(catalog),l=JSON.stringify(links);dash(done);eq(JSON.stringify(done),b);eq(JSON.stringify(catalog),c);eq(JSON.stringify(links),l)});
+ test("Quadro adulterado recusado",()=>throws(()=>dash({...done,canon:true})));
+ return results;
+}
+for(const r of dashboardChecks({...core,...memory,...board,...dashboard},extract("catalogo"),extract("links-ciii")))test(r.nome,()=>assert.equal(r.passou,true,r.erro));
+test("Sintaxe UI CIV",()=>assert.doesNotThrow(()=>new Function(html.split('<script id="ui-ciii">\n')[1].split("</script>")[0])));
