@@ -1,0 +1,806 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo119:as-cidades-que-nossos-corpos-constroem",
+  "titulo": "Ciclo CXIX — As cidades que nossos corpos constroem",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "3a130dfcd6a834a8faa3da22d85790bc6f2d4063",
+  "fontes": [
+    "data/propostas/povoamento-regional-lote02-ciclo45.json",
+    "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+    "data/propostas/a-carcaca-validada-ciclo115.json",
+    "data/propostas/os-povos-que-nao-falam-como-nos-ciclo118.json"
+  ],
+  "criterio": "Aprofundamento arquitetônico conceitual em sociedades existentes. Grafos de relações funcionais não são plantas físicas, trajetos, dimensionamento ou certificação. O título usa cidades em sentido temático, sem promover os núcleos à categoria de cidade.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "novas_comunidades": 0,
+    "zonas_conceituais": 12,
+    "adjacencias_funcionais": 14,
+    "materiais_candidatos": 8,
+    "personagens_novos": 4,
+    "personagens_retomados": 4,
+    "costumes": 6,
+    "etapas_materiais": 10,
+    "cenas": 4,
+    "caminhos": 16,
+    "questoes_autoria": 10,
+    "principios": 6,
+    "novas_especies": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "nome": "O Casulo das Sete Vigílias",
+      "ref": "povoamento:liii:09",
+      "origem": "povoamento:xlv:26",
+      "setor": "eldroth",
+      "fontes": [
+        "data/propostas/povoamento-regional-lote02-ciclo45.json",
+        "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Aranhas inteligentes de linhagem inventada e poucos visitantes tolerados",
+        "governo": "Matriarcas revezam o cuidado de ovos e direitos de passagem; a espécie é hipótese",
+        "sustento": "Fiação orgânica, criação de insetos e coleta predatória, sem cadeias mensuradas",
+        "habitar": "Rede habitada de seda e câmaras em vegetação morta, não automaticamente um túnel humano",
+        "conflito": "Resistentes e patrulhas querem seda, mas a exploração pode destruir ninhos.",
+        "aprendizagem": "comunidade:lxxvii:casulo"
+      },
+      "abertura": "Um fio atravessa o vazio entre dois troncos mortos. Acima dele, outros fios sustentam volumes opacos, sem que se possa distinguir casa, oficina ou berço. Uma aranha para junto ao visitante e indica um suporte separado. Não é a entrada da aldeia: é o lugar de onde alguém que não sabe percorrer a trama pode conversar sem tocar nela. A cada deslocamento, o conjunto parece alterar sua forma. O Casulo não se organiza apenas entre paredes; organiza-se entre relações de apoio.",
+      "forma_urbana": "A hipótese de uma rede habitada de seda e câmaras em vegetação morta permite imaginar uma arquitetura de superfícies, volumes suspensos e ligações orientadas pelo corpo dos moradores. Uma via pode servir simultaneamente de suporte e deslocamento; uma conexão removida pode mudar acesso e estabilidade. Não pressupor que toda seda suporte peso, que todas as aranhas possam suspender-se ou que a rede funcione como um único corpo. A trama viva, se escolhida, é trabalho continuamente renovado, não recurso inesgotável.",
+      "mobilidade": "O acesso depende da anatomia, da capacidade de aderência e do estado dos suportes, todos em aberto. Um visitante que caminha sobre duas pernas não tem passagem automática pelo espaço das crias. Podem existir pontos de interlocução independentes da circulação interna. Moradores com mobilidades diferentes também precisam de alternativas; não presumir escalada perfeita nem que os indivíduos tenham o mesmo tamanho.",
+      "politica": "O revezamento das matriarcas no cuidado e nos direitos de passagem vem da proposta XLV. Neste aprofundamento, a Guarda dos Fios Dependentes é uma prática candidata de deliberação entre quem produz, conserva e depende de determinado fio. Matriarca não significa rainha biológica, monarquia, gênero obrigatório ou propriedade sobre trabalhadores. Uma decisão coletiva sobre trânsito não autoriza extração corporal, remoção de ovos ou abertura de espaços privados.",
+      "zonas": [
+        {
+          "k": "acolhida",
+          "nome": "A Borda da Visita",
+          "nivel": "margem de interlocução",
+          "funcao": "Receber visitantes sem exigir travessia de trama habitada.",
+          "acesso": "Visitantes convidados e moradores; suporte acessível a definir.",
+          "limite": "Não constitui entrada geográfica.",
+          "id": "cxix:casulo:zona:acolhida",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "trama",
+          "nome": "O Encontro dos Fios",
+          "nivel": "rede interna",
+          "funcao": "Distribuir deslocamentos entre câmaras.",
+          "acesso": "Moradores com meios compatíveis; acompanhamento quando necessário.",
+          "limite": "Nenhum fio é declarado capaz de sustentar carga.",
+          "id": "cxix:casulo:zona:trama",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "oficina",
+          "nome": "A Oficina dos Fios Desprendidos",
+          "nivel": "rede de trabalho",
+          "funcao": "Conferir e transformar material cedido e separado da função de cuidado.",
+          "acesso": "Trabalhadores e aprendizes autorizados.",
+          "limite": "Material e técnica não comprovados; não retirar da rede para obter insumo.",
+          "id": "cxix:casulo:zona:oficina",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "vigilia",
+          "nome": "A Vigília das Crias",
+          "nivel": "volume reservado",
+          "funcao": "Repouso, proteção de ovos e cuidado dos descendentes.",
+          "acesso": "Cuidadores e moradores autorizados pelos responsáveis.",
+          "limite": "Anatomia, número de crias e reprodução indeterminados.",
+          "id": "cxix:casulo:zona:vigilia",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "reparo",
+          "nome": "A Escuta dos Apoios",
+          "nivel": "ponto de inspeção",
+          "funcao": "Observar alterações, registrar dúvidas e negociar intervenções.",
+          "acesso": "Equipe escolhida e moradores afetados.",
+          "limite": "Não é método de certificação estrutural.",
+          "id": "cxix:casulo:zona:reparo",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "refugio",
+          "nome": "A Câmara da Trama em Pausa",
+          "nivel": "volume de repouso",
+          "funcao": "Descanso e possibilidade de acolhimento temporário.",
+          "acesso": "Por consentimento e compatibilidade corporal.",
+          "limite": "Não comprova capacidade, segurança ou abrigo disponível.",
+          "id": "cxix:casulo:zona:refugio",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "ligacoes": [
+        {
+          "id": "cxix:casulo:ligacao:1",
+          "de": "cxix:casulo:zona:acolhida",
+          "para": "cxix:casulo:zona:trama",
+          "funcao": "interlocução e acesso interno condicional",
+          "limite": "Não converter convite em acesso irrestrito.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:casulo:ligacao:2",
+          "de": "cxix:casulo:zona:trama",
+          "para": "cxix:casulo:zona:oficina",
+          "funcao": "circulação de trabalhadores e material cedido",
+          "limite": "Não atravessar sem suporte compatível.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:casulo:ligacao:3",
+          "de": "cxix:casulo:zona:trama",
+          "para": "cxix:casulo:zona:vigilia",
+          "funcao": "cuidado e comunicação reservados",
+          "limite": "Não é rota pública.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:casulo:ligacao:4",
+          "de": "cxix:casulo:zona:trama",
+          "para": "cxix:casulo:zona:reparo",
+          "funcao": "observação e manutenção",
+          "limite": "Inspeção não confirma resistência.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:casulo:ligacao:5",
+          "de": "cxix:casulo:zona:reparo",
+          "para": "cxix:casulo:zona:oficina",
+          "funcao": "cooperação para verificar material",
+          "limite": "Não autoriza desmontagem.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:casulo:ligacao:6",
+          "de": "cxix:casulo:zona:trama",
+          "para": "cxix:casulo:zona:refugio",
+          "funcao": "repouso ou acolhimento",
+          "limite": "Disponibilidade e acesso a verificar.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:casulo:ligacao:7",
+          "de": "cxix:casulo:zona:vigilia",
+          "para": "cxix:casulo:zona:refugio",
+          "funcao": "alternativa de cuidado em situação excepcional",
+          "limite": "Só se condição física e consentimento permitirem.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        }
+      ],
+      "materiais": [
+        {
+          "nome": "Seda integrada",
+          "funcao": "Suporte, circulação ou proteção candidatos.",
+          "limite": "Não presumir propriedades mecânicas ou excedente; retirar pode prejudicar moradores.",
+          "id": "cxix:casulo:material:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Seda desprendida",
+          "funcao": "Possível matéria para estudo, reparo ou troca.",
+          "limite": "Separação física não prova abandono, titularidade ou condição.",
+          "id": "cxix:casulo:material:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Vegetação morta",
+          "funcao": "Possível suporte e abrigo.",
+          "limite": "Existência local, estado e capacidade desconhecidos.",
+          "id": "cxix:casulo:material:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Outros materiais cedidos",
+          "funcao": "Interfaces para visitantes ou reparos compatíveis.",
+          "limite": "Não inventar estoque, fornecedor ou técnica.",
+          "id": "cxix:casulo:material:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "ciclo": [
+        "Identificar a necessidade e quem depende do espaço.",
+        "Consultar moradores e observar o estado do suporte sem intervenção irreversível.",
+        "Obter material consentido e adequado, se disponível.",
+        "Executar apenas o trabalho acordado e compatível com os corpos.",
+        "Reavaliar o uso, registrar dúvidas e conservar ou retirar somente com autorização."
+      ],
+      "cuidado": "Cuidar de ovos e indivíduos jovens não é tarefa residual da produção de seda. A proposta de matriarcas em revezamento pode permitir redistribuição de tempo de cuidado, sem impor biologia ou família universal. Aprendizes podem aprender por formas imaginadas e material inerte, como no LXXVII, sem virar produtores gratuitos. O descanso dos cuidadores também entra na decisão sobre encomendas.",
+      "pessoas_novas": [
+        {
+          "nome": "Asha dos Fios de Retorno",
+          "identidade": "Aranha sapiente candidata",
+          "papel": "Artífice que observa dependências entre suportes",
+          "interesse": "Conservar ligações de cuidado antes de liberar material.",
+          "contradicao": "Teme que suspender uma passagem dificulte a vida de quem precisa dela.",
+          "fala": "Antes de perguntar quanto fio existe, pergunte quem está vivendo nele.",
+          "id": "cxix:casulo:pessoa:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Tess Trama de Fora",
+          "identidade": "Aranha sapiente candidata",
+          "papel": "Moradora que organiza interlocução com visitantes",
+          "interesse": "Criar meios de acolhimento sem expor espaços reservados.",
+          "contradicao": "Pode confundir proteção com exclusão de quem precisa de ajuda.",
+          "fala": "Uma entrada pode existir para conversar, sem existir para invadir.",
+          "id": "cxix:casulo:pessoa:2",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "reuso": [
+        {
+          "ref": "pessoa:lxxvii:casulo:1",
+          "nome": "Sivra Fio-de-Pergunta",
+          "papel_neste_dossie": "Consultar Sivra sobre aprendizado e cuidado quando a encomenda disputa tempo de manutenção.",
+          "aprovacao_autoral": false
+        },
+        {
+          "ref": "pessoa:lxxvii:casulo:2",
+          "nome": "Keth Trama-Inacabada",
+          "papel_neste_dossie": "Keth pode propor representações de conexões sem tocar fios em uso; sua curiosidade continua uma tensão.",
+          "aprovacao_autoral": false
+        }
+      ],
+      "costumes": [
+        {
+          "nome": "O fio que tem companhia",
+          "descricao": "Antes de separar material, nomear quem pode depender de sua função; dúvida mantém a intervenção suspensa.",
+          "id": "cxix:casulo:costume:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A forma sem travessia",
+          "descricao": "Descrever um caminho com suporte inerte ou relato, sem obrigar o aprendiz ou visitante a percorrê-lo.",
+          "id": "cxix:casulo:costume:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A vigília devolvida",
+          "descricao": "Redistribuir voluntariamente tempo de cuidado para que quem manteve a trama possa repousar, se houver condições.",
+          "id": "cxix:casulo:costume:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "A encomenda que sustenta uma casa",
+          "situacao": "Um solicitante afirma que encontrou seda disponível. Asha identifica uma possível ligação com uma câmara de cuidado. O material pode ainda sustentar ou proteger moradores, mas sua função exata deve ser decidida na ficção. Sivra pede que a encomenda não antecipe a retirada.",
+          "questao": "Quando um material deixa de ser parte de uma infraestrutura habitada?",
+          "caminhos": [
+            [
+              "Suspender retirada e ouvir quem depende do fio",
+              "Pode revelar função ou dúvida persistente; não confirma propriedade."
+            ],
+            [
+              "Examinar material já desprendido com autorização",
+              "Pode oferecer alternativa se houver quantidade e condição, sem prometer fornecimento."
+            ],
+            [
+              "Negociar outro material ou recusar encomenda",
+              "Pode preservar a rede e manter a necessidade do solicitante em aberto."
+            ],
+            [
+              "Não intervir",
+              "A comunidade preserva agência; nenhum corte ou perda é automático."
+            ]
+          ],
+          "id": "cxix:casulo:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        },
+        {
+          "titulo": "A visita que não consegue atravessar",
+          "situacao": "Um visitante pede abrigo, mas não consegue utilizar uma conexão interna proposta. Tess considera acolhimento na Borda da Visita; Keth deseja experimentar uma representação do caminho, e os cuidadores receiam perturbar as crias.",
+          "questao": "Como acolher sem impor um único corpo como medida de toda habitação?",
+          "caminhos": [
+            [
+              "Conferir condições e propor interlocução na margem",
+              "Pode permitir atendimento sem acesso interno."
+            ],
+            [
+              "Buscar suporte alternativo consentido",
+              "Somente se houver condições adequadas; não declarar solução segura por desenho."
+            ],
+            [
+              "Negociar outro espaço de repouso",
+              "Pode atender à necessidade sem revelar a Vigília das Crias."
+            ],
+            [
+              "Aceitar limite ou adiar entrada",
+              "Acolhimento permanece uma questão aberta; nenhuma travessia é forçada."
+            ]
+          ],
+          "id": "cxix:casulo:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        }
+      ],
+      "questoes_autoria": [
+        "Quais anatomias, modos de locomoção e capacidades de produzir seda são possíveis?",
+        "Quais funções a seda realmente pode desempenhar e quando pode ser cedida?",
+        "Como se dá o revezamento das matriarcas sem pressupor hierarquia biológica?",
+        "Quais suportes, água e alimentos permitem permanência na vegetação morta?",
+        "Que relações efetivas existem com resistentes, patrulhas e outros habitantes de Eldroth?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "geometria": null,
+      "rotas_confirmadas": [],
+      "engenharia_validada": false
+    },
+    {
+      "nome": "O Ninho dos Relâmpagos Mudos",
+      "ref": "povoamento:liii:06",
+      "origem": "povoamento:xlvi:ironwood:04",
+      "setor": "ironwood",
+      "fontes": [
+        "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+        "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Corvídeos inteligentes propostos e guardiões feéricos sem espécie fixada",
+        "governo": "Reunião de bandos com assembleias de postura e cuidado de jovens",
+        "sustento": "Coleta de frutos, pequenos animais e materiais para ninhos, biologia hipotética",
+        "habitar": "Ninhos comunais de grandes dimensões em árvores, não uma fortaleza dos rangers",
+        "conflito": "Batedores querem usar indivíduos como correio sem sua autorização.",
+        "aprendizagem": "comunidade:lxxvii:relampagos"
+      },
+      "abertura": "O primeiro lugar em que o visitante encontra alguém não é necessariamente o mais alto. Um corvídeo permanece sobre um apoio próximo a uma guardiã feérica. Acima, formas entre ramos sugerem abrigos, mas não revelam o que há dentro. Um jovem procura um lugar de repouso enquanto outro morador desloca um pedaço de material. A guardiã explica que nem todo espaço aberto é caminho, nem todo espaço alto é posição de comando. Para os habitantes, a copa pode ser uma sucessão de escolhas, não uma torre.",
+      "forma_urbana": "A proposta de ninhos comunais em árvores permite imaginar núcleos descontínuos organizados por repouso, criação e aproximação, em vez de ruas contínuas. Uma conexão pode depender de voo, escalada, apoio ou assistência; nenhuma dessas capacidades é universal nem confirmada. A posição de um abrigo pode responder a condições ambientais e relações de cuidado, sem equivaler a estrato de classe por altitude. Não deduzir que árvore, ramo ou ninho constituem fortaleza dos rangers.",
+      "mobilidade": "O espaço livre entre dois apoios pode ser uma passagem para alguns habitantes e uma barreira para outros. A acessibilidade depende de capacidades individuais e condições ambientais, não do título de povo alado. Aves jovens, feridas, em repouso ou sem vontade de voar podem exigir meios alternativos. Guardiões feéricos não são automaticamente capazes de voo. Um ponto de encontro não implica uma rota aérea externa estabelecida.",
+      "politica": "A reunião de bandos e assembleias de postura e cuidado provém de XLVI/LIII. A Mesa dos Pousos Escolhidos é uma instituição candidata para negociar ocupação, descanso, acesso a abrigos e serviços externos. Bandos podem discordar sobre hospitalidade e colaboração sem que um guardião fale por todos. A autonomia de sair, repousar ou recusar serviço não se confunde com desobediência militar; nenhuma aliança ou subordinação aos rangers é estabelecida.",
+      "zonas": [
+        {
+          "k": "acolhida",
+          "nome": "O Ramo de Chegada",
+          "nivel": "interface de recepção",
+          "funcao": "Encontro com habitantes e visitantes por meio compatível.",
+          "acesso": "Por convite; apoio ou alternativa a definir.",
+          "limite": "Não confirma ramo, altura ou via de entrada.",
+          "id": "cxix:relampagos:zona:acolhida",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "assembleia",
+          "nome": "A Coroa dos Pousos Acordados",
+          "nivel": "núcleo coletivo",
+          "funcao": "Reunião dos bandos e discussão do uso de abrigos.",
+          "acesso": "Moradores por canais compatíveis, sem voo obrigatório.",
+          "limite": "Nenhum espaço coletivo fisicamente aprovado.",
+          "id": "cxix:relampagos:zona:assembleia",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "crias",
+          "nome": "O Abrigo das Primeiras Asas",
+          "nivel": "núcleo reservado",
+          "funcao": "Cuidado de jovens e repouso protegido.",
+          "acesso": "Cuidadores e habitantes autorizados.",
+          "limite": "Idades, desenvolvimento e condições físicas indefinidos.",
+          "id": "cxix:relampagos:zona:crias",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "oficina",
+          "nome": "O Entre-Ramos dos Refeitos",
+          "nivel": "núcleo de trabalho",
+          "funcao": "Conservar abrigos e examinar materiais cedidos.",
+          "acesso": "Trabalhadores e aprendizes consentidos.",
+          "limite": "Sem técnica de montagem comprovada.",
+          "id": "cxix:relampagos:zona:oficina",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "repouso",
+          "nome": "O Pouso de Quem Não Parte",
+          "nivel": "núcleo de repouso",
+          "funcao": "Alternativas para quem não deseja ou não pode deslocar-se por ar.",
+          "acesso": "Por necessidade, consentimento e condição.",
+          "limite": "Não confirma assistência, equipamento ou capacidade.",
+          "id": "cxix:relampagos:zona:repouso",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "memoria",
+          "nome": "A Varanda das Histórias sem Rota",
+          "nivel": "núcleo de aprendizagem",
+          "funcao": "Compartilhar experiências de ambiente sem divulgar acesso privado.",
+          "acesso": "Participação e relato voluntários.",
+          "limite": "Não é posto de reconhecimento nem mapa militar.",
+          "id": "cxix:relampagos:zona:memoria",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "ligacoes": [
+        {
+          "id": "cxix:relampagos:ligacao:1",
+          "de": "cxix:relampagos:zona:acolhida",
+          "para": "cxix:relampagos:zona:assembleia",
+          "funcao": "aproximação e interlocução",
+          "limite": "Acesso condicionado e meio de deslocamento a definir.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:relampagos:ligacao:2",
+          "de": "cxix:relampagos:zona:assembleia",
+          "para": "cxix:relampagos:zona:crias",
+          "funcao": "coordenação de cuidados",
+          "limite": "Não torna áreas de cria públicas.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:relampagos:ligacao:3",
+          "de": "cxix:relampagos:zona:assembleia",
+          "para": "cxix:relampagos:zona:oficina",
+          "funcao": "trabalho de conservação",
+          "limite": "Não autoriza retirada de material de outro abrigo.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:relampagos:ligacao:4",
+          "de": "cxix:relampagos:zona:assembleia",
+          "para": "cxix:relampagos:zona:repouso",
+          "funcao": "participação de moradores em repouso",
+          "limite": "Pode ser comunicação sem deslocamento.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:relampagos:ligacao:5",
+          "de": "cxix:relampagos:zona:assembleia",
+          "para": "cxix:relampagos:zona:memoria",
+          "funcao": "aprendizagem e relato",
+          "limite": "Não exige revelar trajetos.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:relampagos:ligacao:6",
+          "de": "cxix:relampagos:zona:oficina",
+          "para": "cxix:relampagos:zona:repouso",
+          "funcao": "verificação de necessidades de abrigo",
+          "limite": "Não certifica estrutura.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxix:relampagos:ligacao:7",
+          "de": "cxix:relampagos:zona:crias",
+          "para": "cxix:relampagos:zona:repouso",
+          "funcao": "possível cooperação de cuidado",
+          "limite": "Não presume percurso físico disponível.",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        }
+      ],
+      "materiais": [
+        {
+          "nome": "Fibras e fragmentos vegetais",
+          "funcao": "Possíveis componentes de abrigos.",
+          "limite": "Origem, disponibilidade, adequação e impacto da coleta não definidos.",
+          "id": "cxix:relampagos:material:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Ramos e árvores",
+          "funcao": "Possíveis apoios para ocupação e repouso.",
+          "limite": "Não confirmar resistência, espécie vegetal ou altura.",
+          "id": "cxix:relampagos:material:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Revestimento de repouso",
+          "funcao": "Possível proteção compatível com corpos e ambiente.",
+          "limite": "Composição e obtenção não estabelecidas.",
+          "id": "cxix:relampagos:material:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Suportes de interlocução",
+          "funcao": "Possíveis interfaces para visitantes e moradores com mobilidades distintas.",
+          "limite": "Sem fornecedor, instalação ou técnica garantidos.",
+          "id": "cxix:relampagos:material:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "ciclo": [
+        "Identificar quem usa o abrigo e quais necessidades de cuidado existem.",
+        "Negociar ocupação, coleta e limites de intervenção.",
+        "Examinar condições de apoios e material sem deduzir segurança de aparência.",
+        "Conservar ou adaptar apenas se meios, autorização e condições existirem.",
+        "Reavaliar acesso, repouso e possíveis impactos nos demais abrigos."
+      ],
+      "cuidado": "O conhecimento de orientação não deve ser convertido em treinamento obrigatório para mensageiros. Jovens podem aprender por narrativas de ambientes imaginados, como no LXXVII, sem voar ou revelar posição de abrigos. Descanso, alimentação e desenvolvimento continuam necessidades próprias; o revezamento de cuidadores é hipótese social, não reprodução biológica fixa.",
+      "pessoas_novas": [
+        {
+          "nome": "Raal Pouso de Chuva",
+          "identidade": "Corvídeo inteligente candidato",
+          "papel": "Morador que articula manutenção e repouso",
+          "interesse": "Preservar apoios acessíveis para indivíduos com necessidades diferentes.",
+          "contradicao": "Pode preferir manter um abrigo familiar mesmo quando seu estado exige reavaliação.",
+          "fala": "Nem todo mundo que tem asas precisa partir quando alguém manda.",
+          "id": "cxix:relampagos:pessoa:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Ilen Casca-de-Vento",
+          "identidade": "Guardiã feérica candidata, espécie indefinida",
+          "papel": "Colaboradora que negocia interfaces de acolhimento",
+          "interesse": "Contribuir com acesso sem tomar posse dos espaços.",
+          "contradicao": "A confiança de visitantes pode levá-la a prometer algo que os bandos não autorizaram.",
+          "fala": "Posso receber seu pedido. Não posso emprestar a casa de outro.",
+          "id": "cxix:relampagos:pessoa:2",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "reuso": [
+        {
+          "ref": "pessoa:lxxvii:relampagos:1",
+          "nome": "Karr Pena-de-Dúvida",
+          "papel_neste_dossie": "Karr distingue memória territorial de reconhecimento militar e ajuda a questionar pedidos de rota.",
+          "aprovacao_autoral": false
+        },
+        {
+          "ref": "pessoa:lxxvii:relampagos:2",
+          "nome": "Vessa Folha-em-Voo",
+          "papel_neste_dossie": "Vessa facilita aprendizado e comunicação, sem assumir tutela natural ou falar em nome dos bandos.",
+          "aprovacao_autoral": false
+        }
+      ],
+      "costumes": [
+        {
+          "nome": "O pouso que se pede",
+          "descricao": "Aproximar-se de um abrigo privado exige convite; uma abertura não equivale a autorização.",
+          "id": "cxix:relampagos:costume:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A história sem direção",
+          "descricao": "Narrar um lugar real ou imaginado sem entregar acesso, distinguindo lembrança de hipótese.",
+          "id": "cxix:relampagos:costume:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A asa em descanso",
+          "descricao": "Uma recusa de deslocamento pode ser respeitada sem exigir demonstração de incapacidade.",
+          "id": "cxix:relampagos:costume:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "O abrigo que não é posto de patrulha",
+          "situacao": "Um batedor pede acesso a um ponto alto candidato, alegando que a posição serve para observar o território. Moradores utilizam o lugar para repouso ou cuidado; Karr não quer fornecer dados de acesso. A identidade e autoridade do batedor permanecem em aberto.",
+          "questao": "Quem define a finalidade de um espaço habitado quando ele também tem possível valor estratégico?",
+          "caminhos": [
+            [
+              "Ouvir moradores e esclarecer finalidade do pedido",
+              "Pode distinguir colaboração voluntária de pretensão de controle."
+            ],
+            [
+              "Oferecer relato não sensível se consentido",
+              "Pode ajudar sem revelar abrigo ou rota; não garante utilidade."
+            ],
+            [
+              "Negociar outro ponto de interlocução",
+              "Somente se local e acesso existirem e forem autorizados."
+            ],
+            [
+              "Apoiar a recusa ou afastar-se",
+              "A demanda pode permanecer sem resposta; nenhuma retaliação é predeterminada."
+            ]
+          ],
+          "id": "cxix:relampagos:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        },
+        {
+          "titulo": "O ninho que não se alcança hoje",
+          "situacao": "Uma alteração ambiental candidata leva moradores a questionar o uso de um apoio. Um indivíduo não consegue ou não deseja deslocar-se pelo meio habitual. Raal e Ilen precisam negociar proteção temporária, enquanto outros moradores temem perder espaço de repouso.",
+          "questao": "Como manter a autonomia quando a infraestrutura deixa de atender corpos diferentes?",
+          "caminhos": [
+            [
+              "Suspender uso questionado e ouvir necessidades",
+              "Pode reduzir exposição sem diagnosticar a condição estrutural."
+            ],
+            [
+              "Buscar alternativa de repouso consentida",
+              "Depende de espaço e acesso reais na cena; não promete vaga."
+            ],
+            [
+              "Solicitar ajuda voluntária compatível",
+              "Pode redistribuir trabalho sem impor voo ou serviço."
+            ],
+            [
+              "Adiar intervenção irreversível",
+              "Mantém incerteza explícita; decidir proteção conforme a ficção."
+            ]
+          ],
+          "id": "cxix:relampagos:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        }
+      ],
+      "questoes_autoria": [
+        "Quais formas de voo, escalada, repouso e manipulação de materiais esses corvídeos possuem?",
+        "Que árvores e condições permitem abrigos sem presumir bioma específico ou resistência?",
+        "Como os bandos organizam parentesco, cuidado e ocupação dos espaços?",
+        "Qual é a relação entre guardiões feéricos, corvídeos e rangers sem pressupor tutela?",
+        "Que limites distinguem cooperação voluntária, pedido de informação e obrigação militar?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "geometria": null,
+      "rotas_confirmadas": [],
+      "engenharia_validada": false
+    }
+  ],
+  "comparacao": {
+    "tipo": "analitica_sem_contato_confirmado",
+    "dimensoes": [
+      [
+        "Unidade espacial",
+        "Rede habitada e volumes ligados por suportes.",
+        "Núcleos de abrigo e interfaces entre apoios."
+      ],
+      [
+        "Mobilidade",
+        "Deslocamento compatível com trama e corpo, ainda indefinido.",
+        "Deslocamentos descontínuos, voo não obrigatório."
+      ],
+      [
+        "Dependência material",
+        "Seda pode integrar infraestrutura e cuidado.",
+        "Apoios e abrigos dependem de condições vegetais."
+      ],
+      [
+        "Contradição",
+        "Extração de material que pode sustentar vida.",
+        "Conversão do espaço habitado em ativo estratégico."
+      ],
+      [
+        "Cuidado",
+        "Vigílias e proteção de ovos.",
+        "Repouso, aprendizagem e proteção de jovens."
+      ]
+    ]
+  },
+  "principios": [
+    [
+      "O corpo não é padrão único",
+      "Prever formas de acesso compatíveis e alternativas de interlocução."
+    ],
+    [
+      "A ligação não é estrada",
+      "Adjacência funcional não prova passagem física, segurança ou distância."
+    ],
+    [
+      "O abrigo não é matéria-prima",
+      "Investigar dependências e consentimento antes de retirar suporte ou material."
+    ],
+    [
+      "Altura não é hierarquia",
+      "Não converter organização vertical em classe ou poder sem fundamento social."
+    ],
+    [
+      "O cuidado é infraestrutura",
+      "Distribuir tempo e espaço considerando reprodução da vida, repouso e autonomia."
+    ],
+    [
+      "Conhecer não concede acesso",
+      "Distinguir relato, representação, convite, entrada e autoridade sobre um lugar."
+    ]
+  ],
+  "guardas": [
+    "Não declarar arquitetura construida, escala, coordenadas, alturas, forças, capacidades, distâncias ou segurança estrutural.",
+    "Seda, vegetação, árvores, ninhos e materiais permanecem dependentes de biologia e ambiente em aberto.",
+    "Não presumir voo, escalada, dieta, reprodução, anatomia, cognição coletiva ou capacidade universal.",
+    "Não confundir matriarcas com rainha biológica, nem aliança com subordinação aos rangers.",
+    "Ironwood permanece distinta de Thargrid em sentido curatorial, sem inferir jurisdição.",
+    "Nenhum acontecimento, contrato, comércio, contato histórico ou passagem externa foi confirmado.",
+    "Quatro personagens retomados de LXXVII, quatro novos candidatos; sem auditoria exaustiva de nomes em todos os ciclos.",
+    "Sem playtest, engenharia validada ou nova espécie formal."
+  ],
+  "testes": [
+    {
+      "nome": "Duas comunidades LIII e origens XLV/XLVI preservadas",
+      "passou": true
+    },
+    {
+      "nome": "Referências ao CXV e ausência do laboratório",
+      "passou": true
+    },
+    {
+      "nome": "Não repetir comunidades do CXVIII",
+      "passou": true
+    },
+    {
+      "nome": "Ironwood preservado como setor curatorial distinto",
+      "passou": true
+    },
+    {
+      "nome": "Quatro personagens LXXVII retomados com IDs e nomes",
+      "passou": true
+    },
+    {
+      "nome": "Sem duplicar os quatro personagens reutilizados",
+      "passou": true
+    },
+    {
+      "nome": "Referência de aprendizado preservada",
+      "passou": true
+    },
+    {
+      "nome": "Doze zonas e quatorze ligações",
+      "passou": true
+    },
+    {
+      "nome": "Ligações referenciam zonas do próprio modelo e não são trajetos",
+      "passou": true
+    },
+    {
+      "nome": "Sem pares de adjacências duplicados",
+      "passou": true
+    },
+    {
+      "nome": "Grafo funcional conectado: O Casulo das Sete Vigílias",
+      "passou": true
+    },
+    {
+      "nome": "Grafo funcional conectado: O Ninho dos Relâmpagos Mudos",
+      "passou": true
+    },
+    {
+      "nome": "48 IDs locais distintos",
+      "passou": true
+    },
+    {
+      "nome": "Quatro pessoas novas, seis costumes, oito materiais",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas não ocorridas e 16 alternativas",
+      "passou": true
+    },
+    {
+      "nome": "Dez etapas de manutenção e dez perguntas",
+      "passou": true
+    },
+    {
+      "nome": "Sem engenharia, mapa, população ou rota homologada",
+      "passou": true
+    },
+    {
+      "nome": "Todos os elementos novos são candidatos",
+      "passou": true
+    }
+  ],
+  "proximo": "CXX — As águas que habitamos: retomar O Berçário das Pinças de Ônix e A Vila das Tintas de Polvo, recuperando as fontes XLVII/LIV/LX e outros aprofundamentos pertinentes. Explorar espaço submerso, reprodução, abrigo, territorialidade e circulação sem aplicar urbanismo terrestre."
+}
