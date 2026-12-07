@@ -1,0 +1,639 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo118:os-povos-que-nao-falam-como-nos",
+  "titulo": "Ciclo CXVIII — Os povos que não falam como nós",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "e435d4283c11c72e5df3daf72878310049099e7d",
+  "fontes": [
+    "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/a-carcaca-validada-ciclo115.json",
+    "data/propostas/a-carcaca-alem-do-laboratorio-ciclo116.json",
+    "data/propostas/o-que-a-vida-exige-ciclo117.json"
+  ],
+  "criterio": "Aprofundar duas sociedades preexistentes entre as propostas, uma delas diretamente do lote XLVI. Comunicação, percepção, arquitetura e política são possibilidades ficcionais, não biologia comprovada, regra de jogo ou fato canônico.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "novas_comunidades": 0,
+    "personagens_candidatos": 8,
+    "espacos_candidatos": 6,
+    "costumes": 6,
+    "convencoes_comunicacao": 8,
+    "etapas_materiais": 10,
+    "cenas": 4,
+    "caminhos": 16,
+    "questoes_autoria": 10,
+    "principios_diplomacia": 5,
+    "novas_especies": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:liv:04",
+      "origem": "povoamento:xlvi:caatinga:05",
+      "nome": "Os Ninhos da Areia que Escuta",
+      "setor": "caatinga",
+      "fontes": [
+        "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+        "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Insetoides sapientes propostos, sem equivalência automática a monstros hostis",
+        "governo": "Câmaras de decisão por sinais de vibração, com representantes de castas negociáveis",
+        "sustento": "Coleta de matéria orgânica e aproveitamento de insetos, biologia totalmente proposta",
+        "habitacao": "Galerias coletivas rasas, sem inferir rede subterrânea continental",
+        "conflito": "Forasteiros acusam os escavadores de profanar sepulturas, enquanto eles dizem construir câmaras de cria."
+      },
+      "abertura": "Antes que os visitantes vejam alguém, a terra parece responder aos seus passos. Uma escavadora interrompe o trabalho, encosta as extremidades do corpo no chão e permanece imóvel. Outra responde com uma sequência curta de batidas. O guia pede que todos parem de caminhar. Não porque tenham sido descobertos por um monstro, mas porque estão falando por cima de uma conversa.",
+      "percepcao": {
+        "modelo": "Hipótese fantástica: parte dos habitantes percebe vibrações transmitidas pelo substrato, distinguindo intensidade, direção aproximada e padrões familiares. Outros sentidos, alcance, anatomia e sensibilidade permanecem em aberto. A superfície, o vento, o trabalho e a estrutura do terreno podem modificar os sinais; não há percepção infalível de túneis, corpos ou intenções.",
+        "experiencia": "Um chão silencioso pode ser um espaço de descanso, um lugar sem interlocutores acessíveis ou uma superfície que transmite mal. Uma batida intensa pode interromper uma conversa sem constituir ameaça deliberada.",
+        "limites": "Não estabelecer frequência, raio sensorial, anatomia padronizada, mente coletiva ou leitura automática de emoções."
+      },
+      "linguagem": [
+        {
+          "nome": "A chamada de apoio",
+          "descricao": "Uma sequência deliberadamente combinada pode solicitar atenção antes de uma mensagem.",
+          "ambiguidade": "Passos, escavações ou vibrações naturais podem se parecer com a chamada.",
+          "confirmacao": "Aguardar resposta convencional e confirmar por outro meio disponível.",
+          "id": "cxviii:areia:linguagem:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O intervalo de testemunho",
+          "descricao": "Interlocutores marcam a diferença entre o que perceberam diretamente e o que receberam de outro.",
+          "ambiguidade": "O mesmo tremor pode ter origem em fontes distintas.",
+          "confirmacao": "Preservar a atribuição e pedir confirmação independente, sem converter intensidade em certeza.",
+          "id": "cxviii:areia:linguagem:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A batida interrompida",
+          "descricao": "Convenção candidata de suspensão, pedido de tempo ou recusa de uma interação.",
+          "ambiguidade": "Ausência de resposta pode indicar interrupção material, descanso ou impossibilidade de perceber.",
+          "confirmacao": "Não concluir aceitação nem rejeição sem contexto; oferecer outro canal.",
+          "id": "cxviii:areia:linguagem:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A conversa em superfície",
+          "descricao": "Uma placa ou esteira candidata permite repetir sinais entre corpos com modos de expressão diferentes.",
+          "ambiguidade": "A placa modifica a transmissão e não traduz sozinha.",
+          "confirmacao": "Combinar sinais com gestos, desenhos ou tradução voluntária, conforme as capacidades escolhidas.",
+          "id": "cxviii:areia:linguagem:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "memoria": {
+        "individual": "Lembrar uma sequência não equivale a lembrar seu contexto. Cada morador pode interpretar e esquecer de maneira distinta.",
+        "coletiva": "A Oficina das Batidas Recontadas propõe preservar relatos por demonstração, marcações em suportes e comparação entre testemunhas. Os suportes não armazenam pensamentos. Uma versão pode ser contestada e corrigida sem apagar o testemunho anterior.",
+        "perda": "Quando um suporte quebra ou muda de posição, sua interpretação pode exigir nova demonstração. Não presumir arquivo perfeito nem consciência compartilhada."
+      },
+      "arquitetura": [
+        {
+          "nome": "A Câmara do Chão Quieto",
+          "forma": "Área de encontro candidata com superfície de transmissão adequada, se a geologia permitir.",
+          "necessidade": "Separar conversa de impactos de trabalho.",
+          "limite": "Nenhuma galeria ou isolamento acústico confirmado.",
+          "id": "cxviii:areia:espaco:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O Pátio das Pegadas Interrompidas",
+          "forma": "Zona candidata de recepção, com espaço para parar e combinar o canal de comunicação.",
+          "necessidade": "Dar acesso a visitantes sem exigir que todos percebam o solo da mesma forma.",
+          "limite": "Não constitui entrada cartografada nem fronteira.",
+          "id": "cxviii:areia:espaco:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O Anel das Crias",
+          "forma": "Arranjo candidato de cuidado em câmaras rasas ou abrigos alternativos.",
+          "necessidade": "Proteger descendentes de impacto, perturbação e instabilidade do substrato.",
+          "limite": "Reprodução, ventilação, água e estabilidade estrutural a verificar.",
+          "id": "cxviii:areia:espaco:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "politica": {
+        "instituicao": "As Câmaras de Escuta",
+        "descricao": "As câmaras propostas podem reunir representantes de grupos de trabalho ou castas negociáveis. O pertencimento a uma forma corporal não determina função vitalícia. Uma decisão exige que seus destinatários tenham oportunidade de perceber e contestar a mensagem.",
+        "tensao": "Escavadores podem controlar acesso físico aos espaços de assembleia, enquanto intérpretes controlam parte do acesso à palavra. Esse poder pode ser disputado; nenhum grupo detém autoridade por natureza.",
+        "dissenso": "A vibração mais forte não prevalece automaticamente. A representação pode ser recusada, alterada ou revogada. Moradores que não utilizam vibrações devem poder participar por meios alternativos."
+      },
+      "sustento": {
+        "condicoes": [
+          "Água e alimento adequados à biologia ainda aberta",
+          "Matéria orgânica e recursos alimentares efetivamente acessíveis",
+          "Substrato que permita ocupação segura",
+          "Ventilação, temperatura e proteção das crias",
+          "Trabalho e ferramentas compatíveis com os corpos"
+        ],
+        "processo": [
+          "Examinar condições do substrato e recursos sem presumir disponibilidade.",
+          "Deliberar sobre uso, conservação e limites da escavação.",
+          "Separar trabalho de impacto das conversas e do cuidado, se possível.",
+          "Obter e repartir alimento conforme necessidades e condições escolhidas.",
+          "Revisar efeitos no ambiente e interromper intervenções quando houver risco não resolvido."
+        ],
+        "limite": "O aproveitamento hipotético de insetos não estabelece dieta universal, produtividade ou capacidade de sustentar uma colônia."
+      },
+      "pessoas": [
+        {
+          "nome": "Sete-Pausas-no-Chão",
+          "povo": "insetoide sapiente proposto",
+          "papel": "articulador de assembleia",
+          "interesse": "Garantir que deliberações não sejam encerradas antes de os grupos menos acessíveis responderem.",
+          "contradicao": "A espera pode competir com a urgência de uma intervenção.",
+          "fala": "Não terminamos a conversa. Você só parou de ouvi-la.",
+          "id": "cxviii:areia:pessoa:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Risco de Carapaça",
+          "povo": "insetoide sapiente proposto",
+          "papel": "escavadora e responsável por avaliar o substrato",
+          "interesse": "Manter a habitação segura e preservar a autonomia do ofício.",
+          "contradicao": "A recusa de um trabalho pode interromper o cuidado de descendentes.",
+          "fala": "Eu não sei o que existe do outro lado. É por isso que ainda não abri.",
+          "id": "cxviii:areia:pessoa:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Duas-Batidas-Desiguais",
+          "povo": "insetoide sapiente proposto",
+          "papel": "moradora que utiliza sinais alternativos",
+          "interesse": "Participar sem depender de um único intérprete.",
+          "contradicao": "Convenções existentes podem tornar sua expressão difícil de reconhecer.",
+          "fala": "Se só contam as respostas que vocês esperavam, não estão perguntando.",
+          "id": "cxviii:areia:pessoa:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Nara Pé-Leve",
+          "povo": "humana, visitante candidata",
+          "papel": "interlocutora de famílias preocupadas com sepulturas",
+          "interesse": "Proteger a memória ritual sem presumir hostilidade dos moradores.",
+          "contradicao": "É pressionada por parentes a apresentar certeza antes de ter evidência.",
+          "fala": "Quero saber o que aconteceu. Não quero que a pergunta já venha com culpado.",
+          "id": "cxviii:areia:pessoa:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "costumes": [
+        {
+          "nome": "O passo emprestado",
+          "descricao": "Visitantes aprendem uma convenção mínima antes de pisar em espaços de conversa, se forem recebidos.",
+          "id": "cxviii:areia:costume:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A história em duas versões",
+          "descricao": "Relatos de um mesmo tremor podem ser preservados lado a lado, sem declarar um vencedor.",
+          "id": "cxviii:areia:costume:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A pausa das mãos e patas",
+          "descricao": "Interromper voluntariamente o trabalho de impacto em certos momentos pode permitir escuta e descanso; não existe horário fixo homologado.",
+          "id": "cxviii:areia:costume:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "A sepultura que a terra não explicou",
+          "situacao": "Forasteiros alegam que uma escavação ameaça um lugar funerário. Os moradores dizem preparar espaço de cria. Uma testemunha percebeu vibrações, mas não viu a origem. O mestre deve decidir se existe sepultura no recorte, sem usar a alegação como prova.",
+          "questao": "Como preservar memória, habitação e integridade sem declarar culpa por espécie?",
+          "caminhos": [
+            [
+              "Suspender a abertura e conversar com as partes",
+              "Pode reduzir risco irreversível e esclarecer reivindicações; não estabelece posse."
+            ],
+            [
+              "Examinar apenas superfícies acessíveis com autorização",
+              "Pode localizar sinais ou manter a dúvida; sem inventar vestígios."
+            ],
+            [
+              "Propor uma alternativa de habitação",
+              "Depende de substrato e trabalho disponíveis; ninguém perde automaticamente direito ao lugar."
+            ],
+            [
+              "Recusar a mediação ou adiar",
+              "As partes preservam agência; nenhuma violência ou profanação se torna fato."
+            ]
+          ],
+          "id": "cxviii:areia:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        },
+        {
+          "titulo": "A assembleia que ninguém ouviu inteira",
+          "situacao": "Uma decisão sobre trabalho foi anunciada, mas uma moradora afirma que não recebeu o sinal. Outros dizem que o protocolo foi seguido. A causa pode ser condição do piso, interferência de trabalho, interpretação ou exclusão.",
+          "questao": "O que torna uma decisão coletiva acessível?",
+          "caminhos": [
+            [
+              "Reconstituir o canal de comunicação",
+              "Pode identificar uma interrupção ou permanecer inconclusivo."
+            ],
+            [
+              "Oferecer meios de resposta alternativos",
+              "Pode ampliar participação sem declarar a decisão anterior fraudulenta."
+            ],
+            [
+              "Reabrir a deliberação",
+              "Se aceito, permite contestação; não força consenso."
+            ],
+            [
+              "Manter a divergência registrada",
+              "Pode preservar o conflito para discussão posterior sem impor obediência."
+            ]
+          ],
+          "id": "cxviii:areia:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        }
+      ],
+      "questoes_autoria": [
+        "Quais órgãos, modalidades sensoriais e capacidades de expressão são possíveis?",
+        "As castas são grupos sociais, especializações biológicas ou ambas, e que mobilidade existe entre elas?",
+        "Como ocorre reprodução, desenvolvimento e cuidado sem pressupor uma rainha ou mente coletiva?",
+        "Que recursos e substrato sustentam ocupação sem inventar rede subterrânea?",
+        "Qual é a relação espacial e histórica, se alguma, entre câmaras e sepulturas?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "fisiologia_homologada": false
+    },
+    {
+      "ref": "povoamento:xlvi:garganta-entorno:04",
+      "origem": "povoamento:xlvi:garganta-entorno:04",
+      "nome": "A Colmeia do Eco Fraturado",
+      "setor": "garganta",
+      "fontes": [
+        "data/propostas/povoamento-quatro-frentes-ciclo46.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Morcegos sapientes propostos e habitantes humanoides autorizados a entrar",
+        "governo": "Decisões por coros noturnos com regras próprias de cuidado de filhotes",
+        "sustento": "Frutos e presas de bioma não determinados; ecolocalização proposta",
+        "habitacao": "Gruta habitada de acesso desconhecido, sem ligação certificada a câmaras Yokai",
+        "conflito": "Exploradores confundem cantos comunitários com um mecanismo de defesa arcano"
+      },
+      "abertura": "A visitante ergue a lamparina e procura a porta. Acima dela, o coro se divide em frases que parecem ricochetear pela pedra. Uma moradora alada se afasta de um suporte e aponta para o chão, pedindo que a visitante baixe a luz e espere. O som que ela tomou por encantamento era, talvez, uma discussão sobre onde uma cria poderia repousar. A visitante ainda não sabe distinguir canto, localização e palavra.",
+      "percepcao": {
+        "modelo": "Hipótese fantástica: os morcegos sapientes podem usar retorno acústico para conhecer certos aspectos do espaço, além de outros sentidos ainda não definidos. Um eco é informação sobre condições e superfícies, não uma visão total. O ruído, a geometria e a sobreposição de fontes podem prejudicar interpretação.",
+        "experiencia": "Uma parede pode ser percebida em sua distância relativa sem ser identificada como artefato, inscrição ou magia. A orientação espacial não resolve sozinha o significado social de um lugar. A visão e a tolerância à luz variam conforme a biologia escolhida; não pressupor cegueira.",
+        "limites": "Não estabelecer ultrassom obrigatório, alcance, mapa tridimensional perfeito, detecção mágica, imunidade à escuridão ou capacidade de voo universal."
+      },
+      "linguagem": [
+        {
+          "nome": "O chamado que pede turno",
+          "descricao": "Uma fórmula candidata distingue pedido de palavra de emissão para orientação.",
+          "ambiguidade": "Um som de orientação pode ser confundido com interrupção.",
+          "confirmacao": "Interlocutores estabelecem marca reconhecida de início e fim de fala.",
+          "id": "cxviii:eco:linguagem:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O eco devolvido",
+          "descricao": "Quem recebe mensagem pode repetir parte dela em outro canal acordado para verificar entendimento.",
+          "ambiguidade": "Repetição acústica pode ser mero retorno físico.",
+          "confirmacao": "Confirmar presença de interlocutor e intenção, não somente semelhança sonora.",
+          "id": "cxviii:eco:linguagem:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O canto de muitos",
+          "descricao": "O coro pode representar posições simultâneas, sem exigir uniformidade de conteúdo.",
+          "ambiguidade": "Visitantes podem ouvir ritual, ameaça ou feitiço onde existem opiniões distintas.",
+          "confirmacao": "Identificar participantes e pedir relatos separados quando desejado.",
+          "id": "cxviii:eco:linguagem:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A fala sem retorno",
+          "descricao": "Interlocutores podem utilizar sinais visuais, táteis ou suportes candidatos em situações inadequadas ao canal acústico.",
+          "ambiguidade": "Nenhum canal é universalmente acessível.",
+          "confirmacao": "Negociar o canal com cada pessoa; não forçar exposição ou vocalização.",
+          "id": "cxviii:eco:linguagem:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "memoria": {
+        "individual": "Lembranças de uma cavidade podem incluir relações espaciais, sons, encontros e percursos próprios. Não presumir que todos partilhem a mesma experiência.",
+        "coletiva": "O Arquivo de Coros Revisitados propõe preservar relatos de lugares por narração, demonstração em espaço acessível e registros autorizados. A memória de um espaço não é mapa exportável infalível. Conhecimentos de acesso podem permanecer reservados.",
+        "perda": "Uma mudança no ambiente pode tornar um relato difícil de interpretar. A própria comunidade pode escolher não divulgar informações de repouso ou cria."
+      },
+      "arquitetura": [
+        {
+          "nome": "O Vão das Vozes Separadas",
+          "forma": "Lugar candidato para conversas em grupos, ajustado às condições acústicas existentes.",
+          "necessidade": "Evitar sobreposição de mensagens e permitir interlocução não acústica.",
+          "limite": "Não afirma dimensões, cavidade específica ou técnica de construção comprovada.",
+          "id": "cxviii:eco:espaco:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Os Apoios de Repouso",
+          "forma": "Superfícies e suportes candidatos adaptados a corpos e modos de repouso a definir.",
+          "necessidade": "Cuidado, descanso e proteção de descendentes.",
+          "limite": "Não pressupõe anatomia, capacidade de suspensão, resistência da rocha ou abrigo pronto.",
+          "id": "cxviii:eco:espaco:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O Limiar dos Visitantes",
+          "forma": "Zona candidata de recepção com orientação por guia consentido e sinais compreensíveis.",
+          "necessidade": "Permitir acesso negociado sem revelar espaços privados.",
+          "limite": "Não é passagem mapeada, entrada Yokai ou rota confirmada.",
+          "id": "cxviii:eco:espaco:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "politica": {
+        "instituicao": "O Coro das Vigílias",
+        "descricao": "Os coros noturnos já propostos podem organizar deliberação em turnos, com atenção às obrigações de cuidado de jovens. A função de guia, intérprete ou cuidador não confere monopólio político. O consenso pode ser parcial; posições individuais podem ser preservadas.",
+        "tensao": "Interlocutores com voz reconhecida ou acesso a áreas de encontro podem dominar discussões. A colônia pode contestar isso por turnos, canais alternativos e possibilidade de revogar representação.",
+        "dissenso": "Ninguém é obrigado a cantar, guiar, revelar caminho ou participar de ritual para ser considerado membro da comunidade."
+      },
+      "sustento": {
+        "condicoes": [
+          "Alimento compatível com dieta ainda desconhecida",
+          "Água e condições ambientais para repouso e desenvolvimento",
+          "Suportes estáveis e espaço apropriado à mobilidade escolhida",
+          "Trabalho de cuidado de filhotes e manutenção",
+          "Acesso consentido a áreas de encontro e recursos"
+        ],
+        "processo": [
+          "Identificar necessidades e recursos efetivamente acessíveis.",
+          "Negociar períodos de atividade, descanso e cuidado.",
+          "Examinar suportes e condições de ocupação sem presumir cavernas seguras.",
+          "Coordenar obtenção e distribuição de alimento segundo biologia e disponibilidade.",
+          "Revisar condições do ambiente e reorganizar o trabalho se necessário."
+        ],
+        "limite": "Frutos e presas são possibilidades da fonte; não se confirma dieta, bioma, voo, caça, estoque ou trajeto externo."
+      },
+      "pessoas": [
+        {
+          "nome": "Vésper de Voz Partida",
+          "povo": "morcego sapiente proposto",
+          "papel": "articulador dos coros",
+          "interesse": "Preservar a deliberação como expressão de posições distintas.",
+          "contradicao": "Seu reconhecimento como interlocutor pode fazê-lo falar por outros sem querer.",
+          "fala": "O coro não tem uma única boca, ainda que você ouça uma única música.",
+          "id": "cxviii:eco:pessoa:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Fenda que Lembra",
+          "povo": "morcego sapiente proposto",
+          "papel": "cuidadora de relatos espaciais",
+          "interesse": "Preservar memória e privacidade dos espaços de repouso.",
+          "contradicao": "Pode querer ajudar visitantes sem expor lugares que outros protegem.",
+          "fala": "Lembrar o caminho não me obriga a entregá-lo.",
+          "id": "cxviii:eco:pessoa:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Asa de Dois Tempos",
+          "povo": "morcego sapiente proposto",
+          "papel": "cuidador de jovens e defensor de canais alternativos",
+          "interesse": "Compatibilizar descanso, cuidado e participação política.",
+          "contradicao": "Uma reunião prolongada pode retirar tempo de cuidado necessário.",
+          "fala": "Não é só a noite que nos pertence. O descanso também.",
+          "id": "cxviii:eco:pessoa:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Toma Cera Fria",
+          "povo": "gnomo, visitante candidato",
+          "papel": "interlocutor que procura entender os sons da colônia",
+          "interesse": "Distinguir fenômenos acústicos, fala e magia sem ameaçar os moradores.",
+          "contradicao": "Seus companheiros esperam uma explicação arcana para algo ainda indeterminado.",
+          "fala": "Se a pedra devolve a voz, isso não significa que a pedra esteja conjurando.",
+          "id": "cxviii:eco:pessoa:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "costumes": [
+        {
+          "nome": "O eco oferecido",
+          "descricao": "Um relato espacial pode ser demonstrado voluntariamente sem conceder autorização de acesso.",
+          "id": "cxviii:eco:costume:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A vigília repartida",
+          "descricao": "Turnos candidatos de deliberação e cuidado, ajustados aos ritmos dos habitantes e sem horário homologado.",
+          "id": "cxviii:eco:costume:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O silêncio de repouso",
+          "descricao": "Prática de respeitar a escolha de não emitir sinais nem responder durante descanso; não implica incapacidade ou submissão.",
+          "id": "cxviii:eco:costume:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "O coro que disseram ser uma armadilha",
+          "situacao": "Um grupo de exploradores interpreta sons da gruta como defesa arcana e pede que cessem. Os moradores dizem estar deliberando. Não se confirma magia, armadilha, exploração Yokai ou ameaça.",
+          "questao": "Como distinguir percepção, interpretação e intenção sem transformar uma linguagem em ameaça?",
+          "caminhos": [
+            [
+              "Solicitar uma demonstração consentida fora da deliberação",
+              "Pode esclarecer diferenças de canal, sem provar inexistência de magia em geral."
+            ],
+            [
+              "Oferecer tradução ou outro canal de expressão",
+              "Pode reduzir equívocos sem exigir revelação de conteúdo privado."
+            ],
+            [
+              "Examinar fenômenos com autorização e métodos adequados",
+              "Pode produzir observação parcial ou dúvida; nenhuma conclusão automática."
+            ],
+            [
+              "Retirar-se e aceitar o limite de acesso",
+              "Preserva a autonomia da colônia sem decidir se o grupo poderá voltar."
+            ]
+          ],
+          "id": "cxviii:eco:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        },
+        {
+          "titulo": "O mapa que não cabe numa canção",
+          "situacao": "Um visitante pede que Fenda que Lembra reproduza um relato espacial para orientar outra pessoa. Alguns moradores temem revelar locais de cuidado de jovens; outros desejam cooperar. Não se estabelece trajeto existente nem necessidade de acesso a ruínas.",
+          "questao": "Qual é a diferença entre compartilhar uma memória, revelar um espaço e conceder passagem?",
+          "caminhos": [
+            [
+              "Perguntar o objetivo e negociar informação mínima",
+              "Pode permitir ajuda limitada sem divulgar espaços reservados."
+            ],
+            [
+              "Propor orientação acompanhada, se houver caminho e consentimento",
+              "Pode permitir acesso específico; não cria rota segura."
+            ],
+            [
+              "Usar descrição alternativa sem dados sensíveis",
+              "Pode ajudar ou ser insuficiente; não transformar memória em mapa preciso."
+            ],
+            [
+              "Aceitar a recusa",
+              "O conhecimento permanece reservado; nenhum direito de passagem é presumido."
+            ]
+          ],
+          "id": "cxviii:eco:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        }
+      ],
+      "questoes_autoria": [
+        "Quais modalidades acústicas e não acústicas são possíveis, e como variam entre indivíduos?",
+        "Que anatomia e modos de repouso, locomoção e cuidado de filhotes caracterizam esses moradores?",
+        "Quais componentes da comunicação são linguagem, orientação ou eventualmente magia?",
+        "Quais recursos e condições permitem habitar a gruta sem pressupor acesso a outros espaços?",
+        "Qual relação, se alguma, a colônia tem com os povos e autoridades da Garganta?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "fisiologia_homologada": false
+    }
+  ],
+  "comparacao": {
+    "tipo": "analitica_sem_contato_confirmado",
+    "dimensoes": [
+      {
+        "eixo": "Percepção espacial",
+        "ninhos": "Vibrações de substrato, hipótese.",
+        "colmeia": "Retorno acústico, hipótese."
+      },
+      {
+        "eixo": "Expressão política",
+        "ninhos": "Intervalos e superfícies de transmissão.",
+        "colmeia": "Turnos de coro e canais alternativos."
+      },
+      {
+        "eixo": "Memória",
+        "ninhos": "Relato de sinais com contexto e atribuição.",
+        "colmeia": "Relato espacial e limites de divulgação."
+      },
+      {
+        "eixo": "Arquitetura",
+        "ninhos": "Compatibilizar escavação, cuidado e escuta.",
+        "colmeia": "Compatibilizar acústica, repouso e privacidade."
+      },
+      {
+        "eixo": "Conflito externo",
+        "ninhos": "Escavação interpretada como profanação.",
+        "colmeia": "Comunicação interpretada como magia hostil."
+      }
+    ],
+    "principio": "Não há língua comum, contato, rota ou origem compartilhada demonstrada. Os canais sensoriais são modelos candidatos; nenhuma sociedade se reduz a um sentido."
+  },
+  "principios_diplomacia": [
+    {
+      "nome": "Perguntar antes de interpretar",
+      "descricao": "Combinar um canal acessível, não atribuir intenção pela anatomia ou pelo ruído."
+    },
+    {
+      "nome": "Distinguir sinal de evento",
+      "descricao": "Separar o que foi percebido da origem e do significado que alguém lhe atribui."
+    },
+    {
+      "nome": "Preservar a autoria da mensagem",
+      "descricao": "Intérpretes podem errar; não substituir o interlocutor nem tornar sua versão fato universal."
+    },
+    {
+      "nome": "Reconhecer limites de acesso",
+      "descricao": "A autorização para ouvir, entrar ou registrar não autoriza automaticamente divulgar, tocar ou modificar."
+    },
+    {
+      "nome": "Respeitar ausência e recusa",
+      "descricao": "Oferecer alternativas ou tempo; não deduzir consentimento do silêncio."
+    }
+  ],
+  "guardas": [
+    "Não equiparar insetoides sapientes a cupins ou outras espécies/habitats já propostos; não inferir rainha, castas biológicas fixas ou mente coletiva.",
+    "Não tratar todos os morcegos como cegos, dependentes de um único sentido ou conjuradores.",
+    "Não declarar vibração ou eco linguagem intencional sem convenção, contexto e confirmação.",
+    "Não atribuir conexão da gruta a câmaras Yokai nem rede subterrânea continental aos Ninhos.",
+    "Não confundir alegação de sepultura, ritual, feitiço ou ameaça com fato confirmado.",
+    "Não fixar fisiologia, população, disponibilidade de recursos, posição, fronteiras, rotas ou alianças.",
+    "As falas são traduções literárias para mesa; não confirmam idiomas ou vocalização.",
+    "Sem revisão exaustiva de nomes anteriores, teste literário ou playtest humano."
+  ],
+  "testes": [
+    {
+      "nome": "Fonte Ninhos LIV e origem XLVI preservadas",
+      "passou": true
+    },
+    {
+      "nome": "Colmeia retomada diretamente de XLVI",
+      "passou": true
+    },
+    {
+      "nome": "Lacuna de aprofundamento da Colmeia no recorte CXV",
+      "passou": true
+    },
+    {
+      "nome": "Ambas ausentes do laboratório CXIII",
+      "passou": true
+    },
+    {
+      "nome": "Não repetem as comunidades de CXVI e CXVII",
+      "passou": true
+    },
+    {
+      "nome": "Bases preservam sustento e conflito das fontes",
+      "passou": true
+    },
+    {
+      "nome": "32 IDs locais distintos",
+      "passou": true
+    },
+    {
+      "nome": "Elementos identificados como candidatos",
+      "passou": true
+    },
+    {
+      "nome": "8 personagens, 6 espaços, 6 costumes",
+      "passou": true
+    },
+    {
+      "nome": "8 convenções com ambiguidade e confirmação",
+      "passou": true
+    },
+    {
+      "nome": "4 cenas não ocorridas e 16 alternativas",
+      "passou": true
+    },
+    {
+      "nome": "10 etapas materiais e 10 questões autorais",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma fisiologia, coordenada, população ou rota confirmada",
+      "passou": true
+    },
+    {
+      "nome": "Comparação sem contato e cinco princípios diplomáticos",
+      "passou": true
+    }
+  ],
+  "proximo": "CXIX — As cidades que nossos corpos constroem: retomar O Casulo das Sete Vigílias (Eldroth) e O Ninho dos Relâmpagos Mudos (Ironwood), já desenvolvidos no ciclo LIII; aprofundar arquitetura, mobilidade, cuidado e território a partir de seda, estruturas de abrigo e vida alada, sem impor engenharia humana nem criar novos assentamentos."
+}

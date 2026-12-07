@@ -284,6 +284,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de sociedades vegetais sapientes](docs/O_QUE_A_VIDA_EXIGE_CICLO117.md) · [Dados estruturados](data/propostas/o-que-a-vida-exige-ciclo117.json). Aprofunda Horta das Sombras Curtas e Jardim das Flores que Escutam: **8 personagens candidatos, 6 espaços, 6 costumes, 6 convenções comunicativas, 6 hipóteses de individuação, 4 cenas abertas e 16 caminhos condicionais**. 12 verificações estruturais em V8. Nenhuma fisiologia, espécie, localidade, acontecimento ou novo motor homologado.
 
+## Ciclo CXVIII — Os povos que não falam como nós
+
+[Dossiê de percepção, expressão e diplomacia](docs/OS_POVOS_QUE_NAO_FALAM_COMO_NOS_CICLO118.md) · [Dados estruturados](data/propostas/os-povos-que-nao-falam-como-nos-ciclo118.json). Retoma Os Ninhos da Areia que Escuta (LIV) e A Colmeia do Eco Fraturado (XLVI): **8 personagens, 6 espaços, 6 costumes, 8 convenções comunicativas, 4 cenas abertas, 16 caminhos e 10 perguntas autorais**, todos candidatos. 14 verificações estruturais em V8. Sem novas localidades, espécies, regras, fisiologias homologadas ou fatos de campanha.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
