@@ -292,6 +292,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de arquitetura não humanoide](docs/AS_CIDADES_QUE_NOSSOS_CORPOS_CONSTROEM_CICLO119.md) · [Dados estruturados](data/propostas/as-cidades-que-nossos-corpos-constroem-ciclo119.json). Retoma Casulo das Sete Vigílias e Ninho dos Relâmpagos Mudos: **12 zonas conceituais, 14 adjacências funcionais, 4 personagens novos e 4 retomados de LXXVII, 6 costumes, 4 cenas e 16 alternativas**. 18 verificações estruturais em V8, incluindo grafos conectados. Sem plantas físicas, engenharia homologada, novas localidades, espécies, motores ou fatos de campanha.
 
+## Ciclo CXX — As águas que habitamos
+
+[Dossiê de urbanismo aquático](docs/AS_AGUAS_QUE_HABITAMOS_CICLO120.md) · [Dados estruturados](data/propostas/as-aguas-que-habitamos-ciclo120.json). Retoma Berçário das Pinças de Ônix e Vila das Tintas de Polvo: **8 espaços, 8 instituições e 8 personagens reutilizados de LX, 4 novos espaços candidatos, 16 relações funcionais, 4 cenas e 16 alternativas**. 17 verificações estruturais em V8. Sem novas comunidades, espécies, motores, rotas ou canonização.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

@@ -1,0 +1,912 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo120:as-aguas-que-habitamos",
+  "titulo": "Ciclo CXX — As águas que habitamos",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "1a4311547e079c044cfdb8cc9bf5a0822aff9046",
+  "fontes": [
+    "data/propostas/povoamento-insular-submerso-cauda-ciclo47.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/civilizacoes-submersas-mar-sangue-aguas-azuis-ciclo59.json",
+    "data/propostas/sociedades-pincas-onix-tintas-polvo-ciclo60.json",
+    "data/propostas/as-cidades-que-nossos-corpos-constroem-ciclo119.json"
+  ],
+  "criterio": "Aprofundamento de arquitetura e materialidade aquática por continuidade explícita de XLVII, LIV, LIX e LX. Relações funcionais, não mapas físicos; nenhuma coocorrência entre comunidades.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "novas_comunidades": 0,
+    "espacos_retomados": 8,
+    "espacos_novos": 4,
+    "zonas": 12,
+    "relacoes_funcionais": 16,
+    "instituicoes_retomadas": 8,
+    "personagens_retomados": 8,
+    "personagens_novos": 0,
+    "condicoes_materiais": 8,
+    "praticas": 6,
+    "etapas": 10,
+    "cenas": 4,
+    "caminhos": 16,
+    "questoes_autoria": 10,
+    "novas_especies": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "nome": "O Berçário das Pinças de Ônix",
+      "ref": "comunidade:xlvii:submersa:04",
+      "sociedade": "povo:lx:pinças",
+      "setor": "mar_sangue",
+      "continuidade": [
+        "comunidade:lix:03",
+        "povo:lx:pinças"
+      ],
+      "abertura": "O visitante vê primeiro uma concha voltada para outra, e depois percebe que o intervalo entre ambas também é habitado. Uma pinça apoia cuidadosamente um fragmento de casco. Ao redor, os moradores evitam perturbar a água junto de uma abertura reservada. Um reparador aponta para um vão que parece desocupado: não é um lugar vazio; foi deixado livre para que alguém possa repousar, aproximar-se ou receber cuidado quando precisar.",
+      "morfologia": "O núcleo pode organizar-se como um conjunto de abrigos recuperados próximos ao substrato, articulados por interfaces de aproximação e zonas de cuidado. Não é necessário imaginar ruas pavimentadas, edifícios estanques ou domos cheios de ar. O espaço entre conchas tem função própria: passagem, comunicação, repouso ou preservação de condições ambientais. Nenhuma dessas configurações garante ocupação em toda profundidade ou em todo o Mar de Sangue.",
+      "territorio": "O território candidato deriva da dependência entre abrigos, áreas de cuidado e recursos, não de uma fronteira cartográfica. A autoridade sobre uma concha não implica propriedade da água que passa por ela. A liderança por estação, preservada da proposta XLVII, permanece sem duração ou critério biológico definido; o Conselho das Pinças Abertas pode discutir usos comuns sem monopolizar o mar.",
+      "mobilidade": "As ligações podem exigir apoio no substrato, manipulação ou deslocamento na água conforme a anatomia escolhida. Uma pessoa em muda, caso essa biologia seja aprovada, pode precisar de acesso diferente. Um visitante nadador não recebe automaticamente acesso às conchas privadas. Não fixar forma de caranguejo, capacidade de natação, força das pinças ou tolerância à emersão.",
+      "zonas": [
+        {
+          "k": "anel",
+          "antigo": "anel",
+          "uso": "Conservar o Anel das Mudas como espaço de repouso condicionado à hipótese de muda; não estabelecer tratamento ou cura.",
+          "acesso": "Moradores em cuidado e pessoas consentidas.",
+          "id": "cxx:pincas:zona:anel",
+          "nome": "Anel das Mudas",
+          "referencia_lx": {
+            "sociedade_id": "povo:lx:pinças",
+            "espaco_id": "anel"
+          },
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "conchas",
+          "antigo": "conchas",
+          "uso": "Conservar a Galeria das Conchas Cedidas como conjunto de abrigos, com procedência contestável e diferentes possibilidades de ocupação.",
+          "acesso": "Ocupantes e reparadores autorizados.",
+          "id": "cxx:pincas:zona:conchas",
+          "nome": "Galeria das Conchas Cedidas",
+          "referencia_lx": {
+            "sociedade_id": "povo:lx:pinças",
+            "espaco_id": "conchas"
+          },
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "vigia",
+          "antigo": "vigia",
+          "uso": "Conservar o Vão dos Ovos Guardados, se postura e cuidado comunitário forem escolhidos.",
+          "acesso": "Cuidadores e pessoas autorizadas; sem acesso por tributo.",
+          "id": "cxx:pincas:zona:vigia",
+          "nome": "Vão dos Ovos Guardados",
+          "referencia_lx": {
+            "sociedade_id": "povo:lx:pinças",
+            "espaco_id": "vigia"
+          },
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "pedra",
+          "antigo": "pedra",
+          "uso": "Conservar a Pedra da Promessa Curta como interface de pactos e deliberação.",
+          "acesso": "Interlocução consentida em canal compreensível.",
+          "id": "cxx:pincas:zona:pedra",
+          "nome": "Pedra da Promessa Curta",
+          "referencia_lx": {
+            "sociedade_id": "povo:lx:pinças",
+            "espaco_id": "pedra"
+          },
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "interface",
+          "nome": "O Intervalo das Conchas",
+          "uso": "Zona candidata de recepção, aproximação e espera, sem entrar em abrigo privado.",
+          "acesso": "Visitantes e moradores, se condições permitirem.",
+          "id": "cxx:pincas:zona:interface",
+          "referencia_lx": null,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "conferencia",
+          "nome": "O Vão da Água Observada",
+          "uso": "Ponto candidato de observação de mudanças nas condições da água e de dependências dos abrigos.",
+          "acesso": "Moradores e observadores autorizados; não é estação de tratamento.",
+          "id": "cxx:pincas:zona:conferencia",
+          "referencia_lx": null,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "links": [
+        {
+          "id": "cxx:pincas:relacao:1",
+          "de": "cxx:pincas:zona:interface",
+          "para": "cxx:pincas:zona:pedra",
+          "funcao": "recepção e negociação",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:pincas:relacao:2",
+          "de": "cxx:pincas:zona:interface",
+          "para": "cxx:pincas:zona:conchas",
+          "funcao": "aproximação autorizada",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:pincas:relacao:3",
+          "de": "cxx:pincas:zona:conchas",
+          "para": "cxx:pincas:zona:anel",
+          "funcao": "coordenação de repouso",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:pincas:relacao:4",
+          "de": "cxx:pincas:zona:conchas",
+          "para": "cxx:pincas:zona:vigia",
+          "funcao": "trabalho de cuidado",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:pincas:relacao:5",
+          "de": "cxx:pincas:zona:conchas",
+          "para": "cxx:pincas:zona:conferencia",
+          "funcao": "observação de condições",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:pincas:relacao:6",
+          "de": "cxx:pincas:zona:conferencia",
+          "para": "cxx:pincas:zona:vigia",
+          "funcao": "comunicação de alterações",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:pincas:relacao:7",
+          "de": "cxx:pincas:zona:anel",
+          "para": "cxx:pincas:zona:vigia",
+          "funcao": "redistribuição consentida de cuidado",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:pincas:relacao:8",
+          "de": "cxx:pincas:zona:pedra",
+          "para": "cxx:pincas:zona:conchas",
+          "funcao": "deliberação sobre ocupação",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        }
+      ],
+      "condicoes": [
+        {
+          "tema": "Circulação da água",
+          "necessidade": "Condições compatíveis com respiração e cuidado, a definir.",
+          "tensao": "Uma alteração no abrigo de um morador pode afetar outros.",
+          "limite": "Não estabelecer direção, vazão, oxigenação ou efeito da corrente.",
+          "id": "cxx:pincas:condicao:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "tema": "Substrato e suporte",
+          "necessidade": "Conchas e cascos com procedência e condição adequadas.",
+          "tensao": "Coletar um abrigo pode deslocar um ocupante anterior.",
+          "limite": "Não presumir estabilidade, resistência ou disponibilidade.",
+          "id": "cxx:pincas:condicao:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "tema": "Alimento",
+          "necessidade": "Dieta e acesso a recursos bentônicos a definir.",
+          "tensao": "Tempo de coleta compete com cuidado e reparo.",
+          "limite": "Não usar ovos ou moradores sapientes como insumo alimentar.",
+          "id": "cxx:pincas:condicao:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "tema": "Mar de Sangue",
+          "necessidade": "Definir condições específicas de vida no recorte escolhido.",
+          "tensao": "A aparência da água pode levar visitantes a pressupor perigos ou poderes.",
+          "limite": "Não deduzir composição, visibilidade, toxicidade, respiração ou proteção mágica.",
+          "id": "cxx:pincas:condicao:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "processo": [
+        "Identificar ocupantes, funções e dependências antes de modificar um abrigo.",
+        "Consultar o Conselho das Pinças Abertas e pessoas afetadas; distinguir autorização de posse.",
+        "Conferir procedência e condição dos materiais com o Ofício das Conchas Devolvidas.",
+        "Negociar trabalho, repouso e cuidado com a Roda dos Guardadores de Postura, se aplicável.",
+        "Observar efeitos após a intervenção; suspender ou rever quando houver dúvida, sem declarar segurança."
+      ],
+      "praticas": [
+        {
+          "nome": "A concha ainda habitada",
+          "descricao": "Antes de considerar um casco disponível, consultar ocupantes ou buscar sinais com meios não invasivos; dúvida não equivale a abandono.",
+          "id": "cxx:pincas:pratica:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O intervalo que não se ocupa",
+          "descricao": "Uma área livre pode ter finalidade de aproximação e cuidado. Seu uso deve ser discutido antes de receber novo abrigo.",
+          "id": "cxx:pincas:pratica:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O repouso que não vira pedágio",
+          "descricao": "Hipótese de reciprocidade em que o cuidado temporário não constitui direito sobre corpo, descendentes ou moradia.",
+          "id": "cxx:pincas:pratica:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "A concha que fechou o intervalo",
+          "situacao": "Orkel propõe instalar uma concha cedida em espaço aparentemente vazio. Mava e Sezri afirmam que o intervalo pode servir ao acesso de pessoas em cuidado. Não se conhece ainda a condição da água ou a função precisa do vão.",
+          "questao": "Quem pode transformar espaço compartilhado em abrigo privativo?",
+          "caminhos": [
+            [
+              "Suspender a instalação e ouvir usuários",
+              "Pode revelar dependências ou manter dúvida; não confirma capacidade."
+            ],
+            [
+              "Conferir procedência e condição da concha",
+              "Pode justificar outro uso, se material e lugar existirem."
+            ],
+            [
+              "Negociar ocupação reversível",
+              "Somente com consentimento e condições adequadas; não garante segurança."
+            ],
+            [
+              "Manter a demanda de abrigo aberta",
+              "Preserva a possibilidade de outra solução; não resolve automaticamente a falta de espaço."
+            ]
+          ],
+          "id": "cxx:pincas:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        },
+        {
+          "titulo": "A proteção que pede entrada",
+          "situacao": "Um emissário afirma que um pacto de proteção lhe concede direito de acessar o Vão dos Ovos Guardados. Draun questiona os termos e Sezri contesta a representação dos descendentes. O emissário pode reivindicar autoridade de Daegon, mas sua presença, mandato e pacto são elementos opcionais da cena.",
+          "questao": "Uma promessa de segurança pode transferir autoridade sobre espaços de cuidado?",
+          "caminhos": [
+            [
+              "Solicitar termos e testemunhos consentidos",
+              "Pode esclarecer limites ou revelar divergência; não autentica o pacto."
+            ],
+            [
+              "Oferecer interlocução na Pedra da Promessa Curta",
+              "Pode permitir negociação sem entrada em área reservada."
+            ],
+            [
+              "Renegociar ou recusar o acesso",
+              "As partes podem divergir; não predeterminar retaliação ou proteção."
+            ],
+            [
+              "Não mediar",
+              "Os moradores decidem dentro de suas possibilidades; nenhuma cobrança se torna fato."
+            ]
+          ],
+          "id": "cxx:pincas:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        }
+      ],
+      "perguntas": [
+        "Quais formas de deslocamento e respiração são possíveis em cada fase de vida?",
+        "A muda, os ovos e a convalescença têm quais condições e duração?",
+        "Que materiais e condições da água permitem habitação estável nesse recorte do Mar de Sangue?",
+        "Como se reconhece uma concha desocupada sem presumir titularidade?",
+        "Que autoridade, se alguma, agentes de Daegon realmente exercem sobre essa comunidade?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "geometria": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "engenharia_validada": false,
+      "fisiologia_homologada": false,
+      "base_anterior": {
+        "habitantes": "Crustáceos sapientes extraordinários, espécie inventada",
+        "governo": "Cuidado comunitário de descendentes com liderança por estação",
+        "sustento": "Alimentação bentônica e reprodução ainda não demonstradas",
+        "habitar": "Conjunto de cascos e conchas habitados como casas comunitárias",
+        "conflito": "Representantes de Daegon pretendem usar ovos como pagamento de proteção",
+        "biologia": {
+          "estado": "Hipóteses anatômicas de uma espécie inventada; nada homologado sobre reprodução ou duração da vida.",
+          "morfologia": "Corpo crustáceo com carapaça segmentada e apêndices capazes de manipular objetos delicados — proposta, não descrição canônica. Não obrigar a forma de caranguejo comum.",
+          "respiracao": "Regime de respiração aquática proposto; tolerância a ambientes emersos, profundidade e salinidade não definidas.",
+          "reproducao": "Há ovos e descendentes nos rascunhos, mas incubação, cuidado parental, larvas e desenvolvimento direto seguem alternativas abertas. A proteção comunitária existe como proposta cultural, não dedução automática da biologia.",
+          "crescimento": "Mudas de exoesqueleto são uma hipótese fértil: em vez de graduar cidadania por carapaça, a comunidade poderia tratar indivíduos em muda como pessoas temporariamente vulneráveis.",
+          "ciclo_vida": "Não assumir temporada anual de postura, taxa de mortalidade ou tamanho de ninhada.",
+          "alimentacao": "Detritos orgânicos, pequenos organismos bentônicos e coleta seletiva como possibilidades; nenhuma dessas opções garante produção alimentar suficiente."
+        }
+      },
+      "instituicoes": [
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:pinças",
+            "instituicao_id": "assembleia"
+          },
+          "nome": "Conselho das Pinças Abertas",
+          "papel": "Decidir usos comuns sem retirar autonomia corporal ou familiar."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:pinças",
+            "instituicao_id": "cuidado"
+          },
+          "nome": "Roda dos Guardadores de Postura",
+          "papel": "Articular acesso reservado, descanso e cuidado sem contabilizar crias como dívida."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:pinças",
+            "instituicao_id": "materiais"
+          },
+          "nome": "Ofício das Conchas Devolvidas",
+          "papel": "Examinar procedência antes de redistribuir abrigos."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:pinças",
+            "instituicao_id": "pacto"
+          },
+          "nome": "Testemunhas do Prazo Quebrável",
+          "papel": "Delimitar prazo e consentimento de qualquer promessa de proteção, sem penhor de descendentes."
+        }
+      ],
+      "personagens": [
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:pinças",
+            "personagem_id": "mava"
+          },
+          "nome": "Mava Sete-Mudas",
+          "papel": "Avaliar a distribuição do repouso e do trabalho de cuidado; não transformar ajuda em submissão."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:pinças",
+            "personagem_id": "orkel"
+          },
+          "nome": "Orkel Concha-Cedida",
+          "papel": "Examinar procedência de uma concha e a tensão entre proteção contra saque e exclusão."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:pinças",
+            "personagem_id": "draun"
+          },
+          "nome": "Draun do Prazo Curto",
+          "papel": "Distinguir promessa de proteção, obrigação e direito de entrada; verificar limites da tradução."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:pinças",
+            "personagem_id": "sezri"
+          },
+          "nome": "Sezri Pinça-Fechada",
+          "papel": "Questionar decisões que dependem do saber cotidiano de cuidadores sem lhes conceder voz."
+        }
+      ]
+    },
+    {
+      "nome": "A Vila das Tintas de Polvo",
+      "ref": "comunidade:xlvii:submersa:10",
+      "sociedade": "povo:lx:tintas",
+      "setor": "azuis",
+      "continuidade": [
+        "povoamento:liv:15",
+        "comunidade:lix:09",
+        "povo:lx:tintas"
+      ],
+      "abertura": "Uma forma colorida aparece à entrada de uma fresta, desaparece atrás de uma pedra e reaparece com outro contraste. O visitante tenta seguir a sequência, mas uma moradora o orienta para uma superfície compartilhada. Aquilo que ele tomou por uma placa de endereço talvez fosse uma mensagem familiar. Em vez de mostrar onde alguém vive, o espaço público lhe oferece um lugar para perguntar.",
+      "morfologia": "As Tocas de Fresta Aberta podem formar núcleos de ocupação descontínuos em substrato recifal candidato. A vila não depende de fachada ou praça permanente; o espaço coletivo pode surgir de superfícies onde diferentes pessoas conseguem perceber mensagens. Entre núcleos, algumas relações são comunicação ou memória, não trajetos. Não presumir que cavidades sejam vazias, que recifes possam ser escavados ou que o mar tenha iluminação uniforme.",
+      "territorio": "O Conselho do Fundo Mutável pode negociar uso de abrigos e limites de coleta sem estabelecer soberania sobre todo o recife. Uma história sobre uma toca não é prova de propriedade nem autorização de entrada. Moradores deslocados podem preservar lembranças sem revelar abrigo presente; a autoridade de quem traduz sinais não é autoridade sobre o território.",
+      "mobilidade": "A possibilidade de atravessar uma fresta depende da anatomia, do tamanho e das condições locais; não presumir deformação ilimitada, oito braços universais ou natação sem restrição. Outras espécies podem necessitar de interfaces distintas. Alterações de visibilidade podem mudar a acessibilidade comunicativa sem alterar a possibilidade física de deslocamento.",
+      "zonas": [
+        {
+          "k": "abrigo",
+          "antigo": "abrigo",
+          "uso": "Conservar as Tocas de Fresta Aberta como ocupações privadas ou compartilhadas, evitando apropriar substrato vivo sem avaliação.",
+          "acesso": "Moradores e visitantes especificamente convidados.",
+          "id": "cxx:tintas:zona:abrigo",
+          "nome": "Tocas de Fresta Aberta",
+          "referencia_lx": {
+            "sociedade_id": "povo:lx:tintas",
+            "espaco_id": "abrigo"
+          },
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "cor",
+          "antigo": "cor",
+          "uso": "Conservar a Sala dos Contrastes Vivos como deliberação com canais alternativos.",
+          "acesso": "Participantes por modalidades compatíveis e consentidas.",
+          "id": "cxx:tintas:zona:cor",
+          "nome": "Sala dos Contrastes Vivos",
+          "referencia_lx": {
+            "sociedade_id": "povo:lx:tintas",
+            "espaco_id": "cor"
+          },
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "lembranca",
+          "antigo": "lembranca",
+          "uso": "Conservar a Galeria dos Abrigos Lembrados sem expor localização atual de deslocados.",
+          "acesso": "Memória pública consentida; detalhes reservados.",
+          "id": "cxx:tintas:zona:lembranca",
+          "nome": "Galeria dos Abrigos Lembrados",
+          "referencia_lx": {
+            "sociedade_id": "povo:lx:tintas",
+            "espaco_id": "lembranca"
+          },
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "ajuda",
+          "antigo": "ajuda",
+          "uso": "Conservar a Fenda do Recado Suspenso para mensagens que aguardam resposta.",
+          "acesso": "Autores e destinatários conforme autorização.",
+          "id": "cxx:tintas:zona:ajuda",
+          "nome": "Fenda do Recado Suspenso",
+          "referencia_lx": {
+            "sociedade_id": "povo:lx:tintas",
+            "espaco_id": "ajuda"
+          },
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "interface",
+          "nome": "O Limiar sem Endereço",
+          "uso": "Interface candidata de acolhimento e tradução sem divulgar tocas privadas.",
+          "acesso": "Visitantes consentidos; não comprova entrada.",
+          "id": "cxx:tintas:zona:interface",
+          "referencia_lx": null,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "k": "observacao",
+          "nome": "A Margem dos Recifes em Descanso",
+          "uso": "Zona candidata de discussão de condições ambientais e limites de intervenção.",
+          "acesso": "Moradores e observadores autorizados; não estabelece área protegida oficial.",
+          "id": "cxx:tintas:zona:observacao",
+          "referencia_lx": null,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "links": [
+        {
+          "id": "cxx:tintas:relacao:1",
+          "de": "cxx:tintas:zona:interface",
+          "para": "cxx:tintas:zona:cor",
+          "funcao": "interlocução pública",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:tintas:relacao:2",
+          "de": "cxx:tintas:zona:interface",
+          "para": "cxx:tintas:zona:ajuda",
+          "funcao": "entrega consentida de mensagem",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:tintas:relacao:3",
+          "de": "cxx:tintas:zona:cor",
+          "para": "cxx:tintas:zona:abrigo",
+          "funcao": "deliberação sobre uso de abrigos",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:tintas:relacao:4",
+          "de": "cxx:tintas:zona:cor",
+          "para": "cxx:tintas:zona:lembranca",
+          "funcao": "consulta a memória pública",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:tintas:relacao:5",
+          "de": "cxx:tintas:zona:cor",
+          "para": "cxx:tintas:zona:observacao",
+          "funcao": "negociação de limites ambientais",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:tintas:relacao:6",
+          "de": "cxx:tintas:zona:ajuda",
+          "para": "cxx:tintas:zona:abrigo",
+          "funcao": "comunicação reservada, sem passagem implícita",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:tintas:relacao:7",
+          "de": "cxx:tintas:zona:observacao",
+          "para": "cxx:tintas:zona:abrigo",
+          "funcao": "verificação de dependências do substrato",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        },
+        {
+          "id": "cxx:tintas:relacao:8",
+          "de": "cxx:tintas:zona:lembranca",
+          "para": "cxx:tintas:zona:ajuda",
+          "funcao": "contato consentido sem endereço obrigatório",
+          "estado": "adjacencia_funcional_candidata",
+          "trajeto_confirmado": false
+        }
+      ],
+      "condicoes": [
+        {
+          "tema": "Visibilidade e contraste",
+          "necessidade": "Condições perceptivas adequadas à expressão escolhida.",
+          "tensao": "Uma mudança ambiental pode excluir participantes da deliberação.",
+          "limite": "Não estabelecer profundidade, cor visível ou alcance de sinais.",
+          "id": "cxx:tintas:condicao:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "tema": "Substrato recifal",
+          "necessidade": "Abrigos e superfícies que não comprometam condições de vida.",
+          "tensao": "Demanda por moradia pode competir com a conservação do habitat.",
+          "limite": "Não provar espécie de coral, capacidade de extração ou taxa de recuperação.",
+          "id": "cxx:tintas:condicao:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "tema": "Alimento e cuidado",
+          "necessidade": "Recursos compatíveis com biologia em aberto.",
+          "tensao": "Restrições de coleta podem afetar moradores sem reserva.",
+          "limite": "Não confirmar cultivo, dieta ou produtividade.",
+          "id": "cxx:tintas:condicao:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "tema": "Comunicação e privacidade",
+          "necessidade": "Canais alternativos e consentimento para registro.",
+          "tensao": "Padronizar mensagens pode favorecer controle externo e interno.",
+          "limite": "Não transformar linguagem em código militar universal ou mapa.",
+          "id": "cxx:tintas:condicao:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "processo": [
+        "Identificar necessidade de abrigo ou interface sem pressupor nova escavação.",
+        "Consultar ocupantes, Conselho do Fundo Mutável e pessoas responsáveis pelo cuidado.",
+        "Examinar condições e dependências do substrato com o Ofício das Presas Bastantes.",
+        "Negociar modalidades de expressão e limites de divulgação com os Intérpretes de Contraste e Guardiões das Tocas Ausentes.",
+        "Rever efeitos e acessibilidade; conservar memória consentida sem publicar endereços."
+      ],
+      "praticas": [
+        {
+          "nome": "A fresta que não é porta",
+          "descricao": "Reconhecer que uma abertura física não é convite nem prova de que o interior está desocupado.",
+          "id": "cxx:tintas:pratica:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O contraste repartido",
+          "descricao": "Combinar canais diferentes para deliberar quando uma modalidade se torna inacessível, sem impor tradução.",
+          "id": "cxx:tintas:pratica:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A lembrança sem localização",
+          "descricao": "Uma representação candidata pode guardar relações, afetos e histórias sem indicar como alcançar o lugar.",
+          "id": "cxx:tintas:pratica:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "Quando o fundo deixou de responder em cores",
+          "situacao": "Uma alteração de visibilidade candidata dificulta interpretar mensagens na Sala dos Contrastes Vivos. Riel propõe outro canal; Tenna teme que o novo registro exponha padrões familiares. A causa ambiental permanece em aberto.",
+          "questao": "Como manter participação coletiva sem entregar confidências para obter acesso à palavra?",
+          "caminhos": [
+            [
+              "Suspender decisões irreversíveis e verificar compreensão",
+              "Pode identificar limites sem diagnosticar a água."
+            ],
+            [
+              "Negociar modalidade alternativa",
+              "Pode permitir participação; nenhuma técnica universal é garantida."
+            ],
+            [
+              "Separar mensagem pública de expressão privada",
+              "Pode reduzir exposição, se autores concordarem."
+            ],
+            [
+              "Registrar divergência e adiar",
+              "Não transforma ausência de resposta em decisão."
+            ]
+          ],
+          "id": "cxx:tintas:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        },
+        {
+          "titulo": "Uma toca para quem chegou sem endereço",
+          "situacao": "Um morador pede abrigo sem revelar seu local anterior. Ossu alerta para possíveis efeitos de adaptar uma fresta; Voora se opõe a exigir histórico completo de deslocamento. Não se confirma migração, perseguição ou disponibilidade de moradia.",
+          "questao": "Como conciliar acolhimento, privacidade e dependências ecológicas?",
+          "caminhos": [
+            [
+              "Ouvir necessidades sem exigir endereço anterior",
+              "Pode esclarecer demanda, sem garantir vaga."
+            ],
+            [
+              "Verificar opções já consentidas de ocupação",
+              "Pode permitir uso temporário se condições existirem."
+            ],
+            [
+              "Negociar alternativa sem modificar substrato vivo",
+              "Depende de recursos, corpos e consentimento."
+            ],
+            [
+              "Manter o pedido aberto",
+              "A comunidade pode continuar a discutir; nenhuma expulsão ou instalação é automática."
+            ]
+          ],
+          "id": "cxx:tintas:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        }
+      ],
+      "perguntas": [
+        "Quais anatomias, modalidades sensoriais e limites de deslocamento são possíveis?",
+        "Que condições de iluminação, água e substrato permitem habitação e comunicação?",
+        "Como se organizam reprodução, cuidado e longevidade sem copiar polvos reais?",
+        "Que limites distinguem registro de memória, identificação de pessoa e localização de abrigo?",
+        "Qual relação concreta, se houver, existe com autoridades tritãs e outros povos das Águas Azuis?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "geometria": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "engenharia_validada": false,
+      "fisiologia_homologada": false,
+      "base_anterior": {
+        "habitantes": "Polvos inteligentes de sociedade própria, espécie proposta",
+        "governo": "Conselho por mudança de cor e memória de abrigos",
+        "sustento": "Predação e cultivo de organismos de recife hipotéticos",
+        "habitar": "Tocas compartilhadas e espaços de escrita cromática propostos",
+        "conflito": "Uma cidade tritã deseja controlar seus sinais como código militar",
+        "biologia": {
+          "estado": "Hipóteses para cefalópodes sapientes fictícios; não importar automaticamente ciclo de vida dos polvos reais.",
+          "morfologia": "Braços manipuladores, ventosas e mudança de cor e textura como possibilidades inspiradas em polvos; padrões de pele não equivalem necessariamente a letras.",
+          "respiracao": "Vida aquática proposta; temperatura, profundidade, salinidade e tempo em emersão não foram descritos.",
+          "reproducao": "Postura, parentesco e duração da infância continuam abertos. A eventual vida curta de certos polvos reais não fixa a longevidade desses seres fantásticos.",
+          "crescimento": "A aprendizagem pode associar gestos, textura, cor e memória espacial, sem uma escola idêntica à humana.",
+          "ciclo_vida": "Não assumir morte dos cuidadores após reprodução, idade adulta aos poucos anos nem tamanho de postura.",
+          "alimentacao": "Predação de pequenos animais não sapientes e eventual manejo de habitat como hipóteses; distinguir crustáceos sapientes de outros animais, sem pressupor contato entre as sociedades."
+        }
+      },
+      "instituicoes": [
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:tintas",
+            "instituicao_id": "conselho"
+          },
+          "nome": "Conselho do Fundo Mutável",
+          "papel": "Negociar uso de abrigos e limites de intervenções sem governar outras sociedades."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:tintas",
+            "instituicao_id": "tradução"
+          },
+          "nome": "Intérpretes de Contraste",
+          "papel": "Definir tradução pública consentida e alternativas em condições perceptivas distintas."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:tintas",
+            "instituicao_id": "memoria"
+          },
+          "nome": "Guardiões das Tocas Ausentes",
+          "papel": "Preservar relatos e omitir detalhes que exponham moradores."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:tintas",
+            "instituicao_id": "sustento"
+          },
+          "nome": "Ofício das Presas Bastantes",
+          "papel": "Discutir coleta e conservação sem monopolizar a definição de quem é pessoa."
+        }
+      ],
+      "personagens": [
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:tintas",
+            "personagem_id": "riel"
+          },
+          "nome": "Riel Sete-Contrastes",
+          "papel": "Negociar acesso a informação pública sem monopolizar interpretação."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:tintas",
+            "personagem_id": "voora"
+          },
+          "nome": "Voora da Toca Esquecida",
+          "papel": "Separar memória de endereço e possibilidade de localização de deslocados."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:tintas",
+            "personagem_id": "ossu"
+          },
+          "nome": "Ossu Matiz-Quebrado",
+          "papel": "Discutir conservação do recife e necessidades alimentares imediatas."
+        },
+        {
+          "referencia": {
+            "sociedade_id": "povo:lx:tintas",
+            "personagem_id": "tenna"
+          },
+          "nome": "Tenna da Tinta Recusada",
+          "papel": "Defender sinais familiares contra apropriação, considerando a necessidade de reparar abrigos."
+        }
+      ]
+    }
+  ],
+  "comparacao": {
+    "tipo": "analitica_sem_contato_confirmado",
+    "dimensoes": [
+      [
+        "Morfologia",
+        "Conchas e cascos recuperados",
+        "Frestas e interfaces de contraste"
+      ],
+      [
+        "Dependência ambiental",
+        "Condições da água em abrigos e cuidado",
+        "Visibilidade, substrato e condições de expressão"
+      ],
+      [
+        "Privacidade",
+        "Limites de acesso aos espaços de cuidado",
+        "Memória e mensagens sem endereço obrigatório"
+      ],
+      [
+        "Trabalho",
+        "Reparo, coleta e cuidado",
+        "Conservação, interpretação e coleta"
+      ],
+      [
+        "Contradição",
+        "Apropriação de abrigo e descendentes por dívida",
+        "Apropriação de linguagem e informação territorial"
+      ]
+    ]
+  },
+  "principios": [
+    [
+      "A água é ambiente compartilhado",
+      "Ocupação de um abrigo não implica posse de toda a água nem controle sobre seus efeitos."
+    ],
+    [
+      "Vazio pode ter função",
+      "Intervalos podem servir a acesso, cuidado, comunicação ou condições ambientais."
+    ],
+    [
+      "Visibilidade não é autorização",
+      "Perceber uma mensagem ou uma abertura não concede acesso."
+    ],
+    [
+      "Habitat não é estoque",
+      "Substrato vivo e conchas ocupadas não são matéria disponível automaticamente."
+    ],
+    [
+      "Mobilidade não é uniforme",
+      "Cada corpo e condição de vida pode exigir alternativa de acesso."
+    ],
+    [
+      "A manutenção protege a vida",
+      "Avaliar dependências e efeitos antes de intervir; a ficção não substitui engenharia."
+    ]
+  ],
+  "guardas": [
+    "Não fixar profundidade, pressão, salinidade, oxigenação, correntes, visibilidade, toxicidade ou regime de respiração.",
+    "Não confundir sangue eterno e corrupção nem revelar segredos cosmológicos.",
+    "A fronteira rubra/azul móvel não define soberania, rotas ou vizinhança.",
+    "Nenhum organismo, habitat ou espécie nova; não pressupor contato entre ecologias anteriormente propostas.",
+    "Abissais marinhos não são demônios do Abismo; não atribuir comportamento único aos cultos de Daegon ou autoridades tritãs.",
+    "Os ovos de povos sapientes não são tributo nem matéria-prima.",
+    "Não declarar estruturas construídas, segurança, engenharia, população, eventos ou contratos confirmados.",
+    "Sem playtest humano; validação estrutural não equivale a biologia, engenharia ou qualidade literária."
+  ],
+  "testes": [
+    {
+      "nome": "Origens XLVII preservadas",
+      "passou": true
+    },
+    {
+      "nome": "Continuidade LIX e LX verificada",
+      "passou": true
+    },
+    {
+      "nome": "Vila LIV verificada",
+      "passou": true
+    },
+    {
+      "nome": "Não repetir comunidades CXIX",
+      "passou": true
+    },
+    {
+      "nome": "Oito espaços LX preservados e quatro ampliados",
+      "passou": true
+    },
+    {
+      "nome": "Oito instituições LX reutilizadas",
+      "passou": true
+    },
+    {
+      "nome": "Oito personagens LX reutilizados sem novos NPCs",
+      "passou": true
+    },
+    {
+      "nome": "Referências compostas distintas",
+      "passou": true
+    },
+    {
+      "nome": "Biologia anterior mantida como hipótese",
+      "passou": true
+    },
+    {
+      "nome": "12 zonas, 16 relações, sem trajeto confirmado",
+      "passou": true
+    },
+    {
+      "nome": "Sem adjacência duplicada",
+      "passou": true
+    },
+    {
+      "nome": "Grafo conectado: O Berçário das Pinças de Ônix",
+      "passou": true
+    },
+    {
+      "nome": "Grafo conectado: A Vila das Tintas de Polvo",
+      "passou": true
+    },
+    {
+      "nome": "46 IDs locais únicos",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas não ocorridas, 16 alternativas",
+      "passou": true
+    },
+    {
+      "nome": "Oito condições, seis práticas, dez etapas, dez questões",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma geometria, população, rota ou engenharia confirmada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXI — O que permanece quando a casa desaparece: retomar comunidades propostas de Eldroth e do Rio Ancestral ligadas a exílio, memória e acolhimento, verificando as fontes antes de escolher. Explorar habitação temporária, reconstrução de vínculos e continuidade cultural sem inventar deslocamentos históricos ou criar motores."
+}
