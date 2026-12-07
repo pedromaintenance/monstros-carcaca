@@ -304,6 +304,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de biografias sociais de objetos](docs/O_QUE_O_POVO_LEVA_CONSIGO_CICLO122.md) · [Dados estruturados](data/propostas/o-que-o-povo-leva-consigo-ciclo122.json). Retoma Pouso da Panela Retornada e Casa dos Dois Sobrenomes: **8 biografias, 5 objetos retomados, 3 novos candidatos, 6 personagens reutilizados, 16 vínculos objeto-pessoa, 4 cenas e 16 alternativas**. 14 verificações estruturais em V8. Sem novas localidades, personagens, preços, transações, efeitos mecânicos, motores ou canonização.
 
+## Ciclo CXXIII — O que se aprende quando ninguém manda
+
+[Dossiê de aprendizagem e criação livre](docs/O_QUE_SE_APRENDE_QUANDO_NINGUEM_MANDA_CICLO123.md) · [Dados estruturados](data/propostas/o-que-se-aprende-quando-ninguem-manda-ciclo123.json). Retoma Vila da Pedra que Respira e Conclave das Letras Rasuradas: **4 personagens, 6 práticas de LXXVII, 6 exercícios criativos, 4 espaços, 2 instituições candidatas, 4 cenas e 16 alternativas**. 12 verificações estruturais em V8. Sem novas localidades, personagens, técnicas homologadas, motores ou canonização.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

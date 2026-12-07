@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo123:o-que-se-aprende-quando-ninguem-manda",
+  "titulo": "Ciclo CXXIII — O que se aprende quando ninguém manda",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "3caf3e8fad83369cc8db3ac88b62ab3b64920748",
+  "fontes": [
+    "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+    "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+    "data/propostas/o-que-o-povo-leva-consigo-ciclo122.json"
+  ],
+  "criterio": "Aprendizagem, criação livre, reciprocidade de saberes e condições materiais em duas comunidades preexistentes. Exercícios são cenas ficcionais opcionais, não aulas reais de engenharia, novas regras ou progressão.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "personagens_retomados": 4,
+    "personagens_novos": 0,
+    "praticas_retomadas": 6,
+    "exercicios": 6,
+    "brincadeiras_retomadas": 1,
+    "espacos_candidatos": 4,
+    "instituicoes_candidatas": 2,
+    "condicoes_materiais": 10,
+    "cenas": 4,
+    "caminhos": 16,
+    "questoes_autoria": 8,
+    "principios": 6,
+    "novas_comunidades": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:liii:04",
+      "origem": "povoamento:xlvi:thargrid-montanhas:06",
+      "continuidade": "comunidade:lxxvii:pedra",
+      "nome": "A Vila da Pedra que Respira",
+      "setor": "thargrid",
+      "fontes": [
+        "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+        "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Elementais de pedra com organização própria e escultores gigantes propostos",
+        "governo": "Conselho de memória mineral que não reconhece automaticamente jurisdição anã",
+        "sustento": "Restauração de pedra fraturada e troca de trabalho escultórico, metabolismo ignorado",
+        "habitar": "Grutas coletivas cujas paredes podem ser parte de seus habitantes",
+        "conflito": "Uma obra defensiva pretende remover a parede que alguém reconhece como parente."
+      },
+      "abertura": "Hrod pousa um cinzel de madeira diante de Bruma. Não há pedra a cortar: sobre uma superfície livre, ele desenhou a forma que gostaria de criar. Bruma sugere uma curva que o gigante jamais imaginara. Hrod ri, apaga metade do desenho e começa outra vez. Ninguém encomendou a escultura. Pela primeira vez naquela conversa, a obra não precisa justificar sua existência diante de um mestre de obras.",
+      "vida": "A aprendizagem entre elementais de pedra e escultores gigantes pode ser reciprocidade de saberes, não uma escala em que um povo ensina e outro fornece matéria. A memória mineral, ainda hipótese, permite que uma fissura seja lida como parte de uma história corporal. O escultor pode ensinar composição e representação; o elemental pode contestar a maneira de representar seu próprio corpo. Nenhuma anatomia, percepção ou técnica de reparo é homologada.",
+      "instituicao": {
+        "nome": "A Roda das Formas Inacabadas",
+        "descricao": "Prática candidata vinculada ao conselho de memória mineral já proposto: participantes apresentam projetos, dúvidas e formas ainda sem finalidade, escolhem interlocutores e podem interromper a atividade. A roda não é escola obrigatória, guilda ou autoridade sobre corpos. A avaliação considera o que se quis explorar, o que se observou e o que se deixou em aberto, sem exigir obra vendável.",
+        "estado": "proposta_nao_canonica",
+        "instituicao_confirmada": false
+      },
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:pedra:1",
+          "nome": "Bruma Veio-de-Lembrança",
+          "identidade": "Elemental de pedra candidato, guardião de relatos",
+          "objetivo_original": "Conservar memórias sem impedir todo reparo.",
+          "contradicao_original": "Pode tratar alterações consentidas como traição.",
+          "papel": "Bruma ajuda a distinguir memória relatada e observação de uma forma; pode aprender a aceitar que uma intervenção consentida não apaga necessariamente a história."
+        },
+        {
+          "ref": "pessoa:lxxvii:pedra:2",
+          "nome": "Hrod Cinzel-de-Madeira",
+          "identidade": "Gigante escultor candidato, aprendiz de mediação",
+          "objetivo_original": "Criar obras que não dependam de apropriar corpos.",
+          "contradicao_original": "Sua busca por obra grandiosa supera cautela.",
+          "papel": "Hrod explora a diferença entre uma obra grandiosa e uma forma que seus parceiros desejam criar; pode abandonar o projeto inicial sem perder reconhecimento."
+        }
+      ],
+      "praticas": [
+        {
+          "ref": "aprendizagem:lxxvii:pedra:1",
+          "nome": "Escultura sem apropriação",
+          "proposta_original": "Distinguir estudo de forma inerte e intervenção sobre corpo consciente candidato.",
+          "desdobramento": "Em uma sessão opcional, identificar material inerte e representar uma forma sem tocar corpos; o aprendiz pode escolher apenas descrição oral.",
+          "limite": "O interlocutor que conhece a própria anatomia pode corrigir a representação. Nenhuma correção homologa propriedades da matéria.",
+          "adotada": false
+        },
+        {
+          "ref": "aprendizagem:lxxvii:pedra:2",
+          "nome": "Memória da fissura",
+          "proposta_original": "Registrar histórias distintas associadas a uma fissura sem corrigi-la automaticamente.",
+          "desdobramento": "Duas pessoas descrevem a mesma fissura a partir de perspectivas diferentes, incluindo a possibilidade de não narrar sua origem.",
+          "limite": "Comparar versões sem converter toda fratura em lembrança, defeito ou documento de parentesco.",
+          "adotada": false
+        },
+        {
+          "ref": "aprendizagem:lxxvii:pedra:3",
+          "nome": "Modelo de reparo",
+          "proposta_original": "Experimentar representação não viva ou desenho antes de intervenção real.",
+          "desdobramento": "Usar um desenho ou representação inerte para perguntar o que uma intervenção alteraria, sem executar reparo real.",
+          "limite": "O resultado é uma hipótese de trabalho, não aprovação técnica, resistência ou tratamento.",
+          "adotada": false
+        }
+      ],
+      "exercicios": [
+        {
+          "nome": "A forma que não serve para nada",
+          "objetivo": "Criar por prazer e explorar percepção estética.",
+          "materiais": "Descrição oral, desenho ou material inerte autorizado, se disponível.",
+          "proposta": "Cada pessoa sugere uma forma que não precisa funcionar como ferramenta, fortificação ou mercadoria; outra pode oferecer uma variação. Quem iniciou escolhe se deseja incorporá-la.",
+          "resultado_possivel": "Uma composição imaginária, divergência estética ou simples conversa; nenhuma obra pronta presumida.",
+          "id": "cxxiii:pedra:exercicio:1",
+          "referencia_brincadeira": null,
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A escultura vista de dentro",
+          "objetivo": "Experimentar representação a partir de perspectivas não humanas.",
+          "materiais": "Relato consentido e suporte opcional.",
+          "proposta": "Bruma pode descrever uma experiência corporal hipotética, Hrod propõe uma forma para representá-la e pede correção. A pessoa descrita pode retirar a autorização.",
+          "resultado_possivel": "Uma hipótese de linguagem artística; não prova sentidos, interior do corpo ou memória mineral.",
+          "id": "cxxiii:pedra:exercicio:2",
+          "referencia_brincadeira": null,
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O aprendiz que ensinou o mestre",
+          "objetivo": "Reconhecer saber situado e revisão de papéis.",
+          "materiais": "Um projeto imaginado e tempo voluntário.",
+          "proposta": "Quem chegou para aprender apresenta uma pergunta que altera o desenho do mais experiente. Ambos explicam por que manteriam ou modificariam a proposta.",
+          "resultado_possivel": "Aprendizagem recíproca, desacordo ou mudança de projeto; sem ganho mecânico.",
+          "id": "cxxiii:pedra:exercicio:3",
+          "referencia_brincadeira": null,
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "espacos": [
+        {
+          "nome": "Banco das Formas Imaginadas",
+          "uso": "Local candidato de conversa e composição sem necessidade de matéria real.",
+          "id": "cxxiii:pedra:espaco:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Mesa dos Modelos Inertes",
+          "uso": "Espaço de representação, demonstração consentida e discussão de limites de intervenção.",
+          "id": "cxxiii:pedra:espaco:2",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "condicoes": [
+        "Tempo livre de escultores e moradores, incluindo descanso e cuidado.",
+        "Suportes e instrumentos adequados às anatomias, ainda não definidos.",
+        "Matéria inerte de origem conhecida quando houver atividade material.",
+        "Acesso consentido, sem tratar paredes ou corpos como estoque.",
+        "Alimentação, abrigo e sustento a verificar; o ensino não os produz por si só."
+      ],
+      "cenas": [
+        {
+          "titulo": "A escultura que ninguém encomendou",
+          "situacao": "Hrod e Bruma desejam continuar uma composição imaginada. Um responsável por uma possível obra defensiva oferece material em troca de interromper a atividade e produzir um modelo para sua encomenda. Outros moradores precisam de reparos; a urgência e os recursos serão definidos pelo mestre.",
+          "questao": "Como negociar necessidades coletivas e tempo de criação sem reduzir toda aprendizagem à produção?",
+          "escolhas": [
+            [
+              "Separar a encomenda da atividade livre",
+              "Pode preservar espaço criativo e manter a demanda de obra em discussão."
+            ],
+            [
+              "Consultar necessidades e condições de trabalho",
+              "Pode esclarecer prioridades sem inventar urgência, recursos ou segurança."
+            ],
+            [
+              "Oferecer representação voluntária em outro momento",
+              "Depende de vontade e tempo; não concede direito a matéria consciente."
+            ],
+            [
+              "Recusar ou adiar a proposta",
+              "A necessidade pode persistir; não há punição ou acordo automático."
+            ]
+          ],
+          "id": "cxxiii:pedra:cena:1",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "titulo": "A assinatura que mudou de forma",
+          "situacao": "Um aprendiz sem nome definido propõe uma mudança no desenho de Hrod, a partir de uma observação de Bruma. Um visitante atribui a autoria apenas ao gigante. Os participantes divergem sobre como reconhecer contribuição, inspiração e relato pessoal.",
+          "questao": "Como reconhecer trabalho e contribuição sem transformar uma experiência corporal em propriedade de quem a representa?",
+          "escolhas": [
+            [
+              "Ouvir as contribuições separadamente",
+              "Pode distinguir desenho, relato e revisão sem presumir autoria legal."
+            ],
+            [
+              "Propor crédito compartilhado, se desejado",
+              "Cada participante pode aceitar, recusar ou escolher anonimato."
+            ],
+            [
+              "Conservar versões alternativas",
+              "Pode preservar diferenças estéticas sem decidir mérito por hierarquia."
+            ],
+            [
+              "Suspender exposição ou abandonar a obra",
+              "A criação pode permanecer privada ou inacabada."
+            ]
+          ],
+          "id": "cxxiii:pedra:cena:2",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "perguntas": [
+        "Como elementais e gigantes percebem e representam formas, e quais capacidades variam entre indivíduos?",
+        "Que matéria pode ser identificada como inerte, e como se distingue de corpos sapientes?",
+        "Que lugar o conselho de memória mineral atribui à aprendizagem e ao tempo livre?",
+        "Quais recursos, ofícios e condições materiais permitem realizar ou conservar obras?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "tecnicas_validadas": false
+    },
+    {
+      "ref": "ciclo52:comunidade:g-conclave",
+      "origem": "povoamento:xlvi:garganta-entorno:02",
+      "continuidade": "comunidade:lxxvii:rasuras",
+      "nome": "O Conclave das Letras Rasuradas",
+      "setor": "garganta",
+      "fontes": [
+        "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+        "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Gnomos arqueólogos, humanos e espíritos guardiões propostos",
+        "governo": "Guardiões elegem responsáveis por cópias, sem autoridade para decifrar cânone Yokai",
+        "sustento": "Restauro de registros e abrigo de pesquisadores; custeio e alimento desconhecidos",
+        "habitar": "Moradias e depósitos perto de rochas com marcas hipotéticas, sem afirmar inscrição real",
+        "conflito": "A Corte deseja converter arqueologia em prova de propriedade e controlar o acesso aos registros."
+      },
+      "abertura": "Tressa desenha três sinais inventados em um pedaço de suporte reutilizável. Ivo cobre o sinal do meio e oferece duas cópias diferentes. Uma terceira pessoa imagina uma palavra impossível. Todos riem quando descobrem que o fragmento não significava nada antes da brincadeira. Tressa deixa a lacuna visível. Ivo anota a hipótese à margem: não como tradução, mas como história que acabou de inventar.",
+      "vida": "O trabalho de copiar e comparar fragmentos pode produzir uma cultura de investigação que valoriza dúvida, humor, interpretação e imaginação. Gnomos arqueólogos, humanos copistas e guardiões espirituais não precisam ocupar posições fixas de autoridade por espécie. A guarda de um documento não concede interpretação definitiva, e uma assinatura não prova verdade. A conjectura pode ser legítima quando rotulada; a ficção também pode ser criada sem disfarçar-se de descoberta.",
+      "instituicao": {
+        "nome": "A Oficina das Margens Livres",
+        "descricao": "Prática candidata dentro do Conclave: participantes usam sinais inventados e cópias autorizadas, distinguem testemunho, transcrição, hipótese e ficção. A atividade pode acontecer sem patrono, sem exposição pública e sem obrigação de produzir uma descoberta. Guardiões preservam limites de acesso; nenhum tutor possui direito automático de escolher a leitura vencedora.",
+        "estado": "proposta_nao_canonica",
+        "instituicao_confirmada": false
+      },
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:rasuras:1",
+          "nome": "Tressa Margem-Vazia",
+          "identidade": "Gnoma candidata, tutora de copistas",
+          "objetivo_original": "Publicar um relato que não esconda dúvidas.",
+          "contradicao_original": "Tem dificuldade de aceitar hipóteses mesmo quando rotuladas.",
+          "papel": "Tressa conserva as lacunas, mas pode experimentar aceitar hipóteses claramente rotuladas sem confundi-las com tradução."
+        },
+        {
+          "ref": "pessoa:lxxvii:rasuras:2",
+          "nome": "Ivo Tinta-Torta",
+          "identidade": "Humano candidato, aprendiz adulto de cópia",
+          "objetivo_original": "Ter uma assinatura reconhecida sem vender sua interpretação.",
+          "contradicao_original": "Aceita corrigir lacunas para agradar quem lhe fornece material.",
+          "papel": "Ivo pode inventar uma história sem vender sua interpretação como fato, e aprender a discordar de quem oferece suporte material."
+        }
+      ],
+      "praticas": [
+        {
+          "ref": "aprendizagem:lxxvii:rasuras:1",
+          "nome": "A lacuna visível",
+          "proposta_original": "Copiar uma inscrição deixando a parte ausente marcada como desconhecida.",
+          "desdobramento": "Apresentar um fragmento fictício com ausência deliberada e produzir cópia que preserve o desconhecido.",
+          "limite": "A lacuna não é falha do aprendiz nem autorização para completar inscrições reais.",
+          "adotada": false
+        },
+        {
+          "ref": "aprendizagem:lxxvii:rasuras:2",
+          "nome": "Duas mãos, duas leituras",
+          "proposta_original": "Comparar cópias e anotar onde divergem sem escolher por hierarquia.",
+          "desdobramento": "Comparar duas representações, distinguir coincidências e divergências e anotar o que cada pessoa efetivamente percebeu.",
+          "limite": "A pessoa mais antiga, o guardião ou o fornecedor de tinta não vence automaticamente.",
+          "adotada": false
+        },
+        {
+          "ref": "aprendizagem:lxxvii:rasuras:3",
+          "nome": "O direito de dizer não sei",
+          "proposta_original": "Aprendiz defende uma dúvida diante de uma interpretação conveniente à Corte.",
+          "desdobramento": "O participante pode registrar dúvida e sugerir hipótese rotulada, inclusive quando a resposta é socialmente conveniente.",
+          "limite": "A possibilidade de discordar exige condições materiais e políticas; não presumir proteção efetiva.",
+          "adotada": false
+        }
+      ],
+      "exercicios": [
+        {
+          "nome": "O fragmento impossível, outra vez",
+          "objetivo": "Retomar a brincadeira LXXVII e praticar distinção entre cópia e invenção.",
+          "materiais": "Sinais inventados em suporte reutilizável ou descrição oral.",
+          "proposta": "Ocultar parte de uma sequência fictícia, comparar cópias e criar duas continuações explicitamente imaginadas.",
+          "resultado_possivel": "Cópias, hipóteses e ficções separadas; nenhuma inscrição ou tradução Yokai.",
+          "id": "cxxiii:rasuras:exercicio:1",
+          "referencia_brincadeira": "brincadeira:lxxvii:rasuras:1",
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A biblioteca de palavras que ainda não existem",
+          "objetivo": "Explorar criação literária sem reivindicação arqueológica.",
+          "materiais": "Voz, gestos ou suportes consentidos, conforme disponibilidade.",
+          "proposta": "Cada participante inventa um sinal ou expressão e outro propõe um significado. Registrar como criação contemporânea da cena, não língua antiga.",
+          "resultado_possivel": "Poema, piada, vocabulário imaginado ou desacordo; nenhum idioma oficial criado.",
+          "id": "cxxiii:rasuras:exercicio:2",
+          "referencia_brincadeira": null,
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Duas margens para uma pergunta",
+          "objetivo": "Experimentar revisão entre pares sem autoridade interpretativa fixa.",
+          "materiais": "Uma representação fictícia acessível aos participantes.",
+          "proposta": "Uma margem contém o observado; outra, interpretações possíveis. A pessoa que revisa pode formular uma pergunta em vez de corrigir a resposta.",
+          "resultado_possivel": "Uma investigação incompleta, uma pergunta melhor ou uma revisão consentida; sem descoberta garantida.",
+          "id": "cxxiii:rasuras:exercicio:3",
+          "referencia_brincadeira": null,
+          "realizado": false,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "espacos": [
+        {
+          "nome": "Mesa dos Sinais Inventados",
+          "uso": "Brincadeiras literárias e experimentos com sinais fictícios, separados de acervo.",
+          "id": "cxxiii:rasuras:espaco:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Banco das Leituras em Divergência",
+          "uso": "Comparar versões autorizadas, com possibilidade de dúvida e recusa de publicação.",
+          "id": "cxxiii:rasuras:espaco:2",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "condicoes": [
+        "Suporte, pigmentos ou meios alternativos de expressão realmente disponíveis.",
+        "Tempo de cópia, revisão, descanso e sustento, sem produção gratuita presumida.",
+        "Acesso autorizado aos registros; exercícios podem usar somente materiais fictícios.",
+        "Possibilidade real de discordar de tutores, guardiões e patronos.",
+        "Distinção visível entre cópia, conjectura, ficção e interpretação não verificada."
+      ],
+      "cenas": [
+        {
+          "titulo": "A fábula que virou documento",
+          "situacao": "Um participante escreve uma história usando sinais inventados. Um patrono alega que o texto serve como prova de uma reivindicação sobre o passado. Tressa reconhece a natureza fictícia do exercício; Ivo teme perder o material que lhe permite trabalhar. Nenhuma autoridade ou documento histórico é estabelecido.",
+          "questao": "Quem controla a classificação e o uso público de uma criação?",
+          "escolhas": [
+            [
+              "Distinguir ficção, cópia e hipótese",
+              "Pode preservar a finalidade do texto sem resolver reivindicações externas."
+            ],
+            [
+              "Ouvir participantes e rever autorização de publicação",
+              "Pode delimitar o uso consentido; não comprova titularidade histórica."
+            ],
+            [
+              "Propor outro exercício sem dados de acervo",
+              "Pode manter aprendizagem se houver tempo e meios."
+            ],
+            [
+              "Recusar a apresentação como prova",
+              "A pressão pode continuar; nenhuma sanção ou expropriação é automática."
+            ]
+          ],
+          "id": "cxxiii:rasuras:cena:1",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "titulo": "A pergunta que custava tinta",
+          "situacao": "Ivo quer comparar duas representações fictícias. Quem fornece pigmento deseja uma única resposta e considera desperdício preservar versões divergentes. Tressa sugere uma atividade sem novo consumo de suporte, se possível.",
+          "questao": "Como sustentar investigação quando os meios de aprender pertencem a outras pessoas?",
+          "escolhas": [
+            [
+              "Conferir a necessidade material e ouvir os envolvidos",
+              "Pode esclarecer escassez ou desacordo sobre finalidade."
+            ],
+            [
+              "Experimentar outro meio consentido",
+              "Pode permitir comparação oral ou representação reutilizada; não garante acesso universal."
+            ],
+            [
+              "Negociar tempo e insumos para revisão",
+              "Pode manter hipóteses distintas sem prometer fornecimento."
+            ],
+            [
+              "Manter a questão aberta",
+              "A falta de material não torna uma interpretação verdadeira."
+            ]
+          ],
+          "id": "cxxiii:rasuras:cena:2",
+          "ocorreu": false,
+          "desfecho": null,
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "perguntas": [
+        "Quais suportes, técnicas de cópia e formas de comunicação são efetivamente disponíveis?",
+        "Como o Conclave separa acesso, guarda, autoria e interpretação?",
+        "Quais condições permitem aos aprendizes discordar sem depender de patronos?",
+        "Que inscrições, se houver, podem ser homologadas pelo autor, sem inferir tradução ou magia Yokai?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "tecnicas_validadas": false
+    }
+  ],
+  "principios": [
+    {
+      "nome": "Tempo para experimentar",
+      "descricao": "A atividade criativa não precisa produzir encomenda nem justificar cada tentativa por utilidade."
+    },
+    {
+      "nome": "Aprendizagem recíproca",
+      "descricao": "Saber técnico, experiência corporal, memória e imaginação podem circular em direções diferentes."
+    },
+    {
+      "nome": "Erro sem falsificação",
+      "descricao": "Revisar uma tentativa não exige ocultar sua história; marcar conjectura e ficção quando necessário."
+    },
+    {
+      "nome": "Reconhecimento sem apropriação",
+      "descricao": "Nomear contribuições quando desejado, sem tomar posse de corpos, experiências ou relatos."
+    },
+    {
+      "nome": "Acesso material ao conhecimento",
+      "descricao": "Tempo, insumos, sustento e condições de discordância são parte da aprendizagem."
+    },
+    {
+      "nome": "Direito de não concluir",
+      "descricao": "Uma investigação ou obra pode permanecer inacabada sem virar falha moral ou dívida."
+    }
+  ],
+  "comparacao": {
+    "tipo": "analitica_sem_contato_confirmado",
+    "texto": "Na Vila da Pedra que Respira, a criação envolve distinguir matéria inerte, corpo e representação. No Conclave, distingue-se registro, hipótese e ficção. Ambas permitem aprender pela revisão de perspectivas, mas não se presume contato, língua, método ou instituição comum."
+  },
+  "guardas": [
+    "Não presumir material inerte por aparência, nem intervir em corpo consciente para demonstrar técnica.",
+    "Não homologar memória mineral, anatomia, resistência de rocha ou engenharia.",
+    "Sinais inventados não são inscrições reais, traduções, magia Yokai ou idiomas oficiais.",
+    "Nenhuma relação de trabalho, instituição, remuneração, tutela ou aprendizagem efetivamente ocorrida.",
+    "Não confundir criação livre com ausência de necessidades materiais ou de acordos coletivos.",
+    "Nenhuma proficiência, benefício, progressão, preço, rota ou nova localidade.",
+    "Sem playtest ou revisão integral de todos os dossiês anteriores; as novas práticas e espaços são decisões editoriais."
+  ],
+  "testes": [
+    {
+      "nome": "Origens XLVI e continuações LII/LIII/LXXVII",
+      "passou": true
+    },
+    {
+      "nome": "Fontes não homologadas",
+      "passou": true
+    },
+    {
+      "nome": "Setores e identidades preservados",
+      "passou": true
+    },
+    {
+      "nome": "Sem repetição do CXXII",
+      "passou": true
+    },
+    {
+      "nome": "Quatro personagens anteriores com IDs originais",
+      "passou": true
+    },
+    {
+      "nome": "Seis práticas anteriores com IDs originais",
+      "passou": true
+    },
+    {
+      "nome": "Brincadeira das Rasuras retomada sem execução",
+      "passou": true
+    },
+    {
+      "nome": "Seis exercícios não realizados e quatro espaços candidatos",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas não ocorridas e 16 alternativas",
+      "passou": true
+    },
+    {
+      "nome": "14 IDs locais distintos",
+      "passou": true
+    },
+    {
+      "nome": "Dez condições materiais, oito questões e seis princípios",
+      "passou": true
+    },
+    {
+      "nome": "Sem instituição, técnica, localização, população ou rota homologada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXIV — O tempo que pertence ao povo: aprofundar descanso, jogos, música, lazer e festas em duas comunidades anteriormente propostas, preferencialmente uma da Foz e outra do Além Sul, selecionadas após consulta aos dossiês. Priorizar alegria, humor, rivalidades lúdicas e estética cotidiana, sem reduzir toda manifestação cultural a conflito político ou criar calendário canônico."
+}
