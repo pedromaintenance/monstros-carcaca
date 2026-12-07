@@ -236,6 +236,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Laboratório narrativo v0.5](exemplos/laboratorio-narrativo-cv.html) · [Motor de preparação](src/carcaca-narrative-preparation.mjs) · [Documentação](docs/O_QUE_O_POVO_AINDA_PRECISA_CICLO105.md) · [Manifesto](data/propostas/o-que-o-povo-ainda-precisa-ciclo105.json). **32 trilhas, 24 vínculos, até oito dossiês por pauta, 82 verificações aprovadas em V8.** Seleção explícita de snapshots, perguntas abertas, pistas e alternativas, exportação JSON e Markdown; sem alteração do cânone.
 
+## Ciclo CVI — O que o povo conta
+
+[Laboratório narrativo v0.6](exemplos/laboratorio-narrativo-cvi.html) · [Motor historiográfico](src/carcaca-narrative-chronicle.mjs) · [Documentação](docs/O_QUE_O_POVO_CONTA_CICLO106.md) · [Manifesto](data/propostas/o-que-o-povo-conta-ciclo106.json). **Cinco classes de registro, 32 sessões, 128 registros e 160 relações por arquivo, 71 verificações aprovadas em V8.** Revisão editorial, arquivo independente e exportação de crônica candidata JSON/Markdown; sem alteração de cânone ou ledger.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

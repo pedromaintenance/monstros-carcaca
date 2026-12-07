@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo106:o-que-o-povo-conta",
+  "titulo": "Ciclo CVI — O que o povo conta",
+  "data_registro": "2026-12-07",
+  "estado": "prototipo_experimental_nao_homologado",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "0fb346255936075615035e0694a77c25beff537d",
+  "fontes": [
+    "exemplos/laboratorio-narrativo-cv.html",
+    "src/carcaca-narrative-memory.mjs",
+    "src/carcaca-narrative-continuity.mjs"
+  ],
+  "artefatos": {
+    "motor": "src/carcaca-narrative-chronicle.mjs",
+    "interface": "exemplos/laboratorio-narrativo-cvi.html",
+    "testes": "tests/carcaca-narrative-chronicle.test.mjs",
+    "documentacao": "docs/O_QUE_O_POVO_CONTA_CICLO106.md"
+  },
+  "totais": {
+    "comunidades": 16,
+    "trilhas": 32,
+    "classes_registro": 5,
+    "limite_sessoes": 32,
+    "limite_registros": 128,
+    "limite_relacoes": 160,
+    "testes_executados_v8": 71,
+    "testes_aprovados_v8": 71,
+    "novos_npcs": 0
+  },
+  "testes": [
+    {
+      "nome": "Arquivo vazio",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:corujas:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:corujas:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:toldas:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:toldas:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:no:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:no:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:gemas:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:gemas:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:raizes:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:raizes:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:velorio:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:velorio:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:sobrenomes:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:sobrenomes:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:limo:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:limo:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:corais:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:corais:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:mascaras:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:mascaras:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:forjas:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:forjas:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:panela:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:panela:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:porto:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:porto:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:pupilas:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:pupilas:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:rasuras:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:rasuras:2",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:favor:1",
+      "passou": true
+    },
+    {
+      "nome": "Trilha temática trilha:c:favor:2",
+      "passou": true
+    },
+    {
+      "nome": "Classe observacao preservada",
+      "passou": true
+    },
+    {
+      "nome": "Classe testemunho preservada",
+      "passou": true
+    },
+    {
+      "nome": "Classe rumor preservada",
+      "passou": true
+    },
+    {
+      "nome": "Classe interpretacao preservada",
+      "passou": true
+    },
+    {
+      "nome": "Classe hipotese preservada",
+      "passou": true
+    },
+    {
+      "nome": "Natureza mesa_declarada",
+      "passou": true
+    },
+    {
+      "nome": "Natureza exercicio",
+      "passou": true
+    },
+    {
+      "nome": "Decisão candidata",
+      "passou": true
+    },
+    {
+      "nome": "Decisão reservada",
+      "passou": true
+    },
+    {
+      "nome": "Decisão rejeitada",
+      "passou": true
+    },
+    {
+      "nome": "Relação apoia",
+      "passou": true
+    },
+    {
+      "nome": "Relação contradiz",
+      "passou": true
+    },
+    {
+      "nome": "Relação contextualiza",
+      "passou": true
+    },
+    {
+      "nome": "Contradição preservada",
+      "passou": true
+    },
+    {
+      "nome": "Pendente excluído",
+      "passou": true
+    },
+    {
+      "nome": "Ponta excluída",
+      "passou": true
+    },
+    {
+      "nome": "Recorte entre sessões",
+      "passou": true
+    },
+    {
+      "nome": "Replay e importação",
+      "passou": true
+    },
+    {
+      "nome": "Imutabilidade",
+      "passou": true
+    },
+    {
+      "nome": "Sessão inexistente",
+      "passou": true
+    },
+    {
+      "nome": "Classe e fonte inválidas",
+      "passou": true
+    },
+    {
+      "nome": "Natureza obrigatória",
+      "passou": true
+    },
+    {
+      "nome": "Trilhas inválidas",
+      "passou": true
+    },
+    {
+      "nome": "Campo extra",
+      "passou": true
+    },
+    {
+      "nome": "Revisão sem motivo ou repetida",
+      "passou": true
+    },
+    {
+      "nome": "Relações inválidas",
+      "passou": true
+    },
+    {
+      "nome": "Ordem adulterada",
+      "passou": true
+    },
+    {
+      "nome": "Cânone e ledger recusados",
+      "passou": true
+    },
+    {
+      "nome": "Candidata não é arquivo integral",
+      "passou": true
+    },
+    {
+      "nome": "JSON inválido e tamanho",
+      "passou": true
+    },
+    {
+      "nome": "Limite 32 sessões",
+      "passou": true
+    },
+    {
+      "nome": "Limite 128 registros",
+      "passou": true
+    },
+    {
+      "nome": "Limite 160 relações",
+      "passou": true
+    },
+    {
+      "nome": "Limites texto",
+      "passou": true
+    },
+    {
+      "nome": "Recorte inexistente",
+      "passou": true
+    },
+    {
+      "nome": "Markdown conserva atribuição e classe",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe interface CVI",
+      "passou": true
+    },
+    {
+      "nome": "IDs estáticos da interface",
+      "passou": true
+    }
+  ]
+}
