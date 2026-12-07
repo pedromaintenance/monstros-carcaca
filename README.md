@@ -280,6 +280,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de mestre](docs/A_CARCACA_ALEM_DO_LABORATORIO_CICLO116.md) · [Propostas estruturadas](data/propostas/a-carcaca-alem-do-laboratorio-ciclo116.json). Retoma Conselho das Sete Cumbucas e Oficina das Costelas Negadas: **8 personagens candidatos, 6 espaços, 6 costumes, 2 cenas abertas, 8 caminhos condicionais e 6 perguntas autorais**, sem novas comunidades, criaturas ou motores. 10 verificações de consistência em V8; sem playtest ou canonização.
 
+## Ciclo CXVII — O que a vida exige
+
+[Dossiê de sociedades vegetais sapientes](docs/O_QUE_A_VIDA_EXIGE_CICLO117.md) · [Dados estruturados](data/propostas/o-que-a-vida-exige-ciclo117.json). Aprofunda Horta das Sombras Curtas e Jardim das Flores que Escutam: **8 personagens candidatos, 6 espaços, 6 costumes, 6 convenções comunicativas, 6 hipóteses de individuação, 4 cenas abertas e 16 caminhos condicionais**. 12 verificações estruturais em V8. Nenhuma fisiologia, espécie, localidade, acontecimento ou novo motor homologado.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
