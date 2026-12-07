@@ -248,6 +248,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Laboratório narrativo v0.8](exemplos/laboratorio-narrativo-cviii.html) · [Motor de investigação](src/carcaca-narrative-investigation.mjs) · [Documentação](docs/O_QUE_O_POVO_INVESTIGA_CICLO108.md) · [Manifesto](data/propostas/o-que-o-povo-investiga-ciclo108.json). **Até oito roteiros, quatro abordagens e quatro encerramentos candidatos, 56 verificações aprovadas em V8.** Lacunas selecionadas, fontes e pistas condicionais, alternativas, riscos, critérios e exportação interna JSON/Markdown; sem resultados automáticos ou alteração de cânone.
 
+## Ciclo CIX — O que o povo descobre
+
+[Laboratório narrativo v0.9](exemplos/laboratorio-narrativo-cix.html) · [Motor do diário](src/carcaca-narrative-diary.mjs) · [Documentação](docs/O_QUE_O_POVO_DESCOBRE_CICLO109.md) · [Manifesto](data/propostas/o-que-o-povo-descobre-ciclo109.json). **Até oito roteiros e 256 eventos, cinco classes de achado, 75 verificações aprovadas em V8.** Base congelada, tentativas e achados declarados, hipóteses, contradições, questões e encerramento fundamentado; sem alteração de cânone ou ledger.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

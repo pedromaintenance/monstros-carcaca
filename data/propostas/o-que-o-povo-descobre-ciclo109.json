@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo109:o-que-o-povo-descobre",
+  "titulo": "Ciclo CIX — O que o povo descobre",
+  "data_registro": "2026-12-07",
+  "estado": "prototipo_experimental_nao_homologado",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "9c707acf8aa2cc64ce7d75751d82d1c24cf9f73b",
+  "fontes": [
+    "exemplos/laboratorio-narrativo-cviii.html",
+    "src/carcaca-narrative-investigation.mjs",
+    "src/carcaca-narrative-critical.mjs",
+    "src/carcaca-narrative-chronicle.mjs"
+  ],
+  "artefatos": {
+    "motor": "src/carcaca-narrative-diary.mjs",
+    "interface": "exemplos/laboratorio-narrativo-cix.html",
+    "testes": "tests/carcaca-narrative-diary.test.mjs",
+    "documentacao": "docs/O_QUE_O_POVO_DESCOBRE_CICLO109.md"
+  },
+  "totais": {
+    "comunidades": 16,
+    "trilhas": 32,
+    "limite_roteiros": 8,
+    "limite_eventos": 256,
+    "classes_achado": 5,
+    "estados_tentativa": 6,
+    "encerramentos": 4,
+    "testes_executados_v8": 75,
+    "testes_aprovados_v8": 75,
+    "novos_npcs": 0
+  },
+  "testes": [
+    {
+      "nome": "Contexto congelado trilha:c:corujas:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:corujas:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:toldas:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:toldas:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:no:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:no:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:gemas:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:gemas:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:raizes:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:raizes:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:velorio:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:velorio:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:sobrenomes:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:sobrenomes:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:limo:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:limo:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:corais:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:corais:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:mascaras:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:mascaras:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:forjas:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:forjas:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:panela:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:panela:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:porto:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:porto:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:pupilas:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:pupilas:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:rasuras:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:rasuras:2",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:favor:1",
+      "passou": true
+    },
+    {
+      "nome": "Contexto congelado trilha:c:favor:2",
+      "passou": true
+    },
+    {
+      "nome": "Abordagem documental",
+      "passou": true
+    },
+    {
+      "nome": "Abordagem testemunhal",
+      "passou": true
+    },
+    {
+      "nome": "Abordagem material",
+      "passou": true
+    },
+    {
+      "nome": "Abordagem politico",
+      "passou": true
+    },
+    {
+      "nome": "Situação consultada",
+      "passou": true
+    },
+    {
+      "nome": "Situação parcial",
+      "passou": true
+    },
+    {
+      "nome": "Situação sem_acesso",
+      "passou": true
+    },
+    {
+      "nome": "Situação recusa",
+      "passou": true
+    },
+    {
+      "nome": "Situação suspensa",
+      "passou": true
+    },
+    {
+      "nome": "Situação sem_achado",
+      "passou": true
+    },
+    {
+      "nome": "Classe observacao",
+      "passou": true
+    },
+    {
+      "nome": "Classe testemunho",
+      "passou": true
+    },
+    {
+      "nome": "Classe documento",
+      "passou": true
+    },
+    {
+      "nome": "Classe vestigio",
+      "passou": true
+    },
+    {
+      "nome": "Classe rumor",
+      "passou": true
+    },
+    {
+      "nome": "Avaliação fortalecida",
+      "passou": true
+    },
+    {
+      "nome": "Avaliação enfraquecida",
+      "passou": true
+    },
+    {
+      "nome": "Avaliação indeterminada",
+      "passou": true
+    },
+    {
+      "nome": "Encerramento resposta_sustentada",
+      "passou": true
+    },
+    {
+      "nome": "Encerramento resposta_parcial",
+      "passou": true
+    },
+    {
+      "nome": "Encerramento inconclusiva",
+      "passou": true
+    },
+    {
+      "nome": "Encerramento suspensa",
+      "passou": true
+    },
+    {
+      "nome": "Suspensão sem achado",
+      "passou": true
+    },
+    {
+      "nome": "Resposta sem achado recusada",
+      "passou": true
+    },
+    {
+      "nome": "Parcial exige lacunas",
+      "passou": true
+    },
+    {
+      "nome": "Avaliação sem achado",
+      "passou": true
+    },
+    {
+      "nome": "Contradição e questão explícitas",
+      "passou": true
+    },
+    {
+      "nome": "Referência futura recusada",
+      "passou": true
+    },
+    {
+      "nome": "Achado de outro roteiro recusado",
+      "passou": true
+    },
+    {
+      "nome": "Encerrar roteiro não encerra outro",
+      "passou": true
+    },
+    {
+      "nome": "Referências duplicadas ou ausentes",
+      "passou": true
+    },
+    {
+      "nome": "Abordagem não planejada",
+      "passou": true
+    },
+    {
+      "nome": "Texto e campos inválidos",
+      "passou": true
+    },
+    {
+      "nome": "Natureza explícita",
+      "passou": true
+    },
+    {
+      "nome": "Base congelada e imutável",
+      "passou": true
+    },
+    {
+      "nome": "Ordem e flags inválidos",
+      "passou": true
+    },
+    {
+      "nome": "Importação e formato relatório",
+      "passou": true
+    },
+    {
+      "nome": "Limite 256 eventos",
+      "passou": true
+    },
+    {
+      "nome": "Markdown preserva distinção",
+      "passou": true
+    },
+    {
+      "nome": "Sintaxe interface CIX",
+      "passou": true
+    },
+    {
+      "nome": "IDs estáticos CIX",
+      "passou": true
+    },
+    {
+      "nome": "Campo de referências dinâmico",
+      "passou": true
+    },
+    {
+      "nome": "Paridade motor HTML",
+      "passou": true
+    }
+  ]
+}
