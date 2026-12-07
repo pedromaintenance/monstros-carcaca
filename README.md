@@ -312,6 +312,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de lazer, alegria e convivência](docs/O_TEMPO_QUE_PERTENCE_AO_POVO_CICLO124.md) · [Dados estruturados](data/propostas/o-tempo-que-pertence-ao-povo-ciclo124.json). Retoma Círculo das Conchas Sonoras e Canto dos Cascos Sem Rei: **4 personagens, 2 brincadeiras LXXVII retomadas, 4 novas, 4 expressões artísticas, 2 encontros, 4 espaços e 4 cenas de convivência com 16 alternativas**. 13 verificações estruturais em V8. Sem novos assentamentos, personagens, calendário, motores ou fatos canônicos.
 
+## Ciclo CXXV — Os amores e as amizades que nos sustentam
+
+[Dossiê de vínculos afetivos e convivência](docs/OS_AMORES_E_AS_AMIZADES_QUE_NOS_SUSTENTAM_CICLO125.md) · [Dados estruturados](data/propostas/os-amores-e-as-amizades-que-nos-sustentam-ciclo125.json). Retoma Vila das Histórias Cruzadas e Biblioteca das Espumas Silenciosas: **8 personagens, 4 vínculos LXXVIII retomados, 2 novos vínculos candidatos, 6 práticas, 4 objetos e 4 cenas opcionais com 16 alternativas**. 14 verificações estruturais em V8. Sem relações, casamentos, descendências, novos personagens, motores ou fatos canônicos confirmados.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

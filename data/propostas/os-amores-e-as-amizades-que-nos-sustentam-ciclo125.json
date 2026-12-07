@@ -1,0 +1,707 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo125:os-amores-e-as-amizades-que-nos-sustentam",
+  "titulo": "Ciclo CXXV — Os amores e as amizades que nos sustentam",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "1408d6841a476e6a7f4e9d84d45f151802e02a89",
+  "fontes": [
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+    "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+    "data/propostas/o-tempo-que-pertence-ao-povo-ciclo124.json"
+  ],
+  "criterio": "Desenvolver vida afetiva de personagens anteriores em cenas opcionais, sem transformar amizade em recompensa, cortejo em vínculo confirmado ou cuidado em tutela. Quatro vínculos do LXXVIII retomados e dois candidatos novos.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "personagens_retomados": 8,
+    "personagens_novos": 0,
+    "vinculos_retomados": 4,
+    "vinculos_novos": 2,
+    "vinculos_candidatos": 6,
+    "praticas": 6,
+    "objetos": 4,
+    "cenas": 4,
+    "caminhos": 16,
+    "questoes_autoria": 8,
+    "principios": 6,
+    "novas_comunidades": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:lv:06",
+      "origem": null,
+      "nome": "Vila das Histórias Cruzadas",
+      "setor": "grama",
+      "continuidade": [
+        "comunidade:lxxvii:historias",
+        "comunidade:lxxviii:historias"
+      ],
+      "fontes": [
+        "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+        "data/propostas/o-tempo-que-nos-pertence-ciclo78.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Hobbits narradores, jovens aprendizes e famílias antigas",
+        "contradicao": "A memória oral protege costumes, mas pode também apagar as versões dos que partiram.",
+        "praticas_lazer": [
+          {
+            "ref": "lazer:lxxviii:historias:1",
+            "nome": "Causos de finais trocados",
+            "proposta": "Inventar narrativas divertidas e trocar seus finais entre participantes."
+          },
+          {
+            "ref": "lazer:lxxviii:historias:2",
+            "nome": "Coleção de pequenas alegrias",
+            "proposta": "Compartilhar descrições de coisas apreciadas, sem precisar comprá-las."
+          },
+          {
+            "ref": "lazer:lxxviii:historias:3",
+            "nome": "Encontro sem plateia",
+            "proposta": "Convidar um amigo para escutar ou conversar sem obrigação de entreter."
+          }
+        ]
+      },
+      "abertura": "Bela chega com um causo tão ruim que precisa contá-lo duas vezes para conseguir terminar sem rir. Mina começa a sugerir uma versão melhor, mas desiste ao perceber que Bela quer justamente conservar o final desajeitado. Perto delas, Pim segura um papel ainda sem título. Tolo não tem história alguma para contar hoje. Pim oferece companhia mesmo assim. O grupo pode passar toda a tarde sem produzir uma única narrativa digna de ser lembrada.",
+      "vida": "Na Vila das Histórias Cruzadas, a reputação de uma boa história pode atravessar gerações, mas a intimidade não precisa de plateia. Uma amizade pode nascer da atenção ao detalhe: lembrar o tipo de humor de alguém, aceitar uma narrativa sem corrigi-la, guardar um lugar para conversar. O cuidado não é automaticamente parentesco nem promessa de reciprocidade. As famílias antigas podem ter expectativas divergentes quanto à transmissão de histórias; aprendizes podem escolher interlocutores que não pertencem a sua família. A diferença entre geração, idade e função de tutoria permanece aberta.",
+      "cotidiano": "Em vez de definir uma instituição de amizade, imaginar pequenos hábitos entre pessoas que se escolhem: encontro depois das tarefas, troca de um título inventado, companhia silenciosa ou lembrança de uma piada. O valor de um presente não depende do prestígio de sua origem. Uma pessoa pode querer estar só, outra desejar ser ouvida, e ambas podem continuar amigas. A comunidade precisa de tempo livre e espaços disponíveis, não de uma obrigação adicional de entreter.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:historias:1",
+          "nome": "Mina Colher-de-Versos",
+          "identidade": "Hobbit candidata, narradora e tutora informal",
+          "adulto_explicito_na_fonte": false,
+          "idade": null,
+          "objetivo_original": "Criar histórias em que os jovens possam discordar.",
+          "contradicao_original": "Prefere conciliação mesmo quando há injustiça.",
+          "papel_neste_recorte": "Pode descobrir que escutar a piada de Bela sem corrigir seu desfecho é uma forma de companhia; sua preferência pela conciliação pode continuar problemática."
+        },
+        {
+          "ref": "pessoa:lxxvii:historias:2",
+          "nome": "Tolo Pés-de-Página",
+          "identidade": "Hobbit candidato, aprendiz de narrador",
+          "adulto_explicito_na_fonte": false,
+          "idade": null,
+          "objetivo_original": "Contar histórias próprias sem dever aprovação familiar.",
+          "contradicao_original": "Às vezes confunde invenção divertida com testemunho.",
+          "papel_neste_recorte": "Pode compartilhar uma invenção ou pedir que Pim não anote uma conversa; não se presume idade adulta, romance ou vínculo familiar."
+        },
+        {
+          "ref": "pessoa:lxxviii:historias:1",
+          "nome": "Bela Bolso-de-Causo",
+          "identidade": "Hobbit candidata adulta, apreciadora de finais absurdos",
+          "adulto_explicito_na_fonte": true,
+          "idade": null,
+          "objetivo_original": "Contar uma história sem pedir aprovação familiar.",
+          "contradicao_original": "Fica ressentida se alguém antecipa a piada.",
+          "papel_neste_recorte": "Pode oferecer uma narrativa deliberadamente desajeitada a Mina, ou aceitar que uma amizade também comporte opiniões diferentes."
+        },
+        {
+          "ref": "pessoa:lxxviii:historias:2",
+          "nome": "Pim Colher-de-Lua",
+          "identidade": "Hobbit candidato adulto, colecionador de pequenas histórias alegres",
+          "adulto_explicito_na_fonte": true,
+          "idade": null,
+          "objetivo_original": "Encontrar companhia para conversar sem plateia.",
+          "contradicao_original": "Coleciona tanto que esquece de ouvir até o fim.",
+          "papel_neste_recorte": "Pode convidar Tolo para companhia sem plateia, aprendendo a não transformar toda conversa em item de sua coleção."
+        }
+      ],
+      "vinculos": [
+        {
+          "id": "cxxv:historias:vinculo:1",
+          "referencia": "vinculo:lxxviii:historias:1",
+          "tipo": "amizade criativa",
+          "pessoas": [
+            "pessoa:lxxviii:historias:1",
+            "pessoa:lxxvii:historias:1"
+          ],
+          "proposta": "Amizade possível pela criação de ficções sem disputa familiar.",
+          "tensao_original": "Mina pode tentar conciliar versões que não precisam coincidir.",
+          "gesto": "Bela conta a versão de que mais gosta; Mina pode rir antes de propor uma correção.",
+          "alegria": "Uma piada que só funciona para as duas e pode perder a graça quando explicada.",
+          "desacordo": "Mina quer harmonizar desfechos; Bela prefere conservar o absurdo.",
+          "desdobramentos": [
+            "Trocar versões sem escolher a melhor.",
+            "Conversar sobre outra coisa.",
+            "Reconhecer afinidade ou deixar o encontro isolado."
+          ],
+          "estado": "proposta_nao_canonica",
+          "relacao_confirmada": false,
+          "reciprocidade_confirmada": false,
+          "consentimento_confirmado": false,
+          "romance_confirmado": false,
+          "parentesco_confirmado": false,
+          "casamento_confirmado": false,
+          "descendencia_confirmada": false
+        },
+        {
+          "id": "cxxv:historias:vinculo:2",
+          "referencia": "vinculo:lxxviii:historias:2",
+          "tipo": "companheirismo e troca de saberes",
+          "pessoas": [
+            "pessoa:lxxviii:historias:2",
+            "pessoa:lxxvii:historias:2"
+          ],
+          "proposta": "Possível amizade criativa com Tolo, sem estabelecer encontro ocorrido.",
+          "tensao_original": "Tolo pode acrescentar invenções sem distinguir a origem.",
+          "gesto": "Pim oferece ouvir Tolo sem guardar título ou final; Tolo pode aceitar ou preferir ficar sozinho.",
+          "alegria": "Passar tempo juntos sem necessidade de entreter ou ensinar.",
+          "desacordo": "Pim coleciona relatos; Tolo pode inventar detalhes sem distingui-los de testemunho.",
+          "desdobramentos": [
+            "Combinar o que pode ser guardado.",
+            "Inventar um causo explicitamente fictício.",
+            "Adiar a conversa sem romper qualquer vínculo."
+          ],
+          "estado": "proposta_nao_canonica",
+          "relacao_confirmada": false,
+          "reciprocidade_confirmada": false,
+          "consentimento_confirmado": false,
+          "romance_confirmado": false,
+          "parentesco_confirmado": false,
+          "casamento_confirmado": false,
+          "descendencia_confirmada": false
+        },
+        {
+          "id": "cxxv:historias:vinculo:3",
+          "referencia": null,
+          "tipo": "rede de cuidado escolhida, não tutela",
+          "pessoas": [
+            "pessoa:lxxvii:historias:1",
+            "pessoa:lxxvii:historias:2",
+            "pessoa:lxxviii:historias:1",
+            "pessoa:lxxviii:historias:2"
+          ],
+          "proposta": "Se as quatro pessoas quiserem, podem reconhecer-se como companhia de confiança para pequenos cuidados e presença cotidiana, sem definir família jurídica ou guarda.",
+          "tensao_original": null,
+          "gesto": "Perguntar quem deseja companhia ou ajuda em uma tarefa, conforme suas capacidades.",
+          "alegria": "Um grupo em que ninguém precisa conquistar atenção contando a melhor história.",
+          "desacordo": "Uma oferta de ajuda pode tornar-se expectativa de disponibilidade constante.",
+          "desdobramentos": [
+            "Definir ajudas específicas e revisáveis.",
+            "Conservar amizades separadas.",
+            "Recusar a proposta sem perder acesso a outros vínculos."
+          ],
+          "estado": "proposta_nao_canonica",
+          "relacao_confirmada": false,
+          "reciprocidade_confirmada": false,
+          "consentimento_confirmado": false,
+          "romance_confirmado": false,
+          "parentesco_confirmado": false,
+          "casamento_confirmado": false,
+          "descendencia_confirmada": false
+        }
+      ],
+      "praticas": [
+        {
+          "nome": "O título dado de presente",
+          "descricao": "Inventar um título de história para alguém, que pode guardá-lo, transformá-lo ou esquecê-lo.",
+          "material": "Voz, gesto ou suporte consentido; escrita não é necessária.",
+          "id": "cxxv:historias:pratica:1",
+          "estado": "proposta_nao_canonica",
+          "adotada": false
+        },
+        {
+          "nome": "O lugar sem plateia",
+          "descricao": "Convidar uma pessoa para passar um tempo junto, sem pedir causo, conselho ou trabalho.",
+          "material": "Tempo e espaço compatíveis, se disponíveis.",
+          "id": "cxxv:historias:pratica:2",
+          "estado": "proposta_nao_canonica",
+          "adotada": false
+        },
+        {
+          "nome": "A pergunta que volta amanhã",
+          "descricao": "Deixar uma conversa em aberto porque alguém precisa repousar; retomar apenas se ambas as pessoas quiserem.",
+          "material": "Nenhum prazo, encontro ou disponibilidade presumida.",
+          "id": "cxxv:historias:pratica:3",
+          "estado": "proposta_nao_canonica",
+          "adotada": false
+        }
+      ],
+      "objetos": [
+        {
+          "nome": "Cartão do Causo que Ainda Não Existe",
+          "aparencia": "Pequeno suporte dobrado, com espaço para um título e um final deixado em branco.",
+          "uso": "Presente opcional de imaginação; o destinatário pode inventar outro título ou nada escrever.",
+          "material": "Papel, tecido ou outro suporte inerte adequado, se disponível.",
+          "id": "cxxv:historias:objeto:1",
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "transferencia_confirmada": false,
+          "efeito_mecanico": null
+        },
+        {
+          "nome": "Fita da Piada Repetida",
+          "aparencia": "Tira curta com dois motivos distintos escolhidos pelos interessados.",
+          "uso": "Lembrança de uma brincadeira compartilhada, sem funcionar como brasão, aliança ou prova de vínculo.",
+          "material": "Tecido ou material alternativo consentido.",
+          "id": "cxxv:historias:objeto:2",
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "transferencia_confirmada": false,
+          "efeito_mecanico": null
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "A piada que precisava de silêncio",
+          "tom": "afetuoso",
+          "premissa": "Bela convida Mina a escutar uma história com final absurdo. Mina começa a corrigi-la por hábito. Bela pede que desta vez o final fique como está; ambas podem decidir como continuar.",
+          "opcoes": [
+            [
+              "Escutar até o fim",
+              "Pode favorecer companhia sem alterar a história."
+            ],
+            [
+              "Oferecer uma segunda versão",
+              "Se houver interesse, ambas podem apreciar finais diferentes."
+            ],
+            [
+              "Perguntar se a outra deseja opinião",
+              "Pode esclarecer a diferença entre escuta e revisão."
+            ],
+            [
+              "Mudar de atividade",
+              "O encontro pode terminar com carinho, indiferença ou desacordo leve."
+            ]
+          ],
+          "id": "cxxv:historias:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "titulo": "Um lugar para quem não tem causo",
+          "tom": "cotidiano",
+          "premissa": "Pim deseja companhia de Tolo, que não quer contar histórias. Mina e Bela podem aparecer se o mestre desejar. A ocasião não exige uma revelação pessoal.",
+          "opcoes": [
+            [
+              "Propor companhia silenciosa",
+              "Pode ser aceita ou recusada."
+            ],
+            [
+              "Oferecer outro passatempo",
+              "Pode surgir interesse diferente sem compromisso."
+            ],
+            [
+              "Perguntar se é melhor voltar depois",
+              "Pode permitir descanso sem interpretar recusa como ruptura."
+            ],
+            [
+              "Deixar o encontro terminar",
+              "Nenhum vínculo é imposto ou perdido automaticamente."
+            ]
+          ],
+          "id": "cxxv:historias:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "perguntas": [
+        "Quais formas de parentesco escolhido e convivência entre gerações o autor deseja reconhecer na vila?",
+        "Quais meios de registrar histórias e presentes estão disponíveis?",
+        "Como distinguir amizade, tutoria e cuidado sem fixar idades ou parentesco?",
+        "Que recursos e divisão do trabalho permitem encontros informais?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "contato_externo_confirmado": false
+    },
+    {
+      "ref": "povoamento:liv:14",
+      "origem": "comunidade:xlvii:submersa:08",
+      "nome": "Biblioteca das Espumas Silenciosas",
+      "setor": "azuis",
+      "continuidade": [
+        "comunidade:lxxvii:espumas",
+        "comunidade:lxxviii:espumas"
+      ],
+      "fontes": [
+        "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+        "data/propostas/o-tempo-que-nos-pertence-ciclo78.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Sereias cantoras, Tritões visitantes e seres marinhos menores",
+        "contradicao": "Um comandante quer censurar uma canção que relata erro militar antigo.",
+        "praticas_lazer": [
+          {
+            "ref": "lazer:lxxviii:espumas:1",
+            "nome": "Canções de mundos impossíveis",
+            "proposta": "Criar ficções e melodias ou outros meios consentidos sem genealogia real."
+          },
+          {
+            "ref": "lazer:lxxviii:espumas:2",
+            "nome": "Histórias em dupla",
+            "proposta": "Alternar contribuições voluntárias numa narrativa inventada."
+          },
+          {
+            "ref": "lazer:lxxviii:espumas:3",
+            "nome": "Pausa sem canto",
+            "proposta": "Compartilhar repouso ou companhia sem obrigação de produzir som."
+          }
+        ]
+      },
+      "abertura": "Lysa oferece a Oren o começo de uma fábula sobre duas estrelas que discutiam qual delas brilhava debaixo d'água. Oren imagina um desfecho; depois pergunta se ela gostaria de continuar a conversa em outra ocasião, sem transformar a proposta numa apresentação. Maelis pode ouvir outra versão mais tarde. Iren guarda uma ideia para si. A canção não precisa dizer de onde vieram, quem são seus parentes ou a quem prometeram lealdade. Talvez seja só uma boa desculpa para conhecer alguém.",
+      "vida": "Na Biblioteca das Espumas Silenciosas, onde genealogias cantadas são propostas de memória, afeto pode ter outra forma: uma composição que não nomeia ancestral algum, uma pausa compartilhada, a atenção a um motivo escolhido por outra pessoa. As guardiãs não determinam automaticamente que companhias sejam aceitáveis. Sereias e tritões possuem diferenças corporais e culturais ainda não definidas; não se presume compatibilidade biológica, comunicação universal ou união reconhecida. Uma relação artística não demonstra atração. A hipótese de cortejo entre dois adultos já identificados como tais permite explorar interesse recíproco ou não, sem estabelecer romance.",
+      "cotidiano": "Oferecer uma segunda voz pode significar companhia artística, gentileza ou interesse amoroso, conforme o que os participantes realmente expressarem. Um convite pode ser explícito sem exigir declaração pública; a resposta pode ser amizade, curiosidade, recusa ou pedido de tempo. Oren pode aprender a distinguir parceria criativa e afeto. Lysa pode desejar continuar uma obra sem desejar namoro. O tempo de convivência exige condições de água, repouso, sustento e percepção ainda não estabelecidas.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:espumas:1",
+          "nome": "Maelis Espuma-de-Versão",
+          "identidade": "Sereia candidata, tutora de genealogias cantadas",
+          "adulto_explicito_na_fonte": false,
+          "idade": null,
+          "objetivo_original": "Preservar divergências sem romper laços familiares.",
+          "contradicao_original": "Adia correções mesmo quando há erro reconhecido.",
+          "papel_neste_recorte": "Pode compartilhar conhecimento com Lysa sem transformar uma fábula em genealogia, e aprender a escutar uma versão que a compositora não quer preservar."
+        },
+        {
+          "ref": "pessoa:lxxvii:espumas:2",
+          "nome": "Iren Canto-Interrompido",
+          "identidade": "Tritão candidato, aprendiz de relatos",
+          "adulto_explicito_na_fonte": false,
+          "idade": null,
+          "objetivo_original": "Compor uma canção que não seja propaganda.",
+          "contradicao_original": "Confunde anonimato com permissão para divulgar.",
+          "papel_neste_recorte": "Pode compor com Oren e perguntar antes de divulgar a criação; idade não definida e nenhuma hipótese romântica envolvendo Iren."
+        },
+        {
+          "ref": "pessoa:lxxviii:espumas:1",
+          "nome": "Lysa Espuma-de-Fábula",
+          "identidade": "Sereia candidata adulta, compositora amadora de ficções",
+          "adulto_explicito_na_fonte": true,
+          "idade": null,
+          "objetivo_original": "Fazer uma obra que não seja registro de parentesco.",
+          "contradicao_original": "Fica insegura diante de versões alternativas.",
+          "papel_neste_recorte": "Pode oferecer amizade, colaboração ou interesse pessoal a Oren, sem tornar a criação uma promessa; suas escolhas continuam abertas."
+        },
+        {
+          "ref": "pessoa:lxxviii:espumas:2",
+          "nome": "Oren Maré-sem-Título",
+          "identidade": "Tritão candidato adulto, apreciador de narrativas em dupla",
+          "adulto_explicito_na_fonte": true,
+          "idade": null,
+          "objetivo_original": "Ter companhia para criar sem encomenda.",
+          "contradicao_original": "Confunde parceria artística com afinidade afetiva automática.",
+          "papel_neste_recorte": "Pode convidar Lysa a uma conversa pessoal e ouvir a resposta sem confundi-la com parceria artística; seu desejo de companhia não prova reciprocidade."
+        }
+      ],
+      "vinculos": [
+        {
+          "id": "cxxv:espumas:vinculo:1",
+          "referencia": "vinculo:lxxviii:espumas:1",
+          "tipo": "amizade entre gerações ou experiências distintas, a definir",
+          "pessoas": [
+            "pessoa:lxxviii:espumas:1",
+            "pessoa:lxxvii:espumas:1"
+          ],
+          "proposta": "Amizade candidata entre amantes de versões narrativas.",
+          "tensao_original": "Maelis pode querer preservar todas as variantes.",
+          "gesto": "Lysa oferece uma fábula a Maelis e decide se quer que ela seja guardada.",
+          "alegria": "Descobrir que uma narradora experiente também pode gostar de uma história inútil e engraçada.",
+          "desacordo": "Maelis deseja preservar todas as variantes; Lysa pode querer que uma versão desapareça.",
+          "desdobramentos": [
+            "Conservar apenas a versão autorizada.",
+            "Compartilhar a história uma única vez.",
+            "Propor outra atividade sem obrigação de ensinar."
+          ],
+          "estado": "proposta_nao_canonica",
+          "relacao_confirmada": false,
+          "reciprocidade_confirmada": false,
+          "consentimento_confirmado": false,
+          "romance_confirmado": false,
+          "parentesco_confirmado": false,
+          "casamento_confirmado": false,
+          "descendencia_confirmada": false
+        },
+        {
+          "id": "cxxv:espumas:vinculo:2",
+          "referencia": "vinculo:lxxviii:espumas:2",
+          "tipo": "afinidade artística possível",
+          "pessoas": [
+            "pessoa:lxxviii:espumas:2",
+            "pessoa:lxxvii:espumas:2"
+          ],
+          "proposta": "Afinidade artística possível; nenhum romance ou reciprocidade presumidos.",
+          "tensao_original": "Iren pode querer divulgar a obra antes de consultar Oren.",
+          "gesto": "Oren e Iren experimentam um final sem exigir divulgação.",
+          "alegria": "Uma obra em que cada contribuição modifica a anterior de maneira agradável.",
+          "desacordo": "Iren pode querer compartilhar a versão antes de consultar Oren.",
+          "desdobramentos": [
+            "Deixar a composição privada.",
+            "Negociar autoria e divulgação.",
+            "Criar versões independentes ou descansar."
+          ],
+          "estado": "proposta_nao_canonica",
+          "relacao_confirmada": false,
+          "reciprocidade_confirmada": false,
+          "consentimento_confirmado": false,
+          "romance_confirmado": false,
+          "parentesco_confirmado": false,
+          "casamento_confirmado": false,
+          "descendencia_confirmada": false
+        },
+        {
+          "id": "cxxv:espumas:vinculo:3",
+          "referencia": null,
+          "tipo": "cortejo adulto interespecífico opcional",
+          "pessoas": [
+            "pessoa:lxxviii:espumas:1",
+            "pessoa:lxxviii:espumas:2"
+          ],
+          "proposta": "Lysa, sereia adulta candidata, e Oren, tritão adulto candidato, podem explorar um convite pessoal, sem vínculo romântico, reciprocidade, casamento ou descendência presumidos.",
+          "tensao_original": null,
+          "gesto": "Uma pessoa pode perguntar se a outra deseja um encontro pessoal que não seja sessão de composição; a outra escolhe livremente como responder.",
+          "alegria": "Descobrir uma preferência inesperada, rir de um final, ou apreciar companhia sem saber se haverá outro encontro.",
+          "desacordo": "Uma pessoa pode desejar romance enquanto a outra deseja apenas amizade ou criação; nenhuma resposta é dívida.",
+          "desdobramentos": [
+            "Se ambos expressarem interesse, explorar outro encontro sem fixar compromisso.",
+            "Se apenas amizade for desejada, respeitar o limite e decidir se desejam companhia.",
+            "Se não houver vontade ou condições, encerrar o convite sem insistência."
+          ],
+          "estado": "proposta_nao_canonica",
+          "relacao_confirmada": false,
+          "reciprocidade_confirmada": false,
+          "consentimento_confirmado": false,
+          "romance_confirmado": false,
+          "parentesco_confirmado": false,
+          "casamento_confirmado": false,
+          "descendencia_confirmada": false
+        }
+      ],
+      "praticas": [
+        {
+          "nome": "Um verso só para nós",
+          "descricao": "Oferecer uma composição a alguém sem exigir publicação, resposta artística ou declaração afetiva.",
+          "material": "Canal de expressão escolhido e condições de percepção; nenhum alcance acústico estabelecido.",
+          "id": "cxxv:espumas:pratica:1",
+          "estado": "proposta_nao_canonica",
+          "adotada": false
+        },
+        {
+          "nome": "A segunda voz opcional",
+          "descricao": "Convidar alguém a colaborar numa criação, distinguindo claramente parceria de convite pessoal.",
+          "material": "Tempo, meio acessível e autoria consentida.",
+          "id": "cxxv:espumas:pratica:2",
+          "estado": "proposta_nao_canonica",
+          "adotada": false
+        },
+        {
+          "nome": "A pausa que faz companhia",
+          "descricao": "Compartilhar repouso quando ambos quiserem, sem obrigação de cantar, tocar ou explicar sentimentos.",
+          "material": "Condições de ambiente e necessidades individuais em aberto.",
+          "id": "cxxv:espumas:pratica:3",
+          "estado": "proposta_nao_canonica",
+          "adotada": false
+        }
+      ],
+      "objetos": [
+        {
+          "nome": "Marca dos Dois Finais",
+          "aparencia": "Pequeno suporte inerte com duas formas que não precisam encaixar.",
+          "uso": "Lembrança candidata de uma composição compartilhada; não é símbolo obrigatório de namoro.",
+          "material": "Pedra, suporte inerte ou representação alternativa, se autorizados e adequados.",
+          "id": "cxxv:espumas:objeto:1",
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "transferencia_confirmada": false,
+          "efeito_mecanico": null
+        },
+        {
+          "nome": "Pequeno Suporte do Verso Reservado",
+          "aparencia": "Superfície com áreas separadas para criação pública e criação privada, sem sistema de inscrição fixado.",
+          "uso": "Guardar uma expressão com autorização de quem a criou; não garante sigilo nem constitui prova de compromisso.",
+          "material": "Suporte tátil ou visual adequado ao meio, em aberto.",
+          "id": "cxxv:espumas:objeto:2",
+          "estado": "proposta_nao_canonica",
+          "existencia_confirmada": false,
+          "posse_confirmada": false,
+          "transferencia_confirmada": false,
+          "efeito_mecanico": null
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "O convite depois da canção",
+          "tom": "cortejo opcional",
+          "premissa": "Lysa e Oren, ambos adultos nas propostas LXXVIII, podem experimentar uma composição breve. Uma das pessoas pergunta se a outra deseja um encontro pessoal. O mestre pode deixar indefinido quem convida, ou dispensar qualquer interesse amoroso.",
+          "opcoes": [
+            [
+              "Expressar interesse pessoal claro",
+              "Somente uma resposta afirmativa livre permite explorar outro encontro."
+            ],
+            [
+              "Propor amizade ou colaboração",
+              "A pessoa que convidou pode aceitar o limite ou preferir distância."
+            ],
+            [
+              "Pedir tempo ou não responder agora",
+              "Não é promessa, consentimento ou rejeição definitiva."
+            ],
+            [
+              "Recusar a proposta",
+              "Respeitar a escolha; nenhuma retaliação ou dívida afetiva."
+            ]
+          ],
+          "id": "cxxv:espumas:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "titulo": "A fábula que não precisa sobreviver",
+          "tom": "amizade e criação",
+          "premissa": "Lysa imagina um final que Maelis aprecia. Maelis pergunta se pode conservar a história. Lysa talvez queira que ela exista apenas naquele encontro.",
+          "opcoes": [
+            [
+              "Compartilhar sem registro",
+              "Pode permitir prazer da escuta sem arquivo."
+            ],
+            [
+              "Guardar apenas um trecho autorizado",
+              "A condição pode ser revista por quem compartilhou."
+            ],
+            [
+              "Inventar outra versão",
+              "Pode oferecer uma criação distinta sem copiar a primeira."
+            ],
+            [
+              "Deixar a história terminar",
+              "Nenhuma amizade, tradição ou memória é automaticamente perdida."
+            ]
+          ],
+          "id": "cxxv:espumas:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "perguntas": [
+        "Quais modalidades de percepção e expressão podem sustentar conversas íntimas entre os povos?",
+        "Quais práticas de convite pessoal e amizade são escolhidas pelo autor, sem tornar uma convenção universal?",
+        "Como separar experiência, geração e idade quando longevidade e desenvolvimento permanecem indefinidos?",
+        "Que condições de água, abrigo, privacidade e tempo permitem encontros?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "contato_externo_confirmado": false
+    }
+  ],
+  "principios": [
+    {
+      "nome": "Amizade não é recompensa",
+      "descricao": "Um personagem não precisa conceder missão, informação ou vantagem para ser boa companhia."
+    },
+    {
+      "nome": "Afeto tem linguagem particular",
+      "descricao": "Perguntar o significado de um gesto em vez de presumir cortejo, parentesco ou compromisso."
+    },
+    {
+      "nome": "Reciprocidade não é dívida",
+      "descricao": "Um presente ou criação compartilhada não exige retribuição afetiva."
+    },
+    {
+      "nome": "Experiência não define idade",
+      "descricao": "Tutoria e aprendizagem não permitem inferir idade ou aptidão para romance."
+    },
+    {
+      "nome": "Tempo e privacidade importam",
+      "descricao": "A convivência depende de descanso, sustento e possibilidade real de escolha."
+    },
+    {
+      "nome": "Vínculos podem mudar",
+      "descricao": "Amizade, romance, colaboração e distância podem seguir caminhos distintos sem roteiro obrigatório."
+    }
+  ],
+  "comparacao": {
+    "tipo": "analitica_sem_contato_confirmado",
+    "texto": "Na Vila, o afeto pode expressar-se em companhia sem plateia, humor e memória escolhida. Na Biblioteca, em criação conjunta, repouso e atenção a meios de expressão. Nenhuma tradição, relação ou contato entre comunidades é estabelecido; diferenças internas permanecem possíveis."
+  },
+  "guardas": [
+    "Não fixar idades desconhecidas, longevidade, anatomia, reprodução, compatibilidade biológica ou descendência.",
+    "Cortejo opcional restrito aos dois adultos explicitamente identificados no LXXVIII; os demais vínculos não são romances.",
+    "Não inferir afeto pela espécie, colaboração, presente, silêncio, dependência, parentesco ou posição de tutoria.",
+    "Nenhum vínculo, relação sexual, casamento, guarda, parentesco jurídico, contrato ou direito de posse confirmado.",
+    "Não estabelecer meios de comunicação, recursos, habitação, privacidade, segurança, localização, calendário ou rotas como fatos.",
+    "Objetos candidatos não têm exemplar, preço, posse, transferência ou efeito mecânico confirmados.",
+    "Sem playtest, auditoria exaustiva de todos os ciclos ou aprovação autoral; as cenas não são acontecimentos de campanha."
+  ],
+  "testes": [
+    {
+      "nome": "Continuidade LV/LIV, LXXVII e LXXVIII",
+      "passou": true
+    },
+    {
+      "nome": "Fontes não aprovadas",
+      "passou": true
+    },
+    {
+      "nome": "Não repetir CXXIV",
+      "passou": true
+    },
+    {
+      "nome": "Oito pessoas retomadas com IDs e nomes",
+      "passou": true
+    },
+    {
+      "nome": "Oito IDs de pessoa distintos",
+      "passou": true
+    },
+    {
+      "nome": "Quatro vínculos anteriores conservam participantes e proposta",
+      "passou": true
+    },
+    {
+      "nome": "Seis vínculos candidatos, dois novos",
+      "passou": true
+    },
+    {
+      "nome": "Único cortejo envolve somente adultos explícitos da fonte",
+      "passou": true
+    },
+    {
+      "nome": "Nenhum vínculo, consentimento ou parentesco homologado",
+      "passou": true
+    },
+    {
+      "nome": "Seis práticas e quatro objetos novos candidatos",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas não ocorridas, dezesseis opções",
+      "passou": true
+    },
+    {
+      "nome": "20 IDs locais distintos",
+      "passou": true
+    },
+    {
+      "nome": "Sem localização, população, rota ou contato confirmado",
+      "passou": true
+    },
+    {
+      "nome": "Oito perguntas e seis princípios",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXVI — As histórias que contamos aos pequenos: aprofundar contos populares, personagens inventados, cantigas e ficção dentro da ficção em duas comunidades anteriores, preferencialmente de regiões menos retomadas recentemente. Recuperar fontes e narradores, escrever contos completos curtos e variantes locais, sem transformar lenda em fato cosmológico, criar novos motores ou fixar idades e parentescos."
+}
