@@ -296,6 +296,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de urbanismo aquático](docs/AS_AGUAS_QUE_HABITAMOS_CICLO120.md) · [Dados estruturados](data/propostas/as-aguas-que-habitamos-ciclo120.json). Retoma Berçário das Pinças de Ônix e Vila das Tintas de Polvo: **8 espaços, 8 instituições e 8 personagens reutilizados de LX, 4 novos espaços candidatos, 16 relações funcionais, 4 cenas e 16 alternativas**. 17 verificações estruturais em V8. Sem novas comunidades, espécies, motores, rotas ou canonização.
 
+## Ciclo CXXI — O que permanece quando a casa desaparece
+
+[Dossiê de refúgio, memória e reconstrução](docs/O_QUE_PERMANECE_QUANDO_A_CASA_DESAPARECE_CICLO121.md) · [Dados estruturados](data/propostas/o-que-permanece-quando-a-casa-desaparece-ciclo121.json). Retoma A Ponte que Não É Ponte e Pátio das Janelas de Bastet: **5 personagens, 4 espaços e 6 práticas reaproveitados; 4 espaços, 2 práticas e 6 objetos candidatos novos; 4 cenas e 16 alternativas**. 14 verificações estruturais em V8. Sem novas localidades, personagens, motores, migrações históricas ou canonização.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

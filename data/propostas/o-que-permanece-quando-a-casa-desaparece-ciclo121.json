@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo121:o-que-permanece-quando-a-casa-desaparece",
+  "titulo": "Ciclo CXXI — O que permanece quando a casa desaparece",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "f87cf229a2e62b36b13a21adaa555c94cbe8942c",
+  "fontes": [
+    "data/propostas/povoamento-regional-lote02-ciclo45.json",
+    "data/propostas/filhos-do-exilio-memoria-pertencimento-ciclo66.json",
+    "data/propostas/memoria-dos-mortos-ritos-heranca-ciclo69.json",
+    "data/propostas/as-aguas-que-habitamos-ciclo120.json"
+  ],
+  "criterio": "Recomposição material, cultural e política de comunidades preexistentes entre propostas. Perda de abrigo e chegada de hóspedes são premissas de cena opcionais, não migrações históricas.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "novas_comunidades": 0,
+    "personagens_retomados": 5,
+    "personagens_novos": 0,
+    "espacos_retomados": 4,
+    "espacos_novos": 4,
+    "praticas_retomadas": 6,
+    "praticas_novas": 2,
+    "objetos_candidatos": 6,
+    "etapas_materiais": 12,
+    "cenas": 4,
+    "caminhos": 16,
+    "questoes_autoria": 10,
+    "momentos_recomposicao": 4,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:xlv:28",
+      "continuidade": "comunidade:lxvi:ponte",
+      "nome": "A Ponte que Não É Ponte",
+      "setor": "eldroth",
+      "fontes": [
+        "data/propostas/povoamento-regional-lote02-ciclo45.json",
+        "data/propostas/filhos-do-exilio-memoria-pertencimento-ciclo66.json"
+      ],
+      "abertura": "Uma jovem estende um pano entre dois apoios. Sobre ele, dispõe uma tigela lascada, três pedaços de cordame e um pequeno desenho. Não está montando um altar. Está tentando lembrar a casa de alguém. Neran observa a disposição e sugere outra coisa: que o pano seja usado para ensinar a próxima criança a reparar uma cobertura. Sídhel pergunta se a dona da tigela teria concordado. A discussão começa sem que ninguém precise dizer onde ficava a casa.",
+      "forma_de_habitar": "As casas suspensas são a proposta original, mas a Ponte é um nome alegórico, não uma passagem mapeada. A hipótese de um abrigo temporariamente indisponível permite pensar a recomposição da comunidade por unidades de convivência: lugar de repouso, guarda consentida de pertences, preparação de alimento e oficina de reparo. Podem ser reorganizadas em outro espaço autorizado, sem presumir que exista um segundo assentamento. O primeiro objetivo não é reconstruir a antiga aparência, mas restabelecer as funções de cuidado, descanso e participação.",
+      "memoria": "As histórias de origem permanecem em relatos de autoria reconhecida, nós de memória e objetos autorizados. Luma pode lembrar algo que Neran desconhece; não há versão obrigatória da partida. Uma família pode optar por manter seu nome reservado sem perder pertencimento. O passado não se torna uma lista de pessoas ou esconderijos. A transmissão de ofícios constitui uma memória prática, tão importante quanto a lembrança de uma casa.",
+      "politica": "A assembleia noturna proposta em XLV conserva a recusa de juramentos de guerra como condição de acolhimento. A Roda do Recomeço é uma prática candidata, não um governo novo: reunir pessoas que precisam de abrigo, reparadores e cuidadores para decidir prioridades de reconstrução. Quem oferece material não adquire autoridade sobre o destino de quem o utiliza. Moradores que desejam retorno podem organizar sua memória, enquanto quem deseja permanecer pode participar da vida coletiva sem prestar juramento.",
+      "espacos": [
+        {
+          "nome": "Varanda dos Nomes Omitidos",
+          "referencia": {
+            "dossie": "comunidade:lxvi:ponte",
+            "indice": 0
+          },
+          "uso": "Conservar relatos de origem com nomes opcionais e dúvidas explícitas.",
+          "id": "cxxi:ponte:espaco:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Oficina do Cordame Devolvido",
+          "referencia": {
+            "dossie": "comunidade:lxvi:ponte",
+            "indice": 1
+          },
+          "uso": "Aprendizagem e reparo com materiais identificados; nenhuma peça estrutural presumida apta.",
+          "id": "cxxi:ponte:espaco:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A Esteira do Primeiro Repouso",
+          "referencia": null,
+          "uso": "Interface candidata para descanso e escuta de necessidades antes de atribuir qualquer tarefa.",
+          "id": "cxxi:ponte:espaco:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O Cesto das Casas Portáteis",
+          "referencia": null,
+          "uso": "Custódia negociada de objetos pessoais e ferramentas; não confundir memória com propriedade coletiva.",
+          "id": "cxxi:ponte:espaco:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "pessoas": [
+        {
+          "ref": "pessoa:lxvi:ponte:01",
+          "nome": "Sídhel Cordame-Oco",
+          "perfil": "Elfa adulta candidata, cuidadora e reparadora",
+          "interesse": "Guardar lembranças sem gerar listas de perseguidos.",
+          "contradicao": "Uma história incompleta também pode impedir reencontros.",
+          "papel": "Negociar tempo de reparo e proteção das histórias."
+        },
+        {
+          "ref": "pessoa:lxvi:ponte:02",
+          "nome": "Luma Nó-Devolvido",
+          "perfil": "Aprendiz humana exilada candidata, idade aberta",
+          "interesse": "Mencionar um parente sem revelar seu abrigo.",
+          "contradicao": "Sua lembrança contradiz uma narrativa prestigiada.",
+          "papel": "Distinguir memória própria de relato familiar sem exigir identificação."
+        },
+        {
+          "ref": "pessoa:lxvi:ponte:03",
+          "nome": "Neran Folha-Mesma",
+          "perfil": "Jovem elfo da floresta candidato",
+          "interesse": "Aprender manutenção e viver no abrigo atual.",
+          "contradicao": "Parentes consideram que não prometer retorno equivale a rendição.",
+          "papel": "Representar o direito de construir uma vida presente e aprender ofícios."
+        }
+      ],
+      "praticas": [
+        {
+          "nome": "Nó de memória consentido",
+          "referencia": {
+            "dossie": "comunidade:lxvi:ponte",
+            "indice": 0
+          },
+          "desdobramento": "O nó pode acompanhar uma ferramenta cedida para novo abrigo; não é prova de procedência nem chave de localização.",
+          "id": "cxxi:ponte:pratica:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "História de duas testemunhas",
+          "referencia": {
+            "dossie": "comunidade:lxvi:ponte",
+            "indice": 1
+          },
+          "desdobramento": "Conservar versões divergentes da perda sem declarar culpa ou inventar deslocamentos.",
+          "id": "cxxi:ponte:pratica:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Ofício sem juramento",
+          "referencia": {
+            "dossie": "comunidade:lxvi:ponte",
+            "indice": 2
+          },
+          "desdobramento": "Ensinar reconstrução a quem deseja aprender sem condicionar hospedagem ao serviço.",
+          "id": "cxxi:ponte:pratica:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A casa que se aprende de novo",
+          "referencia": null,
+          "desdobramento": "Uma pessoa pode ensinar a função de um objeto antigo sem exigir que a nova habitação copie seu desenho.",
+          "id": "cxxi:ponte:pratica:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "objetos": [
+        {
+          "nome": "Nó sem nome obrigatório",
+          "tipo": "marca consentida",
+          "uso": "Reconhecer a contribuição de alguém em um objeto ou trabalho.",
+          "limite": "Não identificar endereço, autoria de um evento ou rota.",
+          "id": "cxxi:ponte:objeto:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Tigela de lembrança",
+          "tipo": "objeto pessoal candidato",
+          "uso": "Contar a história de uma casa quando seu detentor quiser.",
+          "limite": "Não comprova morte, perda ou propriedade de terceiros.",
+          "id": "cxxi:ponte:objeto:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Pano de funções",
+          "tipo": "representação portátil candidata",
+          "uso": "Desenhar repouso, cuidado, oficina e preparo de alimento como necessidades.",
+          "limite": "Não é planta de abrigo, especificação ou mapa.",
+          "id": "cxxi:ponte:objeto:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cadeia": [
+        "Ouvir quem necessita de descanso, alimentação ou cuidados, sem exigir itinerários.",
+        "Distinguir pertences pessoais, ferramentas cedidas e materiais de origem desconhecida.",
+        "Verificar disponibilidade e condição de abrigo, fibras, água, alimento e ferramentas.",
+        "Negociar divisão de trabalho, revezamento de cuidado e participação de aprendizes voluntários.",
+        "Reconstituir funções comunitárias no espaço disponível, se autorizado e compatível.",
+        "Rever necessidades e custódia; permitir que pessoas retirem relatos ou escolham outro pertencimento."
+      ],
+      "cenas": [
+        {
+          "titulo": "A casa que voltou no pano",
+          "situacao": "Luma traz uma lembrança da antiga casa, mas sua descrição difere do relato de Sídhel. Neran propõe aproveitar o desenho para imaginar um novo espaço de aprendizagem. Uma pessoa afetada teme que os detalhes identifiquem alguém. A perda da casa é premissa opcional de mesa, não fato histórico.",
+          "questao": "É possível preservar o passado sem tornar sua reprodução uma obrigação?",
+          "caminhos": [
+            [
+              "Ouvir as duas versões",
+              "Preserva autoria e divergência; não comprova qual casa existiu."
+            ],
+            [
+              "Transformar o desenho em memória sem endereço",
+              "Se autores consentirem, conserva funções e afetos sem detalhes sensíveis."
+            ],
+            [
+              "Reservar a representação original",
+              "Pode proteger pessoas, mas limitar reencontros; decidir com afetados."
+            ],
+            [
+              "Construir outra forma de habitar",
+              "Se recursos e autorização existirem, atender necessidades atuais sem impor retorno."
+            ]
+          ],
+          "id": "cxxi:ponte:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        },
+        {
+          "titulo": "O abrigo que cobra um juramento",
+          "situacao": "Uma oferta hipotética de material ou acolhimento é condicionada à promessa de combater ou servir como mensageiro. Sídhel precisa de insumos; Neran quer trabalhar sem juramento; Luma teme expor parentes. A identidade e autoridade do proponente não estão definidas.",
+          "questao": "Como negociar sobrevivência sem transformar necessidade em recrutamento?",
+          "caminhos": [
+            [
+              "Separar oferta material de compromisso militar",
+              "Pode permitir renegociação; não garante a entrega."
+            ],
+            [
+              "Consultar moradores e possíveis alternativas",
+              "Pode revelar capacidades ou escassez sem criar suprimentos."
+            ],
+            [
+              "Propor reciprocidade voluntária e delimitada",
+              "Somente se partes concordarem; não impor dívida futura."
+            ],
+            [
+              "Recusar ou adiar",
+              "A necessidade persiste; nenhuma represália é automática."
+            ]
+          ],
+          "id": "cxxi:ponte:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        }
+      ],
+      "perguntas": [
+        "Que condições materiais permitem habitações suspensas e possíveis abrigos temporários?",
+        "Quais perdas e deslocamentos são efetivamente conhecidos e quais não devem ser inventados?",
+        "Como a assembleia reconhece novos membros e protege a autonomia de quem não deseja retornar?",
+        "Que limites de publicidade e custódia são possíveis para objetos e relatos?",
+        "Qual relação efetiva há entre a comunidade, Lady Sylara e a resistência?"
+      ],
+      "base_anterior": {
+        "habitantes": "Elfos da floresta, humanos exilados e pequenos feéricos não alinhados",
+        "governo": "Assembleia noturna que proíbe exigir juramentos de guerra dos refugiados",
+        "sustento": "Conserto de cordame e coleta do bosque; não há trânsito regional comprovado",
+        "habitar": "Casas suspensas sem conexão a uma ponte cartografada; nome local é alegórico",
+        "conflito": "Sylara pode infiltrar um pedido de asilo para identificar protetores clandestinos"
+      },
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "deslocamento_historico_confirmado": false
+    },
+    {
+      "ref": "povoamento:xlv:18",
+      "continuidade": "comunidade:lxix:bastet",
+      "nome": "Pátio das Janelas de Bastet",
+      "setor": "rio",
+      "fontes": [
+        "data/propostas/povoamento-regional-lote02-ciclo45.json",
+        "data/propostas/memoria-dos-mortos-ritos-heranca-ciclo69.json"
+      ],
+      "abertura": "À entrada de um pátio, Saren ajusta uma janela que não fecha direito. Nefara põe uma tigela ao lado de outra, sem escrever nome algum. Uma visitante pergunta quanto tempo pode ficar. Atrás dela, alguém quer saber se a família já pertence à casa. Nefara responde que uma noite de repouso e uma vida inteira de parentesco são coisas diferentes. A tigela fica sobre a mesa enquanto a discussão continua.",
+      "forma_de_habitar": "Casas em torno de pátios de portas abertas são a proposta XLV. O acolhimento temporário pode distribuir funções entre espaços de repouso, convivência, reparo e negociação, sem afirmar número de casas, vagas, água ou comida. A porta aberta expressa convite quando há consentimento, não direito de entrar em todo quarto. Uma pessoa que permanece pode desejar participar da comunidade de maneira duradoura sem precisar substituir seu nome, religião ou parentesco.",
+      "memoria": "O Círculo das Janelas Consentidas permite distinguir memória privada, homenagem pública e testemunho sobre alguém ausente. Uma janela não é cadastro. Um lugar reservado à mesa não comprova morte, retorno ou direito hereditário. Nefara pode ajudar a preservar histórias sem exigir identificação completa; Saren pode registrar o que testemunhou sem declarar o que desconhece. A fé doméstica em Bastet pertence à proposta anterior e não se impõe como condição de abrigo.",
+      "politica": "Círculos de parentesco e guardiãs domésticas são a base anterior, sem sacerdócio unificado. O Círculo das Janelas Consentidas pode discutir exposição pública e ouvir os hóspedes; isso não o torna autoridade sobre todos os recursos familiares. O acolhimento temporário e a participação duradoura devem ser discutidos separadamente. Uma família anfitriã pode ter limites de recursos sem que isso legitime discriminação por origem, culto ou parentesco. A pressão colonial por listas de hóspedes permanece conflito candidato; não se confirma fiscalização local efetiva.",
+      "espacos": [
+        {
+          "nome": "Pátio da Janela Aberta",
+          "referencia": {
+            "dossie": "comunidade:lxix:bastet",
+            "id": "espaco:lxix:bastet:1"
+          },
+          "uso": "Encontro de memória e acolhimento sem lista nominal obrigatória.",
+          "id": "cxxi:janelas:espaco:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Mesa dos Lugares Reservados",
+          "referencia": {
+            "dossie": "comunidade:lxix:bastet",
+            "id": "espaco:lxix:bastet:2"
+          },
+          "uso": "Guardar espaço simbólico para ausentes sem determinar morte ou sucessão.",
+          "id": "cxxi:janelas:espaco:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A Alcova do Hóspede de Hoje",
+          "referencia": null,
+          "uso": "Possível repouso de curta duração sem obrigação de culto ou relato de origem; capacidade em aberto.",
+          "id": "cxxi:janelas:espaco:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A Bancada das Janelas Reparadas",
+          "referencia": null,
+          "uso": "Conservar interfaces de luz, privacidade e convivência com consentimento dos ocupantes.",
+          "id": "cxxi:janelas:espaco:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "pessoas": [
+        {
+          "ref": "pessoa:lxix:bastet:1",
+          "nome": "Nefara Janela-Baixa",
+          "perfil": "Humana candidata, cuidadora de recordações",
+          "interesse": "Guardar histórias sem publicar nomes de perseguidos.",
+          "contradicao": "Ocultar tudo pode silenciar quem deseja reconhecimento.",
+          "papel": "Negociar acolhimento sem exigir publicidade e preservar possibilidade de reconhecimento voluntário."
+        },
+        {
+          "ref": "pessoa:lxix:bastet:2",
+          "nome": "Saren Passo-Quieto",
+          "perfil": "Tabaxi candidato, reparador de janelas e testemunha",
+          "interesse": "Diferenciar retorno vivo, desaparecimento e falecimento.",
+          "contradicao": "É pressionado a atestar a morte de quem ninguém encontrou.",
+          "papel": "Verificar condições das janelas e distinguir testemunho de suposição sobre ausentes."
+        }
+      ],
+      "praticas": [
+        {
+          "nome": "Uma janela por escolha",
+          "referencia": {
+            "dossie": "comunidade:lxix:bastet",
+            "id": "costume:lxix:bastet:1"
+          },
+          "desdobramento": "Uma janela pode ficar sem marca quando o hóspede não deseja publicidade.",
+          "id": "cxxi:janelas:pratica:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Ausente não é morto",
+          "referencia": {
+            "dossie": "comunidade:lxix:bastet",
+            "id": "costume:lxix:bastet:2"
+          },
+          "desdobramento": "Reservar lugar para alguém não define destino, identidade ou sucessão.",
+          "id": "cxxi:janelas:pratica:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Hospedagem sem conversão",
+          "referencia": {
+            "dossie": "comunidade:lxix:bastet",
+            "id": "costume:lxix:bastet:3"
+          },
+          "desdobramento": "Separar oferta de repouso e participação ritual; ambos dependem de vontade e condições.",
+          "id": "cxxi:janelas:pratica:3",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O lugar que muda de prazo",
+          "referencia": null,
+          "desdobramento": "Uma hospedagem temporária pode ser revista com quem a utiliza e oferece, sem transformar prazo em expulsão automática ou promessa de permanência.",
+          "id": "cxxi:janelas:pratica:4",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "objetos": [
+        {
+          "nome": "Tigela sem inscrição",
+          "tipo": "objeto de acolhimento candidato",
+          "uso": "Representar oferta de alimento quando disponível, sem exigir nome ou culto.",
+          "limite": "Não comprova reserva alimentar ou rito canônico.",
+          "id": "cxxi:janelas:objeto:1",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Marca removível de janela",
+          "tipo": "sinal consentido",
+          "uso": "Permitir lembrança pública revogável.",
+          "limite": "Não é registro civil, prova de presença ou proteção mágica.",
+          "id": "cxxi:janelas:objeto:2",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "Pano de lugares reservados",
+          "tipo": "suporte de memória candidato",
+          "uso": "Distinguir lembrança, presença e ausência sem publicar identidades.",
+          "limite": "Não atesta morte, propriedade, direito de herança ou paradeiro.",
+          "id": "cxxi:janelas:objeto:3",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cadeia": [
+        "Escutar necessidades de repouso, alimentação, privacidade e convivência.",
+        "Conferir espaço, água, mantimentos e tempo disponíveis sem prometer capacidade.",
+        "Negociar duração, limites de acesso e condições de participação sem conversão religiosa.",
+        "Organizar cuidado e reparo entre pessoas dispostas, sem trabalho obrigatório em troca de proteção.",
+        "Distinguir testemunho consentido, memória pública e informação reservada.",
+        "Revisar acolhimento e possibilidades de permanência, sem presumir destino ou impor saída."
+      ],
+      "cenas": [
+        {
+          "titulo": "A lista que não cabe na janela",
+          "situacao": "Uma autoridade alega que a hospedagem deve ser acompanhada de identificação nominal. Uma família deseja tornar pública sua chegada; outra recusa. Nefara propõe discutir o que o pátio realmente precisa saber, Saren não quer certificar fatos que não testemunhou. A exigência e seu agente são elementos opcionais.",
+          "questao": "Quem pode transformar a necessidade de acolhimento em obrigação de se identificar?",
+          "caminhos": [
+            [
+              "Examinar a exigência e sua autoridade",
+              "Pode esclarecer seu escopo ou manter disputa; não valida norma colonial."
+            ],
+            [
+              "Separar informação necessária de publicidade",
+              "Pode permitir cuidado sem divulgar identidades, conforme as condições da cena."
+            ],
+            [
+              "Consultar os hóspedes sobre escolhas individuais",
+              "Pode preservar a decisão de aparecer ou ficar reservado."
+            ],
+            [
+              "Recusar, negociar ou não mediar",
+              "A situação permanece aberta; não prever fiscalização, punição ou rota de fuga."
+            ]
+          ],
+          "id": "cxxi:janelas:cena:1",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        },
+        {
+          "titulo": "Quem ainda tem lugar à mesa",
+          "situacao": "Um hóspede pede para permanecer além do prazo inicialmente imaginado. Uma família anfitriã teme não conseguir manter o sustento; outra quer reconhecer o novo vínculo. Um lugar simbolicamente reservado a uma pessoa ausente torna-se centro da disputa.",
+          "questao": "Como transformar hospitalidade temporária em pertencimento sem apagar vínculos anteriores?",
+          "caminhos": [
+            [
+              "Conferir necessidades e recursos reais",
+              "Pode tornar a limitação compreensível; não cria vagas ou alimento."
+            ],
+            [
+              "Negociar participação duradoura sem culto obrigatório",
+              "Depende de vontade e capacidade; não concede automaticamente propriedade."
+            ],
+            [
+              "Separar memória simbólica do uso material do espaço",
+              "Pode preservar homenagem e reorganizar convivência sem declarar morte."
+            ],
+            [
+              "Manter acordo provisório ou adiar decisão",
+              "Se possível, preserva tempo de negociação sem garantir permanência."
+            ]
+          ],
+          "id": "cxxi:janelas:cena:2",
+          "estado": "proposta_nao_canonica",
+          "ocorrida": false
+        }
+      ],
+      "perguntas": [
+        "Quais recursos sustentam o acolhimento e qual é a dependência de alimentos externos?",
+        "Que relação autoral existe entre culto de Bastet no Rio e práticas domésticas desta comunidade?",
+        "Como são tomadas decisões sobre hospedagem e pertencimento entre famílias e guardiãs?",
+        "Quem exige listas de hóspedes, com que autoridade e em que condições, se isso for aprovado?",
+        "Como distinguir retorno, ausência e morte sem definir destinos de personagens?"
+      ],
+      "base_anterior": {
+        "habitantes": "Famílias humanas e tabaxis propostas como moradores ribeirinhos",
+        "governo": "Círculos de parentesco e guardiãs do culto doméstico, sem hierarquia religiosa única",
+        "sustento": "Abrigo a viajantes, pequenos mantimentos e cuidados familiares; dependência de alimentos externos desconhecida",
+        "habitar": "Casas em torno de pátios de portas abertas, sem atribuição a cidade real",
+        "conflito": "Moradores discordam sobre acolher perseguidos quando a aristocracia exige listas de hóspedes"
+      },
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "deslocamento_historico_confirmado": false
+    }
+  ],
+  "momentos_recomposicao": {
+    "tipo": "guia_em_prosa_nao_sequencial",
+    "momentos": [
+      {
+        "nome": "Primeiro repouso",
+        "foco": "Necessidades imediatas",
+        "pergunta": "O que falta para a pessoa conseguir descansar e participar?",
+        "limite": "Não presumir insumos, capacidade ou abrigo seguro."
+      },
+      {
+        "nome": "Recomposição",
+        "foco": "Funções e relações",
+        "pergunta": "Quem depende de quais espaços, ofícios e formas de cuidado?",
+        "limite": "Não impor retorno, trabalho, juramento ou relato."
+      },
+      {
+        "nome": "Continuidade",
+        "foco": "Memória e pertencimento",
+        "pergunta": "O que se deseja conservar, transformar ou deixar para trás?",
+        "limite": "Não transformar memória em obrigação de identidade."
+      },
+      {
+        "nome": "Escolha de permanência",
+        "foco": "Autonomia e compromissos",
+        "pergunta": "Quem deseja permanecer, partir ou continuar deliberando?",
+        "limite": "Não inventar destinos, rotas, propriedade ou expulsões."
+      }
+    ]
+  },
+  "comparacao": {
+    "tipo": "analitica_sem_contato_confirmado",
+    "dimensoes": [
+      [
+        "Forma de acolhimento",
+        "Recomposição de comunidade em casas suspensas propostas.",
+        "Pátios de convivência e hospedagem familiar."
+      ],
+      [
+        "Memória",
+        "Objetos e relatos sem identificação compulsória.",
+        "Janelas, marcas e lugares simbólicos consentidos."
+      ],
+      [
+        "Trabalho",
+        "Cordame, reparo, transmissão de ofícios.",
+        "Cuidados, mantimentos e conservação de habitações."
+      ],
+      [
+        "Pressão política",
+        "Vigilância e possível recrutamento.",
+        "Cadastro de hóspedes e desigualdade de acesso."
+      ],
+      [
+        "Pertencimento",
+        "Permanecer sem jurar retorno.",
+        "Participar sem conversão religiosa."
+      ]
+    ]
+  },
+  "guardas": [
+    "Não afirmar que uma casa específica foi destruída, que um deslocamento ocorreu ou que as comunidades tiveram contato.",
+    "Não inventar rota, população, provisão, localidade ou permanência garantida.",
+    "A Ponte que Não É Ponte não é travessia cartografada.",
+    "A presença autoral de Bastet no Rio não confirma rito, culto compulsório ou autoridade religiosa local.",
+    "Não confundir silêncio, ausência ou memória com prova de morte, culpa, espionagem ou identidade.",
+    "Não condicionar cuidado a recrutamento, conversão, exposição pública ou trabalho compulsório nas propostas.",
+    "As referências locais a espaços e rituais LXVI sem ID usam dossiê e índice de origem; IDs CXXI são de recorte, não novas entidades canônicas.",
+    "Sem playtest ou revisão exaustiva de todas as versões dos dossiês."
+  ],
+  "testes": [
+    {
+      "nome": "Origens XLV e continuações LXVI/LXIX verificadas",
+      "passou": true
+    },
+    {
+      "nome": "Setores distintos e sem relação inventada",
+      "passou": true
+    },
+    {
+      "nome": "Não repetir comunidades CXX",
+      "passou": true
+    },
+    {
+      "nome": "Cinco pessoas retomadas com IDs originais",
+      "passou": true
+    },
+    {
+      "nome": "Pessoas retomadas distintas",
+      "passou": true
+    },
+    {
+      "nome": "Quatro espaços anteriores identificados",
+      "passou": true
+    },
+    {
+      "nome": "Seis práticas anteriores reaproveitadas",
+      "passou": true
+    },
+    {
+      "nome": "Oito espaços, oito práticas e seis objetos",
+      "passou": true
+    },
+    {
+      "nome": "26 identificadores locais únicos",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas não ocorridas e 16 alternativas",
+      "passou": true
+    },
+    {
+      "nome": "Doze etapas de recomposição e dez perguntas",
+      "passou": true
+    },
+    {
+      "nome": "Quatro momentos de reconstrução não sequenciais obrigatórios",
+      "passou": true
+    },
+    {
+      "nome": "Sem aprovação, rota, população ou deslocamento confirmado",
+      "passou": true
+    },
+    {
+      "nome": "Todos os elementos novos candidatos",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXII — O que o povo leva consigo: aprofundar a cultura material portátil e a transmissão de técnicas, canções e memória em comunidades já propostas de Grama-Cortada e da Costa Sul. Recuperar fontes e personagens, criar objetos com história de uso, não inventário de tesouros; não estabelecer rotas ou deslocamentos."
+}
