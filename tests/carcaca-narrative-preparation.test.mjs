@@ -1,0 +1,35 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import * as core from "../src/carcaca-narrative.mjs";
+import * as memory from "../src/carcaca-narrative-memory.mjs";
+import * as board from "../src/carcaca-narrative-continuity.mjs";
+import * as prep from "../src/carcaca-narrative-preparation.mjs";
+const read=p=>readFileSync(new URL("../"+p,import.meta.url),"utf8");
+const html=read("exemplos/laboratorio-narrativo-cv.html");
+const extract=id=>JSON.parse(html.split('<script type="application/json" id="'+id+'">')[1].split("</script>")[0]);
+function prepChecks(api,catalog,links){
+ const {buildPreparation,preparationMarkdown,preparationQuestions,newBoard,recordSession,proposeContinuity,reviewContinuity,replay,exportScenario,findTrail}=api;
+ const results=[],test=(nome,fn)=>{try{fn();results.push({nome,passou:true})}catch(e){results.push({nome,passou:false,erro:String(e)})}},ok=v=>{if(!v)throw Error("assertion")},eq=(a,b)=>ok(JSON.stringify(a)===JSON.stringify(b)),throws=fn=>{let t=false;try{fn()}catch{t=true}ok(t)};
+ const rows=catalog.comunidades.flatMap(c=>c.trilhas),empty=newBoard(),meta={titulo:"Teste",nota:""},sel=(id,s=null)=>({trilha_id:id,sessao_id:s}),build=(b,ss,m=meta)=>buildPreparation(b,catalog,links,ss,m),sim=(id,actions)=>{const t=findTrail(catalog,id);return exportScenario(replay(t,actions),t)};
+ const full=["ativar","livre","autorizar","local","conferir","validar_solucao","acordar","sem_transferencia","executar","atender"];
+ const L=links[0],a=recordSession(empty,sim(L.origem,full),"Origem","",[],catalog,links),p=proposeContinuity(a,"sessao-1",L.id,"Hipótese",catalog,links),r=reviewContinuity(p,"proposta-2","aceita","Aceite",catalog,links);
+ for(const t of rows)test("Dossiê "+t.id,()=>{const d=build(empty,[sel(t.id)]).dossies[0];eq(d.criterio,t.criterio);eq(d.contenda,t.contenda);eq(d.alternativas,t.alternativas);ok(d.base.tipo==="hipotese_sem_snapshot"&&d.perguntas.length===2&&d.propostas_relacionadas.length===0)});
+ for(const l of links)test("Vínculo "+l.id,()=>{const d=build(empty,[sel(l.origem),sel(l.destino)]).dossies;ok(d[0].vinculos_candidatos.some(x=>x.id===l.id&&x.direcao==="saida"&&!x.contato_confirmado&&!x.efeito_automatico)&&d[1].vinculos_candidatos.some(x=>x.id===l.id&&x.direcao==="entrada"))});
+ const cases=[["ativar"],["nao_ativar"],["ativar","proteger"],["ativar","livre","restringir"],["ativar","livre","autorizar"],["ativar","livre","autorizar","adiar"],["ativar","livre","autorizar","local","pendencia_evidencia"],["ativar","livre","autorizar","comercial","conferir","oferta_pendente"],full.slice(0,5).concat("solucao_pendente"),full.slice(0,6).concat("impasse"),full.slice(0,8).concat("nao_executar"),full.slice(0,7).concat("transferir","executar","nao_receber"),full.slice(0,-1).concat("parcial"),full];
+ for(const actions of cases)test("Perguntas de "+actions.at(-1),()=>{const b=recordSession(empty,sim(L.origem,actions),"S","",[],catalog,links),d=build(b,[sel(L.origem,"sessao-1")]).dossies[0];ok(d.perguntas.length&&d.base.historico.length===actions.length);eq(d.perguntas,preparationQuestions(sim(L.origem,actions).estado))});
+ test("Base antiga explícita",()=>{const b=recordSession(a,sim(L.origem,["ativar","proteger"]),"Outro","",[],catalog,links),d=build(b,[sel(L.origem,"sessao-1")]).dossies[0];ok(d.base.estado==="atendida"&&d.ultimo_snapshot==="sessao-2")});
+ test("Hipótese independente de histórico",()=>{const d=build(a,[sel(L.origem)]).dossies[0];ok(d.base.id===null&&d.ultimo_snapshot==="sessao-1")});
+ test("Aceite só citável no destino",()=>{const d=build(r,[sel(L.origem),sel(L.destino)]).dossies;ok(!d[0].propostas_relacionadas[0].pode_citar_em_nova_sessao&&d[1].propostas_relacionadas[0].pode_citar_em_nova_sessao&&d[1].base.id===null)});
+ test("Pendente e rejeitada não citáveis",()=>{for(const b of [p,reviewContinuity(p,"proposta-2","rejeitada","Não",catalog,links)])ok(!build(b,[sel(L.destino)]).dossies[0].propostas_relacionadas[0].pode_citar_em_nova_sessao)});
+ test("Snapshot errado ou inexistente",()=>{throws(()=>build(a,[sel(L.destino,"sessao-1")]));throws(()=>build(a,[sel(L.origem,"sessao-999")]))});
+ test("Seleção inválida",()=>{throws(()=>build(empty,[]));throws(()=>build(empty,rows.slice(0,9).map(t=>sel(t.id))));throws(()=>build(empty,[sel(L.origem),sel(L.origem)]));throws(()=>build(empty,[sel("x")]));throws(()=>build(empty,[{trilha_id:L.origem,sessao_id:null,canon:true}]))});
+ test("Título e nota inválidos",()=>{throws(()=>build(empty,[sel(L.origem)],{titulo:" ",nota:""}));throws(()=>build(empty,[sel(L.origem)],{titulo:"X",nota:"a".repeat(1001)}))});
+ test("Ordem escolhida e limite",()=>{const ids=rows.slice(0,8).reverse().map(t=>t.id);eq(build(empty,ids.map(x=>sel(x))).dossies.map(d=>d.trilha_id),ids)});
+ test("Markdown contém fontes e perguntas",()=>{const q=build(r,[sel(L.destino)]),m=preparationMarkdown(q);ok(m.includes("não canônica")&&m.includes(q.dossies[0].criterio)&&m.includes(q.dossies[0].contenda.pistas[0])&&m.includes("proposta-2"))});
+ test("Imutabilidade e isolamento",()=>{const before=JSON.stringify([r,catalog,links]);const d=build(r,[sel(L.origem,"sessao-1")]);d.dossies[0].contenda.pistas.push("teste");eq(JSON.stringify([r,catalog,links]),before);ok(!d.canon&&!d.campanha_real)});
+ test("Quadro adulterado recusado",()=>throws(()=>build({...r,canon:true},[sel(L.origem)])));
+ return results;
+}
+for(const r of prepChecks({...core,...memory,...board,...prep},extract("catalogo"),extract("links-ciii")))test(r.nome,()=>assert.equal(r.passou,true,r.erro));
+test("Sintaxe da interface CV",()=>assert.doesNotThrow(()=>new Function(html.split('<script id="ui-ciii">\n')[1].split("</script>")[0])));
