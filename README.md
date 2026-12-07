@@ -256,6 +256,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Laboratório narrativo v1.0 experimental](exemplos/laboratorio-narrativo-cx.html) · [Motor de transmissão](src/carcaca-narrative-transmission.mjs) · [Documentação](docs/O_QUE_O_POVO_TRANSMITE_CICLO110.md) · [Manifesto](data/propostas/o-que-o-povo-transmite-ciclo110.json). **Quatro tipos revisáveis, até 256 revisões, 66 verificações aprovadas em V8.** Diário congelado, proveniência e ressalvas, contribuições e questões candidatas, exportação interna JSON/Markdown; sem alteração de cânone ou ledger.
 
+## Ciclo CXI — A Carcaça em transformação
+
+[Laboratório narrativo v1.1 experimental](exemplos/laboratorio-narrativo-cxi.html) · [Exemplo completo](exemplos/cxi-ficha-das-aparas.md) · [Documentação](docs/A_CARCACA_EM_TRANSFORMACAO_CICLO111.md) · [Manifesto](data/propostas/a-carcaca-em-transformacao-ciclo111.json). **Dez módulos consolidados, 24 vínculos verificados, 96 verificações aprovadas em V8.** Navegação ordenada, exemplo CI–CX reproduzível, compatibilidade de arquivos e paridade; sem alteração do cânone ou novos motores de simulação.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
