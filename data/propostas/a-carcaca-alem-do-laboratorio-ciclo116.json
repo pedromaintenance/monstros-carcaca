@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo116:a-carcaca-alem-do-laboratorio",
+  "titulo": "Ciclo CXVI — A Carcaça além do laboratório",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "6b8f141409f0f9e86d537476298625f216dc1367",
+  "fontes": [
+    "data/propostas/a-carcaca-validada-ciclo115.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+    "data/propostas/povoamento-insular-submerso-cauda-ciclo47.json"
+  ],
+  "criterio": "Prosa de mesa baseada em comunidades anteriores; nenhum acontecimento executado, nenhum novo motor, sem ligação histórica entre as comunidades.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "novas_comunidades": 0,
+    "personagens_candidatos": 8,
+    "espacos_candidatos": 6,
+    "praticas_candidatas": 6,
+    "etapas_materiais": 10,
+    "criaturas_retomadas": 2,
+    "novas_criaturas": 0,
+    "cenas": 2,
+    "caminhos": 8,
+    "questoes_autoria": 6,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:liv:01",
+      "origem": "povoamento:xlvi:caatinga:01",
+      "nome": "Conselho das Sete Cumbucas",
+      "setor": "caatinga",
+      "fontes": [
+        "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+        "data/propostas/povoamento-quatro-frentes-ciclo46.json"
+      ],
+      "base_proposta": {
+        "habitantes": "Orcs de clãs distintos, goblins oleiros e famílias humanas exiladas",
+        "organizacao": "Revezamento de anciãos para gerir a partilha de recipientes e eventuais reservas",
+        "sustento": "Cerâmica, conservação de alimentos e coleta sazonal hipotética; não há nascente identificada",
+        "conflito": "Proibir água a famílias de rivais após um saque ameaça tornar a punição coletiva hereditária.",
+        "habitacao": "Casas de sombra e fornos desmontáveis onde o solo e o combustível permitirem"
+      },
+      "abertura": "O primeiro som da manhã não é um sino. É uma oleira batendo de leve na borda de uma cumbuca para descobrir se há trinca. Sob uma cobertura de sombra, alguém separa as vasilhas que podem voltar ao uso das que precisam de reparo. Ninguém ali pode fabricar água batendo barro. Quando um pedido chega, a discussão não é sobre o valor do recipiente, mas sobre quem terá acesso ao que se conseguir guardar nele.",
+      "vida": "O trabalho é dividido por habilidade e disponibilidade, não por povo: orcs também podem moldar barro, goblins também podem deliberar e humanos exilados também podem ensinar técnicas de conservação. O conselho de anciãos em revezamento administra recipientes e eventuais reservas, mas a capacidade de produzir cerâmica depende de argila, combustível, água e tempo de secagem. O serviço de inspeção, limpeza e cuidado de pessoas que não podem carregar vasilhas tem o mesmo peso material que a fabricação. Se não houver suprimento suficiente, nenhuma regra de partilha resolve sozinha a escassez.",
+      "espacos": [
+        {
+          "id": "cxvi:cumbucas:espaco:01",
+          "nome": "A Sombra da Primeira Cumbuca",
+          "uso": "Área de deliberação e atendimento de pedidos; pode ser desmontável.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:cumbucas:espaco:02",
+          "nome": "O Banco das Trincas",
+          "uso": "Superfície de inspeção, reparo e separação de recipientes; não é reservatório.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:cumbucas:espaco:03",
+          "nome": "A Esteira das Mãos Ocupadas",
+          "uso": "Lugar de aprendizado, descanso e cuidado enquanto as famílias trabalham.",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "pessoas": [
+        {
+          "id": "cxvi:npc:cumbucas:01",
+          "nome": "Dagra Mão de Barro",
+          "povo": "orc",
+          "papel": "anciã em revezamento e oleira",
+          "interesse": "Garantir prioridade à necessidade sem esvaziar a participação coletiva.",
+          "contradicao": "Tem receio de que o próprio clã interprete imparcialidade como deslealdade.",
+          "fala": "Uma vasilha não pergunta o sobrenome de quem tem sede.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:npc:cumbucas:02",
+          "nome": "Piki Três Toques",
+          "povo": "goblin",
+          "papel": "reparador de cerâmica",
+          "interesse": "Impedir que recipientes frágeis voltem ao uso antes de conferência.",
+          "contradicao": "A urgência da partilha pode tornar seu cuidado técnico impopular.",
+          "fala": "Se eu disser que está bom só para agradar, é você que perde o que guardou.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:npc:cumbucas:03",
+          "nome": "Iara dos Panos",
+          "povo": "humana exilada",
+          "papel": "cuidadora e conservadora de alimentos",
+          "interesse": "Fazer valer o acesso de crianças, idosos e pessoas sem redes de parentesco.",
+          "contradicao": "Quer evitar exposição pública das famílias que pedem ajuda.",
+          "fala": "Não precisamos contar a história inteira de alguém para saber que precisa de cuidado.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:npc:cumbucas:04",
+          "nome": "Ruk da Beira Seca",
+          "povo": "orc",
+          "papel": "membro de família que reivindica reparação",
+          "interesse": "Obter reconhecimento do dano atribuído a antigos rivais.",
+          "contradicao": "Tem medo de que renunciar à punição coletiva signifique abandonar a reparação.",
+          "fala": "Se a dor dos nossos não entra na conversa, quem vai lembrar dela?",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "costumes": [
+        {
+          "nome": "O primeiro gole",
+          "descricao": "Prática candidata de oferecer a primeira porção por necessidade, se houver água utilizável; não prova que existe reserva.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O toque da borda",
+          "descricao": "Aprendizes batem levemente em vasilhas vazias para discutir sinais de dano, sem tratar som como certificação suficiente.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "A cumbuca emprestada",
+          "descricao": "Marcas removíveis distinguem empréstimo de posse; devolução pode ser discutida sem privar alguém de necessidade urgente.",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cadeia_material": [
+        "Identificar se argila e água adequadas estão acessíveis, sem criar jazida ou fonte.",
+        "Modelar e secar recipientes apenas se as condições permitirem.",
+        "Queimar ou reparar conforme material e combustível disponíveis.",
+        "Inspecionar e separar recipientes inadequados; não declarar potabilidade.",
+        "Distribuir ou emprestar de acordo com necessidades e decisões coletivas; prever retorno e cuidado."
+      ],
+      "ecologia": {
+        "ref": "ecologia:liv:02",
+        "nome": "Besouro da Argila Oca",
+        "uso": "Se sua presença for escolhida pelo mestre, esferas ocas e rastros próximos ao barro motivam a pergunta sobre o local de depósito, sem presumir que o animal causou desaparecimento."
+      },
+      "cena": {
+        "titulo": "A cumbuca que ninguém admite ter levado",
+        "situacao": "Duas famílias rivais pedem acesso a uma eventual reserva e um recipiente do conselho não está no banco. Ruk reivindica prioridade para os seus; Piki lembra que um recipiente pode ter sido separado por dano. Dagra e Iara pedem que a urgência não vire tribunal de ancestralidade.",
+        "o_que_se_sabe": "O mestre pode declarar a ausência do recipiente e os pedidos; autoria, capacidade e qualidade da água permanecem por estabelecer.",
+        "perguntas": [
+          "Quem precisa de assistência imediata?",
+          "O recipiente está perdido, emprestado, separado para reparo ou deliberadamente retido?",
+          "É possível discutir reparação sem condicionar acesso a uma necessidade vital?"
+        ],
+        "caminhos": [
+          {
+            "acao": "Priorizar necessidade e separar a investigação",
+            "consequencia": "Se houver água utilizável e autorização, o atendimento pode ocorrer sem resolver a disputa de propriedade; a reparação continua aberta."
+          },
+          {
+            "acao": "Conferir empréstimos e reparos com consentimento",
+            "consequencia": "Uma explicação material pode surgir, ou a ausência continuar indeterminada; não inventar registro disponível."
+          },
+          {
+            "acao": "Propor deliberação entre as famílias",
+            "consequencia": "Pode abrir um acordo de reparação ou expor desacordo; nenhuma família é culpada por ascendência."
+          },
+          {
+            "acao": "Recusar ou adiar a mediação",
+            "consequencia": "Os moradores mantêm autonomia; a disputa pode continuar sem intervenção dos aventureiros."
+          }
+        ],
+        "limite": "Não criar água, suprimento, culpa, punição ou solução obrigatória.",
+        "ocorrida": false
+      },
+      "questoes_autoria": [
+        "A comunidade é permanente, sazonal ou móvel?",
+        "Qual fonte de água, material e combustível pode ser admitida?",
+        "Que autoridade o conselho tem sobre reservas particulares e como se distingue de custódia coletiva?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": []
+    },
+    {
+      "ref": "povoamento:lv:08",
+      "origem": "comunidade:xlvii:cauda:02",
+      "nome": "A Oficina das Costelas Negadas",
+      "setor": "cauda",
+      "fontes": [
+        "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+        "data/propostas/povoamento-insular-submerso-cauda-ciclo47.json"
+      ],
+      "base_proposta": {
+        "habitantes": "Artesãos élficos sombrios, gnomos e seres minerais propostos",
+        "organizacao": "Conselho de ofícios que decide o que não deve ser escavado",
+        "sustento": "Restauração de ferramentas e estudo material, sem afirmar acesso a minas da Cauda",
+        "conflito": "Uma ordem de extração ameaça material que alguns moradores consideram corpo ou patrimônio.",
+        "habitacao": "Salas de trabalho propostas sem entrada ou passagem mapeada"
+      },
+      "abertura": "Uma peça longa repousa entre suportes, envolta em tecido para não receber golpes. Um gnomo se aproxima com um instrumento de medição; uma artesã feérica segura a ordem de desmontagem; um morador mineral pede que ninguém toque nela. O problema não é determinar de imediato se a peça é uma ferramenta, uma inscrição, um resto corporal ou patrimônio. O problema é que a resposta mudaria quem pode decidir sobre ela.",
+      "vida": "O conselho de ofícios negocia o que pode ser reparado, estudado ou escavado, sem presumir monopólio ou autonomia perante a Corte. Restauradores vivem do saber de reconhecer danos, conservar inscrições e adaptar instrumentos já disponíveis. O valor de uma peça pode ser funcional para uma pessoa, afetivo para outra e corporal para uma terceira. A oficina pode recusar um trabalho enquanto a titularidade ou a integridade de um ser estiver em questão. Isso não garante recursos, remuneração ou proteção contra pressões externas.",
+      "espacos": [
+        {
+          "id": "cxvi:costelas:espaco:01",
+          "nome": "A Mesa do Sem-Corte",
+          "uso": "Apoio de inspeção não destrutiva de peças cuja condição ou titularidade é disputada.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:costelas:espaco:02",
+          "nome": "A Galeria das Marcas Reversíveis",
+          "uso": "Espaço candidato para cópias autorizadas, desenhos e discussão de inscrições; não é sítio histórico comprovado.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:costelas:espaco:03",
+          "nome": "O Banco do Ofício Recusado",
+          "uso": "Área de deliberação e formação; discutir trabalhos antes de os assumir.",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "pessoas": [
+        {
+          "id": "cxvi:npc:costelas:01",
+          "nome": "Neris Véu de Lixa",
+          "povo": "artesã feérica sombria",
+          "papel": "restauradora e integrante do conselho",
+          "interesse": "Preservar a oficina e a possibilidade de recusar ordens lesivas.",
+          "contradicao": "Teme perder encomendas e afetar os aprendizes quando recusa um serviço.",
+          "fala": "Uma ordem de trabalho não é prova de que quem a escreveu possui a peça.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:npc:costelas:02",
+          "nome": "Brem Escala Curta",
+          "povo": "gnomo",
+          "papel": "mestre de medição e reparo",
+          "interesse": "Distinguir o que é tecnicamente possível do que é legítimo fazer.",
+          "contradicao": "Sua competência pode ser usada para justificar uma intervenção que não aprovou.",
+          "fala": "Posso dizer onde a peça cederia. Isso não me dá licença para fazê-la ceder.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:npc:costelas:03",
+          "nome": "Véspera de Veio",
+          "povo": "ser mineral proposto, sem taxonomia definida",
+          "papel": "moradora e intérprete de marcas materiais",
+          "interesse": "Que alegações de parentesco e integridade sejam ouvidas antes de qualquer corte.",
+          "contradicao": "Não pode garantir a identidade da peça nem falar por todos os seres minerais.",
+          "fala": "Não peço que acredite em mim sem perguntar. Peço que não destrua antes de perguntar.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "id": "cxvi:npc:costelas:04",
+          "nome": "Sael Dobradura",
+          "povo": "artesão feérico sombrio",
+          "papel": "encarregado de receber pedidos",
+          "interesse": "Conservar a continuidade do trabalho e negociar com solicitantes.",
+          "contradicao": "Pressionado por uma encomenda, pode confundir urgência com autorização.",
+          "fala": "Se recusarmos tudo, como continuamos trabalhando? Se aceitarmos tudo, o que resta da oficina?",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "costumes": [
+        {
+          "nome": "A marca que não fere",
+          "descricao": "Prática candidata de usar suportes e etiquetas removíveis durante conferência, sem incisão.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O direito de retirar a mão",
+          "descricao": "Pausa de deliberação quando um trabalhador contesta a intervenção; não implica lei universal ou proteção garantida.",
+          "estado": "proposta_nao_canonica"
+        },
+        {
+          "nome": "O relato da peça",
+          "descricao": "Quem recebe um objeto distingue alegações de origem, observações e dúvidas; não presume prova de parentesco por semelhança.",
+          "estado": "proposta_nao_canonica"
+        }
+      ],
+      "cadeia_material": [
+        "Receber solicitação e perguntar pela autoridade de quem a apresenta.",
+        "Separar o objeto e verificar condições de manuseio sem alterar sua integridade.",
+        "Ouvir moradores e responsáveis, com consentimento e sem certificar origem pela aparência.",
+        "Propor restauração reversível, não intervenção ou pesquisa; confirmar acesso e recursos.",
+        "Devolver, manter em custódia autorizada ou suspender serviço; nenhum desfecho é automático."
+      ],
+      "ecologia": {
+        "ref": "ecologia:lv:05",
+        "nome": "Mariposa do Vidro Fosco",
+        "uso": "Se introduzida como possibilidade, a presença de insetos atraídos por luz torna a conservação de iluminação uma questão de trabalho e convivência, não evidência da vontade da Rainha."
+      },
+      "cena": {
+        "titulo": "A encomenda que exige um corte",
+        "situacao": "Uma solicitação de desmontagem chega ao conselho. A peça em questão possui marcas; Véspera alega possível vínculo corporal ou familiar. Brem não confirma a origem. Neris pede suspensão, enquanto Sael teme consequências econômicas da recusa.",
+        "o_que_se_sabe": "A ordem, a peça e as alegações são elementos opcionais da cena. Nem propriedade, nem origem, nem eventual ligação anatômica com Golzdov estão estabelecidas.",
+        "perguntas": [
+          "Quem autorizou o pedido, e o que essa autorização realmente permite?",
+          "Que observações podem ser feitas sem danificar a peça?",
+          "Quem suporta as consequências da recusa e como pode participar da decisão?"
+        ],
+        "caminhos": [
+          {
+            "acao": "Suspender o corte e ouvir as partes",
+            "consequencia": "Evita intervenção irreversível enquanto a questão permanece aberta; pode haver pressão ou renegociação."
+          },
+          {
+            "acao": "Oferecer inspeção não destrutiva com consentimento",
+            "consequencia": "Pode registrar sinais e incertezas, sem confirmar genealogia ou propriedade."
+          },
+          {
+            "acao": "Negociar alternativa de reparo ou encomenda",
+            "consequencia": "Se houver recursos e concordância, outra peça ou serviço pode reduzir a pressão; não pressupõe estoque ou pagamento."
+          },
+          {
+            "acao": "Recusar o serviço ou não intervir",
+            "consequencia": "A oficina decide conforme suas relações e capacidades; a ordem não se torna automaticamente legítima ou executada."
+          }
+        ],
+        "limite": "Não afirmar que a peça é parte de Golzdov, que existe mina, rota aberta ou instituição oficial da Corte.",
+        "ocorrida": false
+      },
+      "questoes_autoria": [
+        "Que natureza têm os moradores minerais: matéria viva, espécie ou outra forma de existência?",
+        "Qual autoridade a oficina possui para negar encomendas e onde termina sua autonomia?",
+        "Que condições de iluminação, abastecimento e acesso são possíveis sem presumir passagem pelo Abismo?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": []
+    }
+  ],
+  "comparacao": {
+    "tipo": "analitica_sem_contato_confirmado",
+    "tema": "Controle de recursos e consentimento",
+    "distincao": "Na Caatinga o conflito envolve acesso a uma necessidade vital e punição coletiva; na Cauda envolve integridade de seres, patrimônio e autoridade sobre intervenção material. Nenhuma equivalência cultural ou contato entre comunidades é inferido."
+  },
+  "testes": [
+    {
+      "nome": "Duas comunidades existentes e setores distintos",
+      "passou": true
+    },
+    {
+      "nome": "Referências originais verificadas",
+      "passou": true
+    },
+    {
+      "nome": "Seleção fora do laboratório",
+      "passou": true
+    },
+    {
+      "nome": "Criaturas reaproveitadas e não confirmadas",
+      "passou": true
+    },
+    {
+      "nome": "14 identificadores novos e distintos",
+      "passou": true
+    },
+    {
+      "nome": "Sem coordenadas, população ou rotas",
+      "passou": true
+    },
+    {
+      "nome": "Cenas não ocorridas e quatro caminhos",
+      "passou": true
+    },
+    {
+      "nome": "Oito personagens e seis espaços candidatos",
+      "passou": true
+    },
+    {
+      "nome": "Seis práticas e dez etapas materiais",
+      "passou": true
+    },
+    {
+      "nome": "Seis perguntas autorais",
+      "passou": true
+    }
+  ],
+  "limites": [
+    "Nenhum abastecimento ou reserva confirmado.",
+    "Nenhum traçado ou passagem pelo Abismo presumido.",
+    "Nenhum evento de campanha ou culpa estabelecida.",
+    "Sem revisão exaustiva de nomes de NPCs em todos os ciclos; nomes candidatos podem ser ajustados.",
+    "Nenhuma ocorrência de criatura confirmada."
+  ],
+  "proximo": "CXVII — O que a vida exige: retomar a Horta das Sombras Curtas e o Jardim das Flores que Escutam, sociedades vegetais propostas, explorando agência, reprodução e trabalho sem reduzir seres sapientes a recursos."
+}

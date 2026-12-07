@@ -276,6 +276,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Auditoria transversal](docs/A_CARCACA_VALIDADA_CICLO115.md) · [Índice estruturado](data/propostas/a-carcaca-validada-ciclo115.json). **109 números de ciclo identificados, 11 setores, 49 comunidades candidatas nos dossiês LII–LV, 16 no laboratório e 16 verificações em V8.** Prioridade: Caatinga e Cauda. Sem canonização ou novos motores.
 
+## Ciclo CXVI — A Carcaça além do laboratório
+
+[Dossiê de mestre](docs/A_CARCACA_ALEM_DO_LABORATORIO_CICLO116.md) · [Propostas estruturadas](data/propostas/a-carcaca-alem-do-laboratorio-ciclo116.json). Retoma Conselho das Sete Cumbucas e Oficina das Costelas Negadas: **8 personagens candidatos, 6 espaços, 6 costumes, 2 cenas abertas, 8 caminhos condicionais e 6 perguntas autorais**, sem novas comunidades, criaturas ou motores. 10 verificações de consistência em V8; sem playtest ou canonização.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
