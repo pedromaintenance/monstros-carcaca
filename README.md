@@ -316,6 +316,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de vínculos afetivos e convivência](docs/OS_AMORES_E_AS_AMIZADES_QUE_NOS_SUSTENTAM_CICLO125.md) · [Dados estruturados](data/propostas/os-amores-e-as-amizades-que-nos-sustentam-ciclo125.json). Retoma Vila das Histórias Cruzadas e Biblioteca das Espumas Silenciosas: **8 personagens, 4 vínculos LXXVIII retomados, 2 novos vínculos candidatos, 6 práticas, 4 objetos e 4 cenas opcionais com 16 alternativas**. 14 verificações estruturais em V8. Sem relações, casamentos, descendências, novos personagens, motores ou fatos canônicos confirmados.
 
+## Ciclo CXXVI — As histórias que contamos aos pequenos
+
+[Antologia de ficção intradiegética](docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md) · [Dados estruturados](data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json). Retoma Mosteiro dos Registros de Vento e Tribunal das Pupilas Viradas: **4 contos completos, 2 variantes completas, 2 cantigas, 8 figuras exclusivamente ficcionais, 8 narradores retomados e 4 cenas opcionais com 16 escolhas**. 14 verificações estruturais em V8. Nenhuma criatura, tradição, performance, novo NPC, motor ou acontecimento canonizado.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

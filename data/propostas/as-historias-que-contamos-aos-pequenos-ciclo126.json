@@ -1,0 +1,477 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo126:as-historias-que-contamos-aos-pequenos",
+  "titulo": "Ciclo CXXVI — As histórias que contamos aos pequenos",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "1341557b710678c825ea8a05b418498770da7e1e",
+  "fontes": [
+    "data/propostas/povoamento-insular-submerso-cauda-ciclo47.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+    "data/propostas/o-tempo-que-nos-pertence-ciclo78.json",
+    "data/propostas/os-amores-e-as-amizades-que-nos-sustentam-ciclo125.json"
+  ],
+  "criterio": "Antologia de ficção intradiegética original em duas comunidades já propostas. Textos completos para leitura à mesa, incluindo versões alternativas locais, sem supor circulação entre comunidades.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "narradores_retomados": 8,
+    "novos_npcs": 0,
+    "contos_completos": 4,
+    "variantes_completas": 2,
+    "cantigas": 2,
+    "figuras_exclusivamente_ficcionais": 8,
+    "praticas_transmissao": 4,
+    "cenas": 4,
+    "escolhas": 16,
+    "questoes_autoria": 6,
+    "novas_especies": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:liv:08",
+      "origem": "comunidade:xlvii:ilha:01",
+      "nome": "Mosteiro dos Registros de Vento",
+      "setor": "ilhas",
+      "continuidade": [
+        "comunidade:lxxvii:vento",
+        "comunidade:lxxviii:vento"
+      ],
+      "fontes": [
+        "data/propostas/povoamento-insular-submerso-cauda-ciclo47.json",
+        "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+        "data/propostas/o-tempo-que-nos-pertence-ciclo78.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Tortles guardiões e peregrinos de outras espécies",
+        "organizacao": "Círculo de monges responsável por decidir quem pode narrar uma memória",
+        "sustento": "Abrigo de viajantes, preservação oral e pequenos reparos; alimentos e água por verificar",
+        "cultura": "Memórias confiadas a monges tortles podem exigir sigilo com prazo negociado.",
+        "habitar": "Pavilhões comunais e espaços abrigados hipotéticos, sem posição cartográfica"
+      },
+      "abertura": "Tora avisa que vai contar uma mentira daquelas que não prejudicam ninguém. Nilo pergunta se há um herói. — Há um, sim, mas ele está dormindo. — E quando acorda? — Quando termina a história. Alen protesta, pois quer dar um título à aventura antes de ouvi-la. Orua oferece uma pausa para que todos decidam se preferem uma história engraçada ou uma de arrepiar.",
+      "eixo": "O mosteiro proposto guarda memórias confiadas; a ficção é um uso distinto da palavra. Os contos abaixo exploram o descanso, os objetos perdidos, a companhia e o vento como imagens poéticas. Podem ser oferecidos a pequenos ou adultos sem converter narrativa em depoimento, nem exigir que peregrinos contem suas vidas.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:vento:1",
+          "nome": "Orua Casco-de-Pergaminho",
+          "identidade": "Tortle candidata, mentora de narradores",
+          "papel_neste_recorte": "Orua pode introduzir uma variante assustadora e perguntar se o ouvinte prefere conhecer o fim; não é sua guardiã exclusiva."
+        },
+        {
+          "ref": "pessoa:lxxvii:vento:2",
+          "nome": "Nilo Vento-sem-Verso",
+          "identidade": "Peregrino humano candidato, aprendiz de tradição oral",
+          "papel_neste_recorte": "Nilo pode interpretar personagens e variar a intensidade dramática, anunciando que tudo é inventado."
+        },
+        {
+          "ref": "pessoa:lxxviii:vento:1",
+          "nome": "Tora Casco-de-Brisa",
+          "identidade": "Tortle candidata, inventora de contos leves",
+          "papel_neste_recorte": "Tora é uma possível narradora dos contos cômicos e pode aprender a apreciar uma história melancólica."
+        },
+        {
+          "ref": "pessoa:lxxviii:vento:2",
+          "nome": "Alen Vento-de-Bolso",
+          "identidade": "Peregrino humano candidato adulto, colecionador de títulos imaginários",
+          "papel_neste_recorte": "Alen pode sugerir títulos e guardar somente aqueles que forem oferecidos; não é colecionador de testemunhos."
+        }
+      ],
+      "contos": [
+        {
+          "id": "cxxvi:vento:conto:1",
+          "titulo": "A tartaruga que levou o vento no bolso",
+          "tom": "maravilhoso e cômico",
+          "narradores": [
+            "pessoa:lxxviii:vento:1",
+            "pessoa:lxxviii:vento:2"
+          ],
+          "personagens_ficcionais": [
+            {
+              "id": "cxxvi:vento:conto:1:figura:1",
+              "nome": "Pipo Casco-de-Sesta",
+              "descricao": "Tartaruga de conto que procura guardar uma brisa.",
+              "existencia_no_cenario_confirmada": false
+            },
+            {
+              "id": "cxxvi:vento:conto:1:figura:2",
+              "nome": "A Brisa de Três Assobios",
+              "descricao": "Vento personificado que não cabe em bolsos.",
+              "existencia_no_cenario_confirmada": false
+            }
+          ],
+          "texto": "Era uma vez Pipo, uma tartaruga que tinha certeza de que as melhores coisas cabiam num bolso. Guardava nele um botão, uma pedrinha e uma palavra que inventara: plimboló.\n\nCerta tarde, soprou uma brisa tão agradável que Pipo abriu o bolso e pediu:\n\n— Entre aqui. Quero levar você comigo.\n\nA brisa entrou por uma ponta e saiu pela outra. Pipo tentou uma sacola, uma caixa e até um chapéu de cabeça para baixo. Nada. A brisa assobiava três vezes e escapava.\n\n— Você é muito ruim de guardar — resmungou Pipo.\n\n— E você é muito bom de carregar coisas — respondeu a brisa. — Que tal não carregar nada por um instante?\n\nPipo deitou-se. O botão ficou no bolso, a pedrinha também. Plimboló ficou onde ficam as palavras quando ninguém as diz.\n\nA brisa passou pelo seu rosto. Pipo sorriu e adormeceu. Quando acordou, ela já tinha ido embora.\n\nEncontrou uma companheira de viagem e contou tudo. A companheira riu, abriu o próprio bolso e disse:\n\n— Acho que a sua brisa veio parar aqui.\n\nEra apenas um furinho no tecido. Os dois riram tanto que esqueceram de fechá-lo.\n\nDesde então, no mundo desta história, Pipo dizia que o melhor bolso era aquele por onde as coisas bonitas podiam passar. E ainda guardava o botão, porque não queria perder absolutamente tudo.",
+          "referencia_anterior": null,
+          "variante": {
+            "titulo": "Pipo e o bolso do avesso",
+            "mudanca": "A companheira deixa de aparecer; a resolução é uma invenção solitária.",
+            "texto": "Pipo tentou guardar a Brisa de Três Assobios em todos os bolsos. Ela escapou de todos. Então virou o último bolso do avesso, como se fosse uma pequena bandeira, e esperou.\n\nA brisa fez a bandeira dançar.\n\n— Ora! — disse Pipo. — Você não quer morar no bolso. Quer brincar com ele!\n\nAndaram assim até Pipo desejar repousar. A bandeira parou de dançar, e a brisa foi embora. Pipo guardou o bolso de novo e deu à brincadeira um nome: plimboló.\n\nNa próxima vez que ouviu o vento, lembrou-se do nome. Não precisou prender nada para lembrar.",
+            "id": "cxxvi:vento:conto:1:variante",
+            "tipo": "variante_local_candidata",
+            "texto_completo": true
+          },
+          "tipo": "ficcao_intradiegetica_candidata",
+          "texto_completo": true,
+          "tradicao_confirmada": false,
+          "narracao_ocorrida": false,
+          "evento_do_cenario": false
+        },
+        {
+          "id": "cxxvi:vento:conto:2",
+          "titulo": "O quarto que batia à porta",
+          "tom": "assombro suave com resolução acolhedora",
+          "narradores": [
+            "pessoa:lxxvii:vento:1",
+            "pessoa:lxxvii:vento:2"
+          ],
+          "personagens_ficcionais": [
+            {
+              "id": "cxxvi:vento:conto:2:figura:1",
+              "nome": "Dona Porta-de-Lua",
+              "descricao": "Porta falante de uma hospedaria imaginária.",
+              "existencia_no_cenario_confirmada": false
+            },
+            {
+              "id": "cxxvi:vento:conto:2:figura:2",
+              "nome": "O Quarto Sem Número",
+              "descricao": "Quarto impossível que deseja ser ouvido.",
+              "existencia_no_cenario_confirmada": false
+            }
+          ],
+          "texto": "Numa hospedaria inventada havia uma porta que, quando todos dormiam, ouvia três batidas do lado de dentro.\n\nToc. Toc. Toc.\n\nDona Porta-de-Lua perguntou:\n\n— Quem está aí?\n\n— Eu — respondeu uma voz.\n\n— Eu quem?\n\n— O quarto.\n\nA porta estremeceu. Os quartos, até onde sabia, não batiam nas portas. Eram as pessoas que batiam.\n\n— Você quer sair?\n\n— Não. Quero que parem de me chamar de vazio.\n\nDona Porta-de-Lua pensou um pouco. Havia recebido tantos visitantes imaginários que se esquecera de perguntar ao quarto o que ele gostava de fazer quando ninguém estava ali.\n\n— E do que você gosta?\n\n— De ouvir o silêncio. De ver a luz mudar. De ficar sem nome por um tempo.\n\nA porta abriu uma fresta, não para deixar o quarto escapar, mas para deixar entrar um pouco de claridade.\n\nNa noite seguinte ouviu três batidas novamente.\n\n— Está tudo bem? — perguntou.\n\n— Está. Só vim desejar boa noite.\n\nDona Porta-de-Lua respondeu com três estalos de madeira.\n\nE, se algum visitante daquela hospedaria de mentira escutasse os dois conversando, poderia perguntar o que diziam. Mas também poderia virar-se e continuar dormindo.\n\nO quarto não precisava de plateia para existir.",
+          "referencia_anterior": null,
+          "variante": null,
+          "tipo": "ficcao_intradiegetica_candidata",
+          "texto_completo": true,
+          "tradicao_confirmada": false,
+          "narracao_ocorrida": false,
+          "evento_do_cenario": false
+        }
+      ],
+      "cantiga": {
+        "titulo": "Dorme, pequeno intervalo",
+        "texto": "Dorme, pequeno intervalo,\nque o vento já vai passar.\nO botão fica no bolso,\na palavra pode esperar.\n\nSe a noite trouxer uma história,\nnão precisa terminar.\nGuarda o fim para outro dia,\nse outro dia quiser contar.",
+        "nota": "Versos originais para voz, recitação ou outro meio escolhido. Sem melodia, rito, efeito ou obrigação de adormecer.",
+        "id": "cxxvi:vento:cantiga:1",
+        "tipo": "ficcao_intradiegetica_candidata",
+        "tradicao_confirmada": false,
+        "narracao_ocorrida": false,
+        "melodia": null
+      },
+      "transmissao": [
+        {
+          "nome": "Conto anunciado",
+          "descricao": "Antes de começar, Tora pode dizer: isto é invenção. Em seguida, contar sem interromper a narrativa com explicações.",
+          "id": "cxxvi:vento:transmissao:1",
+          "adotada": false
+        },
+        {
+          "nome": "Final emprestado",
+          "descricao": "Depois de ouvir uma versão inteira, quem desejar pode experimentar outra; conservar ambas sem atribuir origem histórica.",
+          "id": "cxxvi:vento:transmissao:2",
+          "adotada": false
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "O bolso que pede um nome",
+          "premissa": "Alen gosta da palavra plimboló e convida aventureiros a inventar outras palavras engraçadas para coisas que não se guardam.",
+          "escolhas": [
+            "Inventar uma palavra e um significado imaginário.",
+            "Oferecer um título alternativo.",
+            "Escutar e rir, sem inventar nada.",
+            "Trocar de história ou repousar."
+          ],
+          "id": "cxxvi:vento:cena:1",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "titulo": "Três batidas antes do sono",
+          "premissa": "Orua oferece o conto do quarto a ouvintes que talvez prefiram histórias assustadoras, mas não todos na mesma intensidade.",
+          "escolhas": [
+            "Escolher a versão acolhedora.",
+            "Pedir uma narração menos assustadora.",
+            "Inventar outro motivo para as batidas, explicitamente fictício.",
+            "Preferir a cantiga ou uma pausa."
+          ],
+          "id": "cxxvi:vento:cena:2",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "perguntas": [
+        "Quais situações de repouso e narração são possíveis entre tortles e peregrinos?",
+        "Que meios de expressão e suportes existem efetivamente?",
+        "Quais versões o autor deseja tornar repertório cultural sem canonizar seus acontecimentos?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "contato_externo_confirmado": false
+    },
+    {
+      "ref": "povoamento:liv:10",
+      "origem": "comunidade:xlvii:submersa:01",
+      "nome": "O Tribunal das Pupilas Viradas",
+      "setor": "mar_sangue",
+      "continuidade": [
+        "comunidade:lxxvii:pupilas",
+        "comunidade:lxxviii:pupilas"
+      ],
+      "fontes": [
+        "data/propostas/povoamento-insular-submerso-cauda-ciclo47.json",
+        "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+        "data/propostas/o-que-se-aprende-e-ensina-ciclo77.json",
+        "data/propostas/o-tempo-que-nos-pertence-ciclo78.json"
+      ],
+      "base_anterior": {
+        "habitantes": "Kuo-Toa com diferentes facções de fé",
+        "organizacao": "Conselho teocrático cuja visão da vontade de Daegon é disputada",
+        "sustento": "Coleta nas cavernas e manutenção de abrigos; água e alimento sob estudo",
+        "cultura": "Sinais religiosos podem admitir interpretações rivais; a divergência não significa necessariamente abandono da fé.",
+        "habitar": "Cavidades coletivas e espaços rituais hipotéticos"
+      },
+      "abertura": "Klu anuncia que uma concha pediu um chapéu. Gluk começa a perguntar o significado do pedido, mas Vesha interrompe: — Talvez seja porque não tinha chapéu. Shaa oferece três explicações igualmente ridículas. A conversa pode continuar como brincadeira, não como debate sobre a vontade divina. Klu faz questão de anunciar o gênero da história antes de começar.",
+      "eixo": "O Tribunal é uma proposta de sociedade Kuo-Toa com divergências religiosas. Seu repertório ficcional pode incluir humor sobre objetos impossíveis, suspense e carinho, sem transformar toda expressão artística em rito, milagre ou acusação. As criaturas e objetos dos contos não representam novos organismos, artefatos, poderes ou práticas cultuais reais da Carcaça.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxvii:pupilas:1",
+          "nome": "Gluk Olho-de-Questão",
+          "identidade": "Kuo-Toa candidato, tutor de interpretação religiosa",
+          "papel_neste_recorte": "Gluk pode interpretar a voz de uma personagem teimosa e gostar de uma pergunta que não tenha resposta teológica."
+        },
+        {
+          "ref": "pessoa:lxxvii:pupilas:2",
+          "nome": "Shaa Pupila-Errante",
+          "identidade": "Kuo-Toa candidata, aprendiz de relatos",
+          "papel_neste_recorte": "Shaa pode improvisar um final alternativo sem apresentar a invenção como testemunho."
+        },
+        {
+          "ref": "pessoa:lxxviii:pupilas:1",
+          "nome": "Klu Bolha-de-Causo",
+          "identidade": "Kuo-Toa candidato adulto, inventor de fábulas absurdas",
+          "papel_neste_recorte": "Klu é possível narrador de fábulas de objetos; a referência ao chapéu retoma a cena LXXVIII."
+        },
+        {
+          "ref": "pessoa:lxxviii:pupilas:2",
+          "nome": "Vesha Olho-de-Riso",
+          "identidade": "Kuo-Toa candidata adulta, apreciadora de jogos de interpretação",
+          "papel_neste_recorte": "Vesha pode escolher uma história suave, ou uma pergunta absurda que não identifique facção alguma."
+        }
+      ],
+      "contos": [
+        {
+          "id": "cxxvi:pupilas:conto:1",
+          "titulo": "A concha que queria um chapéu",
+          "tom": "fábula absurda",
+          "narradores": [
+            "pessoa:lxxviii:pupilas:1",
+            "pessoa:lxxviii:pupilas:2"
+          ],
+          "personagens_ficcionais": [
+            {
+              "id": "cxxvi:pupilas:conto:1:figura:1",
+              "nome": "Conchita Sem-Chapéu",
+              "descricao": "Concha falante exclusivamente ficcional, em busca de adorno.",
+              "existencia_no_cenario_confirmada": false
+            },
+            {
+              "id": "cxxvi:pupilas:conto:1:figura:2",
+              "nome": "O Chapéu de Três Pontas",
+              "descricao": "Chapéu imaginário que não deseja ter uma frente única.",
+              "existencia_no_cenario_confirmada": false
+            }
+          ],
+          "texto": "Havia, num lugar que só existe neste conto, uma concha falante que desejava um chapéu.\n\n— Todo mundo tem uma parte de cima — dizia. — Eu também quero uma coisa em cima da minha parte de cima.\n\nEncontrou um chapéu de três pontas.\n\n— Venha morar comigo — pediu a concha.\n\n— Qual é a sua frente? — perguntou o chapéu.\n\nA concha indicou uma direção.\n\n— E se eu preferir a outra?\n\nA concha virou-se. O chapéu fez a mesma pergunta. Viraram tantas vezes que os dois esqueceram qual era a posição inicial.\n\nEntão passou por eles uma pedrinha de mentira, que só sabia responder perguntas com perguntas.\n\n— Por que um chapéu precisa ter frente? — perguntou.\n\n— Por que uma pedrinha precisa fazer perguntas? — respondeu o chapéu.\n\n— Por que nós estamos girando? — perguntou a concha.\n\nNinguém soube responder. Ficaram parados por um momento e começaram a rir.\n\nA concha decidiu usar o chapéu imaginário apenas nas ocasiões em que ambos tivessem vontade. O chapéu decidiu que suas três pontas seriam todas a frente, dependendo de quem estivesse olhando.\n\nE a pedrinha? Ela continuou fazendo perguntas, até perguntar a si mesma se já tinha terminado a história.\n\nTinha.",
+          "referencia_anterior": "cena:lxxviii:pupilas:1",
+          "variante": {
+            "titulo": "O chapéu que queria uma concha",
+            "mudanca": "Inverter o ponto de vista e permitir que o encontro termine sem adorno.",
+            "texto": "Um chapéu de três pontas queria encontrar uma concha. Procurava uma que combinasse com todas as suas pontas, mas não sabia explicar o que isso significava.\n\nEncontrou uma concha que gostava de ficar sem chapéu.\n\n— Que pena! — disse ele. — Eu tinha pensado numa bela combinação.\n\n— Podemos conversar mesmo assim — respondeu ela.\n\nConversaram sobre pontas, buracos e coisas que não precisavam combinar. O chapéu inventou uma quarta ponta que só existia em sua imaginação. A concha inventou um chapéu que só aparecia quando ninguém o procurava.\n\nAo terminar a conversa, cada um seguiu seu caminho, ainda sem a combinação perfeita, mas com uma boa história para contar.",
+            "id": "cxxvi:pupilas:conto:1:variante",
+            "tipo": "variante_local_candidata",
+            "texto_completo": true
+          },
+          "tipo": "ficcao_intradiegetica_candidata",
+          "texto_completo": true,
+          "tradicao_confirmada": false,
+          "narracao_ocorrida": false,
+          "evento_do_cenario": false
+        },
+        {
+          "id": "cxxvi:pupilas:conto:2",
+          "titulo": "O escuro que perdeu o caminho de casa",
+          "tom": "maravilhoso e levemente inquietante",
+          "narradores": [
+            "pessoa:lxxvii:pupilas:1",
+            "pessoa:lxxvii:pupilas:2"
+          ],
+          "personagens_ficcionais": [
+            {
+              "id": "cxxvi:pupilas:conto:2:figura:1",
+              "nome": "Numa dos Pequenos Intervalos",
+              "descricao": "Protagonista de conto sem espécie ou idade estabelecida.",
+              "existencia_no_cenario_confirmada": false
+            },
+            {
+              "id": "cxxvi:pupilas:conto:2:figura:2",
+              "nome": "O Escuro Desorientado",
+              "descricao": "Personificação poética, não entidade cosmológica.",
+              "existencia_no_cenario_confirmada": false
+            }
+          ],
+          "texto": "Certa vez, Numa encontrou um pedaço de escuro que não sabia onde ficava sua casa.\n\n— Você está perdido? — perguntou.\n\n— Estou — respondeu o escuro. — Em todo lugar que vou, alguém pensa que estou escondendo alguma coisa.\n\nNuma imaginou um grande corredor cheio de perguntas. No começo dele, uma placa dizia: POR QUÊ? No meio, outra dizia: E SE? No fim não havia placa nenhuma.\n\n— Podemos procurar juntos — ofereceu.\n\nO escuro perguntou se Numa sabia o caminho.\n\n— Não. Mas podemos inventar um para a história.\n\nPrimeiro procuraram na sombra de um objeto imaginário. O escuro disse que era pequena demais. Depois procuraram numa caverna desenhada no pensamento. Era grande demais. Por fim, Numa fechou a história por um instante e não disse palavra alguma.\n\n— Aqui — falou o escuro. — Aqui ninguém precisa me explicar.\n\nNuma deixou uma pausa entre uma frase e outra. O escuro acomodou-se nela.\n\nQuando chegou a hora de terminar, Numa perguntou se o escuro desejava ficar para sempre.\n\n— Não — respondeu ele. — Só até a próxima palavra.\n\nEntão Numa disse: amanhã.\n\nE o escuro encontrou mais um lugar onde poderia descansar.\n\nNão era um monstro, não era um sinal, não era uma ordem. Era apenas o escuro de uma história que acabara de encontrar seu ponto final.",
+          "referencia_anterior": null,
+          "variante": null,
+          "tipo": "ficcao_intradiegetica_candidata",
+          "texto_completo": true,
+          "tradicao_confirmada": false,
+          "narracao_ocorrida": false,
+          "evento_do_cenario": false
+        }
+      ],
+      "cantiga": {
+        "titulo": "A bolha que não tem resposta",
+        "texto": "Uma bolha de mentira,\numa pergunta sem fim,\numa ponta de história\nque ficou perto de mim.\n\nSe o escuro pedir silêncio,\ndeixa a pausa descansar.\nNem a última pergunta\nprecisa se explicar.",
+        "nota": "Cantiga original candidata, recitável por canal acordado. Nenhuma bolha real, respiração, melodia, rito ou teologia é pressuposta.",
+        "id": "cxxvi:pupilas:cantiga:1",
+        "tipo": "ficcao_intradiegetica_candidata",
+        "tradicao_confirmada": false,
+        "narracao_ocorrida": false,
+        "melodia": null
+      },
+      "transmissao": [
+        {
+          "nome": "O aviso de fábula",
+          "descricao": "Klu pode anunciar que o objeto falante pertence à invenção; não se presume que esse aviso proteja contra toda interpretação externa.",
+          "id": "cxxvi:pupilas:transmissao:1",
+          "adotada": false
+        },
+        {
+          "nome": "A pergunta de brincar",
+          "descricao": "Vesha pode convidar alguém a propor respostas absurdas depois do conto, sem exigir crença, filiação ou explicação.",
+          "id": "cxxvi:pupilas:transmissao:2",
+          "adotada": false
+        }
+      ],
+      "cenas": [
+        {
+          "titulo": "Um chapéu de quatro pontas",
+          "premissa": "Klu termina a fábula; Vesha propõe que os ouvintes inventem outro objeto que deseje um adorno absurdo.",
+          "escolhas": [
+            "Inventar objeto e desejo impossíveis.",
+            "Contar a variante pelo ponto de vista do chapéu.",
+            "Criar uma pergunta engraçada.",
+            "Escutar ou não participar."
+          ],
+          "id": "cxxvi:pupilas:cena:1",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "titulo": "O ponto final que descansou",
+          "premissa": "Shaa oferece uma pausa no conto do escuro. Gluk pergunta se alguém prefere outro final, sem transformar a escolha em sinal religioso.",
+          "escolhas": [
+            "Ouvir o final escrito.",
+            "Propor um final alternativo de ficção.",
+            "Escolher uma cantiga ou outro conto.",
+            "Encerrar a conversa e repousar."
+          ],
+          "id": "cxxvi:pupilas:cena:2",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "perguntas": [
+        "Quais modos de expressão e recepção tornam possíveis contos entre moradores?",
+        "Que margem de criação não ritual o autor deseja reconhecer nesta sociedade?",
+        "Quais distinções culturais entre ficção e relato podem ser escolhidas sem declarar tolerância política universal?"
+      ],
+      "estado": "desenvolvimento_editorial_nao_canonico",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": [],
+      "contato_externo_confirmado": false
+    }
+  ],
+  "comparacao": "No Mosteiro, o vento, a viagem e o repouso inspiram narrativas imaginadas; no Tribunal, perguntas, objetos teimosos e interpretações absurdas. Não são derivações históricas comprovadas, nem um conto compartilhado por contato. As variantes pertencem ao mesmo recorte local.",
+  "guardas": [
+    "Nenhuma criatura das fábulas pertence ao bestiário; nomes e personificações existem apenas dentro dos textos propostos.",
+    "Não inferir que palavras inventadas sejam idioma oficial, encantamento ou fenômeno mágico.",
+    "Não confundir o Escuro personificado com Vazio, Abismo ou outra entidade cosmológica; não homologar vontade de Daegon ou rito.",
+    "Não inferir fisiologia, idade, parentesco, acústica, habitat, passagem, instituição, calendário ou recursos.",
+    "Não usar testemunhos reais de captura ou segredos da campanha como matéria dos contos.",
+    "Cantigas são versos originais, sem melodia ou performance confirmada.",
+    "Sem playtest, leitura com crianças, avaliação literária externa ou revisão exaustiva dos nomes do repositório."
+  ],
+  "testes": [
+    {
+      "nome": "Origens XLVII/LIV e continuidades LXXVII/LXXVIII",
+      "passou": true
+    },
+    {
+      "nome": "Fontes não homologadas",
+      "passou": true
+    },
+    {
+      "nome": "Setores e nomes anteriores preservados",
+      "passou": true
+    },
+    {
+      "nome": "Não repetir comunidades CXXV",
+      "passou": true
+    },
+    {
+      "nome": "Oito narradores retomados",
+      "passou": true
+    },
+    {
+      "nome": "Quatro contos completos com pelo menos 120 palavras",
+      "passou": true
+    },
+    {
+      "nome": "Duas variantes locais com texto completo distinto",
+      "passou": true
+    },
+    {
+      "nome": "Oito figuras fictícias, nenhuma entidade real homologada",
+      "passou": true
+    },
+    {
+      "nome": "Referência à fábula do chapéu LXXVIII",
+      "passou": true
+    },
+    {
+      "nome": "Narradores pertencem ao próprio recorte",
+      "passou": true
+    },
+    {
+      "nome": "Dois poemas com oito versos cada, melodia não fixada",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas e dezesseis escolhas não ocorridas",
+      "passou": true
+    },
+    {
+      "nome": "24 IDs locais únicos",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma tradição, narrativa ocorrida ou deslocamento homologado",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXVII — As histórias que contamos quando escurece: desenvolver pequenas lendas de assombro e histórias de adultos em duas comunidades propostas de Shadar e Ironwood, com narradores anteriores, versões contraditórias e distinção explícita entre folclore inventado e ameaça real. Entregar textos completos com diferentes graus de horror e opções de uso à mesa, sem criar entidades canônicas ou novos motores."
+}
