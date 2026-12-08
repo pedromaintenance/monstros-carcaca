@@ -4,6 +4,12 @@ on:
     branches: [main]
     paths:
       - 'site/**'
+      - 'portal-src/**'
+      - 'portal-wiki/**'
+      - 'scripts/build-portal-avancado.mjs'
+      - 'scripts/portal-licencas.mjs'
+      - 'tests/portal-avancado.test.mjs'
+      - 'package.json'
       - 'README.md'
       - 'scripts/build-academia-pages.mjs'
       - 'tests/academia-pages.test.mjs'
@@ -47,7 +53,7 @@ jobs:
       - name: Preparar Node
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
       - name: Testar hierarquia contra os dados reais
         run: node --test tests/atlas-hierarquia.test.mjs tests/atlas-macro.test.mjs tests/atlas-interfaces.test.mjs tests/atlas-topology.test.mjs tests/atlas-charter.test.mjs tests/atlas-hydrology.test.mjs tests/atlas-chronocartography.test.mjs tests/atlas-material.test.mjs tests/atlas-vulnerabilities.test.mjs tests/atlas-readiness.test.mjs tests/atlas-settlement-inventory.test.mjs tests/atlas-settlement-expansion.test.mjs tests/atlas-settlement-four-fronts.test.mjs tests/atlas-settlement-marine-tail.test.mjs tests/atlas-settlement-density.test.mjs tests/atlas-settlement-coast-mainland.test.mjs tests/atlas-coast-material-viability.test.mjs tests/atlas-portomonte-demeter-decisions.test.mjs
       - name: Testar Academia
@@ -106,6 +112,25 @@ jobs:
           test -f .public-pages/atlas/atlas-tree.mjs
           echo "Arquivos de dados do Atlas:"
           find .public-pages/atlas/dados -type f -name '*.json' | sort
+      - name: Instalar bibliotecas do portal
+        run: npm install --no-audit --no-fund
+      - name: Validar bibliotecas e módulos
+        run: npm run portal:test
+      - name: Construir portal avançado
+        run: npm run portal:build
+      - name: Construir enciclopédia Starlight
+        run: npm run portal:wiki
+      - name: Indexar páginas autorizadas
+        run: npm run portal:index
+      - name: Preparar créditos e licenças
+        run: node scripts/portal-licencas.mjs
+      - name: Verificar artefato avançado
+        run: |
+          test -f .public-pages/enciclopedia/inicio/index.html
+          test -f .public-pages/assets/explore.js
+          test -f .public-pages/assets/study.js
+          test -f .public-pages/pagefind/pagefind-ui.js
+          test -f .public-pages/atlas/index.html
       - name: Enviar artefato do Pages
         uses: actions/upload-pages-artifact@v3
         with:

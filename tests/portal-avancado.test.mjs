@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs/promises';import {fsrs,createEmptyCard,Rating} from 'ts-fsrs';import MarkdownIt from 'markdown-it';
+test('FSRS retorna data futura para avaliação bom',()=>{const now=new Date('2026-12-07T12:00:00Z'),next=fsrs().repeat(createEmptyCard(now),now)[Rating.Good].card;assert.ok(next.due>now)});
+test('Markdown desativa HTML bruto',()=>{assert.ok(new MarkdownIt({html:false}).render('<script>x</script>').includes('&lt;script&gt;'))});
+test('manifesto H5P não anuncia pacote inexistente',async()=>{const m=JSON.parse(await fs.readFile('site/h5p/manifest.json','utf8'));assert.ok(Array.isArray(m.activities));for(const a of m.activities){assert.match(a.id,/^[a-z0-9-]+$/);await fs.access('site/h5p/'+a.id+'/h5p.json')}});
+test('artefatos estáticos essenciais',async()=>{for(const p of ['site/busca/index.html','site/explorar/index.html','site/estudos/index.html','site/manifest.webmanifest','site/sw.js','portal-wiki/src/content.config.ts'])await fs.access(p)});
