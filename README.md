@@ -6,6 +6,8 @@
 
 [Portal avançado — documentação](docs/ACADEMIA_CARCACA_PORTAL_AVANCADO.md) · [Busca](https://pedromaintenance.github.io/monstros-carcaca/busca/) · [Enciclopédia](https://pedromaintenance.github.io/monstros-carcaca/enciclopedia/inicio/) · [Exploração](https://pedromaintenance.github.io/monstros-carcaca/explorar/) · [Estudos](https://pedromaintenance.github.io/monstros-carcaca/estudos/).
 
+[Currículo ampliado v0.3](docs/ACADEMIA_CARCACA_CURRICULO_V0_3.md) · 7 trilhas, 23 aulas, 112 questões e 81 ciclos no catálogo. [Exame cumulativo](https://pedromaintenance.github.io/monstros-carcaca/academia/avaliacao/) · [Bestiário e ecologia](https://pedromaintenance.github.io/monstros-carcaca/academia/bestiario/).
+
 Banco de criaturas compartilhado pelos jogos ambientados na **Carcaça**.
 
 **O projeto tem duas camadas independentes:** um acervo importado de fichas licenciadas de D&D e similares (`dist/`) e uma **curadoria autoral** (`curadoria/`) que dá às criaturas identidade, ecologia, regiões e movimentos inspirados em Dungeon World.
