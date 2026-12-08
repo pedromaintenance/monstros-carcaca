@@ -14,6 +14,8 @@
 
 [Roadmap da Academia](docs/ROADMAP_ACADEMIA_CARCACA.md) · [Oráculo v0.6](https://pedromaintenance.github.io/monstros-carcaca/academia/avaliacao/?modo=adaptativo) · 12 disciplinas, 53 aulas, 272 questões, 86 ciclos. Backup por mesclagem e [glossário com 14 termos](https://pedromaintenance.github.io/monstros-carcaca/academia/glossario/).
 
+[Oficina de Conhecimento v0.7](https://pedromaintenance.github.io/monstros-carcaca/academia/oficina/) · 54 aulas, 281 questões, 72 termos, 11 fichas regionais, 54 perfis candidatos no catálogo; [roadmap](docs/ROADMAP_ACADEMIA_CARCACA.md).
+
 Banco de criaturas compartilhado pelos jogos ambientados na **Carcaça**.
 
 **O projeto tem duas camadas independentes:** um acervo importado de fichas licenciadas de D&D e similares (`dist/`) e uma **curadoria autoral** (`curadoria/`) que dá às criaturas identidade, ecologia, regiões e movimentos inspirados em Dungeon World.

@@ -82,5 +82,756 @@
     "title": "Demônios invasores do Abismo",
     "description": "Facção documentada; distinta de Abissais marinhos.",
     "lesson": "cosmologia/cos-planos"
+  },
+  {
+    "entity": "setor:costa",
+    "title": "Costa Sul e Mar de Sangue",
+    "description": "Costa e arquipélagos do Além Sul. Individualizar ilhas, comunidades litorâneas e cidades submersas.",
+    "lesson": "geografia/setores-onze"
+  },
+  {
+    "entity": "setor:eldroth",
+    "title": "Eldroth e Vandar",
+    "description": "Asa direita de Golzdov. Vilas, refúgios, covis e distinção entre cidade viva e ruína ocupada.",
+    "lesson": "geografia/setores-onze"
+  },
+  {
+    "entity": "setor:foz",
+    "title": "A Foz e o Abismo",
+    "description": "Extremo oeste; queda colossal do Rio Ancestral. Relação territorial exata entre Gualápolis, Boca do Abismo e Shadar-Riverie.",
+    "lesson": "geografia/setores-onze"
+  },
+  {
+    "entity": "setor:shadar",
+    "title": "Shadar-Riverie e a aristocracia",
+    "description": "Geografia precisa sob revisão, com vínculos à foz. Topologia histórica com Gualápolis, bairros e comunidades civis.",
+    "lesson": "geografia/setores-onze"
+  },
+  {
+    "entity": "setor:grama",
+    "title": "Condado de Grama-Cortada",
+    "description": "Localização continental ainda não fixada em mapa. Localização continental e povoados nomeados do condado.",
+    "lesson": "geografia/setores-onze"
+  },
+  {
+    "entity": "setor:cauda",
+    "title": "Cauda e Templo do Crepúsculo",
+    "description": "Cauda de Golzdov, além do Abismo. Acesso ao outro lado do Abismo e outros espaços habitados.",
+    "lesson": "geografia/setores-onze"
+  },
+  {
+    "entity": "lore-hack:ateismo-arcano",
+    "title": "Ateísmo Arcano",
+    "description": "Posição filosófica de magos que reconhecem a existência de deuses, mas negam-lhes autoridade automática.",
+    "lesson": "cosmologia/cos-pluralismo",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      24,
+      25
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:teologia-plural",
+    "title": "Pluralidade de panteões",
+    "description": "Cultos coexistem; existência material de deuses não implica exclusividade religiosa.",
+    "lesson": "cosmologia/cos-pluralismo",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      22,
+      23,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:culto-golzdov",
+    "title": "Devoção ao ancestral morto",
+    "description": "Existem devoções regionais aos ossos de Golzdov sem consenso sobre seu estatuto de divindade.",
+    "lesson": "cosmologia/cos-pluralismo",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      13,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23,
+      25
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:daegon",
+    "title": "Daegon",
+    "description": "Deus das profundezas venerado por kuo-toa e abissais com culturas religiosas diferentes.",
+    "lesson": "cosmologia/cos-pluralismo",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5,
+      14,
+      15,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:pelor",
+    "title": "Pelor",
+    "description": "Divindade solar com culto disseminado e interpretação teológica controversa quanto a Yolskaariin.",
+    "lesson": "cosmologia/cos-sol",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      23,
+      25
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:yolskaariin",
+    "title": "Yolskaariin",
+    "description": "Divindade solar ligada a Garganta; sua identidade em relação a Pelor é debate aberto.",
+    "lesson": "cosmologia/cos-sol",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      3,
+      23
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:demeter",
+    "title": "Deméter",
+    "description": "Deusa vinculada ao templo de purificação das águas em Portomonte.",
+    "lesson": "cosmologia/cos-demeter",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5,
+      12,
+      23,
+      25
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:shadowfade",
+    "title": "Shadowfade",
+    "description": "Mundo original de parte dos feéricos e da Corte, afetado por invasão demoníaca.",
+    "lesson": "cosmologia/cos-planos",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5,
+      6,
+      8,
+      9,
+      15,
+      16,
+      17,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:natureza-demoniaca",
+    "title": "Natureza demoníaca única",
+    "description": "No cenário, diabos, demônios, cambions e tieflings não formam naturezas cosmológicas distintas.",
+    "lesson": "cosmologia/cos-planos",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      21
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:meio-demonios",
+    "title": "Meio-Demônios",
+    "description": "Descendentes de linhagens demoníacas misturadas; ascendência não determina moralidade.",
+    "lesson": "cosmologia/cos-planos",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      21
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:abissais-marinhos",
+    "title": "Abissais marinhos",
+    "description": "Civilização anfíbia de profundezas, associada a Daegon, tributos, pactos e conquista; não são demônios do Abismo.",
+    "lesson": "cosmologia/cos-planos",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      4,
+      5,
+      12,
+      14,
+      15,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:yokai-antigos",
+    "title": "Elfos Yokai antigos",
+    "description": "Civilização élfica ancestral com escrita de poder sobre os ossos de Golzdov; não confundir automaticamente com taxonomia bestiária de yokai.",
+    "lesson": "magia/mag-yokai",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      4,
+      6,
+      11,
+      16,
+      17,
+      19,
+      21
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:kanji-de-poder",
+    "title": "Kanji dos Ossos",
+    "description": "Inscrições Yokai nos ossos de Golzdov capazes de ordenar ou alterar elementos da realidade.",
+    "lesson": "magia/mag-yokai",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      4,
+      17
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:direito-de-nomear",
+    "title": "Direito de Nomear",
+    "description": "Fundamento simbólico da legitimidade territorial associado à antiga escrita ritual Yokai.",
+    "lesson": "magia/mag-yokai",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      2,
+      11
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:linguagens-yokai",
+    "title": "Língua sagrada Yokai",
+    "description": "Tradição ritual ligada a humanos do Leste, reelaborada pelos antigos elfos; nomes possuem efeitos sobre o território.",
+    "lesson": "magia/mag-yokai",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      4
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:anoes-thargrid",
+    "title": "Anões de Thargrid",
+    "description": "Clãs de galerias, forjas, provisões, engenharia e infraestrutura material da resistência.",
+    "lesson": "etnologia/etn-montanha",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      6,
+      7,
+      9,
+      12,
+      13,
+      19,
+      20,
+      22
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:gigantes-pedra",
+    "title": "Gigantes de Pedra",
+    "description": "Construtores de pontes, portões e estruturas defensivas em Thargrid.",
+    "lesson": "etnologia/etn-montanha",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      13,
+      22
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:gigantes-fogo",
+    "title": "Gigantes do Fogo",
+    "description": "Famílias de metalurgistas e engenheiros das regiões quentes subterrâneas de Thargrid.",
+    "lesson": "etnologia/etn-montanha",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      13,
+      22
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:gigantes-gelo",
+    "title": "Gigantes do Gelo",
+    "description": "Povos dos picos gelados de Thargrid e sentinelas distantes.",
+    "lesson": "etnologia/etn-montanha",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      13
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:draconatos-thargrid",
+    "title": "Draconatos de Thargrid",
+    "description": "Clãs de honra, juramentos, mediação política, passagens e defesa montanhosa.",
+    "lesson": "etnologia/etn-montanha",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      13,
+      22,
+      23
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:ordenamento",
+    "title": "Ordenamento dos Gigantes",
+    "description": "Hierarquia tradicional gigante que não implica autoridade sobre outros povos de Thargrid.",
+    "lesson": "etnologia/etn-montanha",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      12,
+      13,
+      23
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:ordenamento-multietnico",
+    "title": "Limite jurídico do Ordenamento gigante",
+    "description": "A hierarquia dos gigantes não concede autoridade automática sobre anões, draconatos ou demais povos de Thargrid.",
+    "lesson": "etnologia/etn-montanha",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      12,
+      13,
+      23
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:kuo-toa",
+    "title": "Kuo-Toa",
+    "description": "Habitantes de cavernas e cidades submarinas que veneram Daegon; grupos realizam capturas sacrificiais, não pilhagens alimentares.",
+    "lesson": "etnologia/etn-mar",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5,
+      9,
+      12,
+      14,
+      15,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:tortles",
+    "title": "Tortles",
+    "description": "Povos insulares monásticos com escolas, arquivos orais, viagens sazonais e hospitalidade.",
+    "lesson": "etnologia/etn-mar",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5,
+      14,
+      15
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:tabaxis",
+    "title": "Tabaxis",
+    "description": "Povos monásticos insulares cuja formação valoriza viagem, descoberta e retorno com conhecimento.",
+    "lesson": "etnologia/etn-mar",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5,
+      14,
+      15
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:tritoes",
+    "title": "Tritões",
+    "description": "Povos das águas azuis que patrulham a fronteira variável contra a corrupção e cultos de Daegon.",
+    "lesson": "etnologia/etn-mar",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      15,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:sereias",
+    "title": "Sereias",
+    "description": "Comunidades marinhas de memória, genealogia, navegação e cantos rituais.",
+    "lesson": "etnologia/etn-mar",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      15,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:mudanca-oceano",
+    "title": "Mudança do Oceano",
+    "description": "Manifestação tardia de ancestralidade anfíbia entre descendentes de abissais e povos da superfície.",
+    "lesson": "etnologia/etn-mar",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      14
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:hobbits",
+    "title": "Hobbits",
+    "description": "Comunidades agrícolas descentralizadas de memória oral, despensas e apoio clandestino.",
+    "lesson": "etnologia/etn-terra",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      6,
+      15,
+      18,
+      19,
+      21,
+      23
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:orcs-caatinga",
+    "title": "Orcs da Caatinga",
+    "description": "Clãs de longa história política, inclusive aliança anti-kuo-toa em 351 EC; conflitos modernos não definem todo o povo.",
+    "lesson": "etnologia/etn-terra",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5,
+      7,
+      9,
+      12,
+      14,
+      21
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:gnomos",
+    "title": "Gnomos",
+    "description": "Artesãos, cartógrafos e engenheiros de oficinas, bairros urbanos e enclaves ocultos.",
+    "lesson": "etnologia/etn-terra",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      6,
+      15,
+      18,
+      19,
+      20,
+      21,
+      23
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:gnomos-floresta",
+    "title": "Gnomos da Floresta",
+    "description": "Comunidades discretas vinculadas a ilusões, bosques e rotas de resistência.",
+    "lesson": "etnologia/etn-terra",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      20
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:gnomos-rochas",
+    "title": "Gnomos das Rochas",
+    "description": "Inventores de oficinas e centros comerciais.",
+    "lesson": "etnologia/etn-terra",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      20
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:svirfneblin",
+    "title": "Gnomos das Profundezas",
+    "description": "Enclaves subterrâneos, mineração de gemas e passagens secretas nos ossos de Golzdov.",
+    "lesson": "etnologia/etn-terra",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      20
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:feericos",
+    "title": "Feéricos e fadas",
+    "description": "Povos e entidades feéricas heterogêneos, nem todos integrantes ou apoiadores da Corte.",
+    "lesson": "etnologia/etn-feericos",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      9,
+      16,
+      17,
+      20
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:shadow-fey",
+    "title": "Shadow Fey",
+    "description": "Povo vindo do Shadowfade; aristocracia colonial dominante, mas com castas e indivíduos dissidentes.",
+    "lesson": "etnologia/etn-feericos",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      2,
+      4,
+      6,
+      7,
+      8,
+      12,
+      13,
+      15,
+      16,
+      17,
+      19,
+      21,
+      23,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:elfos-floresta",
+    "title": "Elfos da Floresta",
+    "description": "Comunidades ancestrais de Eldroth e Ironwood, divididas em estratégias de resistência e sobrevivência.",
+    "lesson": "etnologia/etn-feericos",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      17,
+      18,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:druidas-eldroth",
+    "title": "Druidas de Eldroth",
+    "description": "Círculos ligados à própria floresta como comunidade sagrada; perseguidos, dispersos ou cooptados.",
+    "lesson": "etnologia/etn-feericos",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      17,
+      18
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:rangers-ironwood",
+    "title": "Rangers de Ironwood",
+    "description": "Células de guerrilha, sabotagem, comunicação e proteção de rotas/refugiados.",
+    "lesson": "etnologia/etn-feericos",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      7,
+      11,
+      17,
+      18,
+      20
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:ecologia-de-thargrid",
+    "title": "Produção e infraestrutura de Thargrid",
+    "description": "Minas, forjas, depósitos, provisões e galerias compõem a base material da resistência montanhosa.",
+    "lesson": "economia/eco-montanha",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      12,
+      20
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:manutencao-resistencia",
+    "title": "Economia da resistência",
+    "description": "Minas, forjas, depósitos, agricultura, informação e rotas clandestinas sustentam a resistência sem comando único.",
+    "lesson": "economia/eco-montanha",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      2,
+      5,
+      6,
+      7,
+      9,
+      12,
+      13,
+      16,
+      18,
+      19,
+      20
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:varys-duskveil",
+    "title": "Varys Duskveil",
+    "description": "Lorde shadow fey e ocupante de Garganta.",
+    "lesson": "prosopografia/pro-corte",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      2
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:morwen-nightshade",
+    "title": "Morwen Nightshade",
+    "description": "Lady shadow fey associada à administração de Drakport.",
+    "lesson": "prosopografia/pro-corte",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      4
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:sylara-nightwhisper",
+    "title": "Sylara Nightwhisper",
+    "description": "Governante de Eldroth, usa criaturas da floresta para perseguir a resistência.",
+    "lesson": "prosopografia/pro-corte",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5,
+      16,
+      17
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:damaris-blackthorn",
+    "title": "Damaris Blackthorn",
+    "description": "Lorde élfico sombrio que ocupa Vandar com exército de mortos-vivos.",
+    "lesson": "prosopografia/pro-corte",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:sarastra-aestruum",
+    "title": "Sarastra Aestruum",
+    "description": "Rainha da Noite, arquifada e soberana da Corte; soberania militar ligada à fuga do Shadowfade e ao colonialismo.",
+    "lesson": "prosopografia/pro-corte",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      16,
+      17,
+      21,
+      24
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:elara-stormoak",
+    "title": "Elara Stormoak",
+    "description": "Liderança ranger de Ironwood.",
+    "lesson": "prosopografia/pro-resistencia",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      6,
+      18
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:rayquaza",
+    "title": "Príncipe Rayquaza",
+    "description": "Herói da resistência, exilado em Thargrid; derrotou Voragar e os Dragões Ancestrais, mas seu destino posterior é desconhecido.",
+    "lesson": "prosopografia/pro-resistencia",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      7,
+      9,
+      11,
+      13
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:voragar",
+    "title": "Voragar",
+    "description": "Tio e traidor de Rayquaza, associado à corrupção dos Dragões Ancestrais.",
+    "lesson": "prosopografia/pro-resistencia",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      7,
+      9,
+      13
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:ulorian-uln-shayr",
+    "title": "Ulorian Uln-Shayr",
+    "description": "Senhor do Rio; articulou aliança tensa com nativos e estabeleceu a Boca do Abismo.",
+    "lesson": "prosopografia/pro-fronteiras",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      5,
+      6,
+      7
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:severina-shadowbloom",
+    "title": "Severina Shadowbloom",
+    "description": "Responsável por rituais do Templo da Lua no Rio Ancestral.",
+    "lesson": "prosopografia/pro-fronteiras",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      4
+    ],
+    "status": "Referência do manuscrito em revisão"
+  },
+  {
+    "entity": "lore-hack:menelau-folha-seca",
+    "title": "Menelau Folha-Seca",
+    "description": "Bardo hobbit e voz narrativa de trechos de ambientação, com tom deliberadamente não confiável.",
+    "lesson": "prosopografia/pro-fronteiras",
+    "source": "data/lore/hack-carcaca-dw-indice-tematico.json",
+    "pages": [
+      2,
+      18
+    ],
+    "status": "Referência do manuscrito em revisão"
   }
 ]
