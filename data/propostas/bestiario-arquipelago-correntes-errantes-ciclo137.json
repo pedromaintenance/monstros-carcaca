@@ -1,0 +1,794 @@
+{
+  "schema_version": "1.0",
+  "id": "bestiario:ciclo137:arquipelago-correntes-errantes",
+  "titulo": "Ciclo CXXXVII — O arquipélago das correntes errantes",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_mecanicas_para_revisao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_campanhas": false,
+  "altera_bestiario_formal": false,
+  "commit_base": "54da02fd47520a612b2f8e2659a3cbfad3745c73",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/bestiario-dentes-costa-sul-ciclo136.json",
+    "data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json",
+    "data/propostas/bestiario-fome-da-caatinga-ciclo135.json",
+    "dist/carcaca/creatures.json",
+    "scripts/calcular_monstros_dw.py",
+    "D&D 5e (2014), Guia do Mestre, pp. 274–276"
+  ],
+  "politica_editorial": "Toda criatura nova do bestiário deve incluir versão Dungeon World e versão D&D 5e; calcular separadamente; ND provisório até playtest. Para fenômenos não combatentes, explicar como cada sistema resolve a ameaça.",
+  "totais": {
+    "criaturas": 6,
+    "retomadas": 2,
+    "ineditas": 4,
+    "fichas_dw": 6,
+    "fichas_dnd5e": 6,
+    "dw_sem_estatisticas": 2,
+    "movimentos_dw": 20,
+    "bosses": 1
+  },
+  "criaturas": [
+    {
+      "id": "bestiario:cxxxvii:remora-nacar",
+      "nome": "Rêmora de Nácar",
+      "referencia_anterior": "ecologia:liv:07",
+      "base_anterior": {
+        "nicho": "Peixe que remove parasitas de grandes hospedeiros por mutualismo hipotético.",
+        "sinais_e_riscos": "Pequenas iridescências em animais maiores. Captura indiscriminada pode aumentar parasitoses dos hospedeiros.",
+        "convivencia_nao_violenta": "Preservar associações naturais e observar antes de intervir.",
+        "nao_inferir": "Não é familiar nem fonte de cura absoluta."
+      },
+      "regiao_candidata": "Águas azuis",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Grandes hospedeiros marinhos e locais de limpeza candidatos",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "mutualista não hostil",
+      "aparencia": "Peixe do comprimento de um antebraço, com disco dorsal em lamelas peroladas. Vários indivíduos aderidos parecem bordados iridescentes sobre o hospedeiro.",
+      "ecologia": "Alimenta-se de pequenos parasitas externos e restos orgânicos de grandes animais. O mutualismo desta espécie fictícia é hipótese, não garantia para todos os hospedeiros. Não cura ferimentos, doenças ou corrupção.",
+      "sinais": "Pontos iridescentes acompanhando a silhueta de um animal maior.",
+      "convivencia_nao_violenta": "Preservar associações naturais, observar a alimentação e evitar capturas indiscriminadas.",
+      "encontro": "Uma tripulação confunde os pontos brilhantes de um animal ferido com parasitas. Observar as rêmoras mostra que removê-las pode piorar a situação; a lesão ainda exige tratamento.",
+      "despojo": "Escamas já desprendidas para estudo ornamental, sem magia curativa ou preço aprovado.",
+      "inspiracao_externa": "Rêmoras e associações marinhas de limpeza; mutualismo específico ficcional.",
+      "relacao_com_corrupcao": "Fauna fantástica; não purifica corrupção.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "grupo",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Encontrar hospedeiro tolerante e alimento.",
+        "movimentos": [
+          "Aderir a um animal maior.",
+          "Retirar pequenos parasitas superficiais.",
+          "Desprender-se e desaparecer quando o hospedeiro se agita."
+        ],
+        "qualidades": [
+          "Disco adesivo",
+          "Mutualismo candidato",
+          "Não combatente"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Miúdo",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 12,
+        "pv": 2,
+        "dados_vida": "1d4",
+        "deslocamento": "0 m, natação 9 m",
+        "atributos": {
+          "FOR": 2,
+          "DES": 14,
+          "CON": 10,
+          "INT": 1,
+          "SAB": 10,
+          "CAR": 3
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "—",
+        "sentidos": "Percepção passiva 10",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d'água.",
+          "Adesão voluntária. Como ação, adere a uma criatura Grande ou maior disposta a até 1,5 m e acompanha seu deslocamento. Pode soltar-se sem ação; o hospedeiro pode removê-la com uma ação, sem teste.",
+          "Limpeza superficial. Remove parasitas narrativos pequenos; não restaura PV, condições ou doenças."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "ND 0 editorial por indivíduo; limpeza não é serviço de cura mecânico."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvii:coral-mares-lentas",
+      "nome": "Coral das Marés Lentas",
+      "referencia_anterior": "ecologia:liv:08",
+      "base_anterior": {
+        "nicho": "Colônia filtradora de recife com crescimento lento e brilho variável.",
+        "sinais_e_riscos": "Pequenas mudanças de brilho ao longo do tempo. A retirada para obras de defesa destrói áreas de habitat.",
+        "convivencia_nao_violenta": "Preservar matrizes e limitar extração.",
+        "nao_inferir": "Sapiência, magia curativa e regeneração instantânea não estão estabelecidas."
+      },
+      "regiao_candidata": "Águas azuis",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Recifes iluminados candidatos",
+      "natureza": "animal colonial fantástico",
+      "papel_encontro": "habitat não hostil",
+      "aparencia": "Ramos azulados, brancos e dourados cobertos de pólipos minúsculos que acendem em ondas lentas; pequenos organismos abrigam-se entre eles.",
+      "ecologia": "Colônia filtradora de crescimento lento, cuja estrutura abriga outras formas de vida. Brilho variável não prevê marés. Retirada de colônias para obras destrói habitat; não há regeneração instantânea.",
+      "sinais": "Ondas de brilho, pequenos peixes abrigados e superfícies frágeis com pólipos.",
+      "convivencia_nao_violenta": "Evitar ancorar sobre a colônia, preservar matrizes e limitar retirada de material vivo.",
+      "encontro": "Uma tripulação procura material para reparar um quebra-mar e confunde o coral com rocha inerte. Reconhecer a colônia e buscar material já desprendido permite reparar sem destruí-la.",
+      "despojo": "Fragmentos mortos naturalmente desprendidos, sem cura ou uso mágico aprovado.",
+      "inspiracao_externa": "Corais coloniais e formação de habitat; luminescência fantástica.",
+      "relacao_com_corrupcao": "Fauna fantástica; sem poder purificador presumido.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "horda",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "horda",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Filtrar partículas e manter a colônia viável.",
+        "movimentos": [
+          "Recolher pólipos diante de uma sombra.",
+          "Alterar lentamente o brilho da superfície.",
+          "Abrigar pequenos organismos entre os ramos."
+        ],
+        "qualidades": [
+          "Animal colonial imóvel",
+          "Crescimento lento",
+          "Sem ataque próprio"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 10,
+        "pv": 9,
+        "dados_vida": "2d6+2",
+        "deslocamento": "0 m",
+        "atributos": {
+          "FOR": 1,
+          "DES": 1,
+          "CON": 12,
+          "INT": 1,
+          "SAB": 3,
+          "CAR": 1
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "—",
+        "sentidos": "Percepção passiva 6; sem visão",
+        "idiomas": "—",
+        "tracos": [
+          "Colônia imóvel. Esta ficha representa uma mancha de até 1,5 m. Não pode mover-se, atacar ou realizar reações; imune à condição caído.",
+          "Respiração aquática. Respira apenas debaixo d'água.",
+          "Brilho lento. Quando luminosa, emite luz fraca em raio de 1,5 m, sem revelar invisibilidade ou prever marés. O mestre determina o brilho conforme a ficção.",
+          "Abrigo de recife. Pequenos organismos podem ocultar-se nos ramos, sem cobertura universal."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "ND 0 editorial; PV representam uma mancha, não o recife inteiro."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvii:lagartixa-vela-verde",
+      "nome": "Lagartixa da Vela Verde",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Ilhas da Costa Sul",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Vegetação e cavidades rochosas acima da maré",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "fauna defensiva / endemismo candidato",
+      "aparencia": "Lagartixa do tamanho de um gato, com dedos largos e membranas verdes entre os flancos e a cauda. Ao saltar, abre a pele como uma vela; manchas salinas desenham círculos em seu dorso.",
+      "ecologia": "Caça pequenos invertebrados e protege os ovos. A membrana permite planar em descidas, não voar. A distribuição insular é hipótese, sem ilha determinada ou exclusividade comprovada.",
+      "sinais": "Peles presas a ramos, rastros de dedos largos e silhuetas planando de rocha em rocha.",
+      "convivencia_nao_violenta": "Preservar ninhos, não capturar ovos e deixar uma rota de fuga.",
+      "encontro": "Um viajante confunde animais planando com vigilância mágica. O grupo encontra um ninho junto à passagem e pode atravessar por outro lado.",
+      "despojo": "Peles abandonadas para estudo de membranas, sem equipamento de voo garantido.",
+      "inspiracao_externa": "Lagartixas e répteis planadores; espécie ficcional.",
+      "relacao_com_corrupcao": "Fauna fantástica insular, sem vínculo religioso pressuposto.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 6,
+        "armadura": 1,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "furtivo",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "couro",
+          "destaques": [
+            "adaptacao",
+            "trapaça"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mordida defensiva",
+            "opcoes": []
+          }
+        },
+        "instinto": "Capturar pequenos animais e proteger os ovos.",
+        "movimentos": [
+          "Confundir-se com vegetação costeira.",
+          "Planar até uma superfície mais baixa.",
+          "Morder quem ameaça o ninho e recuar."
+        ],
+        "qualidades": [
+          "Membrana planadora",
+          "Aderência a superfícies",
+          "Defesa do ninho"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 16,
+        "dados_vida": "3d6+6",
+        "deslocamento": "9 m, escalada 6 m",
+        "atributos": {
+          "FOR": 8,
+          "DES": 16,
+          "CON": 14,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.5,
+        "xp": 100,
+        "pericias": "Furtividade +5, Percepção +3",
+        "sentidos": "Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Escalada aderente. Pode escalar superfícies difíceis, inclusive tetos, sem teste.",
+          "Planar. Quando cai pelo menos 3 m, pode usar a reação, se não incapacitada, para reduzir a distância efetiva de queda em até 6 m e deslocar-se horizontalmente até 9 m para um espaço livre mais baixo. Não ganha altitude nem paira; sofre dano normal pela distância efetiva restante."
+        ],
+        "acoes": [
+          "Mordida. Ataque corpo a corpo com arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) perfurante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 0.5,
+          "ofensivo_ajustado": 1,
+          "dpr": 6,
+          "bonus_ataque": 5,
+          "media": 0.5625,
+          "nd_estimado": 0.5,
+          "limite": "DPR de uma mordida; planeio e camuflagem não quantificados."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvii:serra-recife",
+      "nome": "Serra de Recife",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Águas azuis e entorno insular",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Fendas de recifes e corredores submersos candidatos",
+      "natureza": "monstruosidade pisciforme",
+      "papel_encontro": "predador especializado de recife",
+      "aparencia": "Peixe achatado, cabeça em cunha e bordas ósseas serrilhadas. O dorso imita coral morto; barbilhões sob a mandíbula vibram ao detectar presas.",
+      "ecologia": "Embosca peixes e crustáceos em passagens estreitas. A camuflagem é corporal; não consome coral vivo como alimento principal. Abandona perseguições longe da cobertura.",
+      "sinais": "Riscos paralelos em conchas vazias, peixes fugindo de uma fenda e barbilhões oscilando sem corrente aparente.",
+      "convivencia_nao_violenta": "Nadar em áreas abertas, não encurralar o animal e evitar persegui-lo no recife.",
+      "encontro": "Uma cesta de pesca fica presa em uma fenda. O predador espreita sob ela. Retirá-la por corda ou contornar a passagem evita o combate.",
+      "despojo": "Dentes naturalmente perdidos, sem bônus automático em armas.",
+      "inspiracao_externa": "Peixes de emboscada e formas achatadas; anatomia fantástica.",
+      "relacao_com_corrupcao": "Não há influência abissal estabelecida.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 2,
+        "dano": "d10+3",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "impetuoso",
+          "furtivo",
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "escamas",
+          "destaques": [
+            "forca",
+            "trapaça",
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mandíbula e serrilha",
+            "opcoes": []
+          }
+        },
+        "instinto": "Emboscar presas nos corredores do recife.",
+        "movimentos": [
+          "Imitar o perfil de uma rocha coberta de coral.",
+          "Sair da fenda para bloquear a retirada.",
+          "Morder e recuar pela passagem estreita."
+        ],
+        "qualidades": [
+          "Respiração aquática",
+          "Camuflagem mineral",
+          "Corpo achatado"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 15,
+        "pv": 105,
+        "dados_vida": "14d10+28",
+        "deslocamento": "0 m, natação 12 m",
+        "atributos": {
+          "FOR": 18,
+          "DES": 14,
+          "CON": 14,
+          "INT": 3,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 4,
+        "xp": 1100,
+        "pericias": "Furtividade +4, Percepção +3",
+        "sentidos": "visão no escuro 18 m, percepção às cegas 3 m, Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d'água.",
+          "Camuflagem de recife. Vantagem em testes de Destreza (Furtividade) para esconder-se entre rochas e recifes.",
+          "Corpo achatado. Pode atravessar abertura de pelo menos 60 cm de altura e 1,5 m de largura sem se espremer."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Um ataque de Mandíbula e um de Serrilha.",
+          "Mandíbula. Ataque corpo a corpo com arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) perfurante.",
+          "Serrilha. Ataque corpo a corpo com arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) cortante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 3,
+          "defensivo_ajustado": 4,
+          "ofensivo_base": 3,
+          "ofensivo_ajustado": 4,
+          "dpr": 26,
+          "bonus_ataque": 6,
+          "media": 4,
+          "nd_estimado": 4,
+          "limite": "DPR de mandíbula e serrilha; cobertura e vantagem situacional não quantificadas."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvii:espirito-no-desatado",
+      "nome": "Espírito do Nó Desatado",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Águas azuis e passagens entre ilhas",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Correntes cruzadas candidatas",
+      "natureza": "espírito elemental sapiente",
+      "papel_encontro": "encontro social / controlador de corrente",
+      "aparencia": "Silhueta de água translúcida, sem pernas, com dedos que se desfazem em filamentos. Círculos de espuma flutuam dentro do peito como nós que se desatam. Sua voz soa como corda esticada ao vento.",
+      "ecologia": "Entidade que busca a continuidade de um fluxo local. Negocia passagem com navegantes, mas não conhece todas as rotas nem representa religião alguma. Aquan é opção mecânica provisória, não tradição insular homologada.",
+      "sinais": "Espuma em direções opostas, nós que se afrouxam e uma voz audível junto à água.",
+      "convivencia_nao_violenta": "Negociar um fluxo alternativo ou tempo para retirar uma obstrução sem presumir que toda intervenção costeira seja ilícita.",
+      "encontro": "Um cabo necessário a um resgate bloqueia a passagem que o espírito quer liberar. Negociar tempo ou outra trajetória pode salvar a vítima sem combate.",
+      "despojo": "Amostra de água que perde a forma fantástica após a passagem, sem propriedade permanente.",
+      "inspiracao_externa": "Correntes e nós náuticos como motivos; entidade ficcional.",
+      "relacao_com_corrupcao": "Elemental independente, não demônio, avatar ou sacerdote.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 4,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "magico",
+          "inteligente",
+          "ardiloso",
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "magica",
+          "destaques": [
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "inteligente",
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Laço de corrente",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Restabelecer a continuidade do fluxo e ser ouvido.",
+        "movimentos": [
+          "Pedir que uma barreira seja retirada e oferecer contrapartida.",
+          "Enrolar água em uma criatura e deslocá-la.",
+          "Separar duas pessoas por uma corrente local.",
+          "Oferecer passagem pelo fluxo que liberou."
+        ],
+        "qualidades": [
+          "Corpo de água",
+          "Fala e negociação",
+          "Controle localizado"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "elemental",
+        "alinhamento": "neutro",
+        "ca": 14,
+        "pv": 90,
+        "dados_vida": "12d8+36",
+        "deslocamento": "6 m, natação 12 m",
+        "atributos": {
+          "FOR": 10,
+          "DES": 16,
+          "CON": 16,
+          "INT": 12,
+          "SAB": 14,
+          "CAR": 13
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 3,
+        "xp": 700,
+        "pericias": "Intuição +4, Percepção +4",
+        "sentidos": "visão no escuro 18 m, Percepção passiva 14",
+        "idiomas": "Aquan",
+        "tracos": [
+          "Natureza elemental. Não precisa respirar, comer, beber ou dormir. Imune à condição envenenado.",
+          "Forma fluida. Pode atravessar abertura de 2,5 cm sem se espremer, mas não objetos sólidos.",
+          "Negociador de corrente. Compreende obstáculos e acordos locais; não conhece rotas distantes por magia."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Laço de Corrente.",
+          "Laço de Corrente. Ataque à distância com arma: +5 para atingir, alcance 9/18 m, um alvo. Acerto: 10 (2d6 + 3) contundente. Se o alvo estiver na água, pode deslocá-lo horizontalmente 1,5 m até espaço desocupado na água; não o submerge nem retira da água.",
+          "Desatar passagem (recarga 5–6). Área de raio 3 m centrada em ponto visível de água a até 9 m. Até o início do próximo turno do espírito, na primeira vez que cada criatura entrar voluntariamente na área ou iniciar seu turno nela, pode deslocar-se 1,5 m horizontalmente na água sem gastar movimento nem provocar ataques de oportunidade. Não atravessa barreiras sólidas."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 2,
+          "defensivo_ajustado": 2,
+          "ofensivo_base": 2,
+          "ofensivo_ajustado": 3,
+          "dpr": 20,
+          "bonus_ataque": 5,
+          "media": 2.5,
+          "nd_estimado": 3,
+          "limite": "DPR de dois laços; deslocamento não quantificado; Desatar passagem substitui multiataque."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvii:arquitetor-correntes",
+      "nome": "Arquitetor das Correntes Errantes",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Águas azuis e entorno oceânico insular",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Canal aberto e correntes profundas candidatos",
+      "natureza": "monstruosidade oceânica sobrenatural",
+      "papel_encontro": "boss oceânico / controlador espacial",
+      "aparencia": "Colosso serpentiforme com três pares de nadadeiras em forma de velas, placas azul-escuras e crista luminosa. Anéis de água giram entre as nadadeiras como aros de astrolábio. Seus olhos observam o movimento, não o horizonte.",
+      "ecologia": "Predador que concentra magicamente correntes próximas para favorecer sua caça ou deslocamento. O poder limita-se à cena: não cria clima, marés continentais ou portais. Pode ignorar embarcações que não bloqueiem sua trajetória; não serve a culto por natureza.",
+      "sinais": "Anéis de espuma, cardumes desviando juntos e linhas luminosas convergindo antes de mudar de direção.",
+      "convivencia_nao_violenta": "Não interceptar a trajetória; proteger pessoas, deixar espaço e usar intervalos do fluxo para sair da área.",
+      "encontro": "Uma expedição encontra uma embarcação à deriva em um fluxo circular. É possível resgatar pessoas, abrir passagem para a criatura ou lutar em águas abertas. Anunciar as direções antes de deslocar o grupo; nenhuma corrente afunda navios automaticamente.",
+      "despojo": "Placas naturalmente desprendidas para estudo arcano, sem poder de navegação garantido.",
+      "inspiracao_externa": "Serpentes marinhas e dinâmica de correntes; organismo e magia ficcionais.",
+      "relacao_com_corrupcao": "Monstruosidade de águas azuis; não é leviatã abissal, demônio ou agente cultual.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 20,
+        "armadura": 2,
+        "dano": "d10+5",
+        "minimo_dano": 1,
+        "alcances": [
+          "alcance",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "enorme",
+          "impetuoso",
+          "magico",
+          "aterrador",
+          "alcance",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "enorme",
+          "defesa": "escamas",
+          "destaques": [
+            "forca",
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Mandíbula e nadadeiras",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Abrir caminho pela água e capturar presas no fluxo.",
+        "movimentos": [
+          "Anunciar a direção da próxima corrente com anéis de espuma.",
+          "Deslocar uma criatura pela água, separando-a de um aliado.",
+          "Morder uma presa isolada e abandonar quem alcança abrigo.",
+          "Inverter uma corrente local, abrindo uma rota e ameaçando outra."
+        ],
+        "qualidades": [
+          "Corpo oceânico colossal",
+          "Correntes mágicas localizadas",
+          "Independente de culto"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Enorme",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 18,
+        "pv": 230,
+        "dados_vida": "20d12+100",
+        "deslocamento": "0 m, natação 18 m",
+        "atributos": {
+          "FOR": 24,
+          "DES": 12,
+          "CON": 20,
+          "INT": 4,
+          "SAB": 14,
+          "CAR": 8
+        },
+        "proficiencia": 4,
+        "nd_provisorio": 12,
+        "xp": 8400,
+        "pericias": "Percepção +6",
+        "sentidos": "visão no escuro 36 m, percepção às cegas 9 m na água, Percepção passiva 16",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d'água.",
+          "Anéis anunciados. No início do próprio turno, se Corredor de Corrente estiver disponível, anéis visíveis convergem ao redor das nadadeiras. O aviso é ficcional, sem turno adicional.",
+          "Corpo oceânico. Pode atravessar espaço de criaturas Grandes ou menores como terreno difícil, sem terminar nele. Não causa dano automático. Seus poderes não alteram automaticamente cascos, objetos ou marés regionais."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Mandíbula.",
+          "Mandíbula. Ataque corpo a corpo com arma: +11 para atingir, alcance 3 m, um alvo. Acerto: 20 (2d12 + 7) perfurante.",
+          "Corredor de Corrente (recarga 5–6). Linha de 18 m por 3 m, apenas na água. Criaturas na área fazem resistência de Força CD 17 (CON). Falha: 24 (7d6) contundente e deslocamento horizontal de até 6 m ao longo da linha, em direção escolhida pelo Arquitetor, terminando em espaço desocupado na água. Sucesso: metade do dano, sem deslocamento. Não força submersão vertical nem atravessa barreiras sólidas. Espuma marca o caminho até o início do próximo turno, sem dano adicional."
+        ],
+        "acoes_lendarias": [
+          "Possui 3 ações lendárias por rodada, recuperadas no início do próprio turno; uma opção por vez ao fim do turno de outra criatura; não pode usá-las incapacitado.",
+          "Deriva (1 ação). Nada até 6 m, sujeito a ataques de oportunidade.",
+          "Desvio de fluxo (1 ação). Criatura visível na água a até 9 m faz resistência de Força CD 17. Falha: deslocamento horizontal de até 3 m para espaço desocupado na água; sucesso: nada ocorre. Sem dano. Cada criatura só pode ser alvo desta opção uma vez por rodada.",
+          "Mandíbula (2 ações). Realiza um ataque de Mandíbula."
+        ],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 11,
+          "defensivo_ajustado": 11,
+          "ofensivo_base": 10,
+          "ofensivo_ajustado": 12,
+          "dpr": 63,
+          "bonus_ataque": 11,
+          "media": 11.5,
+          "nd_estimado": 12,
+          "limite": "DPR nominal de três rodadas: (60 + 60 + 68)/3 = 62,67 arredondado a 63, com uma área contra dois alvos (2 × 24) e uma mandíbula lendária naquela rodada. Alvo único: três mandíbulas rendem 60. Ataque predomina, +11 para ajuste; CD 17 nas áreas. Controle e terreno não quantificados; sem resistência lendária."
+        }
+      }
+    }
+  ],
+  "rede_hipotetica": [
+    {
+      "organismo": "Rêmora",
+      "recurso": "Parasitas externos e detritos",
+      "funcao": "Mutualismo candidato"
+    },
+    {
+      "organismo": "Coral",
+      "recurso": "Partículas suspensas",
+      "funcao": "Filtração e habitat"
+    },
+    {
+      "organismo": "Lagartixa",
+      "recurso": "Insetos e invertebrados",
+      "funcao": "Predação insular"
+    },
+    {
+      "organismo": "Serra",
+      "recurso": "Peixes e crustáceos",
+      "funcao": "Emboscada de recife"
+    },
+    {
+      "organismo": "Espírito",
+      "recurso": "Fluxo local (não alimento)",
+      "funcao": "Mediação e deslocamento"
+    },
+    {
+      "organismo": "Arquitetor",
+      "recurso": "Presas oceânicas e correntes",
+      "funcao": "Predação e perturbação mágica"
+    }
+  ],
+  "contexto": "As ilhas da Costa Sul abrigam tortles e tabaxis, tradições monásticas próprias e viagens sazonais. Não atribuímos espécies a ilha específica, ordem monástica, rota, divindade ou fato histórico. A categoria curatorial águas azuis do LIV não estabelece limite cartográfico. Endemismo, recifes e relações com habitantes são hipóteses. Nenhuma criatura é por definição corrompida pelo Abismo ou associada a Daegon. O espírito não é divindade; o Arquitetor não explica a origem das correntes oceânicas.",
+  "limites": [
+    "ND nominal pelo método anterior: PV/CA e DPR/ataque, ajuste por dois pontos e média arredondada; ND 0 editorial. Controle, camuflagem, velocidade e terreno não quantificados. Boss usa três rodadas e dois alvos na área; dificuldade varia conforme cenário.",
+    "DW reproduz a calculadora do projeto em JavaScript/V8, sem execução do script Python original. Checagens estruturais não equivalem a playtest.",
+    "Sem pesquisa zoológica externa, ilustrações, canonização, preços, itens mágicos ou integração no catálogo formal. Colisões nominais verificadas apenas nos registros consultados.",
+    "Correntes não movimentam embarcações, forçam afogamento ou alteram geografia automaticamente. Tais consequências dependem de adjudicação e circunstâncias próprias. Aquan é opção mecânica D&D, não tradição linguística homologada."
+  ],
+  "testes": [
+    {
+      "nome": "Seis conceitos, duas retomadas LIV sem ficha e quatro inéditas",
+      "passou": true
+    },
+    {
+      "nome": "IDs e nomes únicos nas fontes consultadas",
+      "passou": true
+    },
+    {
+      "nome": "Doze fichas independentes",
+      "passou": true
+    },
+    {
+      "nome": "Dois não combatentes DW sem decisões de combate",
+      "passou": true
+    },
+    {
+      "nome": "DW coincide com resultados esperados do script consultado",
+      "passou": true
+    },
+    {
+      "nome": "Dados de vida, porte e CON coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Ataques e médias de dano coerentes",
+      "passou": true
+    },
+    {
+      "nome": "ND, XP, proficiência e Percepção passiva coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Boss único, orçamento lendário, DPR e CD",
+      "passou": true
+    },
+    {
+      "nome": "Sinais, ecologia e alternativas não violentas; distinção cosmológica",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma canonização ou ocorrência confirmada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXXVIII — Os habitantes da linha vermelha: recuperar a Medusa das Âncoras Mudadas (LIV) e criar cinco criaturas da transição entre águas azuis e Mar de Sangue: indicador ambiental, predador de água turva, migrador, entidade sobrenatural não cultual e boss de fronteira. Seis criaturas, doze fichas; sem definir fronteira geográfica ou origem da corrupção.",
+  "publicacao": {
+    "commit_base_editorial": "54da02fd47520a612b2f8e2659a3cbfad3745c73",
+    "commit_base_publicacao": "54da02fd47520a612b2f8e2659a3cbfad3745c73",
+    "integracao": "Somente inserção no README e dois arquivos novos; publicação fast-forward."
+  }
+}
