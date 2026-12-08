@@ -1,0 +1,767 @@
+{
+  "schema_version": "1.0",
+  "id": "bestiario:ciclo135:fome-da-caatinga",
+  "titulo": "Ciclo CXXXV — A fome da Caatinga",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_mecanicas_para_revisao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_campanhas": false,
+  "altera_bestiario_formal": false,
+  "commit_base": "882eb77d7878fecad5b97fa028a2afdd36b08f6c",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+    "data/propostas/bestiario-monstros-sob-thargrid-ciclo134.json",
+    "dist/carcaca/creatures.json",
+    "scripts/calcular_monstros_dw.py",
+    "D&D 5e (2014), Guia do Mestre, pp. 274–276",
+    "https://www.embrapa.br/en/contando-ciencia/bioma-caatinga",
+    "https://www.acaatinga.org.br/fauna-e-flora-da-caatinga/"
+  ],
+  "politica_editorial": "Toda criatura nova do bestiário deve incluir versão Dungeon World e versão D&D 5e; calcular separadamente; ND provisório até playtest. Para fenômenos não combatentes, explicar como cada sistema resolve a ameaça.",
+  "totais": {
+    "criaturas": 6,
+    "retomadas": 2,
+    "ineditas": 4,
+    "fichas_dw": 6,
+    "fichas_dnd5e": 6,
+    "dw_sem_estatisticas": 2,
+    "movimentos_dw": 19,
+    "bosses": 1
+  },
+  "criaturas": [
+    {
+      "id": "bestiario:cxxxv:aranha-orvalho-roubado",
+      "nome": "Aranha do Orvalho Roubado",
+      "referencia_anterior": "ecologia:liv:01",
+      "base_anterior": {
+        "nicho": "Predadora de pequenos insetos que retém gotas condensadas em fios; não fabrica água.",
+        "sinais_e_riscos": "Teias úmidas em abrigos; umidade não comprova nascente. Captura excessiva elimina predador útil e água para outros seres.",
+        "convivencia_nao_violenta": "Respeitar teias e buscar água por outros meios."
+      },
+      "regiao_candidata": "Caatinga (Além Sul)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Fendas sombreadas e arbustos espinhosos",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "fauna não hostil",
+      "aparencia": "Aranha do tamanho de uma mão, pernas cor de casca e abdômen de vidro fosco. De madrugada, a teia parece um rosário de gotas.",
+      "ecologia": "Embosca insetos pequenos e concentra orvalho em fios que conduzem gotas a refúgios; não cria água nem garante potabilidade. Na estiagem extrema reduz a atividade. Outros animais aproveitam gotas residuais.",
+      "sinais": "Teias úmidas em abrigos, restos de insetos; não comprovam nascente.",
+      "convivencia_nao_violenta": "Contornar as teias e buscar água por outros meios; não coletar aranhas em massa.",
+      "encontro": "Uma caravana confunde o brilho de uma teia com vazamento de uma cisterna. Examinar o abrigo revela a condensação, não um reservatório.",
+      "despojo": "Fios abandonados para estudo, sem propriedade alquímica aprovada.",
+      "inspiracao_externa": "Aranhas e condensação em superfícies; efeito fantástico de condução de gotas.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "grupo",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Capturar insetos e conservar as gotas da madrugada.",
+        "movimentos": [
+          "Estender uma rede na passagem de insetos.",
+          "Concentrar gotas em fios que brilham à luz.",
+          "Recolher-se à fenda quando a teia vibra."
+        ],
+        "qualidades": [
+          "Pequena predadora de insetos",
+          "Sem ataque relevante contra aventureiros",
+          "Não produz água"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Miúdo",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 12,
+        "pv": 2,
+        "dados_vida": "1d4",
+        "deslocamento": "3 m, escalada 3 m",
+        "atributos": {
+          "FOR": 1,
+          "DES": 14,
+          "CON": 10,
+          "INT": 1,
+          "SAB": 12,
+          "CAR": 2
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "—",
+        "sentidos": "Percepção passiva 11",
+        "idiomas": "—",
+        "tracos": [
+          "Escalada aracnídea. Pode escalar superfícies difíceis, inclusive tetos, sem teste.",
+          "Retenção de orvalho. Condensa apenas umidade já presente; nenhuma quantidade potável é assegurada."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva relevante contra aventureiros."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "ND 0 por indivíduo; observar não concede XP de combate."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxv:besouro-argila-oca",
+      "nome": "Besouro da Argila Oca",
+      "referencia_anterior": "ecologia:liv:02",
+      "base_anterior": {
+        "nicho": "Escavador que reaproveita barro e detritos orgânicos para construir tocas.",
+        "sinais_e_riscos": "Esferas ocas de barro e rastros baixos. Pode instabilizar recipientes e bancos de barro, mas recicla matéria.",
+        "convivencia_nao_violenta": "Deslocar depósitos sem exterminar tocas."
+      },
+      "regiao_candidata": "Caatinga (Além Sul)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Bancos de barro seco e depósitos de cerâmica",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "fauna não hostil / obstáculo",
+      "aparencia": "Besouro arredondado com élitros da cor da terracota. Suas pernas traseiras moldam bolas de barro com câmaras internas.",
+      "ecologia": "Reaproveita barro e matéria orgânica na construção de tocas, reduzindo a exposição ao calor; pode fragilizar depósitos abandonados. Não pertence por inferência a povos insetoides sapientes.",
+      "sinais": "Esferas ocas, rastros baixos e grãos de argila nas bordas.",
+      "convivencia_nao_violenta": "Mover materiais e reforçar recipientes sem destruir a colônia; deixar espaço de fuga.",
+      "encontro": "Uma reserva de cerâmica parece sabotada. Sob o suporte há uma toca; separar as estruturas resolve o risco sem massacre.",
+      "despojo": "Esferas vazias podem ser estudadas como modelo de ventilação; sem bônus de artesanato.",
+      "inspiracao_externa": "Besouros escavadores; arquitetura da toca é extrapolação ficcional.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "horda",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "horda",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Construir câmaras protegidas do calor.",
+        "movimentos": [
+          "Transportar barro e detritos para a toca.",
+          "Escavar sob uma superfície frágil.",
+          "Retrair-se em câmaras quando perturbado."
+        ],
+        "qualidades": [
+          "Reciclador de matéria",
+          "Escava barro solto",
+          "Sem ataque próprio relevante"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Miúdo",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 3,
+        "dados_vida": "1d4+1",
+        "deslocamento": "3 m, escavação 1,5 m em barro solto",
+        "atributos": {
+          "FOR": 2,
+          "DES": 10,
+          "CON": 12,
+          "INT": 1,
+          "SAB": 8,
+          "CAR": 2
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "—",
+        "sentidos": "Percepção passiva 9",
+        "idiomas": "—",
+        "tracos": [
+          "Escavador de argila. Não escava rocha nem cerâmica íntegra. Uma estrutura já fragilizada pode exigir inspeção; não desaba automaticamente.",
+          "Não combatente. Não realiza ataques."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "ND 0 por indivíduo; a instabilidade estrutural é situacional."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxv:moco-cantil",
+      "nome": "Mocó-Cantil",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Caatinga (Além Sul)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Lajedos e abrigos rochosos",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "fauna defensiva / reserva hídrica",
+      "aparencia": "Roedor robusto, orelhas curtas, duas bolsas translúcidas ao lado do pescoço e patas aderentes. Quando corre, ouve-se um discreto ruído líquido.",
+      "ecologia": "Armazena parte da água ingerida em bolsas biológicas fictícias e repousa em fendas úmidas. Não fabrica água; bebe na estação favorável e consome a reserva aos poucos. É presa de carcarás e outros caçadores.",
+      "sinais": "Pegadas nas pedras, fezes ressecadas e ruído líquido quando salta.",
+      "convivencia_nao_violenta": "Não capturar para obter água; preservar fendas e observar deslocamentos sem supor que apontem para uma fonte ativa.",
+      "encontro": "Um viajante quer matar um mocó para beber. A reserva pode estar vazia ou contaminada; localizar sombra e procurar outra saída é mais seguro.",
+      "despojo": "Pelos desprendidos e observação anatômica; água e valor de venda não garantidos.",
+      "inspiracao_externa": "Mocó real (Kerodon rupestris), que usa abrigos rochosos; bolsas líquidas são invenção.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 6,
+        "armadura": 1,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "couro",
+          "destaques": [
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mordida defensiva",
+            "opcoes": []
+          }
+        },
+        "instinto": "Poupar água e alcançar uma fenda segura.",
+        "movimentos": [
+          "Desaparecer entre duas pedras.",
+          "Soltar um assobio que alerta outros mocós.",
+          "Morder quem o segura e buscar fuga."
+        ],
+        "qualidades": [
+          "Bolsas hídricas fictícias",
+          "Aderência a rochas",
+          "Defensivo"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 12,
+        "pv": 22,
+        "dados_vida": "4d6+8",
+        "deslocamento": "9 m, escalada 6 m",
+        "atributos": {
+          "FOR": 12,
+          "DES": 14,
+          "CON": 14,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.125,
+        "xp": 25,
+        "pericias": "Percepção +3",
+        "sentidos": "Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Reserva hídrica. Tem vantagem em resistências de Constituição contra efeitos ambientais de calor extremo enquanto a reserva estiver cheia (mestre define estado conforme ficção); não elimina a necessidade de água.",
+          "Fuga por fendas. Pode atravessar aberturas de 15 cm sem se espremer."
+        ],
+        "acoes": [
+          "Mordida. Ataque corpo a corpo com arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 3 (1d4 + 1) perfurante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 0.125,
+          "ofensivo_ajustado": 0.125,
+          "dpr": 3,
+          "bonus_ataque": 3,
+          "media": 0.125,
+          "nd_estimado": 0.125,
+          "limite": "Bônus ambiental não contabilizado como defesa de combate; não é cantil de água potável."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxv:mandacaru-boca-funda",
+      "nome": "Mandacaru de Boca Funda",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Caatinga (Além Sul)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Moitas espinhosas e leitos temporariamente secos",
+      "natureza": "planta monstruosa",
+      "papel_encontro": "predador de emboscada",
+      "aparencia": "Cacto alto com costelas verdes, flores creme e espinhos negros. No centro, uma fenda vertical abre-se em pétalas dentadas; raízes musculares emergem do solo.",
+      "ecologia": "Armazena água em tecidos como outras plantas xerófitas, mas a carnivoria macroscópica é sobrenatural. Embosca presas atraídas por odor floral e obtém nutrientes delas. Não precisa devorar continuamente.",
+      "sinais": "Ossos pequenos perto da base, flores que fecham quando há vibração e raízes em arco.",
+      "convivencia_nao_violenta": "Contornar o alcance das raízes; usar uma vara distante para investigar; não destruir exemplares fora de risco imediato.",
+      "encontro": "Um abrigo fresco junto à planta esconde suas raízes. A trilha de ossos denuncia a emboscada. Resgatar alguém preso ou contornar a moita são objetivos alternativos.",
+      "despojo": "Espinhos caídos e fibras mortas; sem dano adicional em armas ou água assegurada.",
+      "inspiracao_externa": "Mandacaru (Cereus jamacaru); armazenamento vegetal real, carnivoria e movimento de raízes mágicos.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 2,
+        "dano": "d10+1",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "furtivo",
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "escamas",
+          "destaques": [
+            "trapaça",
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Raízes espinhosas",
+            "opcoes": []
+          }
+        },
+        "instinto": "Atrair presas e obter nutrientes.",
+        "movimentos": [
+          "Fingir ser uma planta comum até a presa entrar no alcance.",
+          "Enlaçar um membro e puxar a vítima para o centro.",
+          "Fechar as pétalas sobre a presa ou recuar as raízes quando ameaçado."
+        ],
+        "qualidades": [
+          "Falsa aparência vegetal",
+          "Raízes predatórias",
+          "Imóvel fora do alcance das raízes"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "planta",
+        "alinhamento": "sem alinhamento",
+        "ca": 14,
+        "pv": 102,
+        "dados_vida": "12d10+36",
+        "deslocamento": "0 m",
+        "atributos": {
+          "FOR": 16,
+          "DES": 8,
+          "CON": 16,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 4
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 3,
+        "xp": 700,
+        "pericias": "—",
+        "sentidos": "percepção às cegas 9 m (cego além desse raio), Percepção passiva 11",
+        "idiomas": "—",
+        "tracos": [
+          "Falsa aparência. Enquanto imóvel, é indistinguível de um cacto incomum, exceto por sinais ambientais examináveis.",
+          "Enraizado. Imune à condição caído; não pode mover-se."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Realiza dois ataques de Raiz, podendo usar ambos contra o mesmo alvo.",
+          "Raiz. Ataque corpo a corpo com arma: +5 para atingir, alcance 4,5 m, um alvo. Acerto: 10 (2d6 + 3) perfurante. Se o alvo for Médio ou menor, fica agarrado (CD 13 para escapar); cada raiz mantém um alvo, e pode continuar a atacá-lo. Duas raízes disponíveis; liberar um alvo não exige ação."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 3,
+          "defensivo_ajustado": 3,
+          "ofensivo_base": 2,
+          "ofensivo_ajustado": 3,
+          "dpr": 20,
+          "bonus_ataque": 5,
+          "media": 3,
+          "nd_estimado": 3,
+          "limite": "Agarrão e camuflagem não quantificados; evitar somar dano de emboscada não previsto."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxv:carcara-vidro-quente",
+      "nome": "Carcará do Vidro Quente",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Caatinga (Além Sul)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Chapadas expostas e corredores de calor",
+      "natureza": "monstruosidade aviária",
+      "papel_encontro": "predador de miragem",
+      "aparencia": "Ave de rapina de penas metálicas e crista fulva. As pontas das asas parecem dissolver-se em vidro líquido; no calor, sua sombra se multiplica.",
+      "ecologia": "Caça pequenos animais e aproveita carniça; distorce a luz por magia, projetando falsos reflexos de si e do terreno. A miragem não é água nem altera a matéria. Pode perseguir presas feridas, mas evita confrontos custosos.",
+      "sinais": "Sombras inconsistentes com o sol, gritos vindos de um único ponto e reflexos que somem ao mudar de ângulo.",
+      "convivencia_nao_violenta": "Buscar abrigo coberto, não seguir o brilho e deixar carniça longe do acampamento.",
+      "encontro": "Reflexos parecem indicar um caminho úmido sobre uma ravina. Os personagens podem cruzar observando a rocha real ou esperar a ave perder interesse.",
+      "despojo": "Penas naturalmente caídas são candidatas a estudo óptico, sem efeito mágico automático.",
+      "inspiracao_externa": "Carcará e miragens ópticas; projeção intencional é magia.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 1,
+        "dano": "d8+1",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "magico",
+          "furtivo",
+          "ardiloso",
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "couro",
+          "destaques": [
+            "magia",
+            "trapaça"
+          ],
+          "tracos": [
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Garras e bico",
+            "opcoes": []
+          }
+        },
+        "instinto": "Isolar presas vulneráveis sem se expor.",
+        "movimentos": [
+          "Projetar uma falsa imagem de si ou do terreno.",
+          "Mergulhar de um ângulo que o reflexo ocultou.",
+          "Abandonar o ataque e circular quando a presa busca cobertura."
+        ],
+        "qualidades": [
+          "Voo",
+          "Miragem mágica",
+          "Predador oportunista"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 14,
+        "pv": 67,
+        "dados_vida": "9d10+18",
+        "deslocamento": "3 m, voo 18 m",
+        "atributos": {
+          "FOR": 12,
+          "DES": 16,
+          "CON": 14,
+          "INT": 4,
+          "SAB": 14,
+          "CAR": 8
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 1,
+        "xp": 200,
+        "pericias": "Percepção +4, Furtividade +5",
+        "sentidos": "Percepção passiva 14",
+        "idiomas": "—",
+        "tracos": [
+          "Miragem de calor. Sob luz plena, como ação bônus cria um reflexo ilusório de si a até 3 m. Até o início de seu próximo turno, o primeiro ataque contra ele feito por criatura que dependa da visão tem desvantagem. A ilusão termina antecipadamente quando esse ataque é resolvido. Criaturas com visão verdadeira a ignoram."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Garra.",
+          "Garra. Ataque corpo a corpo com arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (1d8 + 3) cortante.",
+          "Falso caminho (recarga 5–6). Projeta imagem imóvel de até 3 m de largura em ponto visível a até 18 m por 1 minuto. Uma criatura que a examine com ação e sucesso em Inteligência (Investigação) CD 12 identifica a ilusão; interação física revela sua natureza. A imagem não move criaturas, não causa dano nem altera terreno."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.5,
+          "defensivo_ajustado": 0.5,
+          "ofensivo_base": 1,
+          "ofensivo_ajustado": 2,
+          "dpr": 14,
+          "bonus_ataque": 5,
+          "media": 1.25,
+          "nd_estimado": 1,
+          "limite": "DPR nominal de ataques; defesa ilusória, voo e riscos de terreno não quantificados. Falso caminho usa a ação em vez de ataques."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxv:besta-estacao-roubada",
+      "nome": "Besta da Estação Roubada",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Caatinga (Além Sul)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Bacias secas, lajedos e corredores de vento",
+      "natureza": "elemental de estiagem",
+      "papel_encontro": "boss ambiental",
+      "aparencia": "Quadrúpede colossal de ossos esbranquiçados e barro rachado; galhadas lembram juremas sem folhas. Entre as costelas gira uma esfera de poeira. Onde pisa, o chão se cobre de sal fino.",
+      "ecologia": "Elemental não sapiente, desloca-se em busca de umidade e converte magicamente água superficial e tecidos vegetais em vapor. A zona alterada é local e reversível por chuva ou reposição real de água. Não explica toda a seca da Caatinga nem sua origem política. Um corpo destruído não garante chuva.",
+      "sinais": "Poças diminuem depressa, folhas se enrolam, sal estala e a nuvem nas costelas escurece antes da descarga.",
+      "convivencia_nao_violenta": "Evacuar o corredor, proteger reservas fechadas e deixar o elemental seguir. Desviar por terreno firme; não sacrificar comunidades ou animais.",
+      "encontro": "A Besta aproxima-se de um abrigo. O desafio pode ser conter sua marcha, ganhar tempo para retirada ou enfrentá-la. Anunciar cada área de alteração antes do efeito.",
+      "despojo": "Fragmentos já soltos de barro vitrificado podem ser estudados; nenhuma fonte hídrica ou artefato aprovado.",
+      "inspiracao_externa": "Veado-catingueiro, jurema e solo de estiagem como motivos visuais; elemental inteiramente ficcional.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 24,
+        "armadura": 3,
+        "dano": "d10+5",
+        "minimo_dano": 1,
+        "alcances": [
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "enorme",
+          "impetuoso",
+          "magico",
+          "aterrador",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "enorme",
+          "defesa": "osso",
+          "destaques": [
+            "forca",
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Galhadas e cascos secos",
+            "opcoes": []
+          }
+        },
+        "instinto": "Absorver umidade e avançar através da paisagem.",
+        "movimentos": [
+          "Anunciar o avanço com folhas encolhidas e estalos no solo.",
+          "Abrir rachaduras rasas e cortar uma rota de fuga.",
+          "Golpear com galhadas e cascos, espalhando poeira.",
+          "Evaporar uma reserva exposta, deixando tempo ficcional para protegê-la."
+        ],
+        "qualidades": [
+          "Elemental não biológico",
+          "Seca localizada",
+          "Alterações anunciadas"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Enorme",
+        "tipo": "elemental",
+        "alinhamento": "sem alinhamento",
+        "ca": 17,
+        "pv": 207,
+        "dados_vida": "18d12+90",
+        "deslocamento": "9 m",
+        "atributos": {
+          "FOR": 22,
+          "DES": 8,
+          "CON": 20,
+          "INT": 3,
+          "SAB": 14,
+          "CAR": 7
+        },
+        "proficiencia": 4,
+        "nd_provisorio": 10,
+        "xp": 5900,
+        "pericias": "Percepção +6",
+        "sentidos": "visão no escuro 18 m, percepção sísmica 9 m, Percepção passiva 16",
+        "idiomas": "—",
+        "tracos": [
+          "Natureza elemental. Não precisa respirar, comer, beber ou dormir. Imune à condição envenenado.",
+          "Trilha ressequida. O solo não pavimentado em espaço que abandona torna-se terreno difícil até o fim do próximo turno da Besta; água derramada suficiente umedece um quadrado de 1,5 m e remove o efeito ali, a critério do mestre.",
+          "Sede localizada. Ao terminar seu turno, pode anunciar uma poça ou recipiente aberto não carregado a até 3 m. No início do seu turno seguinte, evapora até 4 litros dessa água, se o alvo continuar dentro do alcance e visível; cobrir ou mover a reserva impede o efeito. Não afeta líquidos no corpo, recipientes fechados ou água carregada."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Galhada.",
+          "Galhada. Ataque corpo a corpo com arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 19 (2d12 + 6) contundente.",
+          "Hálito de estiagem (recarga 5–6). Cone de 9 m; resistência de Constituição CD 17. Falha: 18 (4d8) necrótico e não pode realizar reações até o início do próximo turno da Besta; sucesso: metade e sem efeito adicional. A área torna-se terreno difícil em solo não pavimentado até o fim do próximo turno da Besta."
+        ],
+        "acoes_lendarias": [
+          "Possui 2 ações lendárias por rodada, recuperadas no início do próprio turno; uma opção por vez ao fim do turno de outra criatura; não pode usá-las incapacitado.",
+          "Marcha seca (1 ação). Move-se até metade do deslocamento, sujeito a ataques de oportunidade.",
+          "Galhada (2 ações). Realiza um ataque de Galhada."
+        ],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 10,
+          "defensivo_ajustado": 10,
+          "ofensivo_base": 9,
+          "ofensivo_ajustado": 10,
+          "dpr": 57,
+          "bonus_ataque": 10,
+          "media": 10,
+          "nd_estimado": 10,
+          "limite": "DPR alvo único: 3 × 19 incluindo a lendária; cone contra dois alvos + galhada = 55. Três ou mais alvos elevam dano; terreno e privação de recursos não quantificados. CD 17 = 8 + 4 + 5 (CON)."
+        }
+      }
+    }
+  ],
+  "rede_hipotetica": [
+    {
+      "organismo": "Aranha",
+      "recurso": "Insetos e orvalho existente",
+      "funcao": "Predação e retenção de umidade"
+    },
+    {
+      "organismo": "Besouro",
+      "recurso": "Barro e detritos",
+      "funcao": "Reciclagem e escavação"
+    },
+    {
+      "organismo": "Mocó",
+      "recurso": "Água ingerida e vegetação",
+      "funcao": "Reserva individual e presa"
+    },
+    {
+      "organismo": "Mandacaru",
+      "recurso": "Água do solo e nutrientes de presas",
+      "funcao": "Predação vegetal sobrenatural"
+    },
+    {
+      "organismo": "Carcará",
+      "recurso": "Pequena fauna e carniça",
+      "funcao": "Predação e ilusão"
+    },
+    {
+      "organismo": "Besta",
+      "recurso": "Umidade local",
+      "funcao": "Perturbação elemental"
+    }
+  ],
+  "contexto": "O Além Sul canônico contém terras áridas, clãs orcs, exilados e conflito com sobreviventes costeiros, fora de domínio feérico direto. As comunidades do XLVI permanecem propostas; nenhuma criatura é atribuída a elas ou a uma nascente específica. A seca não é explicação total das relações sociais.",
+  "limites": [
+    "ND nominal pelo método do ciclo anterior: PV/CA e DPR/ataque, ajuste por dois pontos e média arredondada ao ND mais próximo; ND 0 editorial para fauna não combatente. Controle, voo, ilusões e terreno não quantificados.",
+    "DW reproduz a calculadora em JavaScript/V8; o script Python original não foi executado. As checagens não substituem revisão manual ou playtest.",
+    "Sem ilustrações, alterações canônicas, localizações, preços, item mágico, revisão de todos os ciclos anteriores ou integração no catálogo formal. Inspiração biológica real não equivale a zoologia das espécies fictícias.",
+    "A Besta não causa toda a seca, não remove água corporal e não garante chuva quando derrotada."
+  ],
+  "testes": [
+    {
+      "nome": "Seis conceitos; duas retomadas do LIV e quatro inéditas",
+      "passou": true
+    },
+    {
+      "nome": "IDs e nomes únicos; sem colisão nominal com catálogo formal e CXXXIV",
+      "passou": true
+    },
+    {
+      "nome": "Doze fichas",
+      "passou": true
+    },
+    {
+      "nome": "Modo DW não combatente conserva escolhas vazias",
+      "passou": true
+    },
+    {
+      "nome": "DW: PV, dano, armadura, alcances e tags recalculados",
+      "passou": true
+    },
+    {
+      "nome": "Dados de vida e CON coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Bônus de ataque e dano médio coerentes",
+      "passou": true
+    },
+    {
+      "nome": "ND, XP e proficiência coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Boss único, ações lendárias e DPR nominal",
+      "passou": true
+    },
+    {
+      "nome": "Sinais, ecologia, encontros e alternativas não violentas",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma aprovação ou ocorrência confirmada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXXVI — Os dentes da Costa Sul: seis criaturas de falésias, manguezais candidatos, poças de maré, praias e transição com o Mar de Sangue; retomar propostas do LIV, distinguir fauna comum de corrupção abissal e preservar o cânone.",
+  "publicacao": {
+    "commit_base_editorial": "882eb77d7878fecad5b97fa028a2afdd36b08f6c",
+    "commit_base_publicacao": "882eb77d7878fecad5b97fa028a2afdd36b08f6c",
+    "integracao": "Apenas inserção README e dois arquivos novos; publicação condicionada à atualização fast-forward de main."
+  }
+}

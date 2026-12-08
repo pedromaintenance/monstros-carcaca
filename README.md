@@ -362,6 +362,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de bestiário com fichas duplas](docs/BESTIARIO_MONSTROS_SOB_THARGRID_CICLO134.md) · [Dados estruturados](data/propostas/bestiario-monstros-sob-thargrid-ciclo134.json). **6 criaturas (3 retomadas do LIII, 3 inéditas), 6 fichas DW, 6 fichas D&D 5e, 19 movimentos, 1 boss ambiental.** Duas fichas DW não combatentes sem estatísticas de dano. 11 verificações estruturais, sem playtest ou canonização.
 
+## Ciclo CXXXV — A fome da Caatinga
+
+[Dossiê com fichas duplas](docs/BESTIARIO_FOME_DA_CAATINGA_CICLO135.md) · [Dados estruturados](data/propostas/bestiario-fome-da-caatinga-ciclo135.json). **6 criaturas (2 retomadas do LIV, 4 inéditas), 6 fichas DW, 6 fichas D&D 5e, 19 movimentos, 1 boss ambiental.** Duas fichas DW não combatentes, 11 verificações estruturais, sem playtest ou canonização.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
