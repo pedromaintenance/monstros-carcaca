@@ -1,0 +1,832 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo129:as-cancoes-que-atravessam-o-trabalho",
+  "titulo": "Ciclo CXXIX — As canções que atravessam o trabalho",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "b4a912eb38e5277c50117de66f1c24308a7ed69b",
+  "fontes": [
+    "data/propostas/povoamento-regional-lote02-ciclo45.json",
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/cultura-popular-festas-satira-ciclo70.json",
+    "data/propostas/o-que-o-povo-espera-ciclo84.json",
+    "data/propostas/o-que-o-povo-canta-ciclo85.json",
+    "data/propostas/o-palco-e-a-mascara-ciclo128.json"
+  ],
+  "criterio": "Expandir quatro letras LXXXV mantendo estrofes e refrães originais; criar duas letras novas. Cifras e BPM são sugestões para músicos reais à mesa, não teoria musical canônica nem melodia definida.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "interpretes_retomados": 6,
+    "cancoes": 6,
+    "cancoes_expandidas": 4,
+    "cancoes_novas": 2,
+    "versos_unicos_sem_repeticoes_estruturais": 136,
+    "versos_anteriores": 28,
+    "versos_novos": 108,
+    "arranjos": 6,
+    "cenas": 4,
+    "escolhas": 16,
+    "novos_npcs": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:xlv:22",
+      "nome": "As Toldas da Última Colheita",
+      "setor": "rio",
+      "origem": "povoamento:xlv:22",
+      "continuidade": [
+        "comunidade:lxxxiv:toldas",
+        "comunidade:lxxxv:toldas"
+      ],
+      "habitantes": "Goblins horticultores, humanos e parentes de fugitivos",
+      "eixo": "Cantos de cultivo, reserva e partilha tornam audível o trabalho que sustenta a comunidade. A música pode acompanhar o repouso e a celebração; não determina rendimento, calendário de cultivo ou sucesso da safra.",
+      "abertura": "Neli canta uma rima sobre o pão que ainda não nasceu. Lina estende um retalho imaginado, deixa uma margem vazia e pergunta se falta algum verso. Neli responde que falta uma coisa mais importante: alguém que queira cantar. A primeira tentativa termina em risada, quando ambas escolhem rimas diferentes para a mesma palavra.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxxv:toldas:1",
+          "nome": "Neli Colher-de-Vento",
+          "identidade": "Goblin candidata, cantora de trabalho e festas",
+          "papel": "Neli Colher-de-Vento pode conduzir os refrães, improvisar rimas e aceitar que uma tarefa não se transforme em ensaio."
+        },
+        {
+          "ref": "pessoa:lxxxiv:toldas:1",
+          "nome": "Lina Retalho-de-Amanhã",
+          "identidade": "Humana candidata, desenhista de lembranças",
+          "papel": "Lina Retalho-de-Amanhã pode propor imagens de futuro e uma segunda voz opcional, sem prometer colheita ou festa."
+        }
+      ],
+      "cancoes": [
+        {
+          "categoria": "trabalho",
+          "estrofes": [
+            [
+              "Uma mão prepara a terra",
+              "Outra guarda o que virá",
+              "Não se come a primavera",
+              "Antes dela germinar"
+            ],
+            [
+              "Não é ouro que floresce",
+              "Nem decreto de senhor",
+              "É a mão que conhece a terra",
+              "É o cuidado de quem pôs"
+            ],
+            [
+              "Quando o cesto pede ombro",
+              "Quando a tarde pede chão",
+              "Quem descansou volta inteiro",
+              "Quem repousa não é vão"
+            ],
+            [
+              "Se a água mudar de rumo",
+              "Se o que nasce for menor",
+              "Vamos repartir a falta",
+              "Não vender promessa em flor"
+            ]
+          ],
+          "ponte": [
+            "Se uma voz se cala agora",
+            "Outra voz não lhe dará",
+            "Nem sentença, nem cobrança",
+            "Só um tempo pra voltar"
+          ],
+          "estrutura": [
+            "E1",
+            "R",
+            "E2",
+            "R",
+            "E3",
+            "P",
+            "E4",
+            "R",
+            "R"
+          ],
+          "arr": {
+            "compasso": "2/4",
+            "bpm": 84,
+            "pulso": "Moderato, duas pulsações por compasso; sem sincronizar esforço físico.",
+            "tom": "Am",
+            "estrofe": [
+              "Am",
+              "G",
+              "F",
+              "E7"
+            ],
+            "refrao": [
+              "F",
+              "E7"
+            ],
+            "ponte": [
+              "Dm",
+              "Am",
+              "F",
+              "E7"
+            ],
+            "dinamica": "Começar solo, responder em coro apenas no refrão; final com pausa."
+          },
+          "uso": "Cantada em pausa de trabalho ou roda informal. Pode suscitar conversa sobre reserva e divisão de tarefas, não funcionar como meta.",
+          "id": "cxxix:toldas:cancao:1",
+          "nome": "A Semente do Amanhã",
+          "referencia": "cancao:lxxxv:toldas:1",
+          "refrao": [
+            "Guarda um pouco, canta então",
+            "Nem só hoje vive o pão"
+          ],
+          "interpretes": [
+            "pessoa:lxxxv:toldas:1",
+            "pessoa:lxxxiv:toldas:1"
+          ],
+          "idioma_editorial": "pt-BR",
+          "original_para_projeto": true,
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "melodia": null,
+          "partitura_produzida": false,
+          "audio_produzido": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "categoria": "celebração",
+          "estrofes": [
+            [
+              "Um pedaço cor de barro",
+              "Outro do azul que inventei",
+              "Se não cabe mais no pano",
+              "Faço um verso e costurei"
+            ],
+            [
+              "Se não veio a fruta doce",
+              "Se faltou o gosto de sal",
+              "Damos nome a uma estrela",
+              "Faz de conta que é quintal"
+            ],
+            [
+              "Quem costura traz seu riso",
+              "Quem cozinha pode sentar",
+              "Quem não trouxe coisa alguma",
+              "Tem história pra inventar"
+            ],
+            [
+              "Põe o retalho de viés",
+              "Deixa o resto como está",
+              "Se faltar o último ponto",
+              "Nossa festa não faltará"
+            ]
+          ],
+          "ponte": [
+            "Hoje a mesa é nossa ideia",
+            "Hoje o céu é nosso pano",
+            "Se ninguém quiser dançar",
+            "Nós inventamos outro plano"
+          ],
+          "estrutura": [
+            "E1",
+            "R",
+            "E2",
+            "R",
+            "E3",
+            "R",
+            "P",
+            "E4",
+            "R"
+          ],
+          "arr": {
+            "compasso": "2/4",
+            "bpm": 112,
+            "pulso": "Duas pulsações vivas, palmas opcionais fora do trabalho.",
+            "tom": "C",
+            "estrofe": [
+              "C",
+              "G",
+              "Am",
+              "F"
+            ],
+            "refrao": [
+              "F",
+              "G"
+            ],
+            "ponte": [
+              "Am",
+              "F",
+              "C",
+              "G"
+            ],
+            "dinamica": "Alternar solista e coro; reduzir para voz no último refrão."
+          },
+          "uso": "Uma festa imaginada mesmo quando não há banquete. Não pressupõe tecido ou alimentos disponíveis.",
+          "id": "cxxix:toldas:cancao:2",
+          "nome": "A Festa do Retalho",
+          "referencia": "cancao:lxxxv:toldas:2",
+          "refrao": [
+            "Vem com riso, vem sem par",
+            "Cada cor tem seu lugar"
+          ],
+          "interpretes": [
+            "pessoa:lxxxv:toldas:1",
+            "pessoa:lxxxiv:toldas:1"
+          ],
+          "idioma_editorial": "pt-BR",
+          "original_para_projeto": true,
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "melodia": null,
+          "partitura_produzida": false,
+          "audio_produzido": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "nome": "Não é do senhor o amanhã",
+          "categoria": "resistência",
+          "estrofes": [
+            [
+              "Quem contou cada semente",
+              "Não contou quem fez brotar",
+              "Quem mediu o nosso cesto",
+              "Não mediu quem foi plantar"
+            ],
+            [
+              "Há um nome em cada enxada",
+              "Que o seu livro não leu",
+              "Há um resto de farinha",
+              "Que nenhum brasão moeu"
+            ],
+            [
+              "Se a manhã trouxer cobrança",
+              "Se faltar o que comer",
+              "Não se entrega a nossa história",
+              "Por direito de sobreviver"
+            ]
+          ],
+          "refrao": [
+            "Não é do senhor o amanhã",
+            "Nem a mão que fez o pão",
+            "Se a terra guarda a semente",
+            "Nós guardamos a canção"
+          ],
+          "ponte": [
+            "Não juramos que haverá trigo",
+            "Nem que o medo vai cessar",
+            "Mas enquanto houver companhia",
+            "Outra voz pode cantar"
+          ],
+          "estrutura": [
+            "E1",
+            "R",
+            "E2",
+            "R",
+            "P",
+            "E3",
+            "R",
+            "R"
+          ],
+          "arr": {
+            "compasso": "4/4",
+            "bpm": 92,
+            "pulso": "Quatro pulsos firmes; recitação alternativa.",
+            "tom": "Dm",
+            "estrofe": [
+              "Dm",
+              "Bb",
+              "F",
+              "C"
+            ],
+            "refrao": [
+              "Dm",
+              "Bb",
+              "F",
+              "C"
+            ],
+            "ponte": [
+              "Gm",
+              "Dm",
+              "Bb",
+              "A7"
+            ],
+            "dinamica": "Voz íntima no início; resposta coletiva crescente se desejada."
+          },
+          "uso": "Canção fictícia de protesto contra cobrança de tributos, não proclamação histórica nem ato de insurreição ocorrido.",
+          "id": "cxxix:toldas:cancao:3",
+          "referencia": null,
+          "interpretes": [
+            "pessoa:lxxxv:toldas:1",
+            "pessoa:lxxxiv:toldas:1"
+          ],
+          "idioma_editorial": "pt-BR",
+          "original_para_projeto": true,
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "melodia": null,
+          "partitura_produzida": false,
+          "audio_produzido": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "instrumentos": [
+        {
+          "nome": "Voz e resposta",
+          "tipo": "modalidade",
+          "descricao": "Alternância de versos e refrães, em meio escolhido. Capacidade vocal e idioma não são homologados."
+        },
+        {
+          "nome": "Percussão de suporte inerte",
+          "tipo": "acompanhamento candidato novo",
+          "descricao": "Somente em momento de repouso, com suporte disponível e adequado; não usar ferramentas em operação, sementes ou utensílios necessários ao sustento."
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cxxix:toldas:cena:1",
+          "titulo": "O refrão que virou meta",
+          "premissa": "Uma liderança tenta marcar o rendimento pelo canto de Neli.",
+          "opcoes": [
+            "Oferecer canto no repouso",
+            "Separar ritmo e tarefa",
+            "Trocar o refrão",
+            "Suspender a música"
+          ],
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cxxix:toldas:cena:2",
+          "titulo": "A festa sem último ponto",
+          "premissa": "Lina propõe uma celebração sem inventar provisões.",
+          "opcoes": [
+            "Cantar a versão completa",
+            "Improvisar outra rima",
+            "Apenas escutar",
+            "Descansar"
+          ],
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": []
+    },
+    {
+      "ref": "povoamento:liv:09",
+      "nome": "Porto da Trégua Quebrada",
+      "setor": "ilhas",
+      "origem": "comunidade:xlvii:ilha:03",
+      "continuidade": [
+        "comunidade:lxxxiv:porto",
+        "comunidade:lxxxv:porto",
+        "comunidade:lxx:porto"
+      ],
+      "habitantes": "Tortles, Tabaxis e famílias de marinheiros sem lealdade única",
+      "eixo": "No Porto, a arte pode reconhecer manutenção, espera e saudade de quem parte ou fica. O trabalho de reparar velas e acolher pessoas inspira imagens, não prova travessias. O canto de trégua não concede absolvição nem garante proteção.",
+      "abertura": "Tara inventa uma melodia para uma vela imaginária. Nima oferece uma história sobre alguém que nunca saiu do cais de seu próprio conto. Sena pergunta quem quer cantar a despedida, e Ravi sugere que a última palavra não seja adeus. A canção pode terminar em silêncio, sem que ninguém precise partir.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxxv:porto:1",
+          "nome": "Sena Casco-de-Brisa",
+          "identidade": "Tortle candidata, compositora de despedidas",
+          "papel": "Sena Casco-de-Brisa pode desenvolver as baladas de despedida sem prometer retorno."
+        },
+        {
+          "ref": "pessoa:lxxxiv:porto:1",
+          "nome": "Ravi Vela-de-Ânimo",
+          "identidade": "Tabaxi candidato, desenhista de lembranças marítimas",
+          "papel": "Ravi Vela-de-Ânimo pode conceber imagens de reencontro sem transformar desejo em certeza."
+        },
+        {
+          "ref": "pessoa:lxx:porto:1",
+          "nome": "Tara Casco-de-Pano",
+          "identidade": "Tortle adulta candidata, reparadora de velas e cantora",
+          "papel": "Tara Casco-de-Pano pode propor um canto de reparo que reconheça as mãos de todos os ofícios."
+        },
+        {
+          "ref": "pessoa:lxx:porto:2",
+          "nome": "Nima Sete-Retornos",
+          "identidade": "Tabaxi candidata, contadora de histórias de mar",
+          "papel": "Nima Sete-Retornos pode narrar uma introdução ficcional e preservar versões distintas."
+        }
+      ],
+      "cancoes": [
+        {
+          "categoria": "saudade e viagem",
+          "estrofes": [
+            [
+              "Se eu levar teu nome ao longe",
+              "Não direi quando voltar",
+              "Levo a falta como vento",
+              "Deixo o abraço a me esperar"
+            ],
+            [
+              "Se a distância fizer noite",
+              "Se não der para escrever",
+              "Que a lembrança seja abrigo",
+              "Sem cobrar de ti viver"
+            ],
+            [
+              "Há quem fique e quem se mova",
+              "Há quem mude de lugar",
+              "Nenhum mapa tem o direito",
+              "De escolher quem vai amar"
+            ],
+            [
+              "Quando o vento emudecer",
+              "E a história não voltar",
+              "Guarda o riso que tivemos",
+              "Não me inventes para chorar"
+            ]
+          ],
+          "ponte": [
+            "Se outro rumo te fizer",
+            "Encontrar um novo cais",
+            "Que tua vida seja tua",
+            "E a saudade não te prenda mais"
+          ],
+          "estrutura": [
+            "E1",
+            "R",
+            "E2",
+            "R",
+            "E3",
+            "P",
+            "E4",
+            "R"
+          ],
+          "arr": {
+            "compasso": "6/8",
+            "bpm": 60,
+            "pulso": "Andamento de semínima pontuada, dois pulsos compostos por compasso.",
+            "tom": "Em",
+            "estrofe": [
+              "Em",
+              "C",
+              "G",
+              "D"
+            ],
+            "refrao": [
+              "C",
+              "G",
+              "D",
+              "Em"
+            ],
+            "ponte": [
+              "Am",
+              "Em",
+              "C",
+              "D"
+            ],
+            "dinamica": "Voz solo ou dueto, arpejos opcionais; cantar o último refrão mais baixo."
+          },
+          "uso": "Despedida imaginada, sem confirmação de partida, maré, trajeto ou retorno.",
+          "id": "cxxix:porto:cancao:1",
+          "nome": "Não Prometo a Maré",
+          "referencia": "cancao:lxxxv:porto:1",
+          "refrao": [
+            "Não prometo a maré",
+            "Nem o rumo que ela der",
+            "Se eu voltar, quero encontrar",
+            "Teu lugar, se tu quiser"
+          ],
+          "interpretes": [
+            "pessoa:lxxxv:porto:1",
+            "pessoa:lxxxiv:porto:1"
+          ],
+          "idioma_editorial": "pt-BR",
+          "original_para_projeto": true,
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "melodia": null,
+          "partitura_produzida": false,
+          "audio_produzido": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "categoria": "amor e companhia",
+          "estrofes": [
+            [
+              "Teu banco guarda uma sombra",
+              "O meu guarda um pensamento",
+              "Se não posso cruzar a água",
+              "Posso te escrever um vento"
+            ],
+            [
+              "Se teu dia pede abrigo",
+              "Se o meu pede solidão",
+              "Deixo o verso sobre a mesa",
+              "Sem cobrar a tua mão"
+            ],
+            [
+              "Não precisa o mesmo banco",
+              "Nem o mesmo céu de anil",
+              "Pode o nosso canto ser",
+              "Duas linhas entre mil"
+            ],
+            [
+              "Quando a conversa se aquieta",
+              "Quando o riso quer dormir",
+              "Não faço do teu silêncio",
+              "Uma dívida a cumprir"
+            ]
+          ],
+          "ponte": [
+            "Talvez juntos, talvez longe",
+            "Talvez outro jeito de estar",
+            "Duas vozes não precisam",
+            "De um destino pra rimar"
+          ],
+          "estrutura": [
+            "E1",
+            "R",
+            "E2",
+            "R",
+            "E3",
+            "P",
+            "E4",
+            "R"
+          ],
+          "arr": {
+            "compasso": "3/4",
+            "bpm": 78,
+            "pulso": "Três pulsações suaves; versão solo possível.",
+            "tom": "G",
+            "estrofe": [
+              "G",
+              "D",
+              "Em",
+              "C"
+            ],
+            "refrao": [
+              "C",
+              "G",
+              "Am",
+              "D"
+            ],
+            "ponte": [
+              "Em",
+              "C",
+              "G",
+              "D"
+            ],
+            "dinamica": "Alternar estrofes; refrão em uníssono opcional ou vozes independentes."
+          },
+          "uso": "Letra amorosa ficcional; nenhuma relação entre intérpretes presumida.",
+          "id": "cxxix:porto:cancao:2",
+          "nome": "Dois Bancos, Um Horizonte",
+          "referencia": "cancao:lxxxv:porto:2",
+          "refrao": [
+            "Se quiseres, guarda um verso",
+            "Se não, deixa o verso ir",
+            "Não preciso de promessa",
+            "Para desejar te ouvir"
+          ],
+          "interpretes": [
+            "pessoa:lxxxv:porto:1",
+            "pessoa:lxxxiv:porto:1"
+          ],
+          "idioma_editorial": "pt-BR",
+          "original_para_projeto": true,
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "melodia": null,
+          "partitura_produzida": false,
+          "audio_produzido": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        },
+        {
+          "nome": "A vela tem muitas mãos",
+          "categoria": "trabalho e celebração",
+          "estrofes": [
+            [
+              "Uma mão escolhe o pano",
+              "Outra enxerga o que rasgou",
+              "Uma guarda o que ainda presta",
+              "Outra ensina o que aprendeu"
+            ],
+            [
+              "Não foi só de um capitão",
+              "Nem do nome no portal",
+              "O remendo que fez história",
+              "No desenho de um vendaval"
+            ],
+            [
+              "Quem varreu depois da festa",
+              "Quem cuidou de quem cansou",
+              "Tem direito ao mesmo canto",
+              "Que o primeiro que chegou"
+            ],
+            [
+              "Se não temos pano novo",
+              "Não fazemos fé de nó",
+              "Antes de inventar partida",
+              "Vamos ver o que restou"
+            ]
+          ],
+          "refrao": [
+            "A vela tem muitas mãos",
+            "Muitas vozes tem o cais",
+            "Quando o nome de um for dito",
+            "Não esqueçamos os demais"
+          ],
+          "ponte": [
+            "Hoje o canto não comanda",
+            "Nem o vento, nem o mar",
+            "Deixa a agulha descansar",
+            "Deixa a voz comemorar"
+          ],
+          "estrutura": [
+            "E1",
+            "R",
+            "E2",
+            "R",
+            "E3",
+            "P",
+            "E4",
+            "R",
+            "R"
+          ],
+          "arr": {
+            "compasso": "4/4",
+            "bpm": 96,
+            "pulso": "Quatro pulsos de balada marítima, sem cadenciar reparo ou navegação.",
+            "tom": "Am",
+            "estrofe": [
+              "Am",
+              "F",
+              "C",
+              "G"
+            ],
+            "refrao": [
+              "F",
+              "C",
+              "G",
+              "Am"
+            ],
+            "ponte": [
+              "Dm",
+              "Am",
+              "F",
+              "E7"
+            ],
+            "dinamica": "Solista por estrofe, coro responsivo; terminar com vozes sem acompanhamento se desejado."
+          },
+          "uso": "Homenagem ficcional aos reparadores, sem provar existência de vela, equipamento ou tripulação.",
+          "id": "cxxix:porto:cancao:3",
+          "referencia": null,
+          "interpretes": [
+            "pessoa:lxx:porto:1",
+            "pessoa:lxx:porto:2"
+          ],
+          "idioma_editorial": "pt-BR",
+          "original_para_projeto": true,
+          "tradicao_confirmada": false,
+          "interpretacao_confirmada": false,
+          "instrumento_confirmado": false,
+          "melodia": null,
+          "partitura_produzida": false,
+          "audio_produzido": false,
+          "efeito_mecanico": null,
+          "aprovacao_autoral": false
+        }
+      ],
+      "instrumentos": [
+        {
+          "nome": "Instrumentos e materiais do LXX",
+          "tipo": "referência anterior genérica",
+          "descricao": "Instrumentos, madeiras, velas, proteção contra chuva e marés, comida e água doce precisam de comprovação. Dança de marinheiros não certifica rota segura nem retorno de tripulação desaparecida."
+        },
+        {
+          "nome": "Retalhos de vela",
+          "tipo": "adereço recuperado",
+          "referencia": "pratica:lxx:porto:1",
+          "descricao": "Inspiração visual para a apresentação, não instrumento sonoro; somente se autorizados e não necessários ao reparo."
+        }
+      ],
+      "cenas": [
+        {
+          "id": "cxxix:porto:cena:1",
+          "titulo": "Quem canta do lado de cá",
+          "premissa": "Sena oferece a balada a alguém que não pretende viajar.",
+          "opcoes": [
+            "Cantar como ficção",
+            "Alternar vozes",
+            "Escolher o silêncio final",
+            "Propor outro verso"
+          ],
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "id": "cxxix:porto:cena:2",
+          "titulo": "O refrão das mãos esquecidas",
+          "premissa": "Tara sugere incluir ofícios esquecidos em uma canção de reparo.",
+          "opcoes": [
+            "Nomear um ofício fictício",
+            "Alternar solistas",
+            "Ouvir sem apresentar",
+            "Reservar a canção"
+          ],
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": []
+    }
+  ],
+  "guia_musical": [
+    "E1–E4 = estrofes, R = refrão, P = ponte. Repetir seções conforme a estrutura, adaptar se desejado.",
+    "Cifras em notação moderna: um acorde por verso como ponto de partida, sustentar ou repetir por dois compassos conforme prosódia; não existe melodia fixada. BPM em 6/8 refere-se à semínima pontuada; nos demais, à semínima.",
+    "Violão ou outro instrumento real disponível à mesa é adaptação externa; nenhuma disponibilidade de instrumento específico no cenário é inferida.",
+    "Sem metrificação melódica rigorosa: experimentar escansão, anacruses e prolongamentos à vontade. Cifras não são partitura.",
+    "Não sincronizar atividade perigosa com música; canto pode ocorrer no repouso, sem impor ritmo de produção."
+  ],
+  "guardas": [
+    "Não confirmar colheita, planta, alimentação, navio, rota, insumo, instrumento, performance, relação afetiva ou tradição.",
+    "A música não cria provisão, produtividade, proteção marítima, pacto, absolvição ou efeito mágico.",
+    "Não homologar idiomas, anatomias, acústica ou capacidade de cantar, tocar ou ouvir de qualquer espécie.",
+    "Retalhos de vela retomados apenas como adereço. Não foi localizado instrumento específico nominal nas fontes selecionadas; acompanhamento físico permanece candidato.",
+    "Sem gravação, composição melódica, teste de canto, playtest ou revisão exaustiva de todo o cancioneiro."
+  ],
+  "testes": [
+    {
+      "nome": "Origens de comunidades verificadas",
+      "passou": true
+    },
+    {
+      "nome": "Continuidade LXXXIV e LXXXV",
+      "passou": true
+    },
+    {
+      "nome": "Fontes sem aprovação",
+      "passou": true
+    },
+    {
+      "nome": "Comunidades distintas de CXXVIII",
+      "passou": true
+    },
+    {
+      "nome": "Seis pessoas retomadas com IDs originais",
+      "passou": true
+    },
+    {
+      "nome": "Quatro letras anteriores preservadas literalmente",
+      "passou": true
+    },
+    {
+      "nome": "Seis canções completas e dois títulos inéditos no recorte",
+      "passou": true
+    },
+    {
+      "nome": "Estruturas referenciam todas as seções",
+      "passou": true
+    },
+    {
+      "nome": "Cifras correspondem a quantidade de versos",
+      "passou": true
+    },
+    {
+      "nome": "Intérpretes vinculados ao próprio recorte",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas com dezesseis escolhas",
+      "passou": true
+    },
+    {
+      "nome": "Dez identificadores locais únicos",
+      "passou": true
+    },
+    {
+      "nome": "Sem melodia, performance, partitura ou efeito homologado",
+      "passou": true
+    },
+    {
+      "nome": "Sem localização, rota ou população confirmada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXX — As vozes da Carcaça: consolidar os ciclos CXXVI–CXXIX em uma antologia de mesa com índice por tom, duração estimada, contexto e narradores; recuperar também repertórios anteriores relevantes sem duplicar textos, criar uma seleção de cenas culturais prontas para jogar e revisar a utilidade prática dos dossiês. Sem novos motores ou canonização.",
+  "publicacao": {
+    "commit_base_editorial": "b4a912eb38e5277c50117de66f1c24308a7ed69b",
+    "commit_base_publicacao": "f9690bd9885fb1ec3e70adced7d0886a7c3ddd30",
+    "integracao": "Preserva o README e as mudanças da Academia de f9690bd; reaplica apenas a inserção do CXXIX e os dois arquivos novos."
+  }
+}

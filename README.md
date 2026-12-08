@@ -332,6 +332,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de teatro intradiegético](docs/O_PALCO_E_A_MASCARA_CICLO128.md) · [Dados estruturados](data/propostas/o-palco-e-a-mascara-ciclo128.json). Retoma Salas da Discórdia Azul e Cidadela das Gemas Silenciosas: **2 peças integrais, 6 quadros, 2 finais alternativos, 8 artistas retomados, 8 papéis fictícios, 8 adereços (4 retomados), 6 variantes de encenação e 4 cenas opcionais**. 15 verificações estruturais em V8. Nenhuma apresentação, asset, novo NPC, motor ou fato canônico.
 
+## Ciclo CXXIX — As canções que atravessam o trabalho
+
+[Cancioneiro para interpretação à mesa](docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md) · [Dados estruturados](data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json). Retoma Toldas da Última Colheita e Porto da Trégua Quebrada: **6 canções completas (4 expandidas de LXXXV, 2 inéditas), 136 versos (108 novos), 6 arranjos editoriais, 6 intérpretes retomados, 4 cenas e 16 escolhas**. 14 verificações estruturais em V8. Sem novas melodias fixadas, áudio, partitura, novos NPCs, motores ou fatos canônicos.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
