@@ -1,0 +1,850 @@
+{
+  "schema_version": "1.0",
+  "id": "bestiario:ciclo138:habitantes-linha-vermelha",
+  "titulo": "Ciclo CXXXVIII — Os habitantes da linha vermelha",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_mecanicas_para_revisao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_campanhas": false,
+  "altera_bestiario_formal": false,
+  "commit_base": "baac88ea910249fc3313437e9e3bf13289c4e0f4",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/bestiario-fome-da-caatinga-ciclo135.json",
+    "data/propostas/bestiario-dentes-costa-sul-ciclo136.json",
+    "data/propostas/bestiario-arquipelago-correntes-errantes-ciclo137.json",
+    "data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json",
+    "dist/carcaca/creatures.json",
+    "scripts/calcular_monstros_dw.py",
+    "D&D 5e (2014), Guia do Mestre, pp. 274–276"
+  ],
+  "politica_editorial": "Toda criatura nova do bestiário deve incluir versão Dungeon World e versão D&D 5e; calcular separadamente; ND provisório até playtest. Para fenômenos não combatentes, explicar como cada sistema resolve a ameaça.",
+  "totais": {
+    "criaturas": 6,
+    "retomadas": 1,
+    "ineditas": 5,
+    "fichas_dw": 6,
+    "fichas_dnd5e": 6,
+    "dw_sem_estatisticas": 1,
+    "movimentos_dw": 20,
+    "bosses": 1
+  },
+  "criaturas": [
+    {
+      "id": "bestiario:cxxxviii:medusa-ancoras-mudadas",
+      "nome": "Medusa das Âncoras Mudadas",
+      "referencia_anterior": "ecologia:liv:05",
+      "base_anterior": {
+        "nicho": "Cnidário de tentáculos longos que caça perto de superfícies submersas.",
+        "sinais_e_riscos": "Filamentos presos a ferragens e fendas. Pode ferir mergulhadores e obstruir passagens sem obedecer a sacerdotes.",
+        "convivencia_nao_violenta": "Evitar contato e redirecionar circulação.",
+        "nao_inferir": "Não é demônio nem origem demonstrada da corrupção do mar."
+      },
+      "regiao_candidata": "Transição entre águas azuis e Mar de Sangue (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Ferragens submersas, fendas e superfícies de encontro entre correntes",
+      "natureza": "fera sobrenatural cnidária",
+      "papel_encontro": "predador de contato / obstáculo submerso",
+      "aparencia": "Campânula leitosa do tamanho de um barril, com veios rubros e filamentos azulados. Tentáculos quase transparentes terminam em ganchos gelatinosos e arrastam-se como cordames de um navio invisível.",
+      "ecologia": "Caça pequenas presas junto a superfícies submersas; fixa-se em ferragens ou pedras para resistir à corrente. Filamentos podem arrastar objetos leves, mas não âncoras pesadas por automatismo. A tolerância a águas contrastantes é hipótese.",
+      "sinais": "Fios presos a ferragens, presas imóveis e campânula pulsando junto ao substrato.",
+      "convivencia_nao_violenta": "Examinar passagens, evitar contato e redirecionar circulação.",
+      "encontro": "Um mergulhador recupera uma corrente de âncora e percebe que os elos estão revestidos de fios vivos. Marcar o obstáculo, usar outra abertura ou aguardar a medusa desprender-se evita combate.",
+      "despojo": "Filamentos já desprendidos; nenhum veneno, antídoto ou preço aprovado.",
+      "inspiracao_externa": "Cnidários e tentáculos aderentes; porte e anatomia fantásticos.",
+      "relacao_com_corrupcao": "Não é demônio nem causa demonstrada da corrupção; filiação cultual não pressuposta.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 0,
+        "dano": "d10+1",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "magico",
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "carne",
+          "destaques": [
+            "adaptacao",
+            "magia"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Tentáculos urticantes",
+            "opcoes": []
+          }
+        },
+        "instinto": "Fixar-se em ponto favorável e capturar presas.",
+        "movimentos": [
+          "Estender filamentos quase invisíveis entre obstáculos.",
+          "Enlaçar uma presa e aproximá-la da campânula.",
+          "Desprender-se do apoio e deixar a corrente transportá-la."
+        ],
+        "qualidades": [
+          "Corpo gelatinoso",
+          "Tentáculos aderentes e urticantes",
+          "Respiração aquática"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 85,
+        "dados_vida": "10d10+30",
+        "deslocamento": "0 m, natação 6 m",
+        "atributos": {
+          "FOR": 10,
+          "DES": 16,
+          "CON": 16,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 3
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 2,
+        "xp": 450,
+        "pericias": "Percepção +3",
+        "sentidos": "Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d’água.",
+          "Filamentos translúcidos. Vantagem em Destreza (Furtividade) para esconder tentáculos na água turva enquanto imóvel; a campânula não se torna invisível.",
+          "Fixação. Ação bônus para fixar-se a superfície sólida a até 1,5 m ou desprender-se. Enquanto fixada, deslocamento 0 e vantagem em resistências contra deslocamento forçado."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Tentáculo.",
+          "Tentáculo. Ataque corpo a corpo com arma: +5 para atingir, alcance 4,5 m, um alvo. Acerto: 10 (2d6 + 3) contundente mais 3 (1d6) venenoso. Alvo Médio ou menor fica agarrado (CD 13 para escapar). Mantém até dois alvos agarrados; pode atacar novamente os que segura. Soltar é livre."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 1,
+          "defensivo_ajustado": 1,
+          "ofensivo_base": 3,
+          "ofensivo_ajustado": 3,
+          "dpr": 26,
+          "bonus_ataque": 5,
+          "media": 2,
+          "nd_estimado": 2,
+          "limite": "DPR = 2 × (10 + 3) = 26. Agarrão e camuflagem não quantificados; dano venenoso não impõe condição envenenado."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxviii:ostra-dos-tres-tons",
+      "nome": "Ostra dos Três Tons",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Transição entre águas azuis e Mar de Sangue (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Superfícies rasas e bancos de conchas candidatos",
+      "natureza": "fauna fantástica sensível ao ambiente",
+      "papel_encontro": "indicador ambiental não combatente",
+      "aparencia": "Molusco de concha escura com bordo interno azul-vítreo, cinza-pérola ou vermelho-escuro. A tonalidade muda lentamente, como tinta em tecido molhado.",
+      "ecologia": "Filtra partículas e responde à qualidade da água e à carga mágica local. Temperatura, sedimentos e estresse também podem alterar a cor; não identifica a origem da corrupção nem purifica água.",
+      "sinais": "Conchas com bordas de cores diferentes, valvas cerradas e mudanças em ritmos distintos.",
+      "convivencia_nao_violenta": "Observar vários indivíduos ao longo do tempo, preservar colônias e comparar outras evidências.",
+      "encontro": "Pescadores acusam um vizinho de lançar maldição após notar ostras vermelhas. O grupo compara organismos e acontecimentos em vez de tomar cor como prova de culpa.",
+      "despojo": "Conchas vazias para estudo de exposição; não são testes arcanos validados.",
+      "inspiracao_externa": "Bivalves filtradores e bioindicadores como motivos; resposta à magia é fictícia.",
+      "relacao_com_corrupcao": "Indicação ambiental ambígua, não prova isolada de influência abissal.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "grupo",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Filtrar partículas e proteger o interior da concha.",
+        "movimentos": [
+          "Fechar as valvas quando o ambiente se altera.",
+          "Mudar lentamente a tonalidade da borda.",
+          "Permanecer aderida ao substrato enquanto outras criaturas passam."
+        ],
+        "qualidades": [
+          "Filtradora imóvel",
+          "Resposta cromática ambígua",
+          "Sem ataque próprio"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Miúdo",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 14,
+        "pv": 7,
+        "dados_vida": "2d4+2",
+        "deslocamento": "0 m",
+        "atributos": {
+          "FOR": 1,
+          "DES": 1,
+          "CON": 12,
+          "INT": 1,
+          "SAB": 4,
+          "CAR": 1
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "—",
+        "sentidos": "sem visão; Percepção passiva 7",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d’água.",
+          "Imóvel. Esta ficha representa um indivíduo; não pode mover-se, atacar ou realizar reações; imune à condição caído.",
+          "Pigmentação reativa. O mestre determina a cor conforme condições locais. Observação comparativa de vários indivíduos com Inteligência (Natureza) CD 12 permite reconhecer um padrão, se existir, mas não identifica sua causa."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0.0625,
+          "nd_estimado": 0,
+          "limite": "ND 0 editorial por indivíduo; investigar não concede XP de combate."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxviii:bagre-sino-mudo",
+      "nome": "Bagre do Sino Mudo",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Transição entre águas azuis e Mar de Sangue (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Canais com sedimentos e água de visibilidade reduzida",
+      "natureza": "monstruosidade pisciforme",
+      "papel_encontro": "predador de águas turvas",
+      "aparencia": "Peixe negro de cabeça achatada, oito barbilhões brancos e um saco gular em forma de sino que vibra durante a caça, inaudível acima da superfície.",
+      "ecologia": "Localiza presas pelas vibrações de curta distância. Usa sedimento como cobertura; caça peixes e animais pequenos e evita perseguir presas longe de águas turvas.",
+      "sinais": "Barbilhões na espuma, batidas abafadas dentro d’água e cardumes dispersando-se.",
+      "convivencia_nao_violenta": "Reduzir agitação, não bloquear sua fuga e sair da zona turva por caminho livre.",
+      "encontro": "Durante a busca de um objeto, movimentos precipitados levantam sedimento. O bagre aproxima-se por vibrações; retirar-se devagar ou distraí-lo longe da passagem pode evitar combate.",
+      "despojo": "Barbilhões ou pele naturalmente desprendidos; não concedem sentido mágico.",
+      "inspiracao_externa": "Bagres e percepção de vibrações; anatomia ampliada fictícia.",
+      "relacao_com_corrupcao": "Adaptação a baixa visibilidade não significa corrupção.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 1,
+        "dano": "d10+3",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "impetuoso",
+          "furtivo",
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "couro",
+          "destaques": [
+            "forca",
+            "trapaça",
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mordida e cauda",
+            "opcoes": []
+          }
+        },
+        "instinto": "Encontrar presas pelo movimento da água.",
+        "movimentos": [
+          "Localizar presa pelas vibrações próximas.",
+          "Emergir da turvação e atacar de ângulo oculto.",
+          "Bater a cauda no fundo e recuar na nuvem de sedimentos."
+        ],
+        "qualidades": [
+          "Percepção vibratória",
+          "Respiração aquática",
+          "Emboscador"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 15,
+        "pv": 102,
+        "dados_vida": "12d10+36",
+        "deslocamento": "0 m, natação 12 m",
+        "atributos": {
+          "FOR": 18,
+          "DES": 12,
+          "CON": 16,
+          "INT": 3,
+          "SAB": 14,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 4,
+        "xp": 1100,
+        "pericias": "Percepção +4, Furtividade +3",
+        "sentidos": "percepção às cegas 9 m na água; Percepção passiva 14",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d’água.",
+          "Percepção vibratória. Percepção às cegas 9 m enquanto submerso; não detecta alvos atrás de cobertura total sólida.",
+          "Caçador de turvação. Vantagem em Destreza (Furtividade) para esconder-se em água fortemente obscurecida."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Um ataque de Mordida e um de Cauda.",
+          "Mordida. Ataque corpo a corpo com arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) perfurante.",
+          "Cauda. Ataque corpo a corpo com arma: +6 para atingir, alcance 3 m, um alvo. Acerto: 13 (2d8 + 4) contundente.",
+          "Remexer fundo (recarga 5–6). Com sedimento solto, obscurece fortemente a água em raio de 3 m centrado em si até o início de seu próximo turno. Sem dano; substitui o multiataque."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 3,
+          "defensivo_ajustado": 4,
+          "ofensivo_base": 3,
+          "ofensivo_ajustado": 4,
+          "dpr": 26,
+          "bonus_ataque": 6,
+          "media": 4,
+          "nd_estimado": 4,
+          "limite": "DPR de mordida e cauda; ocultação e percepção situacionais não quantificadas."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxviii:tainha-duas-peles",
+      "nome": "Tainha das Duas Peles",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Transição entre águas azuis e Mar de Sangue (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Águas de transição e trajetos migratórios candidatos",
+      "natureza": "fauna fantástica migratória",
+      "papel_encontro": "migrador / fauna defensiva",
+      "aparencia": "Peixe prateado fusiforme com segunda camada de escamas opacas cor de cobre. Em cardumes, o brilho oscila como uma fita que vira do avesso.",
+      "ecologia": "Atravessa águas contrastantes quando encontra condições toleráveis. Troca gradual da camada externa reduz exposição a certos agentes ambientais fictícios, sem imunidade universal. Não estabelece calendário ou rota fixa.",
+      "sinais": "Escamas opacas flutuando, cardumes bicolores e mudanças de direção.",
+      "convivencia_nao_violenta": "Não fechar canais com redes; observar à distância, sem presumir navegação segura.",
+      "encontro": "Uma comunidade candidata precisa alimentar-se sem bloquear a passagem do cardume. O grupo pode buscar captura parcial e preservar a migração, sem ocorrência histórica presumida.",
+      "despojo": "Escamas descartadas naturalmente; não conferem imunidade.",
+      "inspiracao_externa": "Peixes migratórios e adaptações fisiológicas; dupla camada inventada.",
+      "relacao_com_corrupcao": "Tolerância ambiental candidata; pode adoecer e não transporta necessariamente corrupção.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 6,
+        "armadura": 2,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "medio",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "medio",
+          "defesa": "escamas",
+          "destaques": [
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Investida defensiva",
+            "opcoes": []
+          }
+        },
+        "instinto": "Acompanhar o cardume em busca de condições toleráveis.",
+        "movimentos": [
+          "Mudar de direção junto ao cardume.",
+          "Abandonar uma camada de escamas opacas.",
+          "Investir contra obstáculo que bloqueia a fuga."
+        ],
+        "qualidades": [
+          "Cardume migratório",
+          "Revestimento adaptável",
+          "Defensiva quando acuada"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 39,
+        "dados_vida": "6d8+12",
+        "deslocamento": "0 m, natação 12 m",
+        "atributos": {
+          "FOR": 14,
+          "DES": 12,
+          "CON": 14,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 4
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.5,
+        "xp": 100,
+        "pericias": "Percepção +3",
+        "sentidos": "Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d’água.",
+          "Revestimento adaptável. Após pelo menos 24 horas em condições toleráveis, o mestre pode descrever mudança de cor e textura. Não concede resistência a dano, imunidade ou proteção contra corrupção.",
+          "Fuga em cardume. Pode usar Desengajar como ação bônus se outra Tainha não incapacitada estiver a até 3 m."
+        ],
+        "acoes": [
+          "Investida. Ataque corpo a corpo com arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (1d10 + 2) contundente."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.25,
+          "defensivo_ajustado": 0.25,
+          "ofensivo_base": 0.5,
+          "ofensivo_ajustado": 0.5,
+          "dpr": 7,
+          "bonus_ataque": 4,
+          "media": 0.375,
+          "nd_estimado": 0.5,
+          "limite": "DPR de uma investida; ficha individual, não de enxame."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxviii:cartografo-de-sal",
+      "nome": "Cartógrafo de Sal",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Transição entre águas azuis e Mar de Sangue (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Zonas de mistura, pedras e correntes irregulares candidatas",
+      "natureza": "aberração sapiente independente",
+      "papel_encontro": "encontro social / manipulador sensorial",
+      "aparencia": "Torso estreito, seis membros translúcidos, rosto de círculos concêntricos e cristais flutuantes ao redor da cabeça. Os dedos traçam mapas efêmeros com partículas de sal.",
+      "ecologia": "Interpreta variações locais e registra padrões em cristais que se dissolvem. Busca mudanças por curiosidade e para escolher abrigo. Seus mapas representam amostras e não revelam a verdade cosmológica; negocia observações sem pertencer a culto estabelecido.",
+      "sinais": "Geometrias que desaparecem na corrente, resíduos cristalinos e perguntas transmitidas como imagens mentais.",
+      "convivencia_nao_violenta": "Oferecer observações e negociar acesso, sem entregar comunidades ou impor servidão.",
+      "encontro": "Interrompe expedição para comparar amostras. Pode indicar alteração observada, mas conclusões precisam de confirmação. Se atacado, distorce a percepção para fugir.",
+      "despojo": "Cristais soltos que se dissolvem; sem mapa permanente ou poder aprovado.",
+      "inspiracao_externa": "Mapeamento por gradientes e cristais; espécie e poderes fictícios.",
+      "relacao_com_corrupcao": "Aberração não cultual por proposta; aparência não implica origem abissal.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 12,
+        "armadura": 4,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "magico",
+          "furtivo",
+          "inteligente",
+          "ardiloso",
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "magica",
+          "destaques": [
+            "magia",
+            "trapaça"
+          ],
+          "tracos": [
+            "inteligente",
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Agulhas de sal",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Registrar mudanças e preservar a liberdade de observação.",
+        "movimentos": [
+          "Oferecer observação em troca de acesso.",
+          "Traçar imagem que revela padrão local, não sua causa.",
+          "Distorcer percepção de distância para abrir retirada.",
+          "Dispersar cristais e fugir quando coagido."
+        ],
+        "qualidades": [
+          "Sapiente",
+          "Telepatia limitada",
+          "Mapas efêmeros"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "aberração",
+        "alinhamento": "neutro",
+        "ca": 15,
+        "pv": 90,
+        "dados_vida": "12d8+36",
+        "deslocamento": "6 m, natação 9 m",
+        "atributos": {
+          "FOR": 10,
+          "DES": 14,
+          "CON": 16,
+          "INT": 16,
+          "SAB": 14,
+          "CAR": 10
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 3,
+        "xp": 700,
+        "pericias": "Percepção +4, Investigação +5",
+        "sentidos": "visão no escuro 18 m; Percepção passiva 14",
+        "idiomas": "telepatia 18 m",
+        "tracos": [
+          "Anfíbio. Respira ar e água.",
+          "Comunicação visual. Telepatia 18 m conforme regras de monstros; transmite imagens simples sem compelir obediência.",
+          "Registro efêmero. Como ação, representa padrão local previamente observado em cristais que duram 1 minuto. Não concede visão verdadeira, detecção automática de corrupção ou conhecimento remoto."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Agulha.",
+          "Agulha. Ataque à distância com arma: +4 para atingir, alcance 9/18 m, um alvo. Acerto: 11 (2d8 + 2) perfurante.",
+          "Perspectiva torcida (recarga 5–6). Uma criatura que veja os cristais a até 9 m faz resistência de Inteligência CD 13. Em falha, até o fim do próximo turno dela não pode realizar reações e tem desvantagem no próximo ataque contra o Cartógrafo. Sucesso: nada ocorre. Não desloca criaturas; substitui o multiataque."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 2,
+          "defensivo_ajustado": 3,
+          "ofensivo_base": 3,
+          "ofensivo_ajustado": 3,
+          "dpr": 22,
+          "bonus_ataque": 4,
+          "media": 3,
+          "nd_estimado": 3,
+          "limite": "DPR de duas agulhas; controle da ação alternativa não quantificado."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxviii:baleia-avesso-rubro",
+      "nome": "Baleia do Avesso Rubro",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Transição entre águas azuis e Mar de Sangue (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Águas abertas sujeitas à mistura de massas de água",
+      "natureza": "monstruosidade oceânica sobrenatural",
+      "papel_encontro": "boss de fronteira / controle de visibilidade",
+      "aparencia": "Cetáceo colossal de dorso azul-negro e ventre vermelho translúcido. Cavidades laterais expelem plumas de partículas; as nadadeiras parecem lâminas de água. Ao rolar, a superfície parece trocar de cor, sem deslocar o horizonte.",
+      "ecologia": "Captura pequenas presas e defende espaço quando acuada. Concentra magicamente partículas presentes em plumas rubras e faixas de água clara; altera visibilidade local, não natureza cosmológica da água. Respira ar e precisa emergir. Não define a fronteira nem purifica o mar.",
+      "sinais": "Faixa de água escura, bolhas em círculos e intervalo claro antes de nova pluma.",
+      "convivencia_nao_violenta": "Evitar bloquear subida, retirar pessoas da área marcada e aproveitar clareiras para manter contato visual.",
+      "encontro": "Uma pluma aproxima-se de mergulhadores em resgate. Anunciar a descarga e preservar saídas; retirada, resgate, desvio ou combate podem concluir o encontro. Navios não afundam automaticamente.",
+      "despojo": "Fragmentos de revestimento já desprendidos; sem artefato, preço ou efeito purificador aprovado.",
+      "inspiracao_externa": "Cetáceos e partículas suspensas; poderes e anatomia fantásticos.",
+      "relacao_com_corrupcao": "Organismo de fronteira, origem indeterminada; não é demônio, avatar ou fonte da corrupção continental.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 20,
+        "armadura": 2,
+        "dano": "d10+5",
+        "minimo_dano": 1,
+        "alcances": [
+          "alcance",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "enorme",
+          "impetuoso",
+          "magico",
+          "aterrador",
+          "alcance",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "enorme",
+          "defesa": "escamas",
+          "destaques": [
+            "forca",
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Mandíbula e cauda",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Atravessar águas contrastantes e defender espaço para respirar.",
+        "movimentos": [
+          "Anunciar próxima descarga com círculos de bolhas.",
+          "Concentrar partículas em pluma que interrompe a visão.",
+          "Golpear quem bloqueia sua subida.",
+          "Abrir faixa clara para retirada ou resgate."
+        ],
+        "qualidades": [
+          "Corpo colossal",
+          "Respira ar",
+          "Plumas mágicas locais",
+          "Fronteira móvel apenas na escala do encontro"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Enorme",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 18,
+        "pv": 230,
+        "dados_vida": "20d12+100",
+        "deslocamento": "0 m, natação 15 m",
+        "atributos": {
+          "FOR": 22,
+          "DES": 12,
+          "CON": 20,
+          "INT": 4,
+          "SAB": 14,
+          "CAR": 8
+        },
+        "proficiencia": 4,
+        "nd_provisorio": 11,
+        "xp": 7200,
+        "pericias": "Percepção +6",
+        "sentidos": "percepção às cegas 9 m na água; Percepção passiva 16",
+        "idiomas": "—",
+        "tracos": [
+          "Prender o fôlego. Pode prender a respiração por 60 minutos; precisa de ar.",
+          "Percepção acústica. Percepção às cegas 9 m na água; não pode usá-la enquanto surda nem detectar alvos atrás de cobertura total sólida.",
+          "Pluma anunciada. Se Descarga de Avesso estiver disponível, ao fim do turno marca um ponto visível na água a até 12 m com anel de bolhas de raio 4,5 m. Marca fixa até o fim do próximo turno ou até a descarga; nova marca substitui anterior. Visível a quem possa ver a área; não causa dano."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Um ataque de Mandíbula e um de Cauda.",
+          "Mandíbula. Ataque corpo a corpo com arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 19 (2d12 + 6) perfurante.",
+          "Cauda. Ataque corpo a corpo com arma: +10 para atingir, alcance 4,5 m, um alvo. Acerto: 19 (2d12 + 6) contundente.",
+          "Descarga de Avesso (recarga 5–6). Só pode usar com marca feita no turno anterior e cujo centro esteja a até 12 m. Criaturas na água no raio marcado de 4,5 m fazem resistência de Constituição CD 17. Falha: 27 (6d8) contundente; sucesso: metade. A água na área fica fortemente obscurecida até o fim do próximo turno da baleia. Consome a marca; não altera composição mágica da água nem danifica embarcações automaticamente."
+        ],
+        "acoes_lendarias": [
+          "Possui 2 ações lendárias por rodada, recuperadas no início do próprio turno; uma opção por vez ao fim do turno de outra criatura; não usa enquanto incapacitada.",
+          "Rolar (1 ação). Nada até metade do deslocamento, sujeito a ataques de oportunidade.",
+          "Clareira (1 ação). Escolhe região de raio 1,5 m dentro da pluma a até 12 m. Essa região deixa de ser obscurecida pela pluma até o término dela; não dissipa outras fontes de obscurecimento.",
+          "Cauda (2 ações). Realiza um ataque de Cauda."
+        ],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 11,
+          "defensivo_ajustado": 11,
+          "ofensivo_base": 9,
+          "ofensivo_ajustado": 10,
+          "dpr": 62,
+          "bonus_ataque": 10,
+          "media": 10.5,
+          "nd_estimado": 11,
+          "limite": "DPR nominal em três rodadas: (57 + 73 + 57)/3 = 62,33, arredondado para 62. Descarga marcada no primeiro turno atinge dois alvos no segundo (2 × 27), mais 19 lendário. Alvo único: 3 × 19 = 57. Ataque predomina para ajuste; CD 17 = 8 + 4 + 5. Obscurecimento e mobilidade não quantificados. Sem resistência lendária."
+        }
+      }
+    }
+  ],
+  "rede_hipotetica": [
+    {
+      "organismo": "Medusa",
+      "recurso": "Presas e superfícies",
+      "funcao": "Predação de contato"
+    },
+    {
+      "organismo": "Ostra",
+      "recurso": "Partículas",
+      "funcao": "Filtração e indicação ambígua"
+    },
+    {
+      "organismo": "Bagre",
+      "recurso": "Peixes e pequena fauna",
+      "funcao": "Predação em turvação"
+    },
+    {
+      "organismo": "Tainha",
+      "recurso": "Alimento e condições toleráveis",
+      "funcao": "Migração candidata"
+    },
+    {
+      "organismo": "Cartógrafo",
+      "recurso": "Observações locais (não alimento)",
+      "funcao": "Conhecimento e negociação"
+    },
+    {
+      "organismo": "Baleia",
+      "recurso": "Presas e partículas presentes",
+      "funcao": "Predação e modificação temporária da visibilidade"
+    }
+  ],
+  "contexto": "Linha vermelha é expressão editorial para a transição entre águas azuis e Mar de Sangue, não nome geográfico homologado nem limite cartográfico. Nenhuma criatura é atribuída a culto, ilha, rota, comunidade ou evento específico. Turvação, pigmentação, tolerância e origem da corrupção são dimensões distintas. Oito propostas do LIV agora possuem fichas duplas derivadas em CXXXV–CXXXVIII, sem alterar os registros originais.",
+  "cobertura_liv": [
+    {
+      "id": "ecologia:liv:01",
+      "nome": "Aranha do Orvalho Roubado",
+      "ficha": "bestiario:cxxxv:aranha-orvalho-roubado"
+    },
+    {
+      "id": "ecologia:liv:02",
+      "nome": "Besouro da Argila Oca",
+      "ficha": "bestiario:cxxxv:besouro-argila-oca"
+    },
+    {
+      "id": "ecologia:liv:03",
+      "nome": "Caranguejo dos Degraus Salgados",
+      "ficha": "bestiario:cxxxvi:caranguejo-degraus-salgados"
+    },
+    {
+      "id": "ecologia:liv:04",
+      "nome": "Albatroz da Vela Rasgada",
+      "ficha": "bestiario:cxxxvi:albatroz-vela-rasgada"
+    },
+    {
+      "id": "ecologia:liv:05",
+      "nome": "Medusa das Âncoras Mudadas",
+      "ficha": "bestiario:cxxxviii:medusa-ancoras-mudadas"
+    },
+    {
+      "id": "ecologia:liv:06",
+      "nome": "Manta das Costuras Rubras",
+      "ficha": "bestiario:cxxxvi:manta-costuras-rubras"
+    },
+    {
+      "id": "ecologia:liv:07",
+      "nome": "Rêmora de Nácar",
+      "ficha": "bestiario:cxxxvii:remora-nacar"
+    },
+    {
+      "id": "ecologia:liv:08",
+      "nome": "Coral das Marés Lentas",
+      "ficha": "bestiario:cxxxvii:coral-mares-lentas"
+    }
+  ],
+  "limites": [
+    "ND nominal pelo método anterior: PV/CA e DPR/ataque, ajuste por dois pontos e média arredondada; ND 0 editorial. Controle, agarrão, mobilidade e ocultação não quantificados. Boss usa três rodadas e dois alvos na área; dano médio exibido arredondado para baixo por componente.",
+    "DW reproduz o procedimento do script Python em JavaScript/V8; script original não executado. Checagens estruturais não equivalem a playtest ou validação completa de regras.",
+    "Sem pesquisa zoológica externa, ilustrações, canonização, preços, itens mágicos ou integração ao catálogo formal. Colisões verificadas apenas nos registros consultados.",
+    "O indicador não comprova corrupção; nenhuma criatura purifica automaticamente o Mar de Sangue ou altera o mapa. A baleia precisa marcar a área no turno anterior; obscurecimento não é corrupção."
+  ],
+  "testes": [
+    {
+      "nome": "Seis conceitos, uma retomada LIV e cinco inéditas",
+      "passou": true
+    },
+    {
+      "nome": "Oito propostas LIV recuperadas exatamente uma vez nos ciclos CXXXV–CXXXVIII",
+      "passou": true
+    },
+    {
+      "nome": "IDs e nomes únicos nas fontes consultadas",
+      "passou": true
+    },
+    {
+      "nome": "Doze fichas independentes",
+      "passou": true
+    },
+    {
+      "nome": "Ostra sem escolhas de combate DW",
+      "passou": true
+    },
+    {
+      "nome": "DW coincide com resultados esperados do procedimento",
+      "passou": true
+    },
+    {
+      "nome": "Dados de vida, porte e CON coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Ataques, bônus e médias de dano coerentes",
+      "passou": true
+    },
+    {
+      "nome": "ND, XP, proficiência, perícias e Percepção passiva coerentes",
+      "passou": true
+    },
+    {
+      "nome": "DPR, CDs e orçamento lendário do boss coerentes; aviso obrigatório",
+      "passou": true
+    },
+    {
+      "nome": "Ecologia, sinais, convivência, despojos e corrupção explicitados",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma ocorrência ou aprovação autoral confirmada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXXIX — O que vive nas costelas de Golzdov: seis criaturas de cavidades ósseas, galerias porosas, depósitos minerais e interfaces entre osso ancestral e ecossistemas. Fauna decompositora, simbionte, predador especializado, organismo colonial, entidade sobrenatural independente e boss anatômico. Recuperar propostas anteriores quando houver correspondência verificável; distinguir corpo fossilizado, atividade biológica e magia sem pressupor ressurreição de Golzdov.",
+  "publicacao": {
+    "commit_base_editorial": "baac88ea910249fc3313437e9e3bf13289c4e0f4",
+    "commit_base_publicacao": "baac88ea910249fc3313437e9e3bf13289c4e0f4",
+    "integracao": "Somente inserção no README e dois arquivos novos; publicação fast-forward."
+  }
+}

@@ -378,6 +378,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê com fichas duplas](docs/BESTIARIO_ARQUIPELAGO_CORRENTES_ERRANTES_CICLO137.md) · [Dados estruturados](data/propostas/bestiario-arquipelago-correntes-errantes-ciclo137.json). **6 criaturas (2 retomadas do LIV, 4 inéditas), 6 fichas DW, 6 fichas D&D 5e, 20 movimentos, 1 boss oceânico.** Duas fichas DW não combatentes, um espírito negociável, 11 verificações estruturais, sem playtest ou canonização.
 
+## Ciclo CXXXVIII — Os habitantes da linha vermelha
+
+[Dossiê com fichas duplas](docs/BESTIARIO_HABITANTES_LINHA_VERMELHA_CICLO138.md) · [Dados estruturados](data/propostas/bestiario-habitantes-linha-vermelha-ciclo138.json). **6 criaturas (1 retomada do LIV, 5 inéditas), 6 fichas DW, 6 fichas D&D 5e, 20 movimentos, 1 boss de fronteira.** Recuperação das 8/8 propostas do LIV concluída em fichas derivadas; 12 verificações estruturais, sem playtest ou canonização.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
