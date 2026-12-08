@@ -346,6 +346,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de bestiário com fichas duplas](docs/BESTIARIO_PREDADORES_E_ASSOMBROS_CICLO131.md) · [Dados estruturados](data/propostas/bestiario-predadores-e-assombros-ciclo131.json). **6 criaturas (3 inéditas, 3 retomadas), 6 fichas Dungeon World, 6 fichas D&D 5e (2014), 18 movimentos DW.** Diretriz autoral: sempre entregar ambos os sistemas. ND provisório, sem playtest ou canonização automática. 8 verificações estruturais.
 
+## Ciclo CXXXII — Horrores do Abismo e do Mar de Sangue
+
+[Dossiê de bestiário com fichas duplas](docs/BESTIARIO_HORRORES_ABISMO_MAR_SANGUE_CICLO132.md) · [Dados estruturados](data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json). **6 conceitos inéditos, 6 fichas Dungeon World, 6 fichas D&D 5e (2014), 2 minions, 2 elites, 2 bosses.** Demônios separados dos Abissais marinhos. 10 verificações estruturais, ND provisório, sem canonização automática.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
