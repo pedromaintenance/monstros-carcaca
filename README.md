@@ -336,6 +336,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Cancioneiro para interpretação à mesa](docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md) · [Dados estruturados](data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json). Retoma Toldas da Última Colheita e Porto da Trégua Quebrada: **6 canções completas (4 expandidas de LXXXV, 2 inéditas), 136 versos (108 novos), 6 arranjos editoriais, 6 intérpretes retomados, 4 cenas e 16 escolhas**. 14 verificações estruturais em V8. Sem novas melodias fixadas, áudio, partitura, novos NPCs, motores ou fatos canônicos.
 
+## Ciclo CXXX — As vozes da Carcaça
+
+[Antologia de referência](docs/AS_VOZES_DA_CARCACA_CICLO130.md) · [Dados estruturados](data/propostas/as-vozes-da-carcaca-ciclo130.json) · [Índice da Biblioteca](site/biblioteca/vozes/index.html). **56 entradas (50 obras e 6 variantes), 36 canções sem dupla contagem, 23 comunidades, 16 cenas e 8 roteiros de mesa.** Biblioteca ampliada a 79 ciclos e 10 leitores com âncoras de linha; integração à trilha de literatura sem mudar currículo. 14 verificações estruturais em V8; sem novas obras, NPCs, motores ou canonização.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

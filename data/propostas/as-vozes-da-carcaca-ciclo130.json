@@ -1,0 +1,2809 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo130:as-vozes-da-carcaca",
+  "titulo": "Ciclo CXXX — As vozes da Carcaça",
+  "data_registro": "2026-12-07",
+  "estado": "consolidacao_editorial_sem_canonizacao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "3be5ac91706f5958f418eadcc2ec8717f4df4286",
+  "fontes": [
+    {
+      "ciclo": 85,
+      "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+      "data": "data/propostas/o-que-o-povo-canta-ciclo85.json"
+    },
+    {
+      "ciclo": 126,
+      "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+      "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json"
+    },
+    {
+      "ciclo": 127,
+      "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+      "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json"
+    },
+    {
+      "ciclo": 128,
+      "doc": "docs/O_PALCO_E_A_MASCARA_CICLO128.md",
+      "data": "data/propostas/o-palco-e-a-mascara-ciclo128.json"
+    },
+    {
+      "ciclo": 129,
+      "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+      "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json"
+    }
+  ],
+  "totais": {
+    "entradas": 56,
+    "obras_principais": 50,
+    "variantes": 6,
+    "cancoes": 36,
+    "versoes_anteriores_vinculadas": 4,
+    "comunidades": 23,
+    "rotulos_regionais": 13,
+    "pessoas_referenciadas": 45,
+    "cenas": 16,
+    "opcoes": 64,
+    "roteiros": 8,
+    "novas_obras": 0,
+    "novos_npcs": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "nome": "Mosteiro dos Registros de Vento",
+      "regiao": "Ilhas da Costa Sul",
+      "refs": [
+        "povoamento:liv:08"
+      ],
+      "ciclos": [
+        126
+      ]
+    },
+    {
+      "nome": "O Tribunal das Pupilas Viradas",
+      "regiao": "Mar de Sangue",
+      "refs": [
+        "povoamento:liv:10"
+      ],
+      "ciclos": [
+        126
+      ]
+    },
+    {
+      "nome": "As Salas do Favor Não Pago",
+      "regiao": "Shadar",
+      "refs": [
+        "povoamento:lv:01"
+      ],
+      "ciclos": [
+        127
+      ]
+    },
+    {
+      "nome": "O Ninho dos Relâmpagos Mudos",
+      "regiao": "Ironwood",
+      "refs": [
+        "povoamento:liii:06"
+      ],
+      "ciclos": [
+        127
+      ]
+    },
+    {
+      "nome": "As Salas da Discórdia Azul",
+      "regiao": "Cauda",
+      "refs": [
+        "povoamento:lv:10"
+      ],
+      "ciclos": [
+        128
+      ]
+    },
+    {
+      "nome": "Cidadela das Gemas Silenciosas",
+      "regiao": "Thargrid",
+      "refs": [
+        "povoamento:liii:03"
+      ],
+      "ciclos": [
+        128
+      ]
+    },
+    {
+      "nome": "As Toldas da Última Colheita",
+      "regiao": "Rio Ancestral",
+      "refs": [
+        "povoamento:xlv:22",
+        "comunidade:lxxxv:toldas"
+      ],
+      "ciclos": [
+        129,
+        85
+      ]
+    },
+    {
+      "nome": "Porto da Trégua Quebrada",
+      "regiao": "Ilhas da Costa Sul",
+      "refs": [
+        "povoamento:liv:09",
+        "comunidade:lxxxv:porto"
+      ],
+      "ciclos": [
+        129,
+        85
+      ]
+    },
+    {
+      "nome": "O Refúgio da Chama Apagada",
+      "regiao": "Garganta",
+      "refs": [
+        "comunidade:lxxxv:chama"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "Pouso da Panela Retornada",
+      "regiao": "Grama-Cortada",
+      "refs": [
+        "comunidade:lxxxv:panela"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "O Ateliê das Máscaras Legíveis",
+      "regiao": "Shadar",
+      "refs": [
+        "comunidade:lxxxv:mascaras"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "O Velório dos que Aprenderam a Falar",
+      "regiao": "Eldroth",
+      "refs": [
+        "comunidade:lxxxv:velorio"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "Catedral do Limo Paciente",
+      "regiao": "Mar de Sangue",
+      "refs": [
+        "comunidade:lxxxv:limo"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "A Vila da Pedra que Respira",
+      "regiao": "Thargrid",
+      "refs": [
+        "comunidade:lxxxv:pedra"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "Canto dos Cascos Sem Rei",
+      "regiao": "Caatinga",
+      "refs": [
+        "comunidade:lxxxv:cascos"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "Biblioteca das Espumas Silenciosas",
+      "regiao": "Águas Azuis",
+      "refs": [
+        "comunidade:lxxxv:espumas"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "Círculo das Conchas Sonoras",
+      "regiao": "Foz",
+      "refs": [
+        "comunidade:lxxxv:conchas"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "A Oficina das Costelas Negadas",
+      "regiao": "Cauda",
+      "refs": [
+        "comunidade:lxxxv:costelas"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "O Casulo das Sete Vigílias",
+      "regiao": "Eldroth",
+      "refs": [
+        "comunidade:lxxxv:casulo"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "O Teatro das Duas Águas",
+      "regiao": "Rio Ancestral",
+      "refs": [
+        "comunidade:lxxxv:teatro"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "A Ponte que Não É Ponte",
+      "regiao": "Eldroth",
+      "refs": [
+        "comunidade:lxxxv:ponte"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "O Coro das Escamas Juradas",
+      "regiao": "Thargrid",
+      "refs": [
+        "comunidade:lxxxv:coro"
+      ],
+      "ciclos": [
+        85
+      ]
+    },
+    {
+      "nome": "Jardim das Canções Recuperadas",
+      "regiao": "Águas Azuis",
+      "refs": [
+        "comunidade:lxxxv:jardim"
+      ],
+      "ciclos": [
+        85
+      ]
+    }
+  ],
+  "pessoas": [
+    {
+      "id": "pessoa:lxxvii:vento:1",
+      "nome": "Orua Casco-de-Pergaminho",
+      "identidade": "Tortle candidata, mentora de narradores",
+      "comunidade": "Mosteiro dos Registros de Vento"
+    },
+    {
+      "id": "pessoa:lxxvii:vento:2",
+      "nome": "Nilo Vento-sem-Verso",
+      "identidade": "Peregrino humano candidato, aprendiz de tradição oral",
+      "comunidade": "Mosteiro dos Registros de Vento"
+    },
+    {
+      "id": "pessoa:lxxviii:vento:1",
+      "nome": "Tora Casco-de-Brisa",
+      "identidade": "Tortle candidata, inventora de contos leves",
+      "comunidade": "Mosteiro dos Registros de Vento"
+    },
+    {
+      "id": "pessoa:lxxviii:vento:2",
+      "nome": "Alen Vento-de-Bolso",
+      "identidade": "Peregrino humano candidato adulto, colecionador de títulos imaginários",
+      "comunidade": "Mosteiro dos Registros de Vento"
+    },
+    {
+      "id": "pessoa:lxxvii:pupilas:1",
+      "nome": "Gluk Olho-de-Questão",
+      "identidade": "Kuo-Toa candidato, tutor de interpretação religiosa",
+      "comunidade": "O Tribunal das Pupilas Viradas"
+    },
+    {
+      "id": "pessoa:lxxvii:pupilas:2",
+      "nome": "Shaa Pupila-Errante",
+      "identidade": "Kuo-Toa candidata, aprendiz de relatos",
+      "comunidade": "O Tribunal das Pupilas Viradas"
+    },
+    {
+      "id": "pessoa:lxxviii:pupilas:1",
+      "nome": "Klu Bolha-de-Causo",
+      "identidade": "Kuo-Toa candidato adulto, inventor de fábulas absurdas",
+      "comunidade": "O Tribunal das Pupilas Viradas"
+    },
+    {
+      "id": "pessoa:lxxviii:pupilas:2",
+      "nome": "Vesha Olho-de-Riso",
+      "identidade": "Kuo-Toa candidata adulta, apreciadora de jogos de interpretação",
+      "comunidade": "O Tribunal das Pupilas Viradas"
+    },
+    {
+      "id": "pessoa:lxxvii:favor:1",
+      "nome": "Sael Broche-de-Pergunta",
+      "identidade": "Shadow fey candidato, tutor de protocolo",
+      "comunidade": "As Salas do Favor Não Pago"
+    },
+    {
+      "id": "pessoa:lxxvii:favor:2",
+      "nome": "Dina Bainha-de-Promessa",
+      "identidade": "Servidora humana candidata, aprendiz de redação",
+      "comunidade": "As Salas do Favor Não Pago"
+    },
+    {
+      "id": "pessoa:lxxviii:favor:1",
+      "nome": "Vaela Broche-de-Papel",
+      "identidade": "Shadow fey candidata adulta, apreciadora de comédias de etiqueta",
+      "comunidade": "As Salas do Favor Não Pago"
+    },
+    {
+      "id": "pessoa:lxxviii:favor:2",
+      "nome": "Lino Punho-de-Verso",
+      "identidade": "Servidor humano candidato adulto, desenhista amador",
+      "comunidade": "As Salas do Favor Não Pago"
+    },
+    {
+      "id": "pessoa:lxxvii:relampagos:1",
+      "nome": "Karr Pena-de-Dúvida",
+      "identidade": "Corvídeo inteligente candidato, narrador de observações",
+      "comunidade": "O Ninho dos Relâmpagos Mudos"
+    },
+    {
+      "id": "pessoa:lxxvii:relampagos:2",
+      "nome": "Vessa Folha-em-Voo",
+      "identidade": "Guardiã feérica candidata, mediadora de aprendizagem",
+      "comunidade": "O Ninho dos Relâmpagos Mudos"
+    },
+    {
+      "id": "pessoa:lxxviii:relampagos:1",
+      "nome": "Rakk Pena-de-Fábula",
+      "identidade": "Corvídeo inteligente candidato, inventor de mundos imaginários",
+      "comunidade": "O Ninho dos Relâmpagos Mudos"
+    },
+    {
+      "id": "pessoa:lxxviii:relampagos:2",
+      "nome": "Leth Bruma-de-Folha",
+      "identidade": "Pessoa feérica candidata adulta, apreciadora de jogos narrativos",
+      "comunidade": "O Ninho dos Relâmpagos Mudos"
+    },
+    {
+      "id": "pessoa:lxxix:discordia:1",
+      "nome": "Riva Azul-de-Fenda",
+      "identidade": "Meio-demônio candidata, artista de retratos",
+      "comunidade": "As Salas da Discórdia Azul"
+    },
+    {
+      "id": "pessoa:lxxix:discordia:2",
+      "nome": "Eran Véspera-de-Pano",
+      "identidade": "Desertor feérico candidato, apreciador de composições",
+      "comunidade": "As Salas da Discórdia Azul"
+    },
+    {
+      "id": "pessoa:lxxx:discordia:1",
+      "nome": "Teren Linha-de-Véspera",
+      "identidade": "Humano candidato, colecionador de retratos",
+      "comunidade": "As Salas da Discórdia Azul"
+    },
+    {
+      "id": "pessoa:xc:discordia:1",
+      "nome": "Rena Véspera-de-Bainha",
+      "identidade": "Meio-demônio, figurinista (proposta)",
+      "comunidade": "As Salas da Discórdia Azul"
+    },
+    {
+      "id": "pessoa:lxxix:gemas:1",
+      "nome": "Durn Faceta-Mansa",
+      "identidade": "Svirfneblin candidato, apreciador de formas foscas",
+      "comunidade": "Cidadela das Gemas Silenciosas"
+    },
+    {
+      "id": "pessoa:lxxix:gemas:2",
+      "nome": "Neli Pedra-sem-Brilho",
+      "identidade": "Svirfneblin candidata, desenhista de ornamentos",
+      "comunidade": "Cidadela das Gemas Silenciosas"
+    },
+    {
+      "id": "pessoa:lxxx:gemas:1",
+      "nome": "Olin Faceta-de-Bolso",
+      "identidade": "Svirfneblin candidato, apreciador de miniaturas",
+      "comunidade": "Cidadela das Gemas Silenciosas"
+    },
+    {
+      "id": "pessoa:xc:gemas:1",
+      "nome": "Sira Faceta-de-Pano",
+      "identidade": "Svirfneblin, desenhista de trajes (proposta)",
+      "comunidade": "Cidadela das Gemas Silenciosas"
+    },
+    {
+      "id": "pessoa:lxxxv:toldas:1",
+      "nome": "Neli Colher-de-Vento",
+      "identidade": "Goblin candidata, cantora de trabalho e festas",
+      "comunidade": "As Toldas da Última Colheita"
+    },
+    {
+      "id": "pessoa:lxxxiv:toldas:1",
+      "nome": "Lina Retalho-de-Amanhã",
+      "identidade": "Humana candidata, desenhista de lembranças",
+      "comunidade": "As Toldas da Última Colheita"
+    },
+    {
+      "id": "pessoa:lxxxv:porto:1",
+      "nome": "Sena Casco-de-Brisa",
+      "identidade": "Tortle candidata, compositora de despedidas",
+      "comunidade": "Porto da Trégua Quebrada"
+    },
+    {
+      "id": "pessoa:lxxxiv:porto:1",
+      "nome": "Ravi Vela-de-Ânimo",
+      "identidade": "Tabaxi candidato, desenhista de lembranças marítimas",
+      "comunidade": "Porto da Trégua Quebrada"
+    },
+    {
+      "id": "pessoa:lxx:porto:1",
+      "nome": "Tara Casco-de-Pano",
+      "identidade": "Tortle adulta candidata, reparadora de velas e cantora",
+      "comunidade": "Porto da Trégua Quebrada"
+    },
+    {
+      "id": "pessoa:lxx:porto:2",
+      "nome": "Nima Sete-Retornos",
+      "identidade": "Tabaxi candidata, contadora de histórias de mar",
+      "comunidade": "Porto da Trégua Quebrada"
+    },
+    {
+      "id": "pessoa:lxxxv:chama:1",
+      "nome": "Brel Pavio-de-Rima",
+      "identidade": "Meio-demônio candidato, cantor de melodias antigas",
+      "comunidade": "O Refúgio da Chama Apagada"
+    },
+    {
+      "id": "pessoa:lxxxv:panela:1",
+      "nome": "Polo Tampa-de-Verso",
+      "identidade": "Hobbit candidato, compositor de cantigas cômicas",
+      "comunidade": "Pouso da Panela Retornada"
+    },
+    {
+      "id": "pessoa:lxxxv:mascaras:1",
+      "nome": "Nira Bainha-de-Canto",
+      "identidade": "Humana candidata, costureira subjugada e letrista",
+      "comunidade": "O Ateliê das Máscaras Legíveis"
+    },
+    {
+      "id": "pessoa:lxxxv:velorio:1",
+      "nome": "Vero Fivela-de-Verso",
+      "identidade": "Morto-vivo consciente candidato, poeta de baladas",
+      "comunidade": "O Velório dos que Aprenderam a Falar"
+    },
+    {
+      "id": "pessoa:lxxxv:limo:1",
+      "nome": "Uren Maré-de-Verso",
+      "identidade": "Abissal marinho candidato, compositor de narrativas",
+      "comunidade": "Catedral do Limo Paciente"
+    },
+    {
+      "id": "pessoa:lxxxv:pedra:1",
+      "nome": "Harn Veio-de-Cadência",
+      "identidade": "Gigante candidato, apreciador de cantos e esculturas imaginárias",
+      "comunidade": "A Vila da Pedra que Respira"
+    },
+    {
+      "id": "pessoa:lxxxv:cascos:1",
+      "nome": "Tara Casco-de-Cadência",
+      "identidade": "Centaura candidata, inventora de cantos de viagem",
+      "comunidade": "Canto dos Cascos Sem Rei"
+    },
+    {
+      "id": "pessoa:lxxxv:espumas:1",
+      "nome": "Liren Espuma-de-Cadência",
+      "identidade": "Sereia candidata, autora de melodias de ficção",
+      "comunidade": "Biblioteca das Espumas Silenciosas"
+    },
+    {
+      "id": "pessoa:lxxxv:conchas:1",
+      "nome": "Vela Intervalo-de-Rima",
+      "identidade": "Molusco anfíbio sapiente candidato, apreciador de formas temporais",
+      "comunidade": "Círculo das Conchas Sonoras"
+    },
+    {
+      "id": "pessoa:lxxxv:costelas:1",
+      "nome": "Evi Cinzel-de-Ritmo",
+      "identidade": "Gnoma candidata, inventora de instrumentos imaginários",
+      "comunidade": "A Oficina das Costelas Negadas"
+    },
+    {
+      "id": "pessoa:lxxxv:casulo:1",
+      "nome": "Sira Trama-de-Refrão",
+      "identidade": "Aranha sapiente candidata, compositora de estruturas imaginárias",
+      "comunidade": "O Casulo das Sete Vigílias"
+    },
+    {
+      "id": "pessoa:lxxxv:teatro:1",
+      "nome": "Rilo Bolso-de-Cadência",
+      "identidade": "Gnomo candidato, letrista de teatro",
+      "comunidade": "O Teatro das Duas Águas"
+    },
+    {
+      "id": "pessoa:lxxxv:ponte:1",
+      "nome": "Dara Galho-de-Cantiga",
+      "identidade": "Elfa da floresta candidata, compositora de acalantos",
+      "comunidade": "A Ponte que Não É Ponte"
+    },
+    {
+      "id": "pessoa:lxxxv:coro:1",
+      "nome": "Dhor Escama-de-Cantiga",
+      "identidade": "Draconato candidato, compositor de baladas",
+      "comunidade": "O Coro das Escamas Juradas"
+    },
+    {
+      "id": "pessoa:lxxxv:jardim:1",
+      "nome": "Nara Onda-de-Refrão",
+      "identidade": "Sereia candidata, compositora de coros abertos",
+      "comunidade": "Jardim das Canções Recuperadas"
+    }
+  ],
+  "obras": [
+    {
+      "id": "cxxvi:vento:conto:1",
+      "titulo": "A tartaruga que levou o vento no bolso",
+      "tipo": "Conto",
+      "tom": "maravilhoso e cômico",
+      "regiao": "Ilhas da Costa Sul",
+      "comunidade": "Mosteiro dos Registros de Vento",
+      "comunidade_ref": "povoamento:liv:08",
+      "pessoas": [
+        "pessoa:lxxviii:vento:1",
+        "pessoa:lxxviii:vento:2"
+      ],
+      "duracao": "1–3 min (leitura)",
+      "contexto": "Repouso, conto popular ou conversa leve.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:vento:conto:1",
+        "cabecalho": "A tartaruga que levou o vento no bolso",
+        "linha": 26,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L26",
+        "leitor": "../leituras/126.html#linha-26"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvi:vento:conto:1:variante",
+      "titulo": "Pipo e o bolso do avesso",
+      "tipo": "Variante de conto",
+      "tom": "maravilhoso e cômico — alternativa",
+      "regiao": "Ilhas da Costa Sul",
+      "comunidade": "Mosteiro dos Registros de Vento",
+      "comunidade_ref": "povoamento:liv:08",
+      "pessoas": [
+        "pessoa:lxxviii:vento:1",
+        "pessoa:lxxviii:vento:2"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Substituir o conto principal por esta versão autônoma.",
+      "dependente_de": "cxxvi:vento:conto:1",
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:vento:conto:1:variante",
+        "cabecalho": "Variante: Pipo e o bolso do avesso",
+        "linha": 54,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L54",
+        "leitor": "../leituras/126.html#linha-54"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvi:vento:conto:2",
+      "titulo": "O quarto que batia à porta",
+      "tipo": "Conto",
+      "tom": "assombro suave com resolução acolhedora",
+      "regiao": "Ilhas da Costa Sul",
+      "comunidade": "Mosteiro dos Registros de Vento",
+      "comunidade_ref": "povoamento:liv:08",
+      "pessoas": [
+        "pessoa:lxxvii:vento:1",
+        "pessoa:lxxvii:vento:2"
+      ],
+      "duracao": "1–2 min (leitura)",
+      "contexto": "Repouso, conto popular ou conversa leve.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:vento:conto:2",
+        "cabecalho": "O quarto que batia à porta",
+        "linha": 70,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L70",
+        "leitor": "../leituras/126.html#linha-70"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvi:vento:cantiga:1",
+      "titulo": "Dorme, pequeno intervalo",
+      "tipo": "Cantiga",
+      "tom": "acalanto",
+      "regiao": "Ilhas da Costa Sul",
+      "comunidade": "Mosteiro dos Registros de Vento",
+      "comunidade_ref": "povoamento:liv:08",
+      "pessoas": [],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Recitação; narrador não individualizado na fonte, melodia não fixada.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:vento:cantiga:1",
+        "cabecalho": "Cantiga: Dorme, pequeno intervalo",
+        "linha": 116,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L116",
+        "leitor": "../leituras/126.html#linha-116"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvi:pupilas:conto:1",
+      "titulo": "A concha que queria um chapéu",
+      "tipo": "Conto",
+      "tom": "fábula absurda",
+      "regiao": "Mar de Sangue",
+      "comunidade": "O Tribunal das Pupilas Viradas",
+      "comunidade_ref": "povoamento:liv:10",
+      "pessoas": [
+        "pessoa:lxxviii:pupilas:1",
+        "pessoa:lxxviii:pupilas:2"
+      ],
+      "duracao": "1–2 min (leitura)",
+      "contexto": "Repouso, conto popular ou conversa leve.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:pupilas:conto:1",
+        "cabecalho": "A concha que queria um chapéu",
+        "linha": 184,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L184",
+        "leitor": "../leituras/126.html#linha-184"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvi:pupilas:conto:1:variante",
+      "titulo": "O chapéu que queria uma concha",
+      "tipo": "Variante de conto",
+      "tom": "fábula absurda — alternativa",
+      "regiao": "Mar de Sangue",
+      "comunidade": "O Tribunal das Pupilas Viradas",
+      "comunidade_ref": "povoamento:liv:10",
+      "pessoas": [
+        "pessoa:lxxviii:pupilas:1",
+        "pessoa:lxxviii:pupilas:2"
+      ],
+      "duracao": "1–2 min (leitura)",
+      "contexto": "Substituir o conto principal por esta versão autônoma.",
+      "dependente_de": "cxxvi:pupilas:conto:1",
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:pupilas:conto:1:variante",
+        "cabecalho": "Variante: O chapéu que queria uma concha",
+        "linha": 220,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L220",
+        "leitor": "../leituras/126.html#linha-220"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvi:pupilas:conto:2",
+      "titulo": "O escuro que perdeu o caminho de casa",
+      "tipo": "Conto",
+      "tom": "maravilhoso e levemente inquietante",
+      "regiao": "Mar de Sangue",
+      "comunidade": "O Tribunal das Pupilas Viradas",
+      "comunidade_ref": "povoamento:liv:10",
+      "pessoas": [
+        "pessoa:lxxvii:pupilas:1",
+        "pessoa:lxxvii:pupilas:2"
+      ],
+      "duracao": "1–3 min (leitura)",
+      "contexto": "Repouso, conto popular ou conversa leve.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:pupilas:conto:2",
+        "cabecalho": "O escuro que perdeu o caminho de casa",
+        "linha": 238,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L238",
+        "leitor": "../leituras/126.html#linha-238"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvi:pupilas:cantiga:1",
+      "titulo": "A bolha que não tem resposta",
+      "tipo": "Cantiga",
+      "tom": "acalanto",
+      "regiao": "Mar de Sangue",
+      "comunidade": "O Tribunal das Pupilas Viradas",
+      "comunidade_ref": "povoamento:liv:10",
+      "pessoas": [],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Recitação; narrador não individualizado na fonte, melodia não fixada.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:pupilas:cantiga:1",
+        "cabecalho": "Cantiga: A bolha que não tem resposta",
+        "linha": 274,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L274",
+        "leitor": "../leituras/126.html#linha-274"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvii:favor:conto:1",
+      "titulo": "A cadeira que agradecia",
+      "tipo": "Conto",
+      "tom": "horror social e gótico",
+      "regiao": "Shadar",
+      "comunidade": "As Salas do Favor Não Pago",
+      "comunidade_ref": "povoamento:lv:01",
+      "pessoas": [
+        "pessoa:lxxvii:favor:1",
+        "pessoa:lxxviii:favor:1"
+      ],
+      "duracao": "1–3 min (leitura)",
+      "contexto": "Vigília, assombro ou conversa sobre uma lenda fictícia.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:favor:conto:1",
+        "cabecalho": "A cadeira que agradecia",
+        "linha": 22,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L22",
+        "leitor": "../leituras/127.html#linha-22"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvii:favor:conto:1:variante",
+      "titulo": "A cadeira sem ninguém",
+      "tipo": "Variante de conto",
+      "tom": "horror social e gótico — alternativa",
+      "regiao": "Shadar",
+      "comunidade": "As Salas do Favor Não Pago",
+      "comunidade_ref": "povoamento:lv:01",
+      "pessoas": [
+        "pessoa:lxxvii:favor:1",
+        "pessoa:lxxviii:favor:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Substituir o conto principal por esta versão autônoma.",
+      "dependente_de": "cxxvii:favor:conto:1",
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:favor:conto:1:variante",
+        "cabecalho": "Variante: A cadeira sem ninguém",
+        "linha": 74,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L74",
+        "leitor": "../leituras/127.html#linha-74"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvii:favor:conto:2",
+      "titulo": "O retrato que chegava primeiro",
+      "tipo": "Conto",
+      "tom": "horror psicológico e identidade",
+      "regiao": "Shadar",
+      "comunidade": "As Salas do Favor Não Pago",
+      "comunidade_ref": "povoamento:lv:01",
+      "pessoas": [
+        "pessoa:lxxvii:favor:2",
+        "pessoa:lxxviii:favor:2"
+      ],
+      "duracao": "1–3 min (leitura)",
+      "contexto": "Vigília, assombro ou conversa sobre uma lenda fictícia.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:favor:conto:2",
+        "cabecalho": "O retrato que chegava primeiro",
+        "linha": 82,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L82",
+        "leitor": "../leituras/127.html#linha-82"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvii:favor:verso:1",
+      "titulo": "A cortesia do corredor",
+      "tipo": "Refrão",
+      "tom": "assombro contemplativo",
+      "regiao": "Shadar",
+      "comunidade": "As Salas do Favor Não Pago",
+      "comunidade_ref": "povoamento:lv:01",
+      "pessoas": [],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Recitação; narrador não individualizado na fonte, melodia não fixada.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:favor:verso:1",
+        "cabecalho": "Refrão — A cortesia do corredor",
+        "linha": 120,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L120",
+        "leitor": "../leituras/127.html#linha-120"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvii:relampagos:conto:1",
+      "titulo": "O ramo que lembrava de todos",
+      "tipo": "Conto",
+      "tom": "horror de floresta e perda de identidade",
+      "regiao": "Ironwood",
+      "comunidade": "O Ninho dos Relâmpagos Mudos",
+      "comunidade_ref": "povoamento:liii:06",
+      "pessoas": [
+        "pessoa:lxxvii:relampagos:1",
+        "pessoa:lxxviii:relampagos:2"
+      ],
+      "duracao": "1–3 min (leitura)",
+      "contexto": "Vigília, assombro ou conversa sobre uma lenda fictícia.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:relampagos:conto:1",
+        "cabecalho": "O ramo que lembrava de todos",
+        "linha": 168,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L168",
+        "leitor": "../leituras/127.html#linha-168"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvii:relampagos:conto:1:variante",
+      "titulo": "O ramo que ficou sem história",
+      "tipo": "Variante de conto",
+      "tom": "horror de floresta e perda de identidade — alternativa",
+      "regiao": "Ironwood",
+      "comunidade": "O Ninho dos Relâmpagos Mudos",
+      "comunidade_ref": "povoamento:liii:06",
+      "pessoas": [
+        "pessoa:lxxvii:relampagos:1",
+        "pessoa:lxxviii:relampagos:2"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Substituir o conto principal por esta versão autônoma.",
+      "dependente_de": "cxxvii:relampagos:conto:1",
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:relampagos:conto:1:variante",
+        "cabecalho": "Variante: O ramo que ficou sem história",
+        "linha": 200,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L200",
+        "leitor": "../leituras/127.html#linha-200"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvii:relampagos:conto:2",
+      "titulo": "O céu debaixo do último ninho",
+      "tipo": "Conto",
+      "tom": "horror cósmico e espacial",
+      "regiao": "Ironwood",
+      "comunidade": "O Ninho dos Relâmpagos Mudos",
+      "comunidade_ref": "povoamento:liii:06",
+      "pessoas": [
+        "pessoa:lxxvii:relampagos:2",
+        "pessoa:lxxviii:relampagos:1"
+      ],
+      "duracao": "1–3 min (leitura)",
+      "contexto": "Vigília, assombro ou conversa sobre uma lenda fictícia.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:relampagos:conto:2",
+        "cabecalho": "O céu debaixo do último ninho",
+        "linha": 208,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L208",
+        "leitor": "../leituras/127.html#linha-208"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxvii:relampagos:verso:1",
+      "titulo": "Os horizontes que sobram",
+      "tipo": "Refrão",
+      "tom": "assombro contemplativo",
+      "regiao": "Ironwood",
+      "comunidade": "O Ninho dos Relâmpagos Mudos",
+      "comunidade_ref": "povoamento:liii:06",
+      "pessoas": [],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Recitação; narrador não individualizado na fonte, melodia não fixada.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:relampagos:verso:1",
+        "cabecalho": "Refrão — Os horizontes que sobram",
+        "linha": 248,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L248",
+        "leitor": "../leituras/127.html#linha-248"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxviii:discordia:peca:1",
+      "titulo": "O retrato que exigia uma confissão",
+      "tipo": "Peça",
+      "tom": "tragicomédia em três quadros",
+      "regiao": "Cauda",
+      "comunidade": "As Salas da Discórdia Azul",
+      "comunidade_ref": "povoamento:lv:10",
+      "pessoas": [
+        "pessoa:lxxix:discordia:1",
+        "pessoa:lxxix:discordia:2",
+        "pessoa:lxxx:discordia:1",
+        "pessoa:xc:discordia:1"
+      ],
+      "duracao": "aproximadamente 6–9 minutos de leitura, variável",
+      "contexto": "Leitura dramática ou encenação opcional; artistas possíveis, sem elenco fixado.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 128,
+        "roman": "CXXVIII",
+        "doc": "docs/O_PALCO_E_A_MASCARA_CICLO128.md",
+        "data": "data/propostas/o-palco-e-a-mascara-ciclo128.json",
+        "id": "cxxviii:discordia:peca:1",
+        "cabecalho": "O retrato que exigia uma confissão",
+        "linha": 20,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_PALCO_E_A_MASCARA_CICLO128.md#L20",
+        "leitor": "../leituras/128.html#linha-20"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxviii:discordia:variante:1",
+      "titulo": "Final de duas molduras",
+      "tipo": "Final alternativo",
+      "tom": "tragicomédia em três quadros — alternativa",
+      "regiao": "Cauda",
+      "comunidade": "As Salas da Discórdia Azul",
+      "comunidade_ref": "povoamento:lv:10",
+      "pessoas": [
+        "pessoa:lxxix:discordia:1",
+        "pessoa:lxxix:discordia:2",
+        "pessoa:lxxx:discordia:1",
+        "pessoa:xc:discordia:1"
+      ],
+      "duracao": "1–2 min (leitura); substitui quadro III",
+      "contexto": "Substituir o último quadro por um final melancólico, preservando a demanda da Testemunha.",
+      "dependente_de": "cxxviii:discordia:peca:1",
+      "fonte": {
+        "ciclo": 128,
+        "roman": "CXXVIII",
+        "doc": "docs/O_PALCO_E_A_MASCARA_CICLO128.md",
+        "data": "data/propostas/o-palco-e-a-mascara-ciclo128.json",
+        "id": "cxxviii:discordia:variante:1",
+        "cabecalho": "Variante — Final de duas molduras",
+        "linha": 143,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_PALCO_E_A_MASCARA_CICLO128.md#L143",
+        "leitor": "../leituras/128.html#linha-143"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxviii:gemas:peca:1",
+      "titulo": "A gema que queria ser uma montanha",
+      "tipo": "Peça",
+      "tom": "comédia de objetos em três quadros",
+      "regiao": "Thargrid",
+      "comunidade": "Cidadela das Gemas Silenciosas",
+      "comunidade_ref": "povoamento:liii:03",
+      "pessoas": [
+        "pessoa:lxxix:gemas:1",
+        "pessoa:lxxix:gemas:2",
+        "pessoa:lxxx:gemas:1",
+        "pessoa:xc:gemas:1"
+      ],
+      "duracao": "aproximadamente 6–9 minutos de leitura, variável",
+      "contexto": "Leitura dramática ou encenação opcional; artistas possíveis, sem elenco fixado.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 128,
+        "roman": "CXXVIII",
+        "doc": "docs/O_PALCO_E_A_MASCARA_CICLO128.md",
+        "data": "data/propostas/o-palco-e-a-mascara-ciclo128.json",
+        "id": "cxxviii:gemas:peca:1",
+        "cabecalho": "A gema que queria ser uma montanha",
+        "linha": 226,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_PALCO_E_A_MASCARA_CICLO128.md#L226",
+        "leitor": "../leituras/128.html#linha-226"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxviii:gemas:variante:1",
+      "titulo": "A montanha sem plateia",
+      "tipo": "Final alternativo",
+      "tom": "comédia de objetos em três quadros — alternativa",
+      "regiao": "Thargrid",
+      "comunidade": "Cidadela das Gemas Silenciosas",
+      "comunidade_ref": "povoamento:liii:03",
+      "pessoas": [
+        "pessoa:lxxix:gemas:1",
+        "pessoa:lxxix:gemas:2",
+        "pessoa:lxxx:gemas:1",
+        "pessoa:xc:gemas:1"
+      ],
+      "duracao": "até 1 min (recitação); substitui quadro III",
+      "contexto": "Final alternativo de humor seco, para leitura solo.",
+      "dependente_de": "cxxviii:gemas:peca:1",
+      "fonte": {
+        "ciclo": 128,
+        "roman": "CXXVIII",
+        "doc": "docs/O_PALCO_E_A_MASCARA_CICLO128.md",
+        "data": "data/propostas/o-palco-e-a-mascara-ciclo128.json",
+        "id": "cxxviii:gemas:variante:1",
+        "cabecalho": "Variante — A montanha sem plateia",
+        "linha": 355,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_PALCO_E_A_MASCARA_CICLO128.md#L355",
+        "leitor": "../leituras/128.html#linha-355"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:chama:1",
+      "titulo": "Minha Voz é Minha",
+      "tipo": "Canção breve",
+      "tom": "resistencia",
+      "regiao": "Garganta",
+      "comunidade": "O Refúgio da Chama Apagada",
+      "comunidade_ref": "comunidade:lxxxv:chama",
+      "pessoas": [
+        "pessoa:lxxxv:chama:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Reunião voluntária de antigos devotos e outros moradores. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:chama:1",
+        "cabecalho": "Minha Voz é Minha",
+        "linha": 73,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L73",
+        "leitor": "../leituras/85.html#linha-73"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:chama:2",
+      "titulo": "O Pavio e a Lua",
+      "tipo": "Canção breve",
+      "tom": "acalanto",
+      "regiao": "Garganta",
+      "comunidade": "O Refúgio da Chama Apagada",
+      "comunidade_ref": "comunidade:lxxxv:chama",
+      "pessoas": [
+        "pessoa:lxxxv:chama:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Acalanto concebido para quem aprecia a canção, sem ritual. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:chama:2",
+        "cabecalho": "O Pavio e a Lua",
+        "linha": 103,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L103",
+        "leitor": "../leituras/85.html#linha-103"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:panela:1",
+      "titulo": "O Duque da Colher",
+      "tipo": "Canção breve",
+      "tom": "satira",
+      "regiao": "Grama-Cortada",
+      "comunidade": "Pouso da Panela Retornada",
+      "comunidade_ref": "comunidade:lxxxv:panela",
+      "pessoas": [
+        "pessoa:lxxxv:panela:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Farsa doméstica, sem nobre real identificado. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:panela:1",
+        "cabecalho": "O Duque da Colher",
+        "linha": 203,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L203",
+        "leitor": "../leituras/85.html#linha-203"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:panela:2",
+      "titulo": "Quando a Casa Dorme",
+      "tipo": "Canção breve",
+      "tom": "acalanto",
+      "regiao": "Grama-Cortada",
+      "comunidade": "Pouso da Panela Retornada",
+      "comunidade_ref": "comunidade:lxxxv:panela",
+      "pessoas": [
+        "pessoa:lxxxv:panela:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Encerramento de encontro, não toque de recolher. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:panela:2",
+        "cabecalho": "Quando a Casa Dorme",
+        "linha": 231,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L231",
+        "leitor": "../leituras/85.html#linha-231"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:mascaras:1",
+      "titulo": "Quem Vestiu o Senhor?",
+      "tipo": "Canção breve",
+      "tom": "resistencia",
+      "regiao": "Shadar",
+      "comunidade": "O Ateliê das Máscaras Legíveis",
+      "comunidade_ref": "comunidade:lxxxv:mascaras",
+      "pessoas": [
+        "pessoa:lxxxv:mascaras:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Sátira de trabalho subjugado; apresentação depende de risco e vontade. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:mascaras:1",
+        "cabecalho": "Quem Vestiu o Senhor?",
+        "linha": 335,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L335",
+        "leitor": "../leituras/85.html#linha-335"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:mascaras:2",
+      "titulo": "A Valsa dos Três Títulos",
+      "tipo": "Canção breve",
+      "tom": "satira",
+      "regiao": "Shadar",
+      "comunidade": "O Ateliê das Máscaras Legíveis",
+      "comunidade_ref": "comunidade:lxxxv:mascaras",
+      "pessoas": [
+        "pessoa:lxxxv:mascaras:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Número teatral ficcional, não descrição de protocolo oficial. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:mascaras:2",
+        "cabecalho": "A Valsa dos Três Títulos",
+        "linha": 363,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L363",
+        "leitor": "../leituras/85.html#linha-363"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:velorio:1",
+      "titulo": "Amanhã Escolho Outra Cor",
+      "tipo": "Canção breve",
+      "tom": "esperanca",
+      "regiao": "Eldroth",
+      "comunidade": "O Velório dos que Aprenderam a Falar",
+      "comunidade_ref": "comunidade:lxxxv:velorio",
+      "pessoas": [
+        "pessoa:lxxxv:velorio:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Expressão de gosto atual, não fisiologia dos mortos. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:velorio:1",
+        "cabecalho": "Amanhã Escolho Outra Cor",
+        "linha": 399,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L399",
+        "leitor": "../leituras/85.html#linha-399"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:velorio:2",
+      "titulo": "O Lugar de Quem Partiu",
+      "tipo": "Canção breve",
+      "tom": "lamento",
+      "regiao": "Eldroth",
+      "comunidade": "O Velório dos que Aprenderam a Falar",
+      "comunidade_ref": "comunidade:lxxxv:velorio",
+      "pessoas": [
+        "pessoa:lxxxv:velorio:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Memória ficcional ou autorizada; não identifica falecimento ocorrido. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:velorio:2",
+        "cabecalho": "O Lugar de Quem Partiu",
+        "linha": 429,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L429",
+        "leitor": "../leituras/85.html#linha-429"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:limo:1",
+      "titulo": "Duas Margens de Mim",
+      "tipo": "Canção breve",
+      "tom": "amor",
+      "regiao": "Mar de Sangue",
+      "comunidade": "Catedral do Limo Paciente",
+      "comunidade_ref": "comunidade:lxxxv:limo",
+      "pessoas": [
+        "pessoa:lxxxv:limo:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Canção ficcional de afeto e pertencimento, entre adultos se encenada romanticamente. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:limo:1",
+        "cabecalho": "Duas Margens de Mim",
+        "linha": 465,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L465",
+        "leitor": "../leituras/85.html#linha-465"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:limo:2",
+      "titulo": "A Boca que Não Manda",
+      "tipo": "Canção breve",
+      "tom": "horror",
+      "regiao": "Mar de Sangue",
+      "comunidade": "Catedral do Limo Paciente",
+      "comunidade_ref": "comunidade:lxxxv:limo",
+      "pessoas": [
+        "pessoa:lxxxv:limo:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Releitura ficcional de pesadelo; não estabelece efeito ou profecia. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:limo:2",
+        "cabecalho": "A Boca que Não Manda",
+        "linha": 495,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L495",
+        "leitor": "../leituras/85.html#linha-495"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:pedra:1",
+      "titulo": "O Peso que Não Carrego",
+      "tipo": "Canção breve",
+      "tom": "trabalho",
+      "regiao": "Thargrid",
+      "comunidade": "A Vila da Pedra que Respira",
+      "comunidade_ref": "comunidade:lxxxv:pedra",
+      "pessoas": [
+        "pessoa:lxxxv:pedra:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Canto de descanso ligado a trabalho artístico, não cadência de içamento. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:pedra:1",
+        "cabecalho": "O Peso que Não Carrego",
+        "linha": 531,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L531",
+        "leitor": "../leituras/85.html#linha-531"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:pedra:2",
+      "titulo": "Escultura em Quatro Pausas",
+      "tipo": "Canção breve",
+      "tom": "experimental",
+      "regiao": "Thargrid",
+      "comunidade": "A Vila da Pedra que Respira",
+      "comunidade_ref": "comunidade:lxxxv:pedra",
+      "pessoas": [
+        "pessoa:lxxxv:pedra:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Arte entre gigantes e elementais sem pressupor audição, voz ou anatomia. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:pedra:2",
+        "cabecalho": "Escultura em Quatro Pausas",
+        "linha": 559,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L559",
+        "leitor": "../leituras/85.html#linha-559"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:cascos:1",
+      "titulo": "O Caminho Que Inventei",
+      "tipo": "Canção breve",
+      "tom": "viagem",
+      "regiao": "Caatinga",
+      "comunidade": "Canto dos Cascos Sem Rei",
+      "comunidade_ref": "comunidade:lxxxv:cascos",
+      "pessoas": [
+        "pessoa:lxxxv:cascos:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Viagem imaginária, sem confirmar percurso ou capacidade física. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:cascos:1",
+        "cabecalho": "O Caminho Que Inventei",
+        "linha": 595,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L595",
+        "leitor": "../leituras/85.html#linha-595"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:cascos:2",
+      "titulo": "A Corrida do Bule",
+      "tipo": "Canção breve",
+      "tom": "festa",
+      "regiao": "Caatinga",
+      "comunidade": "Canto dos Cascos Sem Rei",
+      "comunidade_ref": "comunidade:lxxxv:cascos",
+      "pessoas": [
+        "pessoa:lxxxv:cascos:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Brincadeira narrativa com centauros, orcs e convidados. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:cascos:2",
+        "cabecalho": "A Corrida do Bule",
+        "linha": 625,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L625",
+        "leitor": "../leituras/85.html#linha-625"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:espumas:1",
+      "titulo": "A Cidade Feita de Refrões",
+      "tipo": "Canção breve",
+      "tom": "festa",
+      "regiao": "Águas Azuis",
+      "comunidade": "Biblioteca das Espumas Silenciosas",
+      "comunidade_ref": "comunidade:lxxxv:espumas",
+      "pessoas": [
+        "pessoa:lxxxv:espumas:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Fábula musical sem criar cidade ou arquitetura. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:espumas:1",
+        "cabecalho": "A Cidade Feita de Refrões",
+        "linha": 661,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L661",
+        "leitor": "../leituras/85.html#linha-661"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:espumas:2",
+      "titulo": "Duas Canções Sem Fim",
+      "tipo": "Canção breve",
+      "tom": "amor",
+      "regiao": "Águas Azuis",
+      "comunidade": "Biblioteca das Espumas Silenciosas",
+      "comunidade_ref": "comunidade:lxxxv:espumas",
+      "pessoas": [
+        "pessoa:lxxxv:espumas:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Canção de carinho ficcional; sem presumir acústica submersa, reciprocidade ou idioma. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:espumas:2",
+        "cabecalho": "Duas Canções Sem Fim",
+        "linha": 689,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L689",
+        "leitor": "../leituras/85.html#linha-689"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:conchas:1",
+      "titulo": "Entre Uma Forma e Outra",
+      "tipo": "Canção breve",
+      "tom": "experimental",
+      "regiao": "Foz",
+      "comunidade": "Círculo das Conchas Sonoras",
+      "comunidade_ref": "comunidade:lxxxv:conchas",
+      "pessoas": [
+        "pessoa:lxxxv:conchas:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Performance candidata entre moluscos e visitantes compatíveis. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:conchas:1",
+        "cabecalho": "Entre Uma Forma e Outra",
+        "linha": 725,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L725",
+        "leitor": "../leituras/85.html#linha-725"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:conchas:2",
+      "titulo": "A Fábula que Mudou de Nome",
+      "tipo": "Canção breve",
+      "tom": "humor",
+      "regiao": "Foz",
+      "comunidade": "Círculo das Conchas Sonoras",
+      "comunidade_ref": "comunidade:lxxxv:conchas",
+      "pessoas": [
+        "pessoa:lxxxv:conchas:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Jogo de narrativas absurdas sem presumir fala ou canto. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:conchas:2",
+        "cabecalho": "A Fábula que Mudou de Nome",
+        "linha": 753,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L753",
+        "leitor": "../leituras/85.html#linha-753"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:costelas:1",
+      "titulo": "A Máquina de Fazer Domingo",
+      "tipo": "Canção breve",
+      "tom": "humor",
+      "regiao": "Cauda",
+      "comunidade": "A Oficina das Costelas Negadas",
+      "comunidade_ref": "comunidade:lxxxv:costelas",
+      "pessoas": [
+        "pessoa:lxxxv:costelas:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Farsa de oficina, sem calendário local confirmado. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:costelas:1",
+        "cabecalho": "A Máquina de Fazer Domingo",
+        "linha": 789,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L789",
+        "leitor": "../leituras/85.html#linha-789"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:costelas:2",
+      "titulo": "O Mineral Também Sonha",
+      "tipo": "Canção breve",
+      "tom": "experimental",
+      "regiao": "Cauda",
+      "comunidade": "A Oficina das Costelas Negadas",
+      "comunidade_ref": "comunidade:lxxxv:costelas",
+      "pessoas": [
+        "pessoa:lxxxv:costelas:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Expressão artística candidata de seres minerais e artífices. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:costelas:2",
+        "cabecalho": "O Mineral Também Sonha",
+        "linha": 817,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L817",
+        "leitor": "../leituras/85.html#linha-817"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:casulo:1",
+      "titulo": "Trama Para Coisa Nenhuma",
+      "tipo": "Canção breve",
+      "tom": "experimental",
+      "regiao": "Eldroth",
+      "comunidade": "O Casulo das Sete Vigílias",
+      "comunidade_ref": "comunidade:lxxxv:casulo",
+      "pessoas": [
+        "pessoa:lxxxv:casulo:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Arte abstrata de lazer, não trabalho de seda. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:casulo:1",
+        "cabecalho": "Trama Para Coisa Nenhuma",
+        "linha": 853,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L853",
+        "leitor": "../leituras/85.html#linha-853"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:casulo:2",
+      "titulo": "O Refrão que Pode Esperar",
+      "tipo": "Canção breve",
+      "tom": "acalanto",
+      "regiao": "Eldroth",
+      "comunidade": "O Casulo das Sete Vigílias",
+      "comunidade_ref": "comunidade:lxxxv:casulo",
+      "pessoas": [
+        "pessoa:lxxxv:casulo:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Canção ou representação de repouso, sem presumir sono ou audição da espécie. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:casulo:2",
+        "cabecalho": "O Refrão que Pode Esperar",
+        "linha": 881,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L881",
+        "leitor": "../leituras/85.html#linha-881"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:teatro:1",
+      "titulo": "O Tributador Sem Bolsos",
+      "tipo": "Canção breve",
+      "tom": "satira",
+      "regiao": "Rio Ancestral",
+      "comunidade": "O Teatro das Duas Águas",
+      "comunidade_ref": "comunidade:lxxxv:teatro",
+      "pessoas": [
+        "pessoa:lxxxv:teatro:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Desdobramento musical da Comédia do Tributador Sem Bolsos. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:teatro:1",
+        "cabecalho": "O Tributador Sem Bolsos",
+        "linha": 917,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L917",
+        "leitor": "../leituras/85.html#linha-917"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:teatro:2",
+      "titulo": "A Canção dos Bastidores",
+      "tipo": "Canção breve",
+      "tom": "trabalho",
+      "regiao": "Rio Ancestral",
+      "comunidade": "O Teatro das Duas Águas",
+      "comunidade_ref": "comunidade:lxxxv:teatro",
+      "pessoas": [
+        "pessoa:lxxxv:teatro:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Homenagem a montagem, não confirmação de palco ou equipamentos. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:teatro:2",
+        "cabecalho": "A Canção dos Bastidores",
+        "linha": 945,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L945",
+        "leitor": "../leituras/85.html#linha-945"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:ponte:1",
+      "titulo": "Um Nome Que Cabe no Canto",
+      "tipo": "Canção breve",
+      "tom": "lamento",
+      "regiao": "Eldroth",
+      "comunidade": "A Ponte que Não É Ponte",
+      "comunidade_ref": "comunidade:lxxxv:ponte",
+      "pessoas": [
+        "pessoa:lxxxv:ponte:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Memória consentida de pessoas e afetos; não confirmar perdas ou paradeiros. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:ponte:1",
+        "cabecalho": "Um Nome Que Cabe no Canto",
+        "linha": 981,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L981",
+        "leitor": "../leituras/85.html#linha-981"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:ponte:2",
+      "titulo": "O Galho Que Virou Lua",
+      "tipo": "Canção breve",
+      "tom": "acalanto",
+      "regiao": "Eldroth",
+      "comunidade": "A Ponte que Não É Ponte",
+      "comunidade_ref": "comunidade:lxxxv:ponte",
+      "pessoas": [
+        "pessoa:lxxxv:ponte:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Cantiga infantil ficcional ou brincadeira entre adultos. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:ponte:2",
+        "cabecalho": "O Galho Que Virou Lua",
+        "linha": 1009,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L1009",
+        "leitor": "../leituras/85.html#linha-1009"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:coro:1",
+      "titulo": "Aqueles Que Trouxeram Água",
+      "tipo": "Canção breve",
+      "tom": "esperanca",
+      "regiao": "Thargrid",
+      "comunidade": "O Coro das Escamas Juradas",
+      "comunidade_ref": "comunidade:lxxxv:coro",
+      "pessoas": [
+        "pessoa:lxxxv:coro:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Feito ficcional de ajuda, inspirado na Balada dos que Voltaram Juntos. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:coro:1",
+        "cabecalho": "Aqueles Que Trouxeram Água",
+        "linha": 1045,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L1045",
+        "leitor": "../leituras/85.html#linha-1045"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:coro:2",
+      "titulo": "O Juramento do Pequeno Pão",
+      "tipo": "Canção breve",
+      "tom": "humor",
+      "regiao": "Thargrid",
+      "comunidade": "O Coro das Escamas Juradas",
+      "comunidade_ref": "comunidade:lxxxv:coro",
+      "pessoas": [
+        "pessoa:lxxxv:coro:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Jogo de promessas fictícias, sem juramento real. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:coro:2",
+        "cabecalho": "O Juramento do Pequeno Pão",
+        "linha": 1073,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L1073",
+        "leitor": "../leituras/85.html#linha-1073"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:jardim:1",
+      "titulo": "Corrente de Vozes Incompletas",
+      "tipo": "Canção breve",
+      "tom": "experimental",
+      "regiao": "Águas Azuis",
+      "comunidade": "Jardim das Canções Recuperadas",
+      "comunidade_ref": "comunidade:lxxxv:jardim",
+      "pessoas": [
+        "pessoa:lxxxv:jardim:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Desdobramento do Coro das Correntes Incompletas. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:jardim:1",
+        "cabecalho": "Corrente de Vozes Incompletas",
+        "linha": 1109,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L1109",
+        "leitor": "../leituras/85.html#linha-1109"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cancao:lxxxv:jardim:2",
+      "titulo": "O Recife Que Ninguém Possui",
+      "tipo": "Canção breve",
+      "tom": "esperanca",
+      "regiao": "Águas Azuis",
+      "comunidade": "Jardim das Canções Recuperadas",
+      "comunidade_ref": "comunidade:lxxxv:jardim",
+      "pessoas": [
+        "pessoa:lxxxv:jardim:1"
+      ],
+      "duracao": "até 1 min (recitação)",
+      "contexto": "Ficção de convivência, sem confirmar ecologia ou consciência de corais individuais. Recitar letra; duração musical em aberto.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:jardim:2",
+        "cabecalho": "O Recife Que Ninguém Possui",
+        "linha": 1137,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L1137",
+        "leitor": "../leituras/85.html#linha-1137"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxix:toldas:cancao:1",
+      "titulo": "A Semente do Amanhã",
+      "tipo": "Canção ampliada ou inédita",
+      "tom": "trabalho",
+      "regiao": "Rio Ancestral",
+      "comunidade": "As Toldas da Última Colheita",
+      "comunidade_ref": "povoamento:xlv:22",
+      "pessoas": [
+        "pessoa:lxxxv:toldas:1",
+        "pessoa:lxxxiv:toldas:1"
+      ],
+      "duracao": "1–2 min (1–2 compassos/verso)",
+      "contexto": "Cantada em pausa de trabalho ou roda informal. Pode suscitar conversa sobre reserva e divisão de tarefas, não funcionar como meta.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:toldas:cancao:1",
+        "cabecalho": "A Semente do Amanhã",
+        "linha": 26,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L26",
+        "leitor": "../leituras/129.html#linha-26"
+      },
+      "versao_anterior": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:toldas:1",
+        "cabecalho": "A Semente do Amanhã",
+        "linha": 139,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L139",
+        "leitor": "../leituras/85.html#linha-139"
+      },
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxix:toldas:cancao:2",
+      "titulo": "A Festa do Retalho",
+      "tipo": "Canção ampliada ou inédita",
+      "tom": "celebração",
+      "regiao": "Rio Ancestral",
+      "comunidade": "As Toldas da Última Colheita",
+      "comunidade_ref": "povoamento:xlv:22",
+      "pessoas": [
+        "pessoa:lxxxv:toldas:1",
+        "pessoa:lxxxiv:toldas:1"
+      ],
+      "duracao": "1–2 min (1–2 compassos/verso)",
+      "contexto": "Uma festa imaginada mesmo quando não há banquete. Não pressupõe tecido ou alimentos disponíveis.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:toldas:cancao:2",
+        "cabecalho": "A Festa do Retalho",
+        "linha": 76,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L76",
+        "leitor": "../leituras/129.html#linha-76"
+      },
+      "versao_anterior": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:toldas:2",
+        "cabecalho": "A Festa do Retalho",
+        "linha": 167,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L167",
+        "leitor": "../leituras/85.html#linha-167"
+      },
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxix:toldas:cancao:3",
+      "titulo": "Não é do senhor o amanhã",
+      "tipo": "Canção ampliada ou inédita",
+      "tom": "resistência",
+      "regiao": "Rio Ancestral",
+      "comunidade": "As Toldas da Última Colheita",
+      "comunidade_ref": "povoamento:xlv:22",
+      "pessoas": [
+        "pessoa:lxxxv:toldas:1",
+        "pessoa:lxxxiv:toldas:1"
+      ],
+      "duracao": "1–3 min (1–2 compassos/verso)",
+      "contexto": "Canção fictícia de protesto contra cobrança de tributos, não proclamação histórica nem ato de insurreição ocorrido.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:toldas:cancao:3",
+        "cabecalho": "Não é do senhor o amanhã",
+        "linha": 126,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L126",
+        "leitor": "../leituras/129.html#linha-126"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxix:porto:cancao:1",
+      "titulo": "Não Prometo a Maré",
+      "tipo": "Canção ampliada ou inédita",
+      "tom": "saudade e viagem",
+      "regiao": "Ilhas da Costa Sul",
+      "comunidade": "Porto da Trégua Quebrada",
+      "comunidade_ref": "povoamento:liv:09",
+      "pessoas": [
+        "pessoa:lxxxv:porto:1",
+        "pessoa:lxxxiv:porto:1"
+      ],
+      "duracao": "1–3 min (1–2 compassos/verso)",
+      "contexto": "Despedida imaginada, sem confirmação de partida, maré, trajeto ou retorno.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:porto:cancao:1",
+        "cabecalho": "Não Prometo a Maré",
+        "linha": 213,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L213",
+        "leitor": "../leituras/129.html#linha-213"
+      },
+      "versao_anterior": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:porto:1",
+        "cabecalho": "Não Prometo a Maré",
+        "linha": 267,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L267",
+        "leitor": "../leituras/85.html#linha-267"
+      },
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxix:porto:cancao:2",
+      "titulo": "Dois Bancos, Um Horizonte",
+      "tipo": "Canção ampliada ou inédita",
+      "tom": "amor e companhia",
+      "regiao": "Ilhas da Costa Sul",
+      "comunidade": "Porto da Trégua Quebrada",
+      "comunidade_ref": "povoamento:liv:09",
+      "pessoas": [
+        "pessoa:lxxxv:porto:1",
+        "pessoa:lxxxiv:porto:1"
+      ],
+      "duracao": "1–3 min (1–2 compassos/verso)",
+      "contexto": "Letra amorosa ficcional; nenhuma relação entre intérpretes presumida.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:porto:cancao:2",
+        "cabecalho": "Dois Bancos, Um Horizonte",
+        "linha": 265,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L265",
+        "leitor": "../leituras/129.html#linha-265"
+      },
+      "versao_anterior": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:porto:2",
+        "cabecalho": "Dois Bancos, Um Horizonte",
+        "linha": 297,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L297",
+        "leitor": "../leituras/85.html#linha-297"
+      },
+      "estado": "referencia_a_proposta_nao_canonica"
+    },
+    {
+      "id": "cxxix:porto:cancao:3",
+      "titulo": "A vela tem muitas mãos",
+      "tipo": "Canção ampliada ou inédita",
+      "tom": "trabalho e celebração",
+      "regiao": "Ilhas da Costa Sul",
+      "comunidade": "Porto da Trégua Quebrada",
+      "comunidade_ref": "povoamento:liv:09",
+      "pessoas": [
+        "pessoa:lxx:porto:1",
+        "pessoa:lxx:porto:2"
+      ],
+      "duracao": "1–3 min (1–2 compassos/verso)",
+      "contexto": "Homenagem ficcional aos reparadores, sem provar existência de vela, equipamento ou tripulação.",
+      "dependente_de": null,
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:porto:cancao:3",
+        "cabecalho": "A vela tem muitas mãos",
+        "linha": 317,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L317",
+        "leitor": "../leituras/129.html#linha-317"
+      },
+      "versao_anterior": null,
+      "estado": "referencia_a_proposta_nao_canonica"
+    }
+  ],
+  "versoes_anteriores": [
+    {
+      "id": "cancao:lxxxv:toldas:1",
+      "substituida_no_indice_por": "cxxix:toldas:cancao:1",
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:toldas:1",
+        "cabecalho": "A Semente do Amanhã",
+        "linha": 139,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L139",
+        "leitor": "../leituras/85.html#linha-139"
+      }
+    },
+    {
+      "id": "cancao:lxxxv:toldas:2",
+      "substituida_no_indice_por": "cxxix:toldas:cancao:2",
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:toldas:2",
+        "cabecalho": "A Festa do Retalho",
+        "linha": 167,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L167",
+        "leitor": "../leituras/85.html#linha-167"
+      }
+    },
+    {
+      "id": "cancao:lxxxv:porto:1",
+      "substituida_no_indice_por": "cxxix:porto:cancao:1",
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:porto:1",
+        "cabecalho": "Não Prometo a Maré",
+        "linha": 267,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L267",
+        "leitor": "../leituras/85.html#linha-267"
+      }
+    },
+    {
+      "id": "cancao:lxxxv:porto:2",
+      "substituida_no_indice_por": "cxxix:porto:cancao:2",
+      "fonte": {
+        "ciclo": 85,
+        "roman": "LXXXV",
+        "doc": "docs/O_QUE_O_POVO_CANTA_CICLO85.md",
+        "data": "data/propostas/o-que-o-povo-canta-ciclo85.json",
+        "id": "cancao:lxxxv:porto:2",
+        "cabecalho": "Dois Bancos, Um Horizonte",
+        "linha": 297,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_QUE_O_POVO_CANTA_CICLO85.md#L297",
+        "leitor": "../leituras/85.html#linha-297"
+      }
+    }
+  ],
+  "cenas": [
+    {
+      "id": "cxxvi:vento:cena:1",
+      "titulo": "O bolso que pede um nome",
+      "comunidade": "Mosteiro dos Registros de Vento",
+      "regiao": "Ilhas da Costa Sul",
+      "premissa": "Alen gosta da palavra plimboló e convida aventureiros a inventar outras palavras engraçadas para coisas que não se guardam.",
+      "opcoes": [
+        "Inventar uma palavra e um significado imaginário.",
+        "Oferecer um título alternativo.",
+        "Escutar e rir, sem inventar nada.",
+        "Trocar de história ou repousar."
+      ],
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:vento:cena:1",
+        "cabecalho": "O bolso que pede um nome",
+        "linha": 135,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L135",
+        "leitor": "../leituras/126.html#linha-135"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxvi:vento:cena:2",
+      "titulo": "Três batidas antes do sono",
+      "comunidade": "Mosteiro dos Registros de Vento",
+      "regiao": "Ilhas da Costa Sul",
+      "premissa": "Orua oferece o conto do quarto a ouvintes que talvez prefiram histórias assustadoras, mas não todos na mesma intensidade.",
+      "opcoes": [
+        "Escolher a versão acolhedora.",
+        "Pedir uma narração menos assustadora.",
+        "Inventar outro motivo para as batidas, explicitamente fictício.",
+        "Preferir a cantiga ou uma pausa."
+      ],
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:vento:cena:2",
+        "cabecalho": "Três batidas antes do sono",
+        "linha": 146,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L146",
+        "leitor": "../leituras/126.html#linha-146"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxvi:pupilas:cena:1",
+      "titulo": "Um chapéu de quatro pontas",
+      "comunidade": "O Tribunal das Pupilas Viradas",
+      "regiao": "Mar de Sangue",
+      "premissa": "Klu termina a fábula; Vesha propõe que os ouvintes inventem outro objeto que deseje um adorno absurdo.",
+      "opcoes": [
+        "Inventar objeto e desejo impossíveis.",
+        "Contar a variante pelo ponto de vista do chapéu.",
+        "Criar uma pergunta engraçada.",
+        "Escutar ou não participar."
+      ],
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:pupilas:cena:1",
+        "cabecalho": "Um chapéu de quatro pontas",
+        "linha": 293,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L293",
+        "leitor": "../leituras/126.html#linha-293"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxvi:pupilas:cena:2",
+      "titulo": "O ponto final que descansou",
+      "comunidade": "O Tribunal das Pupilas Viradas",
+      "regiao": "Mar de Sangue",
+      "premissa": "Shaa oferece uma pausa no conto do escuro. Gluk pergunta se alguém prefere outro final, sem transformar a escolha em sinal religioso.",
+      "opcoes": [
+        "Ouvir o final escrito.",
+        "Propor um final alternativo de ficção.",
+        "Escolher uma cantiga ou outro conto.",
+        "Encerrar a conversa e repousar."
+      ],
+      "fonte": {
+        "ciclo": 126,
+        "roman": "CXXVI",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md",
+        "data": "data/propostas/as-historias-que-contamos-aos-pequenos-ciclo126.json",
+        "id": "cxxvi:pupilas:cena:2",
+        "cabecalho": "O ponto final que descansou",
+        "linha": 304,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_AOS_PEQUENOS_CICLO126.md#L304",
+        "leitor": "../leituras/126.html#linha-304"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxvii:favor:cena:1",
+      "titulo": "O último agradecimento",
+      "comunidade": "As Salas do Favor Não Pago",
+      "regiao": "Shadar",
+      "premissa": "Vaela termina a história da cadeira. Dina oferece outro final, em que a costureira volta a encontrar a pessoa cansada.",
+      "opcoes": [
+        "Contar um final esperançoso.",
+        "Escolher a variante mais amarga.",
+        "Discutir a imagem da cadeira como metáfora.",
+        "Encerrar a ficção sem procurar o palácio."
+      ],
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:favor:cena:1",
+        "cabecalho": "O último agradecimento",
+        "linha": 129,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L129",
+        "leitor": "../leituras/127.html#linha-129"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxvii:favor:cena:2",
+      "titulo": "A tela em branco",
+      "comunidade": "As Salas do Favor Não Pago",
+      "regiao": "Shadar",
+      "premissa": "Lino oferece a história do retrato e convida alguém a imaginar o que apareceria na última tela.",
+      "opcoes": [
+        "Descrever uma imagem impossível.",
+        "Deixar a tela vazia.",
+        "Perguntar ao narrador se há outra versão.",
+        "Mudar de assunto ou descansar."
+      ],
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:favor:cena:2",
+        "cabecalho": "A tela em branco",
+        "linha": 140,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L140",
+        "leitor": "../leituras/127.html#linha-140"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxvii:relampagos:cena:1",
+      "titulo": "Uma história nova para o ramo",
+      "comunidade": "O Ninho dos Relâmpagos Mudos",
+      "regiao": "Ironwood",
+      "premissa": "Rakk pede que os ouvintes inventem a história que o ramo não consegue repetir.",
+      "opcoes": [
+        "Contar uma fábula breve.",
+        "Escolher a versão melancólica.",
+        "Imaginar outra maneira de recuperar uma lembrança.",
+        "Deixar a ficção terminar sem resposta."
+      ],
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:relampagos:cena:1",
+        "cabecalho": "Uma história nova para o ramo",
+        "linha": 257,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L257",
+        "leitor": "../leituras/127.html#linha-257"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxvii:relampagos:cena:2",
+      "titulo": "Quantos céus cabem num conto?",
+      "comunidade": "O Ninho dos Relâmpagos Mudos",
+      "regiao": "Ironwood",
+      "premissa": "Karr ou Vessa oferece a narrativa do firmamento e pergunta se a plateia prefere preservar o mistério.",
+      "opcoes": [
+        "Inventar uma imagem impossível.",
+        "Escolher uma explicação poética, não factual.",
+        "Encerrar antes do último parágrafo.",
+        "Voltar a uma história leve."
+      ],
+      "fonte": {
+        "ciclo": 127,
+        "roman": "CXXVII",
+        "doc": "docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md",
+        "data": "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json",
+        "id": "cxxvii:relampagos:cena:2",
+        "cabecalho": "Quantos céus cabem num conto?",
+        "linha": 268,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md#L268",
+        "leitor": "../leituras/127.html#linha-268"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxviii:discordia:cena:1",
+      "titulo": "A plateia quer outro chapéu",
+      "comunidade": "As Salas da Discórdia Azul",
+      "regiao": "Cauda",
+      "premissa": "Riva e Rena oferecem o desfecho cômico e convidam a plateia a sugerir silhuetas absurdas.",
+      "opcoes": [
+        "Descrever uma silhueta.",
+        "Interpretar uma fala da Moldura.",
+        "Preferir o final melancólico.",
+        "Assistir sem participar."
+      ],
+      "fonte": {
+        "ciclo": 128,
+        "roman": "CXXVIII",
+        "doc": "docs/O_PALCO_E_A_MASCARA_CICLO128.md",
+        "data": "data/propostas/o-palco-e-a-mascara-ciclo128.json",
+        "id": "cxxviii:discordia:cena:1",
+        "cabecalho": "A plateia quer outro chapéu",
+        "linha": 191,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_PALCO_E_A_MASCARA_CICLO128.md#L191",
+        "leitor": "../leituras/128.html#linha-191"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxviii:discordia:cena:2",
+      "titulo": "O retrato e a janela",
+      "comunidade": "As Salas da Discórdia Azul",
+      "regiao": "Cauda",
+      "premissa": "Teren pergunta se o público gostaria de conversar sobre a diferença entre o retrato e o relato da Testemunha.",
+      "opcoes": [
+        "Conversar sobre a ficção.",
+        "Pedir outra interpretação de uma fala.",
+        "Escolher outra peça.",
+        "Encerrar sem debate."
+      ],
+      "fonte": {
+        "ciclo": 128,
+        "roman": "CXXVIII",
+        "doc": "docs/O_PALCO_E_A_MASCARA_CICLO128.md",
+        "data": "data/propostas/o-palco-e-a-mascara-ciclo128.json",
+        "id": "cxxviii:discordia:cena:2",
+        "cabecalho": "O retrato e a janela",
+        "linha": 200,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_PALCO_E_A_MASCARA_CICLO128.md#L200",
+        "leitor": "../leituras/128.html#linha-200"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxviii:gemas:cena:1",
+      "titulo": "A gema que virou sobremesa",
+      "comunidade": "Cidadela das Gemas Silenciosas",
+      "regiao": "Thargrid",
+      "premissa": "Olin convida ouvintes a inventar outro uso impossível para a figura da montanha.",
+      "opcoes": [
+        "Descrever um uso absurdo.",
+        "Criar uma voz para a Gema.",
+        "Escolher a versão solo.",
+        "Observar sem participar."
+      ],
+      "fonte": {
+        "ciclo": 128,
+        "roman": "CXXVIII",
+        "doc": "docs/O_PALCO_E_A_MASCARA_CICLO128.md",
+        "data": "data/propostas/o-palco-e-a-mascara-ciclo128.json",
+        "id": "cxxviii:gemas:cena:1",
+        "cabecalho": "A gema que virou sobremesa",
+        "linha": 403,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_PALCO_E_A_MASCARA_CICLO128.md#L403",
+        "leitor": "../leituras/128.html#linha-403"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxviii:gemas:cena:2",
+      "titulo": "O mapa da coisa nenhuma",
+      "comunidade": "Cidadela das Gemas Silenciosas",
+      "regiao": "Thargrid",
+      "premissa": "Neli oferece o desenho ficcional do Mapa para uma improvisação curta, sem coordenadas.",
+      "opcoes": [
+        "Inventar um lugar impossível.",
+        "Propor uma textura ou descrição.",
+        "Pedir a Sira outro figurino imaginado.",
+        "Encerrar a brincadeira."
+      ],
+      "fonte": {
+        "ciclo": 128,
+        "roman": "CXXVIII",
+        "doc": "docs/O_PALCO_E_A_MASCARA_CICLO128.md",
+        "data": "data/propostas/o-palco-e-a-mascara-ciclo128.json",
+        "id": "cxxviii:gemas:cena:2",
+        "cabecalho": "O mapa da coisa nenhuma",
+        "linha": 412,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/O_PALCO_E_A_MASCARA_CICLO128.md#L412",
+        "leitor": "../leituras/128.html#linha-412"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxix:toldas:cena:1",
+      "titulo": "O refrão que virou meta",
+      "comunidade": "As Toldas da Última Colheita",
+      "regiao": "Rio Ancestral",
+      "premissa": "Uma liderança tenta marcar o rendimento pelo canto de Neli.",
+      "opcoes": [
+        "Oferecer canto no repouso",
+        "Separar ritmo e tarefa",
+        "Trocar o refrão",
+        "Suspender a música"
+      ],
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:toldas:cena:1",
+        "cabecalho": "O refrão que virou meta",
+        "linha": 178,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L178",
+        "leitor": "../leituras/129.html#linha-178"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxix:toldas:cena:2",
+      "titulo": "A festa sem último ponto",
+      "comunidade": "As Toldas da Última Colheita",
+      "regiao": "Rio Ancestral",
+      "premissa": "Lina propõe uma celebração sem inventar provisões.",
+      "opcoes": [
+        "Cantar a versão completa",
+        "Improvisar outra rima",
+        "Apenas escutar",
+        "Descansar"
+      ],
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:toldas:cena:2",
+        "cabecalho": "A festa sem último ponto",
+        "linha": 187,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L187",
+        "leitor": "../leituras/129.html#linha-187"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxix:porto:cena:1",
+      "titulo": "Quem canta do lado de cá",
+      "comunidade": "Porto da Trégua Quebrada",
+      "regiao": "Ilhas da Costa Sul",
+      "premissa": "Sena oferece a balada a alguém que não pretende viajar.",
+      "opcoes": [
+        "Cantar como ficção",
+        "Alternar vozes",
+        "Escolher o silêncio final",
+        "Propor outro verso"
+      ],
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:porto:cena:1",
+        "cabecalho": "Quem canta do lado de cá",
+        "linha": 376,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L376",
+        "leitor": "../leituras/129.html#linha-376"
+      },
+      "ocorreu": false
+    },
+    {
+      "id": "cxxix:porto:cena:2",
+      "titulo": "O refrão das mãos esquecidas",
+      "comunidade": "Porto da Trégua Quebrada",
+      "regiao": "Ilhas da Costa Sul",
+      "premissa": "Tara sugere incluir ofícios esquecidos em uma canção de reparo.",
+      "opcoes": [
+        "Nomear um ofício fictício",
+        "Alternar solistas",
+        "Ouvir sem apresentar",
+        "Reservar a canção"
+      ],
+      "fonte": {
+        "ciclo": 129,
+        "roman": "CXXIX",
+        "doc": "docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md",
+        "data": "data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json",
+        "id": "cxxix:porto:cena:2",
+        "cabecalho": "O refrão das mãos esquecidas",
+        "linha": 385,
+        "url": "https://github.com/pedromaintenance/monstros-carcaca/blob/main/docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md#L385",
+        "leitor": "../leituras/129.html#linha-385"
+      },
+      "ocorreu": false
+    }
+  ],
+  "roteiros": [
+    {
+      "id": "cxxx:mesa:1",
+      "comunidade": "Mosteiro dos Registros de Vento",
+      "obra": "cxxvi:vento:conto:1",
+      "cena": "cxxvi:vento:cena:1",
+      "tom": "Repouso e humor",
+      "como": "Leia o conto; ofereça a criação de uma palavra imaginária. Encerrar com descanso.",
+      "duracao": "5–15 min, conforme participação (estimativa editorial)",
+      "ocorreu": false
+    },
+    {
+      "id": "cxxx:mesa:2",
+      "comunidade": "O Tribunal das Pupilas Viradas",
+      "obra": "cxxvi:pupilas:conto:1",
+      "cena": "cxxvi:pupilas:cena:1",
+      "tom": "Humor absurdo",
+      "como": "Leia a fábula; proponha um objeto que deseje adorno. Não converter a história em rito.",
+      "duracao": "5–15 min, conforme participação (estimativa editorial)",
+      "ocorreu": false
+    },
+    {
+      "id": "cxxx:mesa:3",
+      "comunidade": "As Salas do Favor Não Pago",
+      "obra": "cxxvii:favor:conto:1",
+      "cena": "cxxvii:favor:cena:1",
+      "tom": "Horror social",
+      "como": "Leia a história; ofereça a variante amarga se o grupo desejar, sem apontar um palácio real.",
+      "duracao": "5–15 min, conforme participação (estimativa editorial)",
+      "ocorreu": false
+    },
+    {
+      "id": "cxxx:mesa:4",
+      "comunidade": "O Ninho dos Relâmpagos Mudos",
+      "obra": "cxxvii:relampagos:conto:2",
+      "cena": "cxxvii:relampagos:cena:2",
+      "tom": "Horror cósmico",
+      "como": "Leia o conto; preserve o mistério ou termine antes da última passagem.",
+      "duracao": "5–15 min, conforme participação (estimativa editorial)",
+      "ocorreu": false
+    },
+    {
+      "id": "cxxx:mesa:5",
+      "comunidade": "As Salas da Discórdia Azul",
+      "obra": "cxxviii:discordia:peca:1",
+      "cena": "cxxviii:discordia:cena:1",
+      "tom": "Tragicomédia",
+      "como": "Distribua papéis voluntariamente ou faça leitura solo. Convide uma sugestão de chapéu, sem exigir debate.",
+      "duracao": "5–15 min, conforme participação (estimativa editorial)",
+      "ocorreu": false
+    },
+    {
+      "id": "cxxx:mesa:6",
+      "comunidade": "Cidadela das Gemas Silenciosas",
+      "obra": "cxxviii:gemas:peca:1",
+      "cena": "cxxviii:gemas:cena:2",
+      "tom": "Comédia de objetos",
+      "como": "Leia ou represente o Mapa; convide a imaginar um lugar inexistente.",
+      "duracao": "5–15 min, conforme participação (estimativa editorial)",
+      "ocorreu": false
+    },
+    {
+      "id": "cxxx:mesa:7",
+      "comunidade": "As Toldas da Última Colheita",
+      "obra": "cxxix:toldas:cancao:2",
+      "cena": "cxxix:toldas:cena:2",
+      "tom": "Festa e esperança",
+      "como": "Escolha uma estrofe e o refrão; opcionalmente interprete a letra completa com a cifra.",
+      "duracao": "5–15 min, conforme participação (estimativa editorial)",
+      "ocorreu": false
+    },
+    {
+      "id": "cxxx:mesa:8",
+      "comunidade": "Porto da Trégua Quebrada",
+      "obra": "cxxix:porto:cancao:3",
+      "cena": "cxxix:porto:cena:2",
+      "tom": "Trabalho e celebração",
+      "como": "Leia ou cante o refrão; convide a lembrar um ofício fictício. Não afirmar viagem ou resgate.",
+      "duracao": "5–15 min, conforme participação (estimativa editorial)",
+      "ocorreu": false
+    }
+  ],
+  "metodo": [
+    "Índice de referência, não transcrição. A fonte de cada texto permanece no dossiê original; nomes e IDs não se tornam canônicos.",
+    "Duração de leitura: estimativa de 110–150 palavras/min arredondada; peças mantêm estimativa de origem; canções CXXIX usam forma escrita, BPM e 1–2 compassos por verso, sem introdução ou pausas. Canções breves LXXXV não têm duração musical estabelecida.",
+    "Os rótulos regionais são os dos dossiês, não novos setores do Atlas. Cantigas e refrães sem intérprete nominal não recebem autoria inventada.",
+    "Quatro versões de LXXXV ficam acessíveis como antecedentes, não como entradas adicionais. Finais alternativos substituem o terceiro quadro, não são peças integrais.",
+    "Os oito roteiros são sugestões de uso, não cenas ocorridas; não concedem recompensas, viagens ou conhecimento cosmológico.",
+    "A Academia mantém seu currículo, progresso e motores; somente catálogo, leitores e índice de acesso são ampliados. Nenhum texto integral novo copiado ao índice."
+  ],
+  "testes": [
+    {
+      "nome": "56 entradas distintas",
+      "passou": true
+    },
+    {
+      "nome": "50 obras e 6 variantes",
+      "passou": true
+    },
+    {
+      "nome": "36 canções sem dupla contagem",
+      "passou": true
+    },
+    {
+      "nome": "26 entradas recentes e 30 letras breves anteriores",
+      "passou": true
+    },
+    {
+      "nome": "23 comunidades",
+      "passou": true
+    },
+    {
+      "nome": "Pessoas resolvidas com referência original",
+      "passou": true
+    },
+    {
+      "nome": "Cabeçalhos únicos e linhas existentes",
+      "passou": true
+    },
+    {
+      "nome": "16 cenas com 64 opções",
+      "passou": true
+    },
+    {
+      "nome": "Oito roteiros conectados a obra e cena da mesma comunidade",
+      "passou": true
+    },
+    {
+      "nome": "Durações explicitadas",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma aprovação ou mudança de cânone nas fontes",
+      "passou": true
+    },
+    {
+      "nome": "Catálogo 79 ciclos consecutivos e dez leitores",
+      "passou": true
+    },
+    {
+      "nome": "Atalhos para todas as fontes e versões",
+      "passou": true
+    },
+    {
+      "nome": "Currículo e workflow não modificados",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXXI — O mundo em uma sessão: testar editorialmente a utilização dos dossiês com três preparações curtas de sessão (uma urbana, uma de exploração e uma de convivência), reutilizando ganchos e comunidades existentes; elaborar folhas de mestre com abertura, escolhas e consequências condicionais, sem simular playtest humano, alterar campanhas ou construir motores."
+}
