@@ -389,7 +389,8 @@ const sources=[
 {"cycle":133,"doc":"docs/BESTIARIO_FAUNA_IMPOSSIVEL_CICLO133.md","data":"data/propostas/bestiario-fauna-impossivel-ciclo133.json"},
 {"cycle":134,"doc":"docs/BESTIARIO_MONSTROS_SOB_THARGRID_CICLO134.md","data":"data/propostas/bestiario-monstros-sob-thargrid-ciclo134.json"},
 {"cycle":135,"doc":"docs/BESTIARIO_FOME_DA_CAATINGA_CICLO135.md","data":"data/propostas/bestiario-fome-da-caatinga-ciclo135.json"},
-{"cycle":136,"doc":"docs/BESTIARIO_DENTES_COSTA_SUL_CICLO136.md","data":"data/propostas/bestiario-dentes-costa-sul-ciclo136.json"}
+{"cycle":136,"doc":"docs/BESTIARIO_DENTES_COSTA_SUL_CICLO136.md","data":"data/propostas/bestiario-dentes-costa-sul-ciclo136.json"},
+{"cycle":137,"doc":"docs/BESTIARIO_ARQUIPELAGO_CORRENTES_ERRANTES_CICLO137.md","data":"data/propostas/bestiario-arquipelago-correntes-errantes-ciclo137.json"}
 ];
 const file=path.join(out,'biblioteca','catalogo.json'),catalog=JSON.parse(await fs.readFile(file,'utf8'));
 const escape=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));

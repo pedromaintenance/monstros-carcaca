@@ -2193,6 +2193,284 @@ export const courses = [
           "geografia/setores-onze",
           "fundamentos/caso-evidencia"
         ]
+      },
+      {
+        "id": "ecologia-cxxxvi",
+        "title": "Costa Sul: marés, falésias e transição rubra",
+        "body": [
+          "Seis perfis candidatos, não ocorrências confirmadas. Compare alimentação, substrato e sinais. A convivência e o recuo são alternativas ao combate.",
+          "Caranguejo dos Degraus Salgados — fauna fantástica; região candidata: Costa Sul. Crustáceo do tamanho de um cão, com patas achatadas, carapaça cinzenta em camadas como degraus e pinças revestidas de depósitos brancos. Move-se lateralmente entre pedras.",
+          "Remove carniça e detritos; cava em material solto sob pedras. A toca pode agravar uma instabilidade preexistente, mas não corta cantaria íntegra. Não pressupõe terraços agrícolas no alcance das marés. Sinais: Cascas perto de pedras, rastros laterais e escadas úmidas com areia revolvida. Convivência: Afastar resíduos da estrutura e reforçar bases sem enterrar as tocas; deixar rota de fuga.. DW candidato: 6 PV, armadura 2, dano d8.",
+          "Albatroz da Vela Rasgada — fauna fantástica; região candidata: Ilhas da Costa Sul. Ave marinha de asas longas, dorso cinza e bico amarelo pálido. Os ninhos parecem velas desmontadas, entrelaçados com fibras vegetais e cordas descartadas.",
+          "Forra ninhos com fibras flutuantes; pesca e aproveita restos de alimento. Segue embarcações por oportunidade alimentar, não para guiá-las. Aves podem abandonar ninhos perturbados; fibras em ninhos indicam resíduos, não rotas seguras. Sinais: Fios nos ninhos, silhuetas planando junto a embarcações, colônias vocalizando. Convivência: Recolher cabos soltos longe de áreas de reprodução e dar distância aos ninhos.. DW sem estatísticas de combate.",
+          "Manta das Costuras Rubras — fera sobrenatural; região candidata: Transição costeira com o Mar de Sangue. Raia de quatro metros de envergadura, com linhas carmesim sobre a pele escura que lembram pontos de sutura. As fendas filtradoras se iluminam quando partículas atravessam suas brânquias.",
+          "Filtra partículas orgânicas e captura presas oportunistas. Suporta água turva e parte da contaminação local, mas não remove automaticamente a corrupção mágica nem torna água potável. Pode deslocar equipamentos quando cercada. Sinais: Ondulação larga, turvação súbita, faixas rubras sob a superfície. Convivência: Dar espaço de manobra, suspender redes e evitar bloquear correntes de fuga.. DW candidato: 16 PV, armadura 1, dano d10+3.",
+          "Polvo dos Espelhos de Maré — monstruosidade cefalópode; região candidata: Costa Sul. Polvo de braços curtos e fortes, pele iridescente que reproduz padrões de pedra molhada. Pequenos olhos secundários ilusórios surgem no manto como reflexos de poças.",
+          "Aguarda marés favoráveis e embosca pequenos crustáceos. Uma ilusão simples esconde o contorno do corpo em água rasa; não cria passagens reais ou imita pessoas. Fica em cavidades úmidas na vazante. Sinais: Conchas vazias agrupadas, ondulações contra o vento e reflexo que se atrasa. Convivência: Examinar a poça de fora do alcance dos braços; evitar retirar o animal de seu abrigo e deixá-lo submerso.. DW candidato: 12 PV, armadura 1, dano d8.",
+          "Mordente das Falésias — monstruosidade anfíbia; região candidata: Costa Sul. Quadrúpede alongado, pele escamada de ardósia e patas com membranas e garras curvas. A cabeça lembra uma moréia, com uma segunda fileira de dentes visível quando abre a boca. A cauda achata-se em remo.",
+          "Caça peixes e animais que cruzam plataformas rochosas. Sobe por fendas firmes e transporta alimento para cavernas expostas à maré. Esta linhagem candidata é sensível a perturbação abissal, mas não é por natureza um servo de Daegon. Sinais: Escamas presas a rochas, restos de peixe em locais elevados e marcas de arrasto rumo à água. Convivência: Cruzar fora da área de caça, evitar encurralá-lo e separar resíduos de pesca dos abrigos.. DW candidato: 16 PV, armadura 2, dano d10+3.",
+          "Coroa da Rebentação Morta — elemental costeiro alterado por influência abissal; região candidata: Costa Sul / transição com o Mar de Sangue. Colosso de pedra porosa e conchas, com um anel de mandíbulas minerais ao redor de um núcleo de água rubra. A espuma que escorre de suas articulações deixa pequenos ecos luminosos na areia. O corpo ergue-se como uma falésia arrancada.",
+          "Hipótese de elemental local alterado por corrupção abissal, com impulso de reunir água e sedimentos em seu corpo e avançar por caminhos costeiros. Não é demônio, avatar de Daegon, causa do Mar de Sangue ou criatura confirmada em Portomonte. A alteração fantástica do terreno permanece localizada; não cria marés regionais. Sinais: Espuma que corre contra a onda, conchas vibrando e água acumulando-se dentro do anel antes de uma descarga. Convivência: Evacuar plataformas, afastar pessoas e deixar rotas de água abertas; proteger estruturas sem tentar conter o oceano inteiro. A derrota não purifica o mar.. DW candidato: 24 PV, armadura 3, dano d10+5.",
+          "A Manta das Costuras Rubras retoma um perfil anterior com ficha candidata diferente. Não unifique as estatísticas nem conte os dois registros como espécies distintas. A Coroa não é causa do Mar de Sangue.",
+          "Exercício de mesa: descreva sinais ambíguos e ofereça três escolhas — investigar, contornar ou negociar quando houver agente sapiente. A presença e o resultado continuam por decidir."
+        ],
+        "src": [
+          "data/propostas/bestiario-dentes-costa-sul-ciclo136.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual perfil apresenta esta ecologia? Remove carniça e detritos; cava em material solto sob pedras. A toca pode agravar uma instabilidade preexistente, mas não corta cantaria íntegra. Não pressupõe terraços agrícolas no alcance das marés.",
+            "opts": [
+              "Caranguejo dos Degraus Salgados",
+              "Albatroz da Vela Rasgada",
+              "Manta das Costuras Rubras",
+              "Polvo dos Espelhos de Maré"
+            ],
+            "a": 0,
+            "why": "Descrição candidata do ciclo 136.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Forra ninhos com fibras flutuantes; pesca e aproveita restos de alimento. Segue embarcações por oportunidade alimentar, não para guiá-las. Aves podem abandonar ninhos perturbados; fibras em ninhos indicam resíduos, não rotas seguras.",
+            "opts": [
+              "Caranguejo dos Degraus Salgados",
+              "Albatroz da Vela Rasgada",
+              "Manta das Costuras Rubras",
+              "Polvo dos Espelhos de Maré"
+            ],
+            "a": 1,
+            "why": "Descrição candidata do ciclo 136.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Filtra partículas orgânicas e captura presas oportunistas. Suporta água turva e parte da contaminação local, mas não remove automaticamente a corrupção mágica nem torna água potável. Pode deslocar equipamentos quando cercada.",
+            "opts": [
+              "Caranguejo dos Degraus Salgados",
+              "Albatroz da Vela Rasgada",
+              "Manta das Costuras Rubras",
+              "Polvo dos Espelhos de Maré"
+            ],
+            "a": 2,
+            "why": "Descrição candidata do ciclo 136.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Aguarda marés favoráveis e embosca pequenos crustáceos. Uma ilusão simples esconde o contorno do corpo em água rasa; não cria passagens reais ou imita pessoas. Fica em cavidades úmidas na vazante.",
+            "opts": [
+              "Caranguejo dos Degraus Salgados",
+              "Albatroz da Vela Rasgada",
+              "Manta das Costuras Rubras",
+              "Polvo dos Espelhos de Maré"
+            ],
+            "a": 3,
+            "why": "Descrição candidata do ciclo 136.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Caça peixes e animais que cruzam plataformas rochosas. Sobe por fendas firmes e transporta alimento para cavernas expostas à maré. Esta linhagem candidata é sensível a perturbação abissal, mas não é por natureza um servo de Daegon.",
+            "opts": [
+              "Mordente das Falésias",
+              "Caranguejo dos Degraus Salgados",
+              "Albatroz da Vela Rasgada",
+              "Manta das Costuras Rubras"
+            ],
+            "a": 0,
+            "why": "Descrição candidata do ciclo 136.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Hipótese de elemental local alterado por corrupção abissal, com impulso de reunir água e sedimentos em seu corpo e avançar por caminhos costeiros. Não é demônio, avatar de Daegon, causa do Mar de Sangue ou criatura confirmada em Portomonte. A alteração fantástica do terreno permanece localizada; não cria marés regionais.",
+            "opts": [
+              "Caranguejo dos Degraus Salgados",
+              "Coroa da Rebentação Morta",
+              "Albatroz da Vela Rasgada",
+              "Manta das Costuras Rubras"
+            ],
+            "a": 1,
+            "why": "Descrição candidata do ciclo 136.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "O albatroz segue uma embarcação. Qual interpretação é sustentada?",
+            "opts": [
+              "Conhece uma rota segura",
+              "É enviado por Daegon",
+              "Procura oportunidade alimentar, não garante orientação",
+              "Prevê toda maré"
+            ],
+            "a": 2,
+            "why": "A ecologia distingue seguir por alimento de guiar.",
+            "difficulty": "analise"
+          },
+          {
+            "q": "Uma manta filtra matéria orgânica. O que isso não demonstra?",
+            "opts": [
+              "Alimentação por filtragem",
+              "Adaptação à água turva",
+              "Possibilidade de deslocar equipamento",
+              "Purificação automática da corrupção mágica"
+            ],
+            "a": 3,
+            "why": "CXXXVI não confirma purificação.",
+            "difficulty": "analise"
+          },
+          {
+            "q": "Uma Coroa da Rebentação Morta é derrotada. Qual resultado NÃO é garantido?",
+            "opts": [
+              "Purificação do Mar de Sangue",
+              "Encerramento da confrontação com aquela criatura",
+              "Possibilidade de afastar pessoas",
+              "Necessidade de avaliar a alteração local"
+            ],
+            "a": 0,
+            "why": "A criatura é candidata local, não causa do mar.",
+            "difficulty": "analise"
+          }
+        ],
+        "exercise": "Compare dois perfis e prepare um encontro aberto com sinais, três alternativas e uma lacuna.",
+        "related": [
+          "economia/eco-costa",
+          "geografia/cartografia-critica"
+        ]
+      },
+      {
+        "id": "ecologia-cxxxvii",
+        "title": "Águas azuis: recifes, associações e correntes",
+        "body": [
+          "Seis perfis candidatos, não ocorrências confirmadas. Compare alimentação, substrato e sinais. A convivência e o recuo são alternativas ao combate.",
+          "Rêmora de Nácar — fauna fantástica; região candidata: Águas azuis. Peixe do comprimento de um antebraço, com disco dorsal em lamelas peroladas. Vários indivíduos aderidos parecem bordados iridescentes sobre o hospedeiro.",
+          "Alimenta-se de pequenos parasitas externos e restos orgânicos de grandes animais. O mutualismo desta espécie fictícia é hipótese, não garantia para todos os hospedeiros. Não cura ferimentos, doenças ou corrupção. Sinais: Pontos iridescentes acompanhando a silhueta de um animal maior. Convivência: Preservar associações naturais, observar a alimentação e evitar capturas indiscriminadas.. DW sem estatísticas de combate.",
+          "Coral das Marés Lentas — animal colonial fantástico; região candidata: Águas azuis. Ramos azulados, brancos e dourados cobertos de pólipos minúsculos que acendem em ondas lentas; pequenos organismos abrigam-se entre eles.",
+          "Colônia filtradora de crescimento lento, cuja estrutura abriga outras formas de vida. Brilho variável não prevê marés. Retirada de colônias para obras destrói habitat; não há regeneração instantânea. Sinais: Ondas de brilho, pequenos peixes abrigados e superfícies frágeis com pólipos. Convivência: Evitar ancorar sobre a colônia, preservar matrizes e limitar retirada de material vivo.. DW sem estatísticas de combate.",
+          "Lagartixa da Vela Verde — fauna fantástica; região candidata: Ilhas da Costa Sul. Lagartixa do tamanho de um gato, com dedos largos e membranas verdes entre os flancos e a cauda. Ao saltar, abre a pele como uma vela; manchas salinas desenham círculos em seu dorso.",
+          "Caça pequenos invertebrados e protege os ovos. A membrana permite planar em descidas, não voar. A distribuição insular é hipótese, sem ilha determinada ou exclusividade comprovada. Sinais: Peles presas a ramos, rastros de dedos largos e silhuetas planando de rocha em rocha. Convivência: Preservar ninhos, não capturar ovos e deixar uma rota de fuga.. DW candidato: 6 PV, armadura 1, dano d8.",
+          "Serra de Recife — monstruosidade pisciforme; região candidata: Águas azuis e entorno insular. Peixe achatado, cabeça em cunha e bordas ósseas serrilhadas. O dorso imita coral morto; barbilhões sob a mandíbula vibram ao detectar presas.",
+          "Embosca peixes e crustáceos em passagens estreitas. A camuflagem é corporal; não consome coral vivo como alimento principal. Abandona perseguições longe da cobertura. Sinais: Riscos paralelos em conchas vazias, peixes fugindo de uma fenda e barbilhões oscilando sem corrente aparente. Convivência: Nadar em áreas abertas, não encurralar o animal e evitar persegui-lo no recife.. DW candidato: 16 PV, armadura 2, dano d10+3.",
+          "Espírito do Nó Desatado — espírito elemental sapiente; região candidata: Águas azuis e passagens entre ilhas. Silhueta de água translúcida, sem pernas, com dedos que se desfazem em filamentos. Círculos de espuma flutuam dentro do peito como nós que se desatam. Sua voz soa como corda esticada ao vento.",
+          "Entidade que busca a continuidade de um fluxo local. Negocia passagem com navegantes, mas não conhece todas as rotas nem representa religião alguma. Aquan é opção mecânica provisória, não tradição insular homologada. Sinais: Espuma em direções opostas, nós que se afrouxam e uma voz audível junto à água. Convivência: Negociar um fluxo alternativo ou tempo para retirar uma obstrução sem presumir que toda intervenção costeira seja ilícita.. DW candidato: 16 PV, armadura 4, dano d8.",
+          "Arquitetor das Correntes Errantes — monstruosidade oceânica sobrenatural; região candidata: Águas azuis e entorno oceânico insular. Colosso serpentiforme com três pares de nadadeiras em forma de velas, placas azul-escuras e crista luminosa. Anéis de água giram entre as nadadeiras como aros de astrolábio. Seus olhos observam o movimento, não o horizonte.",
+          "Predador que concentra magicamente correntes próximas para favorecer sua caça ou deslocamento. O poder limita-se à cena: não cria clima, marés continentais ou portais. Pode ignorar embarcações que não bloqueiem sua trajetória; não serve a culto por natureza. Sinais: Anéis de espuma, cardumes desviando juntos e linhas luminosas convergindo antes de mudar de direção. Convivência: Não interceptar a trajetória; proteger pessoas, deixar espaço e usar intervalos do fluxo para sair da área.. DW candidato: 20 PV, armadura 2, dano d10+5.",
+          "Uma associação entre animais não garante benefício universal. A escala do Arquitetor limita-se à cena; não invente mapas de correntes ou clima continental.",
+          "Exercício de mesa: descreva sinais ambíguos e ofereça três escolhas — investigar, contornar ou negociar quando houver agente sapiente. A presença e o resultado continuam por decidir."
+        ],
+        "src": [
+          "data/propostas/bestiario-arquipelago-correntes-errantes-ciclo137.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual perfil apresenta esta ecologia? Alimenta-se de pequenos parasitas externos e restos orgânicos de grandes animais. O mutualismo desta espécie fictícia é hipótese, não garantia para todos os hospedeiros. Não cura ferimentos, doenças ou corrupção.",
+            "opts": [
+              "Coral das Marés Lentas",
+              "Rêmora de Nácar",
+              "Lagartixa da Vela Verde",
+              "Serra de Recife"
+            ],
+            "a": 1,
+            "why": "Descrição candidata do ciclo 137.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Colônia filtradora de crescimento lento, cuja estrutura abriga outras formas de vida. Brilho variável não prevê marés. Retirada de colônias para obras destrói habitat; não há regeneração instantânea.",
+            "opts": [
+              "Rêmora de Nácar",
+              "Lagartixa da Vela Verde",
+              "Coral das Marés Lentas",
+              "Serra de Recife"
+            ],
+            "a": 2,
+            "why": "Descrição candidata do ciclo 137.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Caça pequenos invertebrados e protege os ovos. A membrana permite planar em descidas, não voar. A distribuição insular é hipótese, sem ilha determinada ou exclusividade comprovada.",
+            "opts": [
+              "Rêmora de Nácar",
+              "Coral das Marés Lentas",
+              "Serra de Recife",
+              "Lagartixa da Vela Verde"
+            ],
+            "a": 3,
+            "why": "Descrição candidata do ciclo 137.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Embosca peixes e crustáceos em passagens estreitas. A camuflagem é corporal; não consome coral vivo como alimento principal. Abandona perseguições longe da cobertura.",
+            "opts": [
+              "Serra de Recife",
+              "Rêmora de Nácar",
+              "Coral das Marés Lentas",
+              "Lagartixa da Vela Verde"
+            ],
+            "a": 0,
+            "why": "Descrição candidata do ciclo 137.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Entidade que busca a continuidade de um fluxo local. Negocia passagem com navegantes, mas não conhece todas as rotas nem representa religião alguma. Aquan é opção mecânica provisória, não tradição insular homologada.",
+            "opts": [
+              "Rêmora de Nácar",
+              "Espírito do Nó Desatado",
+              "Coral das Marés Lentas",
+              "Lagartixa da Vela Verde"
+            ],
+            "a": 1,
+            "why": "Descrição candidata do ciclo 137.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Predador que concentra magicamente correntes próximas para favorecer sua caça ou deslocamento. O poder limita-se à cena: não cria clima, marés continentais ou portais. Pode ignorar embarcações que não bloqueiem sua trajetória; não serve a culto por natureza.",
+            "opts": [
+              "Rêmora de Nácar",
+              "Coral das Marés Lentas",
+              "Arquitetor das Correntes Errantes",
+              "Lagartixa da Vela Verde"
+            ],
+            "a": 2,
+            "why": "Descrição candidata do ciclo 137.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Rêmora acompanha um animal maior. Qual conclusão é adequada?",
+            "opts": [
+              "Cura qualquer doença",
+              "Remove corrupção",
+              "Comprova mutualismo universal",
+              "Possível associação alimentar, não cura garantida"
+            ],
+            "a": 3,
+            "why": "A associação permanece hipótese.",
+            "difficulty": "analise"
+          },
+          {
+            "q": "Coral brilha antes de uma viagem. O que não se pode concluir?",
+            "opts": [
+              "Que o brilho prevê marés",
+              "Que é colônia filtradora",
+              "Que seu substrato abriga vida",
+              "Que retirada pode destruir habitat"
+            ],
+            "a": 0,
+            "why": "O brilho não é previsão.",
+            "difficulty": "analise"
+          },
+          {
+            "q": "Um espírito negocia passagem. Qual limite deve ser mantido?",
+            "opts": [
+              "É guia infalível",
+              "Não conhece todas as rotas nem representa necessariamente culto",
+              "Define religião insular",
+              "Garante caminho até o Abismo"
+            ],
+            "a": 1,
+            "why": "O CXXXVII não homologa rotas ou religião.",
+            "difficulty": "analise"
+          }
+        ],
+        "exercise": "Compare dois perfis e prepare um encontro aberto com sinais, três alternativas e uma lacuna.",
+        "related": [
+          "economia/eco-costa",
+          "geografia/cartografia-critica"
+        ]
       }
     ]
   },
