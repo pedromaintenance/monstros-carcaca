@@ -160,6 +160,65 @@ export const courses = [
           }
         ],
         "exercise": "Escolha um verbete e escreva três frases: fato sustentado, proposta e lacuna. Confira cada uma na fonte."
+      },
+      {
+        "id": "caso-evidencia",
+        "title": "Seminário: do indício à decisão autoral",
+        "body": [
+          "Situação hipotética: um mestre encontra uma cadeira falante num conto, uma criatura num bestiário candidato e um lugar no atlas. Antes de reuni-los numa aventura, deve identificar a função documental de cada registro.",
+          "A Cadeira Agradecida pertence à ficção intradiegética. Um conto pode revelar valores e temores de narradores sem provar existência de entidade. A ficha candidata oferece uma possibilidade de encontro. O atlas organiza referências geográficas sem confirmar tudo que se conta a respeito delas.",
+          "Construa três colunas: evidência, interpretação e decisão de mesa. Na primeira, cite o que a fonte sustenta; na segunda, registre uma hipótese e uma alternativa; na terceira, descreva o uso escolhido para uma sessão. A última não altera automaticamente o acervo.",
+          "Se dois textos divergem, preserve a origem e o estatuto de ambos. Um texto posterior pode ampliar uma hipótese sem homologá-la. Procure uma decisão autoral explícita em vez de fundir registros pela semelhança dos nomes.",
+          "Resposta-modelo: conto, ficha e atlas são três camadas diferentes. Nenhuma isoladamente comprova encontro passado."
+        ],
+        "src": [
+          "data/atlas/atlas-base-superficie-v0.1.json",
+          "data/propostas/as-vozes-da-carcaca-ciclo130.json",
+          "data/propostas/bestiario-predadores-e-assombros-ciclo131.json"
+        ],
+        "questions": [
+          {
+            "q": "Uma criatura aparece num conto. O que isso comprova?",
+            "opts": [
+              "Sua presença no repertório literário",
+              "Uma espécie homologada",
+              "Um encontro passado",
+              "Uma divindade"
+            ],
+            "a": 0,
+            "why": "Ficção não prova ocorrência.",
+            "difficulty": "analise"
+          },
+          {
+            "q": "Uma ficha candidata é usada numa sessão. O que registrar?",
+            "opts": [
+              "Aprovação automática de todo dossiê",
+              "Escolha e acontecimentos separados da aprovação autoral",
+              "Nova regra universal",
+              "Exclusão do original"
+            ],
+            "a": 1,
+            "why": "Uso local não homologa o cenário.",
+            "difficulty": "aplicacao"
+          },
+          {
+            "q": "Dois documentos parecem contraditórios. Qual procedimento preserva evidências?",
+            "opts": [
+              "Escolher o mais novo sem ler",
+              "Fundir nomes",
+              "Registrar versões e procurar decisão autoral",
+              "Apagar o primeiro"
+            ],
+            "a": 2,
+            "why": "Preserve origem e estatuto.",
+            "difficulty": "analise"
+          }
+        ],
+        "exercise": "Faça uma ficha de três colunas para um conto, uma criatura e um lugar.",
+        "related": [
+          "literatura/antologia-vozes",
+          "bestiario/ecologia-1"
+        ]
       }
     ]
   },
@@ -470,6 +529,66 @@ export const courses = [
           }
         ],
         "exercise": "Desenhe uma bússola qualitativa e explique quais informações não pode extrair dela."
+      },
+      {
+        "id": "caso-mapa",
+        "title": "Seminário: cartografia de uma viagem desconhecida",
+        "body": [
+          "Situação hipotética: um viajante deseja partir de Ironwood para a Boca do Abismo. Conhece as relações qualitativas do atlas, mas não dispõe de itinerário. O problema é saber o que pode desenhar sem inventar cartografia.",
+          "Thargrid e Ironwood têm relação norte–sul; o Rio Ancestral desemboca no Abismo. A Carta XXXVIII não fornece projeção, distâncias nem conexões locais entre esses pontos. São relações em escalas diferentes.",
+          "O índice XXXIII registra redes de resistência e refúgio; XLI registra contato clandestino e acolhimento. Uma linha de relação social não é uma estrada. A topografia de Shadar e Gualápolis também permanece aberta.",
+          "Planejar uma viagem exigiria partida, destino, obstáculos, meios de deslocamento, condições do terreno e alternativas. Caso um mestre precise criar uma passagem, poderá fazê-lo para a sessão, separando essa decisão da cartografia autoral.",
+          "Resposta-modelo: use bússola qualitativa, setores e lista de lacunas; deixe o percurso em aberto."
+        ],
+        "src": [
+          "data/atlas/atlas-base-superficie-v0.1.json",
+          "data/atlas/redes-historicas-ciclo33.json",
+          "data/atlas/carta-cartografica-ciclo38.json",
+          "data/atlas/circulacao-material-ciclo41.json"
+        ],
+        "questions": [
+          {
+            "q": "Contato clandestino entre rangers e druidas permite desenhar…",
+            "opts": [
+              "Estrada segura",
+              "Distância em quilômetros",
+              "Fronteira estatal",
+              "Relação social sem estrada determinada"
+            ],
+            "a": 3,
+            "why": "Contato não determina geometria.",
+            "difficulty": "aplicacao"
+          },
+          {
+            "q": "Para calcular duração da viagem, o que falta?",
+            "opts": [
+              "Trajeto e condições de deslocamento",
+              "Ano EC",
+              "Nome de um povo",
+              "Existência de facção"
+            ],
+            "a": 0,
+            "why": "Orientação não fornece distância ou velocidade.",
+            "difficulty": "aplicacao"
+          },
+          {
+            "q": "Uma passagem inventada para a sessão é…",
+            "opts": [
+              "Fato anterior",
+              "Decisão de mesa, não rota homologada",
+              "Mapa universal",
+              "Fronteira política"
+            ],
+            "a": 1,
+            "why": "A hipótese pode ser usada sem alterar atlas.",
+            "difficulty": "analise"
+          }
+        ],
+        "exercise": "Desenhe setores e uma lista de dados ausentes, sem rota confirmada.",
+        "related": [
+          "politica/redes-poder",
+          "economia/eco-costa"
+        ]
       }
     ]
   },
@@ -1134,6 +1253,64 @@ export const courses = [
           }
         ],
         "exercise": "Escreva a biografia de um objeto cotidiano indicando quem trabalha em cada etapa."
+      },
+      {
+        "id": "caso-oficina",
+        "title": "Seminário: trabalho por trás de um objeto",
+        "body": [
+          "O Pouso da Panela Retornada e a Casa dos Dois Sobrenomes são propostas retomadas em CXXII; Vila da Pedra que Respira e Conclave das Letras Rasuradas, em CXXIII. Compare práticas sem presumir contato.",
+          "Uma colher que transmite gestos não cria comida. Seu uso depende de material, fabricação, água, combustível, preparo, limpeza e reparo. A biografia social do objeto revela trabalho antes e depois do uso visível.",
+          "Na oficina candidata, experiência técnica pode orientar práticas enquanto participantes discutem acesso a ferramentas e tempo para experimentar. Aprendizagem não implica necessariamente comando político, nem toda instrução é coerção.",
+          "Compare valor de uso e memória. Um objeto pode ser conservado pela função ou por lembrar alguém. Não atribua preço, genealogia ou transferência histórica não documentada.",
+          "Resposta-modelo: identifique quem trabalha em cada etapa, quais recursos são necessários e o que é hipótese de mesa."
+        ],
+        "src": [
+          "data/propostas/o-que-o-povo-leva-consigo-ciclo122.json",
+          "data/propostas/o-que-se-aprende-quando-ninguem-manda-ciclo123.json"
+        ],
+        "questions": [
+          {
+            "q": "Colher transmite gestos. Que trabalho ainda é necessário?",
+            "opts": [
+              "Nenhum, produz comida",
+              "Só narrar lenda",
+              "Só pagar tributo",
+              "Preparar, limpar e reparar"
+            ],
+            "a": 3,
+            "why": "Cultura material depende de trabalho.",
+            "difficulty": "aplicacao"
+          },
+          {
+            "q": "Saber técnico equivale a autoridade política?",
+            "opts": [
+              "Não; relações distintas",
+              "Sim, sempre",
+              "Sim, em oficina",
+              "Sim, com aprendiz"
+            ],
+            "a": 0,
+            "why": "Distinguir saber e poder.",
+            "difficulty": "analise"
+          },
+          {
+            "q": "Práticas parecidas em dossiês diferentes demonstram…",
+            "opts": [
+              "Rota comum",
+              "Possibilidade de comparação, não contato",
+              "Origem única",
+              "Comércio comprovado"
+            ],
+            "a": 1,
+            "why": "Semelhança não prova contato.",
+            "difficulty": "analise"
+          }
+        ],
+        "exercise": "Escreva uma biografia social de objeto, com produção, uso, reparo, circulação e memória.",
+        "related": [
+          "economia/caso-agua",
+          "fundamentos/caso-evidencia"
+        ]
       }
     ]
   },
@@ -1782,6 +1959,240 @@ export const courses = [
           }
         ],
         "exercise": "Compare sinais demoníacos e marinhos sem confirmar presença."
+      },
+      {
+        "id": "ecologia-cxxxiii",
+        "title": "Eldroth e Ironwood: simbioses e decomposição",
+        "body": [
+          "Seis perfis candidatos; não são espécies homologadas, ocorrências ou cadeia alimentar universal. Compare recursos, sinais e convivência.",
+          "Lagarta do Verniz Vivo — fauna; região candidata: Ironwood. Lagarta cor de cobre velho, coberta de cerdas translúcidas e gotas opalescentes. O casulo parece uma gota de resina fosca pendurada na casca.",
+          "Herbívora. A película deixada depois da saída do adulto pode proteger superfícies vegetais; a extensão desse benefício é hipótese. Seu consumo de folhas e a disponibilidade de hospedeiras limitam o tamanho das colônias. Sinais: Galhos de brilho fosco e casulos opalescentes; remover a película antes da saída pode matar a cria. Convivência: Recolher somente película abandonada, se houver; preservar hospedeiras. A lagarta não procura conflito.. DW: 3 PV, armadura 0, dano d4-2.",
+          "Furão das Folhas Ocas — fauna; região candidata: Ironwood. Mustelídeo esguio, com pelos achatados que lembram folhas secas e uma cauda cuja ponta parece oco de galho. Quando corre, seu dorso muda de tom com o substrato.",
+          "Predador de pequenos roedores. Troncos caídos podem abrigar crias; procura alimento em depósitos desprotegidos quando a caça escasseia. O furão não é sentinela treinada de Ironwood. Sinais: Estalos sob folhas, pegadas junto a troncos e vestígios de alimento removido. Convivência: Guardar alimento, permitir fuga e conservar abrigos desocupados de interesse humano; não confundir visita à despensa com agressão deliberada.. DW: 6 PV, armadura 1, dano d6.",
+          "Caramujo da Chuva Tardia — fauna; região candidata: Eldroth. Caramujo de concha espiral translúcida, com manchas verdes e cinzentas. Seu rastro refrata luz em pequenos arcos que parecem caracteres quando vistos de longe.",
+          "Consome líquens e folhas em decomposição em áreas úmidas. A fragmentação da matéria pode favorecer outros decompositores; não se presume efeito sobre toda a floresta. Sinais: Trilhas refrativas que lembram inscrições e madeira úmida ou fragilizada. Convivência: Observar marcas naturais, evitar pisoteio e não confundi-las com escrita Yokai ou espionagem.. DW: 6 PV, armadura 2, dano d6.",
+          "Fungo do Segundo Fôlego — fungo parasita sobrenatural; região candidata: Eldroth. Colônia de filamentos cor de marfim que reveste um animal já morto, sustentando-o por feixes externos de hifas. Os frutos do fungo parecem pequenos pulmões que se expandem e se fecham.",
+          "Decompositor de cadáveres, com fase parasitária candidata em pequenos animais vivos. A ficha descreve um corpo colonial sustentado por substrato morto, não uma vítima viva nem um miconídeo. Quando os recursos diminuem, a colônia abandona a mobilidade e frutifica. Sinais: Movimentos sem respiração do hospedeiro morto, tufos de frutos pálidos e odor de madeira úmida. Convivência: Evitar a zona colonizada, distinguir a colônia de seres sapientes e recuar quando os frutos começam a contrair-se. Destruir um exemplar não elimina toda a população.. DW: 12 PV, armadura 1, dano d10.",
+          "Onça do Musgo de Sombra — predador simbiótico sobrenatural; região candidata: Ironwood. Felino grande de pelagem escura, com placas de musgo violeta na nuca e nos flancos. Quando repousa, o musgo ondula como pequenas folhas sob água; o animal parece parte de um tronco caído.",
+          "Hipótese de simbiose: o felino transporta fragmentos do musgo e fornece matéria orgânica residual, enquanto o musgo melhora sua camuflagem em substratos compatíveis. A onça caça animais de médio porte e evita ferimentos desnecessários. Sinais: Pegadas felinas com pequenos fragmentos vegetais, manchas de musgo em superfícies de descanso e silêncio repentino de pequenas presas. Convivência: Oferecer espaço de retirada, manter distância de presas abatidas e não perseguir a onça até seu abrigo. Não presumir que fragmentos de musgo funcionem fora do hospedeiro.. DW: 16 PV, armadura 1, dano d10+3.",
+          "Catedral de Raízes Andantes — organismo vegetal colossal; região candidata: Eldroth. Um emaranhado de árvores aparentemente unidas por raízes em arcos de catedral. Entre os troncos, flores pálidas se abrem quando a massa se move. Galhos mortos caem de sua copa durante o deslocamento.",
+          "Organismo vegetal móvel candidato que busca umidade e matéria em decomposição. Seu movimento desloca substratos e pode abrir clareiras ou destruir abrigos; não precisa ser maligno ou sapiente. A escala, periodicidade e distribuição permanecem indefinidas. Sinais: Raízes erguidas como arcos, estalos espaçados, pequenas criaturas deixando o chão e alteração gradual da inclinação dos troncos. Convivência: Dar passagem, retirar pessoas e objetos essenciais se possível e observar onde a massa se dirige. Não pressupor que seja necessário abatê-la; não há rota mapeada ou controle pela Corte.. DW: 20 PV, armadura 3, dano d10+5.",
+          "DW e D&D 5e são sistemas distintos. Consulte a fonte para fichas completas. Um organismo não hostil pode constituir cena sem combate."
+        ],
+        "src": [
+          "data/propostas/bestiario-fauna-impossivel-ciclo133.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual perfil apresenta esta ecologia? Herbívora. A película deixada depois da saída do adulto pode proteger superfícies vegetais; a extensão desse benefício é hipótese. Seu consumo de folhas e a disponibilidade de hospedeiras limitam o tamanho das colônias.",
+            "opts": [
+              "Furão das Folhas Ocas",
+              "Caramujo da Chuva Tardia",
+              "Lagarta do Verniz Vivo",
+              "Fungo do Segundo Fôlego"
+            ],
+            "a": 2,
+            "why": "Descrição candidata do ciclo 133.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Predador de pequenos roedores. Troncos caídos podem abrigar crias; procura alimento em depósitos desprotegidos quando a caça escasseia. O furão não é sentinela treinada de Ironwood.",
+            "opts": [
+              "Lagarta do Verniz Vivo",
+              "Caramujo da Chuva Tardia",
+              "Fungo do Segundo Fôlego",
+              "Furão das Folhas Ocas"
+            ],
+            "a": 3,
+            "why": "Descrição candidata do ciclo 133.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Consome líquens e folhas em decomposição em áreas úmidas. A fragmentação da matéria pode favorecer outros decompositores; não se presume efeito sobre toda a floresta.",
+            "opts": [
+              "Caramujo da Chuva Tardia",
+              "Lagarta do Verniz Vivo",
+              "Furão das Folhas Ocas",
+              "Fungo do Segundo Fôlego"
+            ],
+            "a": 0,
+            "why": "Descrição candidata do ciclo 133.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Um rastro refrativo parece escrita. Qual interpretação é adequada?",
+            "opts": [
+              "Confirmar inscrição Yokai",
+              "Considerar Caramujo da Chuva Tardia como hipótese e investigar",
+              "Confirmar elemental",
+              "Confirmar alteração de toda floresta"
+            ],
+            "a": 1,
+            "why": "Rastro semelhante não comprova origem.",
+            "difficulty": "analise"
+          }
+        ],
+        "exercise": "Compare dois organismos e prepare um encontro não violento, identificando lacunas.",
+        "related": [
+          "geografia/setores-onze",
+          "fundamentos/caso-evidencia"
+        ]
+      },
+      {
+        "id": "ecologia-cxxxiv",
+        "title": "Thargrid: vida entre minerais",
+        "body": [
+          "Seis perfis candidatos; não são espécies homologadas, ocorrências ou cadeia alimentar universal. Compare recursos, sinais e convivência.",
+          "Tatu-de-Escória — fauna mineralizada; região candidata: Thargrid. Carapaça de placas cinza-azuladas que incorporam grãos de escória fria; focinho curto e garras largas, com ventre macio cor de cobre.",
+          "Escava refugo já frio em busca de larvas. As placas mineralizadas protegem contra atrito; não se alimenta de metal fundido nem trabalha para as forjas. Sua escavação revolve o substrato e pode desestabilizar pilhas. Sinais: Sulcos em cascalho, pequenas cavidades e marcas de garras; montes instáveis se desfazem quando o animal foge. Convivência: Separar descarte de áreas de abrigo, não perseguir um animal acuado e deixar uma saída livre.. DW: 6 PV, armadura 2, dano d8.",
+          "Musgo do Fôlego Mineral — colônia vegetal sobrenatural; região candidata: Thargrid. Película verde-petróleo com bolhas diminutas que parecem respirar através da pedra. Ao secar, contrai-se em um tecido fosco aderido às fissuras.",
+          "Colônia dependente de umidade, recolhe-se em condições secas. A retenção superficial de água pode mascarar infiltrações; não gera oxigênio suficiente para sustentar aventureiros nem indica presença de um elemental. Sinais: Brilho úmido, superfície lisa e uma película que se contrai quando perde água. Convivência: Examinar a rocha sem arrancar a colônia; contornar a superfície ou atravessar devagar quando houver apoio firme.. DW sem estatísticas de combate; ausência não é zero.",
+          "Mariposa do Degelo Cego — fauna polinizadora; região candidata: Thargrid. Asas translúcidas de nervuras brancas e abdômen coberto por penugem azulada. Voa em ondas que refletem a luz, como pequenos fragmentos de gelo suspenso.",
+          "Polinizadora sazonal candidata de flores de altitude. Abriga-se junto a pedras aquecidas; concentrações de indivíduos podem atrapalhar a visão, sem que cada mariposa seja um predador. A época exata de reprodução permanece aberta. Sinais: Asas brilhantes próximas de pedras e concentração de pequenos indivíduos ao redor de luz. Convivência: Reduzir luz artificial, evitar capturas em massa e aguardar dispersão quando a visibilidade estiver comprometida.. DW sem estatísticas de combate; ausência não é zero.",
+          "Centopeia de Quartzo Serrado — predador litófago parcial; região candidata: Thargrid. Artrópode comprido com vinte pares de pernas escuras; suas placas dorsais têm cristas de quartzo leitoso que se entrechocam quando rasteja. Mandíbulas em forma de pinças carregam lascas minerais.",
+          "Caça pequenos animais de cavernas e raspa minerais para renovar a carapaça. A litofagia candidata é suplementar, não uma fonte comprovada de energia. Pode ocupar cavidades vazias, mas não abre túneis em qualquer rocha. Sinais: Ranhuras paralelas, fragmentos de quartzo sem padrão de ferramenta e ruído de cristais antes de uma investida. Convivência: Não bloquear sua fuga; evitar tocar em fissuras ocupadas e afastar-se de restos de presas. Não é instrumento de mineração.. DW: 16 PV, armadura 2, dano d10+1.",
+          "Fungo Carrapato-de-Veio — fungo sobrenatural parasitário; região candidata: Thargrid. Colônia móvel parecida com um carrapato de porcelana, formada por tufos cinzentos sobre um nódulo mineral. Filamentos cor de ferrugem saem de seu ventre e procuram pequenas irregularidades.",
+          "Candidato a organismo fúngico que se alimenta de depósitos minerais associados a resíduos de energia elemental. Pode parasitar o exterior de seres minerais vivos, sem assumir que todos os elementais tenham a mesma fisiologia. Também coloniza fragmentos desprendidos. A ficha representa uma colônia móvel individual, não o hospedeiro. Sinais: Pontos de ferrugem em superfícies, nódulos que mudam de posição e filamentos vibrando perto de matéria mineral. Convivência: Examinar o hospedeiro com sua autorização quando sapiente; oferecer retirada da colônia ou substrato alternativo se a ficção permitir. Não confundir fungos comuns ou seres sapientes com parasitas.. DW: 6 PV, armadura 1, dano d6.",
+          "Maciço das Sete Bocas — organismo elemental mineral colossal; região candidata: Thargrid. Uma massa de rocha segmentada, sustentada por quatro pilares articulados. Sete fendas semelhantes a bocas se abrem ao redor do corpo, por onde a criatura tritura fragmentos minerais; veios dourados pulsam antes de cada movimento.",
+          "Hipótese de elemental não sapiente que incorpora matéria mineral solta e se desloca quando o substrato se torna inadequado. Seu movimento altera a circulação, sem pressupor que toda montanha seja viva ou que as sociedades de elementais sejam recursos exploráveis. Não é um habitante confirmado de qualquer mina. Sinais: Poeira saindo de fissuras, veios que oscilam em brilho, vibrações espaçadas e pequenos animais deixando a cavidade. Convivência: Manter distância, dar passagem e priorizar evacuação em vez de destruir a criatura. A anatomia mineral não indica valor de extração nem justifica escavar seus parentes sapientes.. DW: 24 PV, armadura 3, dano d10+5.",
+          "DW e D&D 5e são sistemas distintos. Consulte a fonte para fichas completas. Um organismo não hostil pode constituir cena sem combate."
+        ],
+        "src": [
+          "data/propostas/bestiario-monstros-sob-thargrid-ciclo134.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual perfil apresenta esta ecologia? Escava refugo já frio em busca de larvas. As placas mineralizadas protegem contra atrito; não se alimenta de metal fundido nem trabalha para as forjas. Sua escavação revolve o substrato e pode desestabilizar pilhas.",
+            "opts": [
+              "Musgo do Fôlego Mineral",
+              "Mariposa do Degelo Cego",
+              "Tatu-de-Escória",
+              "Centopeia de Quartzo Serrado"
+            ],
+            "a": 2,
+            "why": "Descrição candidata do ciclo 134.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Colônia dependente de umidade, recolhe-se em condições secas. A retenção superficial de água pode mascarar infiltrações; não gera oxigênio suficiente para sustentar aventureiros nem indica presença de um elemental.",
+            "opts": [
+              "Tatu-de-Escória",
+              "Mariposa do Degelo Cego",
+              "Centopeia de Quartzo Serrado",
+              "Musgo do Fôlego Mineral"
+            ],
+            "a": 3,
+            "why": "Descrição candidata do ciclo 134.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Polinizadora sazonal candidata de flores de altitude. Abriga-se junto a pedras aquecidas; concentrações de indivíduos podem atrapalhar a visão, sem que cada mariposa seja um predador. A época exata de reprodução permanece aberta.",
+            "opts": [
+              "Mariposa do Degelo Cego",
+              "Tatu-de-Escória",
+              "Musgo do Fôlego Mineral",
+              "Centopeia de Quartzo Serrado"
+            ],
+            "a": 0,
+            "why": "Descrição candidata do ciclo 134.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Uma colônia úmida aparece numa passagem. O que não se deve presumir?",
+            "opts": [
+              "Pode reter água superficial",
+              "Musgo do Fôlego Mineral fornece oxigênio suficiente aos aventureiros",
+              "Pode recolher-se em condição seca",
+              "Pode ser resolvido sem combate"
+            ],
+            "a": 1,
+            "why": "O dossiê rejeita garantia de oxigênio.",
+            "difficulty": "analise"
+          }
+        ],
+        "exercise": "Compare dois organismos e prepare um encontro não violento, identificando lacunas.",
+        "related": [
+          "geografia/setores-onze",
+          "fundamentos/caso-evidencia"
+        ]
+      },
+      {
+        "id": "ecologia-cxxxv",
+        "title": "Caatinga: água, calor e sobrevivência",
+        "body": [
+          "Seis perfis candidatos; não são espécies homologadas, ocorrências ou cadeia alimentar universal. Compare recursos, sinais e convivência.",
+          "Aranha do Orvalho Roubado — fauna fantástica; região candidata: Caatinga (Além Sul). Aranha do tamanho de uma mão, pernas cor de casca e abdômen de vidro fosco. De madrugada, a teia parece um rosário de gotas.",
+          "Embosca insetos pequenos e concentra orvalho em fios que conduzem gotas a refúgios; não cria água nem garante potabilidade. Na estiagem extrema reduz a atividade. Outros animais aproveitam gotas residuais. Sinais: Teias úmidas em abrigos, restos de insetos; não comprovam nascente. Convivência: Contornar as teias e buscar água por outros meios; não coletar aranhas em massa.. DW sem estatísticas de combate; ausência não é zero.",
+          "Besouro da Argila Oca — fauna fantástica; região candidata: Caatinga (Além Sul). Besouro arredondado com élitros da cor da terracota. Suas pernas traseiras moldam bolas de barro com câmaras internas.",
+          "Reaproveita barro e matéria orgânica na construção de tocas, reduzindo a exposição ao calor; pode fragilizar depósitos abandonados. Não pertence por inferência a povos insetoides sapientes. Sinais: Esferas ocas, rastros baixos e grãos de argila nas bordas. Convivência: Mover materiais e reforçar recipientes sem destruir a colônia; deixar espaço de fuga.. DW sem estatísticas de combate; ausência não é zero.",
+          "Mocó-Cantil — fauna fantástica; região candidata: Caatinga (Além Sul). Roedor robusto, orelhas curtas, duas bolsas translúcidas ao lado do pescoço e patas aderentes. Quando corre, ouve-se um discreto ruído líquido.",
+          "Armazena parte da água ingerida em bolsas biológicas fictícias e repousa em fendas úmidas. Não fabrica água; bebe na estação favorável e consome a reserva aos poucos. É presa de carcarás e outros caçadores. Sinais: Pegadas nas pedras, fezes ressecadas e ruído líquido quando salta. Convivência: Não capturar para obter água; preservar fendas e observar deslocamentos sem supor que apontem para uma fonte ativa.. DW: 6 PV, armadura 1, dano d8.",
+          "Mandacaru de Boca Funda — planta monstruosa; região candidata: Caatinga (Além Sul). Cacto alto com costelas verdes, flores creme e espinhos negros. No centro, uma fenda vertical abre-se em pétalas dentadas; raízes musculares emergem do solo.",
+          "Armazena água em tecidos como outras plantas xerófitas, mas a carnivoria macroscópica é sobrenatural. Embosca presas atraídas por odor floral e obtém nutrientes delas. Não precisa devorar continuamente. Sinais: Ossos pequenos perto da base, flores que fecham quando há vibração e raízes em arco. Convivência: Contornar o alcance das raízes; usar uma vara distante para investigar; não destruir exemplares fora de risco imediato.. DW: 16 PV, armadura 2, dano d10+1.",
+          "Carcará do Vidro Quente — monstruosidade aviária; região candidata: Caatinga (Além Sul). Ave de rapina de penas metálicas e crista fulva. As pontas das asas parecem dissolver-se em vidro líquido; no calor, sua sombra se multiplica.",
+          "Caça pequenos animais e aproveita carniça; distorce a luz por magia, projetando falsos reflexos de si e do terreno. A miragem não é água nem altera a matéria. Pode perseguir presas feridas, mas evita confrontos custosos. Sinais: Sombras inconsistentes com o sol, gritos vindos de um único ponto e reflexos que somem ao mudar de ângulo. Convivência: Buscar abrigo coberto, não seguir o brilho e deixar carniça longe do acampamento.. DW: 16 PV, armadura 1, dano d8+1.",
+          "Besta da Estação Roubada — elemental de estiagem; região candidata: Caatinga (Além Sul). Quadrúpede colossal de ossos esbranquiçados e barro rachado; galhadas lembram juremas sem folhas. Entre as costelas gira uma esfera de poeira. Onde pisa, o chão se cobre de sal fino.",
+          "Elemental não sapiente, desloca-se em busca de umidade e converte magicamente água superficial e tecidos vegetais em vapor. A zona alterada é local e reversível por chuva ou reposição real de água. Não explica toda a seca da Caatinga nem sua origem política. Um corpo destruído não garante chuva. Sinais: Poças diminuem depressa, folhas se enrolam, sal estala e a nuvem nas costelas escurece antes da descarga. Convivência: Evacuar o corredor, proteger reservas fechadas e deixar o elemental seguir. Desviar por terreno firme; não sacrificar comunidades ou animais.. DW: 24 PV, armadura 3, dano d10+5.",
+          "DW e D&D 5e são sistemas distintos. Consulte a fonte para fichas completas. Um organismo não hostil pode constituir cena sem combate."
+        ],
+        "src": [
+          "data/propostas/bestiario-fome-da-caatinga-ciclo135.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual perfil apresenta esta ecologia? Embosca insetos pequenos e concentra orvalho em fios que conduzem gotas a refúgios; não cria água nem garante potabilidade. Na estiagem extrema reduz a atividade. Outros animais aproveitam gotas residuais.",
+            "opts": [
+              "Besouro da Argila Oca",
+              "Mocó-Cantil",
+              "Aranha do Orvalho Roubado",
+              "Mandacaru de Boca Funda"
+            ],
+            "a": 2,
+            "why": "Descrição candidata do ciclo 135.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Reaproveita barro e matéria orgânica na construção de tocas, reduzindo a exposição ao calor; pode fragilizar depósitos abandonados. Não pertence por inferência a povos insetoides sapientes.",
+            "opts": [
+              "Aranha do Orvalho Roubado",
+              "Mocó-Cantil",
+              "Mandacaru de Boca Funda",
+              "Besouro da Argila Oca"
+            ],
+            "a": 3,
+            "why": "Descrição candidata do ciclo 135.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Qual perfil apresenta esta ecologia? Armazena parte da água ingerida em bolsas biológicas fictícias e repousa em fendas úmidas. Não fabrica água; bebe na estação favorável e consome a reserva aos poucos. É presa de carcarás e outros caçadores.",
+            "opts": [
+              "Mocó-Cantil",
+              "Aranha do Orvalho Roubado",
+              "Besouro da Argila Oca",
+              "Mandacaru de Boca Funda"
+            ],
+            "a": 0,
+            "why": "Descrição candidata do ciclo 135.",
+            "difficulty": "recordacao"
+          },
+          {
+            "q": "Teia com gotas e reflexo de água: qual conclusão é sustentada?",
+            "opts": [
+              "Miragem é água",
+              "Nenhum sinal confirma nascente ou potabilidade",
+              "Aranha fabrica água",
+              "Besta explica toda seca"
+            ],
+            "a": 1,
+            "why": "Concentração, miragem e disponibilidade são distintas.",
+            "difficulty": "analise"
+          }
+        ],
+        "exercise": "Compare dois organismos e prepare um encontro não violento, identificando lacunas.",
+        "related": [
+          "geografia/setores-onze",
+          "fundamentos/caso-evidencia"
+        ]
       }
     ]
   },
@@ -1882,7 +2293,9 @@ export const courses = [
         "body": [
           "Yolskaariin está ligado à Garganta; Pelor tem culto solar disseminado. O manuscrito deixa aberta a discussão sobre serem deuses distintos ou manifestações solares.",
           "O antigo templo de Yolskaariin aparece corrompido. Isso não estabelece o destino da divindade, dos sacerdotes ou de todos os cultos solares.",
-          "Um personagem pode defender uma hipótese religiosa sem que sua voz determine o mundo. Não importar cosmologia de outro cenário."
+          "Um personagem pode defender uma hipótese religiosa sem que sua voz determine o mundo. Não importar cosmologia de outro cenário.",
+          "Separe nomes usados por comunidades, práticas de culto e identidade ontológica. Coincidência de símbolos solares não comprova identidade divina; dois nomes tampouco demonstram duas entidades independentes. A questão continua aberta.",
+          "A corrupção do templo também permite investigar acesso a lugares sagrados sob ocupação. Quem conserva a memória de práticas antigas? Quem pode frequentar o templo? São perguntas de investigação, não respostas já estabelecidas."
         ],
         "src": [
           "docs/LORE_HACK_CARCACA_DW.md",
@@ -2215,7 +2628,9 @@ export const courses = [
         "body": [
           "42 movimentos, 77 opções, 131 partes e 21 REQUER diretos. As 14 raízes incluem Grimório, Estudo Rápido, Alterar a Fórmula, Assinatura Arcana, Ritual, Abjuração, Conjuração, Adivinhação, Encantamento, Evocação, Ilusão, Transmutação, Telecinese e Contramágica.",
           "Pesquisa Arcana depende de Grimório; Não Era Eu de Ilusão; Voo Arcano de Telecinese. Grimório não é requisito universal.",
-          "Raízes são dependências mecânicas, não subclasses. Transcrição sem revisão mecânica."
+          "Raízes são dependências mecânicas, não subclasses. Transcrição sem revisão mecânica.",
+          "Examine o requisito imediato e seus antecedentes, não apenas a classe. Possuir Grimório não satisfaz Telecinese para Voo Arcano. Uma raiz extensa não se torna requisito de todos os movimentos.",
+          "Um mago com Ilusão pode satisfazer o requisito nomeado de Não Era Eu, mas a prévia documental não autoriza compra. O estudo preserva a cadeia sem alterar efeitos, fichas ou decisões de mesa."
         ],
         "src": [
           "docs/INTEGRACAO_MAGO_HACK_DW.md"
@@ -2296,7 +2711,9 @@ export const courses = [
         "body": [
           "37 movimentos, 26 opções, 68 trechos e 19 REQUER. Raízes: Sacerdote, Presságio, Runa, Espíritos Estão por Toda Parte, Empreste Seu Corpo, Círculo de Convocação.",
           "Runa → Runa Viva → Pele Escrita. Possuir Runa não dispensa Runa Viva. Sacerdote não é requisito universal.",
-          "Transcrição mecânica não descreve automaticamente práticas de todo sacerdote."
+          "Transcrição mecânica não descreve automaticamente práticas de todo sacerdote.",
+          "Runa, Runa Viva e Pele Escrita são nós distintos. Verificar apenas Runa produz um falso positivo se Runa Viva estiver ausente. REQUER é obrigatório mesmo em concessões gratuitas quando consta da fonte.",
+          "Não confunda a cadeia mecânica com a organização de um templo: a presença de Presságio e Círculo de Convocação na classe não comprova que todos os sacerdotes os pratiquem."
         ],
         "src": [
           "docs/INTEGRACAO_CLERIGO_HACK_DW.md"
@@ -2377,7 +2794,9 @@ export const courses = [
         "body": [
           "49 movimentos, 59 opções, 120 trechos, 43 REQUER. Pacto tem 30 dependentes; Maldição 5, Magia Simpática 3, Caldeirão 2, Olho Gordo 3; Sabá não tem REQUER nem dependentes.",
           "Maldição, Magia Simpática, Caldeirão, Olho Gordo e Sabá não exigem Pacto em seus cabeçalhos. Mais Uma Invocação requer Invocador Místico, que requer Rajada Mística, que requer Pacto.",
-          "A escolha de Patrono e condições ficcionais permanece. Não padronizar cosmologia."
+          "A escolha de Patrono e condições ficcionais permanece. Não padronizar cosmologia.",
+          "Percorra os requisitos do movimento desejado até a raiz. A extensão do ramo Pacto não o transforma em condição de todos os demais; Caldeirão e Olho Gordo não recebem esse requisito por analogia.",
+          "Separe relação ficcional com patrono de dependência mecânica. A árvore não estabelece uma cosmologia universal dos patronos, nem torna todos os praticantes de Maldição pactuantes."
         ],
         "src": [
           "docs/INTEGRACAO_BRUXO_HACK_DW.md"
@@ -2829,6 +3248,65 @@ export const courses = [
           }
         ],
         "exercise": "Compare estratégias de sobrevivência sob ocupação."
+      },
+      {
+        "id": "caso-trabalho",
+        "title": "Seminário: cooperação sem homogeneização em Thargrid",
+        "body": [
+          "Thargrid abriga clãs anões, gigantes e draconatos. As referências regionais distinguem infraestrutura anã, construção dos gigantes de pedra, metalurgia dos do fogo, picos dos do gelo e mediação por juramentos dos draconatos. Não são profissões obrigatórias de indivíduos.",
+          "Imagine uma obra defensiva que demande ferramentas, materiais e acordos de passagem. É hipótese de estudo, não obra existente. Diferentes conhecimentos podem favorecer cooperação sem definir chefia ou propriedade.",
+          "O Ordenamento regula relações internas gigantes e não se impõe automaticamente a outros povos. A decisão sobre a obra exigiria conhecer autoridade, acordos e acesso a recursos de cada grupo.",
+          "Conhecimento técnico não equivale a autoridade política. Alguém pode saber construir sem governar os usuários da estrutura; outro pode mediar sem deter ferramentas. Dependência recíproca não implica homogeneidade.",
+          "Resposta-modelo: use as especializações como contexto, sem atribuir profissão, chefia ou caráter por ancestralidade."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md",
+          "data/atlas/circulacao-material-ciclo41.json"
+        ],
+        "questions": [
+          {
+            "q": "Conhecimento de construção concede autoridade automática sobre anões?",
+            "opts": [
+              "Sim, por tamanho",
+              "Não; Ordenamento não estabelece supremacia externa",
+              "Sim, por profissão",
+              "Sim, por viver em Thargrid"
+            ],
+            "a": 1,
+            "why": "Hierarquia interna.",
+            "difficulty": "aplicacao"
+          },
+          {
+            "q": "Um draconato prefere atividade diferente da referência regional. Como interpretar?",
+            "opts": [
+              "Erro de espécie",
+              "Mudança canônica",
+              "Indivíduo possível sem invalidar descrição coletiva",
+              "Outro povo obrigatório"
+            ],
+            "a": 2,
+            "why": "Referência regional não é destino.",
+            "difficulty": "analise"
+          },
+          {
+            "q": "Cooperação hipotética comprova obra defensiva existente?",
+            "opts": [
+              "Sim, por ofícios",
+              "Sim, por forjas",
+              "Sim, por resistência",
+              "Não; obra exige estabelecimento separado"
+            ],
+            "a": 3,
+            "why": "Condições não comprovam ocorrência.",
+            "difficulty": "aplicacao"
+          }
+        ],
+        "exercise": "Distribua responsabilidades de obra fictícia por conhecimento, não por espécie.",
+        "related": [
+          "economia/eco-montanha",
+          "sociedades/objetos-trabalho"
+        ]
       }
     ]
   },
@@ -3060,6 +3538,65 @@ export const courses = [
           }
         ],
         "exercise": "Compare comércio e acolhimento."
+      },
+      {
+        "id": "caso-agua",
+        "title": "Seminário: água, produção e poder em Portomonte",
+        "body": [
+          "Portomonte é centro humano comercial costeiro. O templo de Deméter está relacionado à purificação das águas próximas e à agricultura sobre costa pedregosa. O estudo busca compreender dependências materiais sem preencher números ausentes.",
+          "Separe entrada, processo e resultado: água disponível, purificação e possibilidade agrícola. O caderno LI não informa vazão, potabilidade doméstica, produtividade, raio de efeito, estoques ou custos. Não há balanço quantitativo real possível.",
+          "Compare acesso comum à água e acesso controlado por uma instituição como hipóteses didáticas. A primeira requer conhecer a distribuição de trabalho e decisão; a segunda, critérios de acesso. Nenhuma comprova monopólio do templo.",
+          "Produção requer trabalho, ferramentas, sementes, armazenamento e distribuição. São categorias de análise, não inventário de infraestrutura confirmada. Comércio não prova excedente ou rota específica.",
+          "Resposta-modelo: a dependência entre purificação e agricultura está documentada, mas a potabilidade, a autoridade civil e o excedente não estão determinados."
+        ],
+        "src": [
+          "data/atlas/portomonte-demeter-decisoes-ciclo51.json",
+          "data/atlas/circulacao-material-ciclo41.json",
+          "data/atlas/redes-historicas-ciclo33.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual conclusão NÃO é sustentada pela purificação agrícola?",
+            "opts": [
+              "Vínculo entre templo e agricultura",
+              "Portomonte é costeira",
+              "Toda água é potável para consumo",
+              "Purificação documentada"
+            ],
+            "a": 2,
+            "why": "O LI distingue agricultura de potabilidade.",
+            "difficulty": "analise"
+          },
+          {
+            "q": "Para estimar excedente, quais dados faltam?",
+            "opts": [
+              "Nome da deusa",
+              "Ano de fundação",
+              "Mapa de Golzdov",
+              "Produção, consumo, perdas e estoques"
+            ],
+            "a": 3,
+            "why": "Balanço exige quantidades.",
+            "difficulty": "aplicacao"
+          },
+          {
+            "q": "Hipótese de acesso controlado prova monopólio do templo?",
+            "opts": [
+              "Não; exige evidência institucional",
+              "Sim, por ser templo",
+              "Sim, por haver agricultura",
+              "Sim, por haver comércio"
+            ],
+            "a": 0,
+            "why": "Autoridade civil permanece aberta.",
+            "difficulty": "analise"
+          }
+        ],
+        "exercise": "Compare dois regimes hipotéticos de acesso à água, sem adotar nenhum.",
+        "related": [
+          "cosmologia/cos-demeter",
+          "politica/economia-material"
+        ]
       }
     ]
   },
@@ -3300,6 +3837,64 @@ export const courses = [
           }
         ],
         "exercise": "Diferencie os três papéis."
+      },
+      {
+        "id": "caso-agentes",
+        "title": "Seminário: aliança, cargo e lealdade",
+        "body": [
+          "Ulorian é o Senhor do Rio associado à Boca do Abismo. XXXIII registra aliança tensa contra incursões demoníacas e continuidade do vínculo com Corte. Elara lidera rangers de Ironwood; o Reino Sob a Montanha é outro polo de resistência.",
+          "Compare pertença institucional, cargo e cooperação circunstancial. Uma ameaça comum pode motivar cooperação sem produzir adesão a todos os objetivos do parceiro. Uma relação não substitui as demais.",
+          "Uma ficha prosopográfica registra nome, papel, fonte, relações e lacunas. Não invente ruptura de Ulorian, comando de Elara sobre Thargrid nem destino posterior de Rayquaza.",
+          "Numa cena diplomática hipotética, formule interesses a partir dos papéis conhecidos e deixe decisões abertas. Não atribua falas históricas, motivos íntimos ou acordos não documentados.",
+          "Resposta-modelo: a aliança contra incursões é compatível com vínculo de Ulorian à Corte. Não demonstra unidade política geral."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "data/atlas/redes-historicas-ciclo33.json"
+        ],
+        "questions": [
+          {
+            "q": "Cooperação de Ulorian contra incursões significa…",
+            "opts": [
+              "Aliança tensa com vínculo à Corte preservado",
+              "Ruptura definitiva",
+              "Comando de toda resistência",
+              "Governo de Ironwood"
+            ],
+            "a": 0,
+            "why": "XXXIII registra ambos.",
+            "difficulty": "analise"
+          },
+          {
+            "q": "Qual inferência sobre Elara é indevida?",
+            "opts": [
+              "Liderança ranger",
+              "Comando automático do Reino Sob a Montanha",
+              "Ironwood é polo",
+              "Polos distintos"
+            ],
+            "a": 1,
+            "why": "Não há comando central.",
+            "difficulty": "aplicacao"
+          },
+          {
+            "q": "Uma ficha biográfica precisa distinguir…",
+            "opts": [
+              "Só povo",
+              "Só combate",
+              "Cargo, relações documentadas e lacunas",
+              "Só nascimento"
+            ],
+            "a": 2,
+            "why": "Preserva evidências.",
+            "difficulty": "aplicacao"
+          }
+        ],
+        "exercise": "Faça fichas de três agentes e uma matriz de interesses hipotéticos.",
+        "related": [
+          "politica/redes-poder",
+          "historia/cronologia-integral"
+        ]
       }
     ]
   }
