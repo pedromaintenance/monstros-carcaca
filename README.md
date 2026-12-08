@@ -8,6 +8,8 @@
 
 [Currículo ampliado v0.3](docs/ACADEMIA_CARCACA_CURRICULO_V0_3.md) · 7 trilhas, 23 aulas, 112 questões e 81 ciclos no catálogo. [Exame cumulativo](https://pedromaintenance.github.io/monstros-carcaca/academia/avaliacao/) · [Bestiário e ecologia](https://pedromaintenance.github.io/monstros-carcaca/academia/bestiario/).
 
+[Currículo v0.4 — As grandes disciplinas](docs/ACADEMIA_CARCACA_CURRICULO_V0_4.md) · 12 disciplinas, 42 aulas, 224 questões, 82 ciclos no catálogo. [Academia](https://pedromaintenance.github.io/monstros-carcaca/academia/).
+
 Banco de criaturas compartilhado pelos jogos ambientados na **Carcaça**.
 
 **O projeto tem duas camadas independentes:** um acervo importado de fichas licenciadas de D&D e similares (`dist/`) e uma **curadoria autoral** (`curadoria/`) que dá às criaturas identidade, ecologia, regiões e movimentos inspirados em Dungeon World.

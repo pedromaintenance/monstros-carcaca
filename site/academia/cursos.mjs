@@ -1668,6 +1668,1638 @@ export const courses = [
           }
         ],
         "exercise": "Escolha uma criatura e diferencie aparência, ecologia, sinal e encontro. Proponha uma interpretação alternativa do sinal."
+      },
+      {
+        "id": "ecologia-cxxxii",
+        "title": "Horrores do Abismo e do Mar de Sangue",
+        "body": [
+          "CXXXII propõe três criaturas demoníacas e três perfis marinhos; Oficiante da Maré Cega é perfil cultual, não espécie. Abissais marinhos não são demônios.",
+          "Rasga-Selo — Abismo e suas margens. Um demônio do tamanho de um cão, com quatro braços finos, cabeça de máscara rachada e dentes semelhantes a lascas de cera negra. Sua sombra parece procurar frestas independentemente do corpo.",
+          "Proposta de pequeno demônio que ronda barreiras, proteções e passagens. Não se presume que consiga atravessar qualquer selo; prefere explorar brechas já existentes. Sinais: Cera esfarelada, arranhões junto a portas, pequenos estalos que respondem uns aos outros. DW: 3 PV, armadura 1.",
+          "Carcereiro de Mandíbulas — Abismo e suas margens. Demônio robusto cujo tórax se abre como uma gaiola de mandíbulas. Os braços terminam em ganchos de osso e as pernas se dobram em ângulos diferentes a cada passo.",
+          "Caçador e captor demoníaco candidato. Procura separar oponentes e retê-los vivos quando isso atende seus interesses; não representa uma hierarquia demoníaca confirmada. Sinais: Marcas de ganchos, rangido de dentes em sequência, objetos presos entre estruturas quebradas. DW: 16 PV, armadura 2.",
+          "Demônio do Coro Oco — Abismo e suas margens. Um gigante demoníaco de três gargantas verticais e costelas que vibram como tubos de órgão. No lugar do rosto, uma membrana escura mostra expressões que nunca coincidem com a voz.",
+          "Entidade demoníaca que imita vozes para perturbar grupos e proteger seu domínio imediato. Nenhuma relação hierárquica com a invasão de 983 EC é estabelecida. Sinais: Ordens repetidas com timbres diferentes, ecos que parecem vir de pessoas ausentes, vibração em superfícies próximas. DW: 20 PV, armadura 3.",
+          "Cria do Olho Invertido — Mar de Sangue. Criatura pequena, semelhante a uma larva de peixe com seis nadadeiras transparentes. O único olho fica dentro de uma cavidade que se vira para fora quando detecta movimento.",
+          "Parasita oportunista de animais marinhos, proposto sem relação necessária com cultos ou demônios. Busca alimento em águas turvas e pode aderir a superfícies. Sinais: Pequenos olhos emergindo da turbidez, rastros de muco em superfícies e animais tentando esfregar-se. DW: 3 PV, armadura 0.",
+          "Oficiante da Maré Cega — Mar de Sangue. Abissal marinho com véu de membranas e anéis ritualísticos, armado com um tridente de pontas curvas. Os adornos evocam olhos fechados e correntes descendentes.",
+          "Perfil de combatente cultual das profundezas, não uma nova espécie. Atua em incursões ou defesa ritual quando o mestre escolher; não presume que todos os Abissais tenham a mesma função ou que sejam demônios. Sinais: Fragmentos de ornamentos, cantos abafados, marcas de tridente em superfícies submersas. DW: 6 PV, armadura 2.",
+          "Leviatã dos Olhos Emprestados — Mar de Sangue profundo. Uma massa colossal de cartilagem alongada, com nadadeiras semelhantes a mantos e dezenas de olhos de tamanhos diferentes em membranas externas. Quando se contrai, os olhos desaparecem sob uma pele escura.",
+          "Predador sobrenatural candidato, que persegue grandes presas e reage à luminosidade. A hipótese de olhos externos é estética e funcional, não implica roubo de almas ou relação comprovada com Daegon. Sinais: Peixes dispersando, silhuetas que parecem olhos na água, correntes desviadas por uma massa extensa. DW: 20 PV, armadura 2.",
+          "Fichas e ocorrências candidatas. Não deduzir hierarquia com invasão de 983 EC ou ligação cultual pela aparência."
+        ],
+        "src": [
+          "data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual criatura corresponde ao sinal: Cera esfarelada, arranhões junto a portas, pequenos estalos que respondem uns aos outros.?",
+            "opts": [
+              "Rasga-Selo",
+              "Carcereiro de Mandíbulas",
+              "Demônio do Coro Oco",
+              "Cria do Olho Invertido"
+            ],
+            "a": 0,
+            "why": "Sinal candidato no CXXXII."
+          },
+          {
+            "q": "Qual criatura corresponde ao sinal: Marcas de ganchos, rangido de dentes em sequência, objetos presos entre estruturas quebradas.?",
+            "opts": [
+              "Demônio do Coro Oco",
+              "Carcereiro de Mandíbulas",
+              "Cria do Olho Invertido",
+              "Oficiante da Maré Cega"
+            ],
+            "a": 1,
+            "why": "Sinal candidato no CXXXII."
+          },
+          {
+            "q": "Qual criatura corresponde ao sinal: Ordens repetidas com timbres diferentes, ecos que parecem vir de pessoas ausentes, vibração em superfícies próximas.?",
+            "opts": [
+              "Cria do Olho Invertido",
+              "Oficiante da Maré Cega",
+              "Demônio do Coro Oco",
+              "Leviatã dos Olhos Emprestados"
+            ],
+            "a": 2,
+            "why": "Sinal candidato no CXXXII."
+          },
+          {
+            "q": "Qual criatura corresponde ao sinal: Pequenos olhos emergindo da turbidez, rastros de muco em superfícies e animais tentando esfregar-se.?",
+            "opts": [
+              "Oficiante da Maré Cega",
+              "Leviatã dos Olhos Emprestados",
+              "Rasga-Selo",
+              "Cria do Olho Invertido"
+            ],
+            "a": 3,
+            "why": "Sinal candidato no CXXXII."
+          },
+          {
+            "q": "Qual criatura corresponde ao sinal: Fragmentos de ornamentos, cantos abafados, marcas de tridente em superfícies submersas.?",
+            "opts": [
+              "Oficiante da Maré Cega",
+              "Leviatã dos Olhos Emprestados",
+              "Rasga-Selo",
+              "Carcereiro de Mandíbulas"
+            ],
+            "a": 0,
+            "why": "Sinal candidato no CXXXII."
+          },
+          {
+            "q": "Qual criatura corresponde ao sinal: Peixes dispersando, silhuetas que parecem olhos na água, correntes desviadas por uma massa extensa.?",
+            "opts": [
+              "Rasga-Selo",
+              "Leviatã dos Olhos Emprestados",
+              "Carcereiro de Mandíbulas",
+              "Demônio do Coro Oco"
+            ],
+            "a": 1,
+            "why": "Sinal candidato no CXXXII."
+          },
+          {
+            "q": "Oficiante é…",
+            "opts": [
+              "Nova espécie",
+              "Demônio por definição",
+              "Perfil de combatente cultual",
+              "Divindade"
+            ],
+            "a": 2,
+            "why": "Não define todo o povo."
+          },
+          {
+            "q": "Leviatã ligado a Daegon de forma confirmada?",
+            "opts": [
+              "Sim",
+              "Avatar",
+              "Sacerdote",
+              "Não"
+            ],
+            "a": 3,
+            "why": "Associação não comprovada."
+          }
+        ],
+        "exercise": "Compare sinais demoníacos e marinhos sem confirmar presença."
+      }
+    ]
+  },
+  {
+    "id": "cosmologia",
+    "title": "Cosmologia e religiões",
+    "desc": "Pluralidade religiosa e planos conhecidos; sem segredos de mestre.",
+    "lessons": [
+      {
+        "id": "cos-pluralismo",
+        "title": "Deuses reais, devoções plurais",
+        "body": [
+          "O manuscrito registra deuses de diversas tradições e devoções múltiplas. Existência de divindades não significa igreja única nem obediência moral obrigatória.",
+          "Ateísmo Arcano — Posição filosófica de magos que reconhecem a existência de deuses, mas negam-lhes autoridade automática. (Manuscrito, p. 24, 25.)",
+          "Daegon — Deus das profundezas venerado por kuo-toa e abissais com culturas religiosas diferentes. (Manuscrito, p. 5, 14, 15, 24.)",
+          "Deméter — Deusa vinculada ao templo de purificação das águas em Portomonte. (Manuscrito, p. 5, 12, 23, 25.)",
+          "Pelor — Divindade solar com culto disseminado e interpretação teológica controversa quanto a Yolskaariin. (Manuscrito, p. 23, 25.)",
+          "Yolskaariin — Divindade solar ligada a Garganta; sua identidade em relação a Pelor é debate aberto. (Manuscrito, p. 3, 23.)",
+          "Golzdov é ancestral morto venerado; a condição divina permanece controversa no recorte público. Ateísmo arcano questiona autoridade automática, não existência divina."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Qual verbete corresponde à descrição: Posição filosófica de magos que reconhecem a existência de deuses, mas negam-lhes autoridade automática.?",
+            "opts": [
+              "Ateísmo Arcano",
+              "Daegon",
+              "Deméter",
+              "Pelor"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Ateísmo Arcano."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Deus das profundezas venerado por kuo-toa e abissais com culturas religiosas diferentes.?",
+            "opts": [
+              "Deméter",
+              "Daegon",
+              "Pelor",
+              "Yolskaariin"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Daegon."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Deusa vinculada ao templo de purificação das águas em Portomonte.?",
+            "opts": [
+              "Pelor",
+              "Yolskaariin",
+              "Deméter",
+              "Ateísmo Arcano"
+            ],
+            "a": 2,
+            "why": "O índice associa a descrição a Deméter."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Divindade solar com culto disseminado e interpretação teológica controversa quanto a Yolskaariin.?",
+            "opts": [
+              "Yolskaariin",
+              "Ateísmo Arcano",
+              "Daegon",
+              "Pelor"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Pelor."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Divindade solar ligada a Garganta; sua identidade em relação a Pelor é debate aberto.?",
+            "opts": [
+              "Yolskaariin",
+              "Ateísmo Arcano",
+              "Daegon",
+              "Deméter"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Yolskaariin."
+          },
+          {
+            "q": "Uma devoção exclui as demais?",
+            "opts": [
+              "Sim",
+              "Não",
+              "Só se solar",
+              "Só em Thargrid"
+            ],
+            "a": 1,
+            "why": "O pluralismo é documentado."
+          }
+        ],
+        "exercise": "Compare poder, existência e autoridade moral."
+      },
+      {
+        "id": "cos-sol",
+        "title": "Yolskaariin e Pelor",
+        "body": [
+          "Yolskaariin está ligado à Garganta; Pelor tem culto solar disseminado. O manuscrito deixa aberta a discussão sobre serem deuses distintos ou manifestações solares.",
+          "O antigo templo de Yolskaariin aparece corrompido. Isso não estabelece o destino da divindade, dos sacerdotes ou de todos os cultos solares.",
+          "Um personagem pode defender uma hipótese religiosa sem que sua voz determine o mundo. Não importar cosmologia de outro cenário."
+        ],
+        "src": [
+          "docs/LORE_HACK_CARCACA_DW.md",
+          "data/lore/hack-carcaca-dw-indice-tematico.json"
+        ],
+        "questions": [
+          {
+            "q": "Divindade solar ligada à Garganta?",
+            "opts": [
+              "Daegon",
+              "Deméter",
+              "Yolskaariin",
+              "Pelor como identidade confirmada"
+            ],
+            "a": 2,
+            "why": "Índice associa Yolskaariin a Garganta."
+          },
+          {
+            "q": "Relação Yolskaariin–Pelor?",
+            "opts": [
+              "Identidade comprovada",
+              "Rivalidade comprovada",
+              "Parentesco comprovado",
+              "Debate aberto"
+            ],
+            "a": 3,
+            "why": "Não há conclusão no recorte."
+          },
+          {
+            "q": "Condição do antigo templo?",
+            "opts": [
+              "Corrompido",
+              "Submerso",
+              "Sede anã",
+              "Não mencionado"
+            ],
+            "a": 0,
+            "why": "A síntese registra corrupção."
+          },
+          {
+            "q": "Corrupção prova morte divina?",
+            "opts": [
+              "Sim",
+              "Não",
+              "Só em 999 EC",
+              "Só em Thargrid"
+            ],
+            "a": 1,
+            "why": "Não inferir destino."
+          },
+          {
+            "q": "Como tratar doutrina?",
+            "opts": [
+              "Canonizar crenças",
+              "Excluir religião",
+              "Distinguir crença de fato",
+              "Fundir panteões"
+            ],
+            "a": 2,
+            "why": "Uma interpretação não resolve o debate."
+          }
+        ],
+        "exercise": "Escreva duas interpretações hipotéticas."
+      },
+      {
+        "id": "cos-demeter",
+        "title": "Deméter e condições de vida",
+        "body": [
+          "O caderno LI separa seis afirmações documentadas de decisões ainda abertas. O templo está relacionado à agricultura costeira.",
+          "Portomonte é um assentamento humano na Costa Sul, protegido por penhascos. Limite: Portomonte é documentada como comunidade humana em ambiente costeiro; a distância a outros lugares não consta da fonte.",
+          "Existe em Portomonte um templo de Deméter relacionado à purificação das águas próximas. Limite: A fonte não explica mecanismo, volume, fronteiras da área purificada ou efeitos em águas distantes.",
+          "A atuação do templo permite agricultura sobre a costa pedregosa em Portomonte. Limite: A fonte não nomeia cultivos, rendimentos, irrigação, estoques ou produção excedente.",
+          "Portomonte atua como centro de comércio e sobrevivência da Costa Sul. Limite: Não há informação sobre cargas, preços, distâncias, portos individualizados ou trajetos de suprimento.",
+          "A região enfrenta incursões de Kuo-Toa e Abissais, com histórico de confronto e alianças humanas e orcs. Limite: Não comprova bloqueio específico de Portomonte nem política local de proteção do templo.",
+          "Cultos gregos são comuns em antigas cidades humanas e na Costa Sul; Deméter ocupa posição central em Portomonte. Limite: O manuscrito não descreve organograma do templo, vínculo ao governo civil nem monopólio político.",
+          "Purificação não significa potabilidade doméstica. Vazão, raio, custos e acesso não estão fixados."
+        ],
+        "src": [
+          "data/atlas/portomonte-demeter-decisoes-ciclo51.json"
+        ],
+        "questions": [
+          {
+            "q": "Onde fica o templo?",
+            "opts": [
+              "Garganta",
+              "Drakport",
+              "Vandar",
+              "Portomonte"
+            ],
+            "a": 3,
+            "why": "Caderno LI."
+          },
+          {
+            "q": "Atividade sustentada?",
+            "opts": [
+              "Agricultura",
+              "Navegação universal",
+              "Mineração",
+              "Produção de armas"
+            ],
+            "a": 0,
+            "why": "Vínculo documentado."
+          },
+          {
+            "q": "Potabilidade doméstica confirmada?",
+            "opts": [
+              "Sim",
+              "Não",
+              "Só nobres",
+              "Só maré alta"
+            ],
+            "a": 1,
+            "why": "Questão aberta."
+          },
+          {
+            "q": "Proteção geográfica?",
+            "opts": [
+              "Muralha de gelo",
+              "Ponte",
+              "Penhascos",
+              "Floresta subterrânea"
+            ],
+            "a": 2,
+            "why": "Fonte menciona penhascos."
+          },
+          {
+            "q": "Parâmetro em aberto?",
+            "opts": [
+              "Nome do templo",
+              "Vínculo agrícola",
+              "Existência do comércio",
+              "Raio e volume da purificação"
+            ],
+            "a": 3,
+            "why": "Não há números."
+          },
+          {
+            "q": "Monopólio político confirmado?",
+            "opts": [
+              "Não",
+              "Sim",
+              "Só ilhas",
+              "Só Caatinga"
+            ],
+            "a": 0,
+            "why": "Governo civil em aberto."
+          }
+        ],
+        "exercise": "Liste dados necessários para distinguir água agrícola de potável."
+      },
+      {
+        "id": "cos-planos",
+        "title": "Shadowfade, Abismo e profundezas",
+        "body": [
+          "Shadowfade é mundo de origem de parte dos feéricos, afetado por invasão demoníaca. Fuga em 501 EC e migração oficial em 666 EC não fixam rota interplanar.",
+          "Shadowfade — Mundo original de parte dos feéricos e da Corte, afetado por invasão demoníaca. (Manuscrito, p. 5, 6, 8, 9, 15, 16, 17, 24.)",
+          "Meio-Demônios — Descendentes de linhagens demoníacas misturadas; ascendência não determina moralidade. (Manuscrito, p. 21.)",
+          "Abissais marinhos — Civilização anfíbia de profundezas, associada a Daegon, tributos, pactos e conquista; não são demônios do Abismo. (Manuscrito, p. 4, 5, 12, 14, 15, 24.)",
+          "Daegon — Deus das profundezas venerado por kuo-toa e abissais com culturas religiosas diferentes. (Manuscrito, p. 5, 14, 15, 24.)",
+          "O Abismo da foz é queda monumental e limiar de incursões. Abissais marinhos não são demônios. Demônios, diabos, cambions e tieflings compartilham natureza demoníaca; ascendência não determina caráter. Não se ensina cosmologia primordial reservada."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Qual verbete corresponde à descrição: Mundo original de parte dos feéricos e da Corte, afetado por invasão demoníaca.?",
+            "opts": [
+              "Meio-Demônios",
+              "Shadowfade",
+              "Abissais marinhos",
+              "Daegon"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Shadowfade."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Descendentes de linhagens demoníacas misturadas; ascendência não determina moralidade.?",
+            "opts": [
+              "Abissais marinhos",
+              "Daegon",
+              "Meio-Demônios",
+              "Shadowfade"
+            ],
+            "a": 2,
+            "why": "O índice associa a descrição a Meio-Demônios."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Civilização anfíbia de profundezas, associada a Daegon, tributos, pactos e conquista; não são demônios do Abismo.?",
+            "opts": [
+              "Daegon",
+              "Shadowfade",
+              "Meio-Demônios",
+              "Abissais marinhos"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Abissais marinhos."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Deus das profundezas venerado por kuo-toa e abissais com culturas religiosas diferentes.?",
+            "opts": [
+              "Daegon",
+              "Shadowfade",
+              "Meio-Demônios",
+              "Abissais marinhos"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Daegon."
+          },
+          {
+            "q": "Marco da fuga feérica?",
+            "opts": [
+              "666 EC",
+              "501 EC",
+              "983 EC",
+              "999 EC"
+            ],
+            "a": 1,
+            "why": "Fuga antecede chegada oficial."
+          },
+          {
+            "q": "Ascendência determina moralidade?",
+            "opts": [
+              "Sim",
+              "Só meio-demônios",
+              "Não",
+              "Só cambions"
+            ],
+            "a": 2,
+            "why": "A fonte não determina caráter."
+          }
+        ],
+        "exercise": "Diferencie povo, lugar, divindade e origem."
+      }
+    ]
+  },
+  {
+    "id": "magia",
+    "title": "Magia, linguagem e práticas arcanas",
+    "desc": "Escrita Yokai e dependências documentais do Hack DW.",
+    "lessons": [
+      {
+        "id": "mag-yokai",
+        "title": "Escrita dos ossos e direito de nomear",
+        "body": [
+          "Os antigos elfos Yokai são associados a língua ritual herdada de humanos remotos do Leste. Kanji nos ossos de Golzdov são inscrições de poder.",
+          "Elfos Yokai antigos — Civilização élfica ancestral com escrita de poder sobre os ossos de Golzdov; não confundir automaticamente com taxonomia bestiária de yokai. (Manuscrito, p. 4, 6, 11, 16, 17, 19, 21.)",
+          "Kanji dos Ossos — Inscrições Yokai nos ossos de Golzdov capazes de ordenar ou alterar elementos da realidade. (Manuscrito, p. 4, 17.)",
+          "Direito de Nomear — Fundamento simbólico da legitimidade territorial associado à antiga escrita ritual Yokai. (Manuscrito, p. 2, 11.)",
+          "A Corte pode controlar economia e exércitos sem controlar o fundamento simbólico de nomear. Desaparecimento dos Yokai permanece aberto; povo e categoria bestiária não são automaticamente iguais."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Civilização da escrita ritual?",
+            "opts": [
+              "Tortles",
+              "Gigantes do Gelo",
+              "Sereias",
+              "Elfos Yokai antigos"
+            ],
+            "a": 3,
+            "why": "Manuscrito."
+          },
+          {
+            "q": "Suporte dos Kanji?",
+            "opts": [
+              "Ossos de Golzdov",
+              "Conchas",
+              "Forjas anãs",
+              "Retratos"
+            ],
+            "a": 0,
+            "why": "Inscrições nos ossos."
+          },
+          {
+            "q": "Escrita e legitimidade?",
+            "opts": [
+              "Ordenamento",
+              "Direito de Nomear",
+              "Mudança do Oceano",
+              "Sabá"
+            ],
+            "a": 1,
+            "why": "Fundamento simbólico."
+          },
+          {
+            "q": "Controle militar garante direito de nomear?",
+            "opts": [
+              "Sim",
+              "Só Drakport",
+              "Não automaticamente",
+              "Sim com tributo"
+            ],
+            "a": 2,
+            "why": "Poder material e simbólico distintos."
+          },
+          {
+            "q": "Destino dos Yokai?",
+            "opts": [
+              "Extintos",
+              "Todos em Ironwood",
+              "Todos no Arquivo",
+              "Em aberto"
+            ],
+            "a": 3,
+            "why": "Não explicado."
+          },
+          {
+            "q": "Povo e categoria Yokai são iguais?",
+            "opts": [
+              "Não automaticamente",
+              "Sim",
+              "Só no sul",
+              "Só no rio"
+            ],
+            "a": 0,
+            "why": "Índice distingue usos."
+          }
+        ],
+        "exercise": "Compare escrita, autoridade e poder material."
+      },
+      {
+        "id": "mag-mago",
+        "title": "Mago: escolas e raízes",
+        "body": [
+          "42 movimentos, 77 opções, 131 partes e 21 REQUER diretos. As 14 raízes incluem Grimório, Estudo Rápido, Alterar a Fórmula, Assinatura Arcana, Ritual, Abjuração, Conjuração, Adivinhação, Encantamento, Evocação, Ilusão, Transmutação, Telecinese e Contramágica.",
+          "Pesquisa Arcana depende de Grimório; Não Era Eu de Ilusão; Voo Arcano de Telecinese. Grimório não é requisito universal.",
+          "Raízes são dependências mecânicas, não subclasses. Transcrição sem revisão mecânica."
+        ],
+        "src": [
+          "docs/INTEGRACAO_MAGO_HACK_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Movimentos de Mago?",
+            "opts": [
+              "37",
+              "42",
+              "49",
+              "21"
+            ],
+            "a": 1,
+            "why": "Contagem."
+          },
+          {
+            "q": "Pesquisa Arcana requer?",
+            "opts": [
+              "Ilusão",
+              "Telecinese",
+              "Grimório",
+              "Pacto"
+            ],
+            "a": 2,
+            "why": "Literal."
+          },
+          {
+            "q": "Não Era Eu requer?",
+            "opts": [
+              "Ritual",
+              "Abjuração",
+              "Grimório",
+              "Ilusão"
+            ],
+            "a": 3,
+            "why": "Literal."
+          },
+          {
+            "q": "Voo Arcano requer?",
+            "opts": [
+              "Telecinese",
+              "Encantamento",
+              "Conjuração",
+              "Presságio"
+            ],
+            "a": 0,
+            "why": "Literal."
+          },
+          {
+            "q": "Grimório universal?",
+            "opts": [
+              "Sim",
+              "Não",
+              "Só Bruxo",
+              "Só Clérigo"
+            ],
+            "a": 1,
+            "why": "Não generalizar."
+          },
+          {
+            "q": "Raízes são subclasses?",
+            "opts": [
+              "Sim",
+              "14 classes novas",
+              "Não",
+              "Divindades"
+            ],
+            "a": 2,
+            "why": "Dependências."
+          }
+        ],
+        "exercise": "Desenhe três cadeias e explique os limites."
+      },
+      {
+        "id": "mag-clerigo",
+        "title": "Clérigo: runas e espíritos",
+        "body": [
+          "37 movimentos, 26 opções, 68 trechos e 19 REQUER. Raízes: Sacerdote, Presságio, Runa, Espíritos Estão por Toda Parte, Empreste Seu Corpo, Círculo de Convocação.",
+          "Runa → Runa Viva → Pele Escrita. Possuir Runa não dispensa Runa Viva. Sacerdote não é requisito universal.",
+          "Transcrição mecânica não descreve automaticamente práticas de todo sacerdote."
+        ],
+        "src": [
+          "docs/INTEGRACAO_CLERIGO_HACK_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Movimentos?",
+            "opts": [
+              "42",
+              "49",
+              "19",
+              "37"
+            ],
+            "a": 3,
+            "why": "Contagem."
+          },
+          {
+            "q": "Requisito imediato de Pele Escrita?",
+            "opts": [
+              "Runa Viva",
+              "Runa isolada",
+              "Sacerdote",
+              "Pacto"
+            ],
+            "a": 0,
+            "why": "Cadeia explícita."
+          },
+          {
+            "q": "Raízes?",
+            "opts": [
+              "14",
+              "6",
+              "5",
+              "19"
+            ],
+            "a": 1,
+            "why": "Seis."
+          },
+          {
+            "q": "Todos os ramos exigem Sacerdote?",
+            "opts": [
+              "Sim",
+              "Só Runa",
+              "Não",
+              "Só Presságio"
+            ],
+            "a": 2,
+            "why": "Não universalizar."
+          },
+          {
+            "q": "REQUER literais?",
+            "opts": [
+              "21",
+              "43",
+              "26",
+              "19"
+            ],
+            "a": 3,
+            "why": "Contagem."
+          },
+          {
+            "q": "Diagnóstico libera compra?",
+            "opts": [
+              "Não automaticamente",
+              "Sim",
+              "Só com divindade",
+              "Sim sem Runa Viva"
+            ],
+            "a": 0,
+            "why": "Não autoriza aquisição."
+          }
+        ],
+        "exercise": "Explique a cadeia a um jogador que possui apenas Runa."
+      },
+      {
+        "id": "mag-bruxo",
+        "title": "Bruxo: pacto e autonomia",
+        "body": [
+          "49 movimentos, 59 opções, 120 trechos, 43 REQUER. Pacto tem 30 dependentes; Maldição 5, Magia Simpática 3, Caldeirão 2, Olho Gordo 3; Sabá não tem REQUER nem dependentes.",
+          "Maldição, Magia Simpática, Caldeirão, Olho Gordo e Sabá não exigem Pacto em seus cabeçalhos. Mais Uma Invocação requer Invocador Místico, que requer Rajada Mística, que requer Pacto.",
+          "A escolha de Patrono e condições ficcionais permanece. Não padronizar cosmologia."
+        ],
+        "src": [
+          "docs/INTEGRACAO_BRUXO_HACK_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Movimentos?",
+            "opts": [
+              "42",
+              "49",
+              "37",
+              "43"
+            ],
+            "a": 1,
+            "why": "Contagem."
+          },
+          {
+            "q": "Raiz com 30 dependentes?",
+            "opts": [
+              "Maldição",
+              "Caldeirão",
+              "Pacto",
+              "Olho Gordo"
+            ],
+            "a": 2,
+            "why": "Diretos ou indiretos."
+          },
+          {
+            "q": "Sabá tem REQUER?",
+            "opts": [
+              "Pacto",
+              "Maldição",
+              "Rajada Mística",
+              "Não"
+            ],
+            "a": 3,
+            "why": "Independente."
+          },
+          {
+            "q": "Requisito imediato de Mais Uma Invocação?",
+            "opts": [
+              "Invocador Místico",
+              "Pacto isolado",
+              "Caldeirão",
+              "Runa Viva"
+            ],
+            "a": 0,
+            "why": "Cadeia."
+          },
+          {
+            "q": "Magia Simpática exige Pacto?",
+            "opts": [
+              "Sim",
+              "Não",
+              "Só com Sabá",
+              "Só com Olho Gordo"
+            ],
+            "a": 1,
+            "why": "Raiz independente."
+          },
+          {
+            "q": "Árvore define patronos universais?",
+            "opts": [
+              "Sim",
+              "Define planos",
+              "Não",
+              "Define religiões"
+            ],
+            "a": 2,
+            "why": "Mecânica não resolve cosmologia."
+          }
+        ],
+        "exercise": "Compare os ramos Pacto e Maldição."
+      }
+    ]
+  },
+  {
+    "id": "etnologia",
+    "title": "Etnologia e povos sapientes",
+    "desc": "Diversidade cultural e condições de vida.",
+    "lessons": [
+      {
+        "id": "etn-montanha",
+        "title": "Thargrid: povos e especializações",
+        "body": [
+          "Thargrid reúne clãs anões, gigantes e draconatos. Minas, forjas e depósitos sustentam resistência.",
+          "Anões de Thargrid — Clãs de galerias, forjas, provisões, engenharia e infraestrutura material da resistência. (Manuscrito, p. 6, 7, 9, 12, 13, 19, 20, 22.)",
+          "Gigantes de Pedra — Construtores de pontes, portões e estruturas defensivas em Thargrid. (Manuscrito, p. 13, 22.)",
+          "Gigantes do Gelo — Povos dos picos gelados de Thargrid e sentinelas distantes. (Manuscrito, p. 13.)",
+          "Gigantes do Fogo — Famílias de metalurgistas e engenheiros das regiões quentes subterrâneas de Thargrid. (Manuscrito, p. 13, 22.)",
+          "Draconatos de Thargrid — Clãs de honra, juramentos, mediação política, passagens e defesa montanhosa. (Manuscrito, p. 13, 22, 23.)",
+          "Ordenamento dos Gigantes — Hierarquia tradicional gigante que não implica autoridade sobre outros povos de Thargrid. (Manuscrito, p. 12, 13, 23.)",
+          "Ordenamento é hierarquia interna gigante, não supremacia jurídica sobre outros povos. Especialização regional não é destino individual."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Qual verbete corresponde à descrição: Clãs de galerias, forjas, provisões, engenharia e infraestrutura material da resistência.?",
+            "opts": [
+              "Gigantes de Pedra",
+              "Gigantes do Gelo",
+              "Gigantes do Fogo",
+              "Anões de Thargrid"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Anões de Thargrid."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Construtores de pontes, portões e estruturas defensivas em Thargrid.?",
+            "opts": [
+              "Gigantes de Pedra",
+              "Gigantes do Gelo",
+              "Gigantes do Fogo",
+              "Draconatos de Thargrid"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Gigantes de Pedra."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Povos dos picos gelados de Thargrid e sentinelas distantes.?",
+            "opts": [
+              "Gigantes do Fogo",
+              "Gigantes do Gelo",
+              "Draconatos de Thargrid",
+              "Ordenamento dos Gigantes"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Gigantes do Gelo."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Famílias de metalurgistas e engenheiros das regiões quentes subterrâneas de Thargrid.?",
+            "opts": [
+              "Draconatos de Thargrid",
+              "Ordenamento dos Gigantes",
+              "Gigantes do Fogo",
+              "Anões de Thargrid"
+            ],
+            "a": 2,
+            "why": "O índice associa a descrição a Gigantes do Fogo."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Clãs de honra, juramentos, mediação política, passagens e defesa montanhosa.?",
+            "opts": [
+              "Ordenamento dos Gigantes",
+              "Anões de Thargrid",
+              "Gigantes de Pedra",
+              "Draconatos de Thargrid"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Draconatos de Thargrid."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Hierarquia tradicional gigante que não implica autoridade sobre outros povos de Thargrid.?",
+            "opts": [
+              "Ordenamento dos Gigantes",
+              "Anões de Thargrid",
+              "Gigantes de Pedra",
+              "Gigantes do Gelo"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Ordenamento dos Gigantes."
+          }
+        ],
+        "exercise": "Compare cinco grupos numa obra defensiva hipotética."
+      },
+      {
+        "id": "etn-mar",
+        "title": "Povos insulares e submarinos",
+        "body": [
+          "As tradições marítimas diferem. Presença de tortles e tabaxis não comprova coabitação em toda ilha.",
+          "Kuo-Toa — Habitantes de cavernas e cidades submarinas que veneram Daegon; grupos realizam capturas sacrificiais, não pilhagens alimentares. (Manuscrito, p. 5, 9, 12, 14, 15, 24.)",
+          "Abissais marinhos — Civilização anfíbia de profundezas, associada a Daegon, tributos, pactos e conquista; não são demônios do Abismo. (Manuscrito, p. 4, 5, 12, 14, 15, 24.)",
+          "Tortles — Povos insulares monásticos com escolas, arquivos orais, viagens sazonais e hospitalidade. (Manuscrito, p. 5, 14, 15.)",
+          "Tabaxis — Povos monásticos insulares cuja formação valoriza viagem, descoberta e retorno com conhecimento. (Manuscrito, p. 5, 14, 15.)",
+          "Tritões — Povos das águas azuis que patrulham a fronteira variável contra a corrupção e cultos de Daegon. (Manuscrito, p. 15, 24.)",
+          "Sereias — Comunidades marinhas de memória, genealogia, navegação e cantos rituais. (Manuscrito, p. 15, 24.)",
+          "Mudança do Oceano — Manifestação tardia de ancestralidade anfíbia entre descendentes de abissais e povos da superfície. (Manuscrito, p. 14.)",
+          "Mudança do Oceano é manifestação tardia de ancestralidade anfíbia em certos descendentes. Não inferir desenvolvimento universal."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Qual verbete corresponde à descrição: Habitantes de cavernas e cidades submarinas que veneram Daegon; grupos realizam capturas sacrificiais, não pilhagens alimentares.?",
+            "opts": [
+              "Abissais marinhos",
+              "Kuo-Toa",
+              "Tortles",
+              "Tabaxis"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Kuo-Toa."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Civilização anfíbia de profundezas, associada a Daegon, tributos, pactos e conquista; não são demônios do Abismo.?",
+            "opts": [
+              "Tortles",
+              "Tabaxis",
+              "Abissais marinhos",
+              "Tritões"
+            ],
+            "a": 2,
+            "why": "O índice associa a descrição a Abissais marinhos."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Povos insulares monásticos com escolas, arquivos orais, viagens sazonais e hospitalidade.?",
+            "opts": [
+              "Tabaxis",
+              "Tritões",
+              "Sereias",
+              "Tortles"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Tortles."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Povos monásticos insulares cuja formação valoriza viagem, descoberta e retorno com conhecimento.?",
+            "opts": [
+              "Tabaxis",
+              "Tritões",
+              "Sereias",
+              "Mudança do Oceano"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Tabaxis."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Povos das águas azuis que patrulham a fronteira variável contra a corrupção e cultos de Daegon.?",
+            "opts": [
+              "Sereias",
+              "Tritões",
+              "Mudança do Oceano",
+              "Kuo-Toa"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Tritões."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Comunidades marinhas de memória, genealogia, navegação e cantos rituais.?",
+            "opts": [
+              "Mudança do Oceano",
+              "Kuo-Toa",
+              "Sereias",
+              "Abissais marinhos"
+            ],
+            "a": 2,
+            "why": "O índice associa a descrição a Sereias."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Manifestação tardia de ancestralidade anfíbia entre descendentes de abissais e povos da superfície.?",
+            "opts": [
+              "Kuo-Toa",
+              "Abissais marinhos",
+              "Tortles",
+              "Mudança do Oceano"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Mudança do Oceano."
+          }
+        ],
+        "exercise": "Compare duas tradições marítimas por habitação, trabalho e religião."
+      },
+      {
+        "id": "etn-terra",
+        "title": "Humanos, orcs, hobbits e gnomos",
+        "body": [
+          "Coalizão orc-humana em 351 EC não prova aliança universal permanente. Conflitos não definem caráter de todos.",
+          "Humanos — Povo disperso entre o rio, a Caatinga e a Costa Sul; situações diversas perante a ocupação. (Manuscrito, p. 4, 5, 7, 9, 12, 14, 17, 18, 21, 23, 24.)",
+          "Orcs da Caatinga — Clãs de longa história política, inclusive aliança anti-kuo-toa em 351 EC; conflitos modernos não definem todo o povo. (Manuscrito, p. 5, 7, 9, 12, 14, 21.)",
+          "Hobbits — Comunidades agrícolas descentralizadas de memória oral, despensas e apoio clandestino. (Manuscrito, p. 6, 15, 18, 19, 21, 23.)",
+          "Gnomos — Artesãos, cartógrafos e engenheiros de oficinas, bairros urbanos e enclaves ocultos. (Manuscrito, p. 6, 15, 18, 19, 20, 21, 23.)",
+          "Gnomos da Floresta — Comunidades discretas vinculadas a ilusões, bosques e rotas de resistência. (Manuscrito, p. 20.)",
+          "Gnomos das Rochas — Inventores de oficinas e centros comerciais. (Manuscrito, p. 20.)",
+          "Gnomos das Profundezas — Enclaves subterrâneos, mineração de gemas e passagens secretas nos ossos de Golzdov. (Manuscrito, p. 20.)",
+          "Ofícios e habitação são referências coletivas. Índice não é censo."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Qual verbete corresponde à descrição: Povo disperso entre o rio, a Caatinga e a Costa Sul; situações diversas perante a ocupação.?",
+            "opts": [
+              "Humanos",
+              "Orcs da Caatinga",
+              "Hobbits",
+              "Gnomos"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Humanos."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Clãs de longa história política, inclusive aliança anti-kuo-toa em 351 EC; conflitos modernos não definem todo o povo.?",
+            "opts": [
+              "Hobbits",
+              "Orcs da Caatinga",
+              "Gnomos",
+              "Gnomos da Floresta"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Orcs da Caatinga."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Comunidades agrícolas descentralizadas de memória oral, despensas e apoio clandestino.?",
+            "opts": [
+              "Gnomos",
+              "Gnomos da Floresta",
+              "Hobbits",
+              "Gnomos das Rochas"
+            ],
+            "a": 2,
+            "why": "O índice associa a descrição a Hobbits."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Artesãos, cartógrafos e engenheiros de oficinas, bairros urbanos e enclaves ocultos.?",
+            "opts": [
+              "Gnomos da Floresta",
+              "Gnomos das Rochas",
+              "Gnomos das Profundezas",
+              "Gnomos"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Gnomos."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Comunidades discretas vinculadas a ilusões, bosques e rotas de resistência.?",
+            "opts": [
+              "Gnomos da Floresta",
+              "Gnomos das Rochas",
+              "Gnomos das Profundezas",
+              "Humanos"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Gnomos da Floresta."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Inventores de oficinas e centros comerciais.?",
+            "opts": [
+              "Gnomos das Profundezas",
+              "Gnomos das Rochas",
+              "Humanos",
+              "Orcs da Caatinga"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Gnomos das Rochas."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Enclaves subterrâneos, mineração de gemas e passagens secretas nos ossos de Golzdov.?",
+            "opts": [
+              "Humanos",
+              "Orcs da Caatinga",
+              "Gnomos das Profundezas",
+              "Hobbits"
+            ],
+            "a": 2,
+            "why": "O índice associa a descrição a Gnomos das Profundezas."
+          }
+        ],
+        "exercise": "Diferencie prática regional, personagem e estereótipo."
+      },
+      {
+        "id": "etn-feericos",
+        "title": "Feéricos, dissidência e resistência",
+        "body": [
+          "Fuga e conquista são processos distintos. Nem todo feérico integra a Corte.",
+          "Feéricos e fadas — Povos e entidades feéricas heterogêneos, nem todos integrantes ou apoiadores da Corte. (Manuscrito, p. 9, 16, 17, 20.)",
+          "Shadow Fey — Povo vindo do Shadowfade; aristocracia colonial dominante, mas com castas e indivíduos dissidentes. (Manuscrito, p. 2, 4, 6, 7, 8, 12, 13, 15, 16, 17, 19, 21, 23, 24.)",
+          "Elfos da Floresta — Comunidades ancestrais de Eldroth e Ironwood, divididas em estratégias de resistência e sobrevivência. (Manuscrito, p. 17, 18, 24.)",
+          "Druidas de Eldroth — Círculos ligados à própria floresta como comunidade sagrada; perseguidos, dispersos ou cooptados. (Manuscrito, p. 17, 18.)",
+          "Rangers de Ironwood — Células de guerrilha, sabotagem, comunicação e proteção de rotas/refugiados. (Manuscrito, p. 7, 11, 17, 18, 20.)",
+          "Druidas permaneceram ocultos, foram cooptados ou se refugiaram. Rangers constituem outra tradição."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Qual verbete corresponde à descrição: Povos e entidades feéricas heterogêneos, nem todos integrantes ou apoiadores da Corte.?",
+            "opts": [
+              "Shadow Fey",
+              "Elfos da Floresta",
+              "Druidas de Eldroth",
+              "Feéricos e fadas"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Feéricos e fadas."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Povo vindo do Shadowfade; aristocracia colonial dominante, mas com castas e indivíduos dissidentes.?",
+            "opts": [
+              "Shadow Fey",
+              "Elfos da Floresta",
+              "Druidas de Eldroth",
+              "Rangers de Ironwood"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Shadow Fey."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Comunidades ancestrais de Eldroth e Ironwood, divididas em estratégias de resistência e sobrevivência.?",
+            "opts": [
+              "Druidas de Eldroth",
+              "Elfos da Floresta",
+              "Rangers de Ironwood",
+              "Feéricos e fadas"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Elfos da Floresta."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Círculos ligados à própria floresta como comunidade sagrada; perseguidos, dispersos ou cooptados.?",
+            "opts": [
+              "Rangers de Ironwood",
+              "Feéricos e fadas",
+              "Druidas de Eldroth",
+              "Shadow Fey"
+            ],
+            "a": 2,
+            "why": "O índice associa a descrição a Druidas de Eldroth."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Células de guerrilha, sabotagem, comunicação e proteção de rotas/refugiados.?",
+            "opts": [
+              "Feéricos e fadas",
+              "Shadow Fey",
+              "Elfos da Floresta",
+              "Rangers de Ironwood"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Rangers de Ironwood."
+          },
+          {
+            "q": "Todo feérico apoia a Corte?",
+            "opts": [
+              "Não",
+              "Sim",
+              "Só elfos",
+              "Só após 666 EC"
+            ],
+            "a": 0,
+            "why": "Heterogeneidade explícita."
+          }
+        ],
+        "exercise": "Compare estratégias de sobrevivência sob ocupação."
+      }
+    ]
+  },
+  {
+    "id": "economia",
+    "title": "Economia política e produção",
+    "desc": "Trabalho, circulação, subsistência e extração.",
+    "lessons": [
+      {
+        "id": "eco-rio",
+        "title": "Trabalho forçado e extração fluvial",
+        "body": [
+          "Rio Ancestral sustenta circulação e cobrança colonial. Drakport está ligada à escravidão. O índice XLI distingue relação institucional de transporte físico.",
+          "O rio concentra sistemas de tributos e controle colonial; origem exata de cada arrecadação não é conhecida. Limite: A relação é institucional entre centros fluviais e aparelho tributário, não um lote de mercadorias. ",
+          "Drakport alimenta a estrutura de dominação por escravidão e abastecimento humano e espiritual. Limite: Não quantificar pessoas, destinos, trabalhos, trajetos ou o significado físico de abastecimento espiritual.",
+          "Abissais exigem tributos e proteção negociada para acesso à pesca e navegação. Limite: Exigência não prova pagamento efetivo de tributo por comunidades específicas.",
+          "Exigência de tributo não prova pagamento."
+        ],
+        "src": [
+          "data/atlas/circulacao-material-ciclo41.json",
+          "data/atlas/redes-historicas-ciclo33.json"
+        ],
+        "questions": [
+          {
+            "q": "Cidade de escravidão fluvial?",
+            "opts": [
+              "Portomonte",
+              "Drakport",
+              "Ironwood",
+              "Vandar"
+            ],
+            "a": 1,
+            "why": "Esfera documentada."
+          },
+          {
+            "q": "Cobrança prova carga?",
+            "opts": [
+              "Sim",
+              "Só rio",
+              "Não",
+              "Só mar"
+            ],
+            "a": 2,
+            "why": "Relação institucional."
+          },
+          {
+            "q": "Relação distinta de tributo?",
+            "opts": [
+              "Coordenada",
+              "Escala",
+              "Cantiga",
+              "Trabalho forçado"
+            ],
+            "a": 3,
+            "why": "Tipo de vínculo."
+          },
+          {
+            "q": "Exigência prova pagamento?",
+            "opts": [
+              "Não",
+              "Sim",
+              "Toda Costa Sul",
+              "Portomonte"
+            ],
+            "a": 0,
+            "why": "Não comprovado."
+          },
+          {
+            "q": "Dado desconhecido?",
+            "opts": [
+              "Nome do rio",
+              "Quantidades e destinos do trabalho forçado",
+              "Nome Drakport",
+              "Existência do índice"
+            ],
+            "a": 1,
+            "why": "Não quantificar."
+          }
+        ],
+        "exercise": "Represente trabalho, cobrança e circulação."
+      },
+      {
+        "id": "eco-montanha",
+        "title": "Minas, forjas e abastecimento",
+        "body": [
+          "Infraestrutura material de resistência inclui transformação mineral, ferramentas e provisões.",
+          "As minas fornecem minério e as forjas o convertem em armas e ferramentas. Limite: Não individualizar minério, quantidade, logística ou oficina.",
+          "A infraestrutura anã, incluindo forjas, sustenta a resistência. Limite: Não deduzir distribuição entre facções, rota, volume ou liderança única.",
+          "Depósitos anões e comunidades livres mantêm provisões e apoio à resistência. Limite: Não inferir dependência exclusiva nem volume de abastecimento.",
+          "Alguns enclaves trocam gemas, informações e conhecimento de passagens com clãs anões. Limite: Não generalizar o pacto a todos os svirfneblin ou a toda a rede subterrânea.",
+          "Em contrapartida os clãs parceiros oferecem metal trabalhado, alimentos ou proteção militar. Limite: Não pressupor preços, paridade, rotas, adesão universal ou fluxo contínuo.",
+          "Trocas específicas não estabelecem preços, paridade ou fluxo contínuo."
+        ],
+        "src": [
+          "data/atlas/circulacao-material-ciclo41.json",
+          "docs/LORE_HACK_CARCACA_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "O que forjas transformam?",
+            "opts": [
+              "Água em tributos",
+              "Histórias em rotas",
+              "Minério em armas e ferramentas",
+              "Gemas em população"
+            ],
+            "a": 2,
+            "why": "Transformação registrada."
+          },
+          {
+            "q": "Infraestrutura da resistência?",
+            "opts": [
+              "Tributo ao Templo da Lua",
+              "Comércio marítimo obrigatório",
+              "Estrada única",
+              "Forjas e provisões anãs"
+            ],
+            "a": 3,
+            "why": "Apoio material."
+          },
+          {
+            "q": "Oferta de alguns enclaves?",
+            "opts": [
+              "Gemas, informação e conhecimento de passagens",
+              "Alíquota fixa",
+              "Todo minério",
+              "Frota universal"
+            ],
+            "a": 0,
+            "why": "Troca limitada."
+          },
+          {
+            "q": "Contrapartida?",
+            "opts": [
+              "Moeda única",
+              "Metal trabalhado, alimentos ou proteção",
+              "Acesso a planos",
+              "Governo universal"
+            ],
+            "a": 1,
+            "why": "Vínculo."
+          },
+          {
+            "q": "Preço fixado?",
+            "opts": [
+              "Sim",
+              "Só gemas",
+              "Não",
+              "Só metal"
+            ],
+            "a": 2,
+            "why": "Não quantificar."
+          }
+        ],
+        "exercise": "Construa cadeia de produção qualitativa."
+      },
+      {
+        "id": "eco-costa",
+        "title": "Costa, subsistência e acolhimento",
+        "body": [
+          "Costa Sul e Caatinga têm conflitos e deslocamentos. O XLI distingue comércio, pilhagem, circulação sazonal, acolhimento e refúgio.",
+          "Refugiados de Eldroth encontram abrigo nos maiores assentamentos costeiros. Limite: Não desenhar caminho direto ou presumir que todos chegam a Portomonte.",
+          "O manuscrito associa refugiados de Eldroth a Thargrid; há acolhimento montanhês. Limite: Não determinar passagem física entre as florestas nem número de deslocados.",
+          "Portomonte é centro de comércio entre assentamentos da costa. Limite: Não inferir itens vendidos, saldo comercial, itinerários ou portos específicos.",
+          "Grupos das terras áridas realizam ataques e pilhagens contra agricultores da Costa Sul. Limite: Não classificar todos os orcs ou habitantes da Caatinga como saqueadores.",
+          "Tortles e tabaxis viajam sazonalmente por recursos e histórias, e parte trabalha na navegação costeira. Limite: Não atribuir embarcações, cargas, itinerários ou periodicidade exatos.",
+          "A resistência hobbit oferece comida escondida e abrigo a fugitivos. Limite: Não afirmar uma rota de Grama-Cortada para outros centros de resistência.",
+          "Refúgio não prova trajetória comum. Não generalizar ataques de grupos."
+        ],
+        "src": [
+          "data/atlas/circulacao-material-ciclo41.json",
+          "data/atlas/portomonte-demeter-decisoes-ciclo51.json"
+        ],
+        "questions": [
+          {
+            "q": "Centro comercial costeiro?",
+            "opts": [
+              "Garganta",
+              "Shadar",
+              "Vandar",
+              "Portomonte"
+            ],
+            "a": 3,
+            "why": "Centro documentado."
+          },
+          {
+            "q": "Povos de viagens sazonais?",
+            "opts": [
+              "Tortles e tabaxis",
+              "Gigantes do gelo e fogo",
+              "Druidas e demônios",
+              "Sereias e anões"
+            ],
+            "a": 0,
+            "why": "Circulação insular."
+          },
+          {
+            "q": "Acolhimento hobbit?",
+            "opts": [
+              "Rota fixa",
+              "Comida escondida e abrigo",
+              "Tributo obrigatório",
+              "Frota comum"
+            ],
+            "a": 1,
+            "why": "Apoio clandestino."
+          },
+          {
+            "q": "Todos os orcs saqueiam?",
+            "opts": [
+              "Sim",
+              "Só após 351 EC",
+              "Não",
+              "Só terras áridas"
+            ],
+            "a": 2,
+            "why": "Não generalizar."
+          },
+          {
+            "q": "Refúgio prova estrada?",
+            "opts": [
+              "Sim",
+              "Só Portomonte",
+              "Só Caatinga",
+              "Não"
+            ],
+            "a": 3,
+            "why": "Não inferir trajetos."
+          }
+        ],
+        "exercise": "Compare comércio e acolhimento."
+      }
+    ]
+  },
+  {
+    "id": "prosopografia",
+    "title": "Prosopografia: pessoas e poder",
+    "desc": "Papéis, biografias e relações políticas documentadas.",
+    "lessons": [
+      {
+        "id": "pro-corte",
+        "title": "Lordes e territórios",
+        "body": [
+          "Prosopografia compara pessoas e papéis sociais. Atuação não determina automaticamente parentesco, caráter ou destino.",
+          "Varys Duskveil — Lorde shadow fey e ocupante de Garganta. (Manuscrito, p. 2.)",
+          "Morwen Nightshade — Lady shadow fey associada à administração de Drakport. (Manuscrito, p. 4.)",
+          "Sylara Nightwhisper — Governante de Eldroth, usa criaturas da floresta para perseguir a resistência. (Manuscrito, p. 5, 16, 17.)",
+          "Damaris Blackthorn — Lorde élfico sombrio que ocupa Vandar com exército de mortos-vivos. (Manuscrito, p. 5.)",
+          "Sarastra Aestruum — Rainha da Noite, arquifada e soberana da Corte; soberania militar ligada à fuga do Shadowfade e ao colonialismo. (Manuscrito, p. 2, 3, 5, 6, 7, 8, 9, 16, 17, 21, 24.)",
+          "Ocupação desigual; cargo de lorde não prova fronteira administrativa."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md"
+        ],
+        "questions": [
+          {
+            "q": "Qual verbete corresponde à descrição: Lorde shadow fey e ocupante de Garganta.?",
+            "opts": [
+              "Morwen Nightshade",
+              "Varys Duskveil",
+              "Sylara Nightwhisper",
+              "Damaris Blackthorn"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Varys Duskveil."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Lady shadow fey associada à administração de Drakport.?",
+            "opts": [
+              "Sylara Nightwhisper",
+              "Damaris Blackthorn",
+              "Morwen Nightshade",
+              "Sarastra Aestruum"
+            ],
+            "a": 2,
+            "why": "O índice associa a descrição a Morwen Nightshade."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Governante de Eldroth, usa criaturas da floresta para perseguir a resistência.?",
+            "opts": [
+              "Damaris Blackthorn",
+              "Sarastra Aestruum",
+              "Varys Duskveil",
+              "Sylara Nightwhisper"
+            ],
+            "a": 3,
+            "why": "O índice associa a descrição a Sylara Nightwhisper."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Lorde élfico sombrio que ocupa Vandar com exército de mortos-vivos.?",
+            "opts": [
+              "Damaris Blackthorn",
+              "Sarastra Aestruum",
+              "Varys Duskveil",
+              "Morwen Nightshade"
+            ],
+            "a": 0,
+            "why": "O índice associa a descrição a Damaris Blackthorn."
+          },
+          {
+            "q": "Qual verbete corresponde à descrição: Rainha da Noite, arquifada e soberana da Corte; soberania militar ligada à fuga do Shadowfade e ao colonialismo.?",
+            "opts": [
+              "Varys Duskveil",
+              "Sarastra Aestruum",
+              "Morwen Nightshade",
+              "Sylara Nightwhisper"
+            ],
+            "a": 1,
+            "why": "O índice associa a descrição a Sarastra Aestruum."
+          },
+          {
+            "q": "Cargo prova domínio de todo o povo?",
+            "opts": [
+              "Sim",
+              "Só Vandar",
+              "Não",
+              "Só Rio"
+            ],
+            "a": 2,
+            "why": "Não confundir povo e autoridade."
+          }
+        ],
+        "exercise": "Faça fichas de cinco agentes com atuação e lacuna."
+      },
+      {
+        "id": "pro-resistencia",
+        "title": "Rayquaza, Voragar e Elara",
+        "body": [
+          "886, 888 e 921 EC distinguem traição, refúgio e derrota de Voragar e dos Dragões Ancestrais.",
+          "Príncipe Rayquaza — Herói da resistência, exilado em Thargrid; derrotou Voragar e os Dragões Ancestrais, mas seu destino posterior é desconhecido. (Manuscrito, p. 7, 9, 11, 13.)",
+          "Voragar — Tio e traidor de Rayquaza, associado à corrupção dos Dragões Ancestrais. (Manuscrito, p. 7, 9, 13.)",
+          "Elara Stormoak — Liderança ranger de Ironwood. (Manuscrito, p. 6, 18.)",
+          "Destino posterior de Rayquaza em aberto. Elara lidera rangers, não toda resistência."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "data/atlas/redes-historicas-ciclo33.json"
+        ],
+        "questions": [
+          {
+            "q": "Traição de 886 EC?",
+            "opts": [
+              "Rayquaza",
+              "Elara",
+              "Varys",
+              "Voragar"
+            ],
+            "a": 3,
+            "why": "Marco."
+          },
+          {
+            "q": "Refúgio de 888 EC?",
+            "opts": [
+              "Rayquaza",
+              "Voragar",
+              "Morwen",
+              "Ulorian"
+            ],
+            "a": 0,
+            "why": "Marco."
+          },
+          {
+            "q": "Liderança de Ironwood?",
+            "opts": [
+              "Sylara",
+              "Elara Stormoak",
+              "Damaris",
+              "Sarastra"
+            ],
+            "a": 1,
+            "why": "Liderança ranger."
+          },
+          {
+            "q": "Destino posterior em aberto?",
+            "opts": [
+              "Golzdov em 0 EC",
+              "Voragar em 921 EC",
+              "Rayquaza",
+              "Templo em 999 EC"
+            ],
+            "a": 2,
+            "why": "Índice."
+          },
+          {
+            "q": "Comando único da resistência?",
+            "opts": [
+              "Sim, Elara",
+              "Sim, Voragar",
+              "Sim, Morwen",
+              "Não"
+            ],
+            "a": 3,
+            "why": "Descentralizada."
+          }
+        ],
+        "exercise": "Trace os marcos e compare liderança e exílio."
+      },
+      {
+        "id": "pro-fronteiras",
+        "title": "Ulorian, Severina e Menelau",
+        "body": [
+          "Personagens podem ter papel político, ritual ou narrativo.",
+          "Ulorian Uln-Shayr — Senhor do Rio; articulou aliança tensa com nativos e estabeleceu a Boca do Abismo. (Manuscrito, p. 5, 6, 7.)",
+          "Severina Shadowbloom — Responsável por rituais do Templo da Lua no Rio Ancestral. (Manuscrito, p. 4.)",
+          "Menelau Folha-Seca — Bardo hobbit e voz narrativa de trechos de ambientação, com tom deliberadamente não confiável. (Manuscrito, p. 2, 18.)",
+          "Ulorian mantém vínculo com Corte. Severina não tem autoridade universal comprovada. Menelau é narrador de tom não confiável."
+        ],
+        "src": [
+          "data/lore/hack-carcaca-dw-indice-tematico.json",
+          "docs/LORE_HACK_CARCACA_DW.md",
+          "data/atlas/redes-historicas-ciclo33.json"
+        ],
+        "questions": [
+          {
+            "q": "Senhor do Rio?",
+            "opts": [
+              "Ulorian Uln-Shayr",
+              "Menelau",
+              "Severina",
+              "Varys"
+            ],
+            "a": 0,
+            "why": "Boca do Abismo."
+          },
+          {
+            "q": "Responsável por rituais do Templo da Lua?",
+            "opts": [
+              "Elara",
+              "Severina Shadowbloom",
+              "Menelau",
+              "Sylara"
+            ],
+            "a": 1,
+            "why": "Papel ritual."
+          },
+          {
+            "q": "Bardo hobbit narrador?",
+            "opts": [
+              "Ulorian",
+              "Rayquaza",
+              "Menelau Folha-Seca",
+              "Voragar"
+            ],
+            "a": 2,
+            "why": "Voz narrativa."
+          },
+          {
+            "q": "Ulorian deixa Corte pela aliança?",
+            "opts": [
+              "Sim",
+              "Após 999 EC",
+              "Assume Ironwood",
+              "Não"
+            ],
+            "a": 3,
+            "why": "Vínculo permanece."
+          },
+          {
+            "q": "Topografia Gualápolis e Shadar resolvida?",
+            "opts": [
+              "Não",
+              "Sim",
+              "Por mapa de rotas",
+              "São sinônimos"
+            ],
+            "a": 0,
+            "why": "Lacuna documentada."
+          }
+        ],
+        "exercise": "Diferencie os três papéis."
       }
     ]
   }

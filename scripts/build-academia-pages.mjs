@@ -385,7 +385,8 @@ const sources=[
   {"cycle":129,"doc":"docs/AS_CANCOES_QUE_ATRAVESSAM_O_TRABALHO_CICLO129.md","data":"data/propostas/as-cancoes-que-atravessam-o-trabalho-ciclo129.json"},
   {"cycle":130,"doc":"docs/AS_VOZES_DA_CARCACA_CICLO130.md","data":"data/propostas/as-vozes-da-carcaca-ciclo130.json"},
 {"cycle":131,"doc":"docs/BESTIARIO_PREDADORES_E_ASSOMBROS_CICLO131.md","data":"data/propostas/bestiario-predadores-e-assombros-ciclo131.json"},
-{"cycle":132,"doc":"docs/BESTIARIO_HORRORES_ABISMO_MAR_SANGUE_CICLO132.md","data":"data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json"}
+{"cycle":132,"doc":"docs/BESTIARIO_HORRORES_ABISMO_MAR_SANGUE_CICLO132.md","data":"data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json"},
+{"cycle":133,"doc":"docs/BESTIARIO_FAUNA_IMPOSSIVEL_CICLO133.md","data":"data/propostas/bestiario-fauna-impossivel-ciclo133.json"}
 ];
 const file=path.join(out,'biblioteca','catalogo.json'),catalog=JSON.parse(await fs.readFile(file,'utf8'));
 const escape=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
