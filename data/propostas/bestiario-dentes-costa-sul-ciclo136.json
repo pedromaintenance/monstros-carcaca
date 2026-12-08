@@ -1,0 +1,799 @@
+{
+  "schema_version": "1.0",
+  "id": "bestiario:ciclo136:dentes-costa-sul",
+  "titulo": "Ciclo CXXXVI — Os dentes da Costa Sul",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_mecanicas_para_revisao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_campanhas": false,
+  "altera_bestiario_formal": false,
+  "commit_base": "d91f7c111d654915ea728481bb3b80f7ebd24b75",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+    "data/propostas/bestiario-fome-da-caatinga-ciclo135.json",
+    "data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json",
+    "dist/carcaca/creatures.json",
+    "scripts/calcular_monstros_dw.py",
+    "D&D 5e (2014), Guia do Mestre, pp. 274–276"
+  ],
+  "politica_editorial": "Toda criatura nova do bestiário deve incluir versão Dungeon World e versão D&D 5e; calcular separadamente; ND provisório até playtest. Para fenômenos não combatentes, explicar como cada sistema resolve a ameaça.",
+  "totais": {
+    "criaturas": 6,
+    "retomadas": 3,
+    "ineditas": 3,
+    "fichas_dw": 6,
+    "fichas_dnd5e": 6,
+    "dw_sem_estatisticas": 1,
+    "movimentos_dw": 19,
+    "bosses": 1
+  },
+  "criaturas": [
+    {
+      "id": "bestiario:cxxxvi:caranguejo-degraus-salgados",
+      "nome": "Caranguejo dos Degraus Salgados",
+      "referencia_anterior": "ecologia:liv:03",
+      "base_anterior": {
+        "nicho": "Comedor de detritos nas fendas rochosas alcançadas pelas marés.",
+        "sinais_e_riscos": "Cascas perto de pedras e escadas úmidas. Tocas desestabilizam muros mal reparados; o animal remove carniça.",
+        "convivencia_nao_violenta": "Reforçar bases sem destruir colônias.",
+        "nao_inferir": "Não pressupor terraços agrícolas dentro da maré."
+      },
+      "regiao_candidata": "Costa Sul",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Fendas alcançadas pela maré e estruturas costeiras frágeis",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "detritívoro defensivo",
+      "aparencia": "Crustáceo do tamanho de um cão, com patas achatadas, carapaça cinzenta em camadas como degraus e pinças revestidas de depósitos brancos. Move-se lateralmente entre pedras.",
+      "ecologia": "Remove carniça e detritos; cava em material solto sob pedras. A toca pode agravar uma instabilidade preexistente, mas não corta cantaria íntegra. Não pressupõe terraços agrícolas no alcance das marés.",
+      "sinais": "Cascas perto de pedras, rastros laterais e escadas úmidas com areia revolvida.",
+      "convivencia_nao_violenta": "Afastar resíduos da estrutura e reforçar bases sem enterrar as tocas; deixar rota de fuga.",
+      "encontro": "Uma escada de desembarque range a cada maré. A inspeção revela caranguejos sob pedras soltas; fechar a passagem e estabilizar a base pode resolver o encontro.",
+      "despojo": "Exúvias abandonadas, candidatas a estudo de articulações; sem armadura ou preço aprovado.",
+      "inspiracao_externa": "Caranguejos litorâneos; tamanho e carapaça são ficcionais.",
+      "relacao_com_corrupcao": "Fauna fantástica; tolerância local não demonstra corrupção.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 6,
+        "armadura": 2,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "escamas",
+          "destaques": [
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Pinça serrilhada",
+            "opcoes": []
+          }
+        },
+        "instinto": "Reciclar matéria e proteger a toca.",
+        "movimentos": [
+          "Arrastar carniça para uma fenda.",
+          "Escavar sob uma pedra já solta.",
+          "Prender um invasor com a pinça e recuar."
+        ],
+        "qualidades": [
+          "Crustáceo anfíbio",
+          "Carapaça segmentada",
+          "Escava substrato solto"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 14,
+        "pv": 22,
+        "dados_vida": "4d6+8",
+        "deslocamento": "6 m, natação 6 m, escalada 3 m",
+        "atributos": {
+          "FOR": 12,
+          "DES": 10,
+          "CON": 14,
+          "INT": 2,
+          "SAB": 10,
+          "CAR": 4
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.25,
+        "xp": 50,
+        "pericias": "—",
+        "sentidos": "visão no escuro 9 m, Percepção passiva 10",
+        "idiomas": "—",
+        "tracos": [
+          "Anfíbio. Respira ar e água.",
+          "Escavador de detritos. Pode cavar areia e cascalho solto, sem deslocamento de escavação em rocha íntegra."
+        ],
+        "acoes": [
+          "Pinça. Ataque corpo a corpo com arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 4 (1d6 + 1) cortante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 0.25,
+          "ofensivo_ajustado": 0.25,
+          "dpr": 4,
+          "bonus_ataque": 3,
+          "media": 0.1875,
+          "nd_estimado": 0.25,
+          "limite": "DPR nominal de uma pinça; instabilidade estrutural é situacional, não dano automático."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvi:albatroz-vela-rasgada",
+      "nome": "Albatroz da Vela Rasgada",
+      "referencia_anterior": "ecologia:liv:04",
+      "base_anterior": {
+        "nicho": "Ave que aproveita fibras flutuantes para forrar ninhos.",
+        "sinais_e_riscos": "Fios abandonados nos ninhos e aves acompanhando barcos. Cabos gastos tornam-se material para a postura, revelando lixo marítimo.",
+        "convivencia_nao_violenta": "Recolher detritos e proteger área de reprodução.",
+        "nao_inferir": "Não afirmar mensagens proféticas ou rotas seguras."
+      },
+      "regiao_candidata": "Ilhas da Costa Sul",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Falésias de nidificação candidatas e águas próximas",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "fauna não hostil / indicador ambiental",
+      "aparencia": "Ave marinha de asas longas, dorso cinza e bico amarelo pálido. Os ninhos parecem velas desmontadas, entrelaçados com fibras vegetais e cordas descartadas.",
+      "ecologia": "Forra ninhos com fibras flutuantes; pesca e aproveita restos de alimento. Segue embarcações por oportunidade alimentar, não para guiá-las. Aves podem abandonar ninhos perturbados; fibras em ninhos indicam resíduos, não rotas seguras.",
+      "sinais": "Fios nos ninhos, silhuetas planando junto a embarcações, colônias vocalizando.",
+      "convivencia_nao_violenta": "Recolher cabos soltos longe de áreas de reprodução e dar distância aos ninhos.",
+      "encontro": "Cordas desaparecidas de um cais são encontradas em ninhos na falésia. Recuperar materiais soltos sem escalar sobre a colônia é um desafio de acesso, não combate.",
+      "despojo": "Penas naturalmente caídas e fibras soltas; sem propriedade profética.",
+      "inspiracao_externa": "Aves marinhas planadoras; comportamento fantástico de coleta de fibras.",
+      "relacao_com_corrupcao": "Fauna fantástica; não é mensageira de Daegon.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "grupo",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Encontrar alimento e preservar o ninho.",
+        "movimentos": [
+          "Seguir uma embarcação que descarte alimento.",
+          "Retirar fibras soltas e transportá-las ao ninho.",
+          "Levantar voo em conjunto quando a falésia é perturbada."
+        ],
+        "qualidades": [
+          "Voo planado",
+          "Indicador de resíduos",
+          "Sem ataque relevante contra aventureiros"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Miúdo",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 5,
+        "dados_vida": "2d4",
+        "deslocamento": "3 m, voo 18 m",
+        "atributos": {
+          "FOR": 4,
+          "DES": 16,
+          "CON": 10,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "Percepção +3",
+        "sentidos": "Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Visão aguçada. Tem vantagem em testes de Sabedoria (Percepção) baseados em visão.",
+          "Não combatente. A ficha representa um indivíduo que prefere fugir e não realiza ataques."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "ND 0 editorial por indivíduo; a colônia não é enxame combatente."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvi:manta-costuras-rubras",
+      "nome": "Manta das Costuras Rubras",
+      "referencia_anterior": "ecologia:liv:06",
+      "base_anterior": {
+        "nicho": "Grande filtradora e predadora oportunista que usa correntes irregulares.",
+        "sinais_e_riscos": "Ondulações amplas em sedimentos e turvação súbita. Quando acuada desloca equipamentos e ameaça mergulhadores.",
+        "convivencia_nao_violenta": "Dar espaço e evitar cercar o animal.",
+        "nao_inferir": "Não se alimenta comprovadamente do sangue de Kindau."
+      },
+      "regiao_candidata": "Transição costeira com o Mar de Sangue",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Correntes irregulares e águas costeiras abertas",
+      "natureza": "fera sobrenatural",
+      "papel_encontro": "filtradora defensiva",
+      "aparencia": "Raia de quatro metros de envergadura, com linhas carmesim sobre a pele escura que lembram pontos de sutura. As fendas filtradoras se iluminam quando partículas atravessam suas brânquias.",
+      "ecologia": "Filtra partículas orgânicas e captura presas oportunistas. Suporta água turva e parte da contaminação local, mas não remove automaticamente a corrupção mágica nem torna água potável. Pode deslocar equipamentos quando cercada.",
+      "sinais": "Ondulação larga, turvação súbita, faixas rubras sob a superfície.",
+      "convivencia_nao_violenta": "Dar espaço de manobra, suspender redes e evitar bloquear correntes de fuga.",
+      "encontro": "Mergulhadores confundem a passagem da manta com uma criatura ritual. A rede de captura bloqueia a saída e a fera começa a investir. Soltar a rede resolve o perigo.",
+      "despojo": "Muco e fragmentos já desprendidos podem ser estudados, sem cura ou purificação garantida.",
+      "inspiracao_externa": "Raias filtradoras; linhas luminosas e tolerância sobrenatural são ficcionais.",
+      "relacao_com_corrupcao": "Fera sobrenatural adaptada; sua origem e eventual corrupção não estão confirmadas.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 1,
+        "dano": "d10+3",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "impetuoso",
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "couro",
+          "destaques": [
+            "forca",
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Investida de nadadeira",
+            "opcoes": []
+          }
+        },
+        "instinto": "Alimentar-se e escapar do cerco.",
+        "movimentos": [
+          "Atravessar uma corrente carregada de partículas.",
+          "Turvar a água ao bater as nadadeiras.",
+          "Arrastar equipamento solto ou abrir espaço com o corpo."
+        ],
+        "qualidades": [
+          "Natação",
+          "Filtração de partículas",
+          "Defensiva quando acuada"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 14,
+        "pv": 90,
+        "dados_vida": "12d10+24",
+        "deslocamento": "0 m, natação 15 m",
+        "atributos": {
+          "FOR": 16,
+          "DES": 14,
+          "CON": 14,
+          "INT": 3,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 3,
+        "xp": 700,
+        "pericias": "Percepção +3",
+        "sentidos": "percepção às cegas 6 m, Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d’água.",
+          "Filtração limitada. A filtragem de partículas não reduz automaticamente venenos, doenças ou corrupção sobrenatural.",
+          "Corpo largo. Pode atravessar o espaço de criaturas Pequenas ou menores como terreno difícil sem terminar nele."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Realiza dois ataques de Nadadeira.",
+          "Nadadeira. Ataque corpo a corpo com arma: +5 para atingir, alcance 3 m, um alvo. Acerto: 10 (2d6 + 3) contundente.",
+          "Nuvem de sedimentos (recarga 5–6). Em água com sedimento solto, agita o fundo em raio de 3 m centrado em si; a área fica fortemente obscurecida até o início do seu próximo turno. Não causa dano."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 2,
+          "defensivo_ajustado": 2,
+          "ofensivo_base": 2,
+          "ofensivo_ajustado": 3,
+          "dpr": 20,
+          "bonus_ataque": 5,
+          "media": 2.5,
+          "nd_estimado": 3,
+          "limite": "DPR de duas nadadeiras; defesa e controle por turvação não quantificados; a nuvem substitui o ataque múltiplo."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvi:polvo-espelho-poças",
+      "nome": "Polvo dos Espelhos de Maré",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Costa Sul",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Poças de maré e fendas costeiras candidatas",
+      "natureza": "monstruosidade cefalópode",
+      "papel_encontro": "predador de emboscada intertidal",
+      "aparencia": "Polvo de braços curtos e fortes, pele iridescente que reproduz padrões de pedra molhada. Pequenos olhos secundários ilusórios surgem no manto como reflexos de poças.",
+      "ecologia": "Aguarda marés favoráveis e embosca pequenos crustáceos. Uma ilusão simples esconde o contorno do corpo em água rasa; não cria passagens reais ou imita pessoas. Fica em cavidades úmidas na vazante.",
+      "sinais": "Conchas vazias agrupadas, ondulações contra o vento e reflexo que se atrasa.",
+      "convivencia_nao_violenta": "Examinar a poça de fora do alcance dos braços; evitar retirar o animal de seu abrigo e deixá-lo submerso.",
+      "encontro": "Uma chave caída na poça é coberta pelo polvo camuflado. Recuperá-la com um gancho ou aguardar a vazante sem manipular o animal evita a luta.",
+      "despojo": "Conchas abandonadas e pigmentos já desprendidos; não concedem invisibilidade.",
+      "inspiracao_externa": "Polvos, camuflagem e poças de maré; ilusão sobrenatural é invenção.",
+      "relacao_com_corrupcao": "Não há evidência proposta de corrupção abissal; capacidade mágica não implica culto.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 12,
+        "armadura": 1,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "furtivo",
+          "magico",
+          "ardiloso",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "couro",
+          "destaques": [
+            "trapaça",
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Braços de ventosa",
+            "opcoes": []
+          }
+        },
+        "instinto": "Capturar presa e defender a cavidade.",
+        "movimentos": [
+          "Desaparecer contra o reflexo da superfície.",
+          "Enroscar dois braços ao redor de uma presa.",
+          "Soltar a presa e escapar por uma fenda estreita."
+        ],
+        "qualidades": [
+          "Camuflagem ilusória",
+          "Braços preênseis",
+          "Respiração aquática"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 15,
+        "pv": 60,
+        "dados_vida": "8d8+24",
+        "deslocamento": "3 m, natação 9 m",
+        "atributos": {
+          "FOR": 14,
+          "DES": 16,
+          "CON": 16,
+          "INT": 4,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 2,
+        "xp": 450,
+        "pericias": "Furtividade +5, Percepção +3",
+        "sentidos": "visão no escuro 12 m, Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d’água.",
+          "Prender o fôlego. Pode ficar fora d’água por 30 minutos antes de começar a sufocar.",
+          "Compressão. Pode passar por abertura de 15 cm sem se espremer.",
+          "Camuflagem de poça. Tem vantagem em Furtividade para se esconder quando parcialmente submerso entre pedras; interação física revela o corpo ilusório."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Braço.",
+          "Braço. Ataque corpo a corpo com arma: +5 para atingir, alcance 3 m, um alvo. Acerto: 10 (2d6 + 3) contundente. Um alvo Médio ou menor fica agarrado (CD 13 para escapar). O polvo mantém até dois alvos agarrados; pode atacar alvos já agarrados com os braços que os seguram e pode soltar um sem ação."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.5,
+          "defensivo_ajustado": 1,
+          "ofensivo_base": 2,
+          "ofensivo_ajustado": 3,
+          "dpr": 20,
+          "bonus_ataque": 5,
+          "media": 2,
+          "nd_estimado": 2,
+          "limite": "DPR de dois braços; agarrões e camuflagem não quantificados; não é invisível."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvi:mordente-falesias",
+      "nome": "Mordente das Falésias",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Costa Sul",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Falésias, enseadas e canais costeiros candidatos",
+      "natureza": "monstruosidade anfíbia",
+      "papel_encontro": "predador terrestre e marinho",
+      "aparencia": "Quadrúpede alongado, pele escamada de ardósia e patas com membranas e garras curvas. A cabeça lembra uma moréia, com uma segunda fileira de dentes visível quando abre a boca. A cauda achata-se em remo.",
+      "ecologia": "Caça peixes e animais que cruzam plataformas rochosas. Sobe por fendas firmes e transporta alimento para cavernas expostas à maré. Esta linhagem candidata é sensível a perturbação abissal, mas não é por natureza um servo de Daegon.",
+      "sinais": "Escamas presas a rochas, restos de peixe em locais elevados e marcas de arrasto rumo à água.",
+      "convivencia_nao_violenta": "Cruzar fora da área de caça, evitar encurralá-lo e separar resíduos de pesca dos abrigos.",
+      "encontro": "Uma passagem na falésia é interceptada por um animal que protege alimento. Ele avança se o grupo tentar cruzar por cima do covil; contornar ou distrair com ruído distante pode abrir passagem.",
+      "despojo": "Escamas e dentes naturalmente perdidos; sem veneno ou arma mágica presumidos.",
+      "inspiracao_externa": "Moréias, lagartos e predadores costeiros; anatomia híbrida inventada.",
+      "relacao_com_corrupcao": "Não corrompido por definição. Uma variante corrompida exigiria proposta separada.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 2,
+        "dano": "d10+3",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "impetuoso",
+          "furtivo",
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "escamas",
+          "destaques": [
+            "forca",
+            "trapaça",
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mandíbula e cauda",
+            "opcoes": []
+          }
+        },
+        "instinto": "Defender a presa e controlar a rota de caça.",
+        "movimentos": [
+          "Emergir da espuma sob uma plataforma.",
+          "Agarrar a vítima com as mandíbulas e tentar arrastá-la para a água.",
+          "Golpear com a cauda e bloquear uma passagem estreita."
+        ],
+        "qualidades": [
+          "Anfíbio",
+          "Escalador",
+          "Predador territorial"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 15,
+        "pv": 105,
+        "dados_vida": "14d10+28",
+        "deslocamento": "9 m, natação 12 m, escalada 6 m",
+        "atributos": {
+          "FOR": 18,
+          "DES": 12,
+          "CON": 14,
+          "INT": 3,
+          "SAB": 14,
+          "CAR": 6
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 4,
+        "xp": 1100,
+        "pericias": "Furtividade +3, Percepção +4",
+        "sentidos": "visão no escuro 18 m, Percepção passiva 14",
+        "idiomas": "—",
+        "tracos": [
+          "Anfíbio. Respira ar e água.",
+          "Escalada costeira. Tem vantagem em testes de Força (Atletismo) para escalar rocha firme e irregular.",
+          "Arrasto de presa. Quando se move com uma criatura agarrada, aplica as regras normais de movimento com agarrão; não provoca submersão instantânea nem dano automático de sufocamento."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Um ataque de Mandíbula e um de Cauda.",
+          "Mandíbula. Ataque corpo a corpo com arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) perfurante. Alvo Médio ou menor fica agarrado (CD 14 para escapar); só pode agarrar uma criatura por vez com a boca, e pode atacá-la novamente.",
+          "Cauda. Ataque corpo a corpo com arma: +6 para atingir, alcance 3 m, um alvo. Acerto: 13 (2d8 + 4) contundente."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 3,
+          "defensivo_ajustado": 4,
+          "ofensivo_base": 3,
+          "ofensivo_ajustado": 4,
+          "dpr": 26,
+          "bonus_ataque": 6,
+          "media": 4,
+          "nd_estimado": 4,
+          "limite": "DPR de mandíbula e cauda; agarrão e risco de submersão dependem do cenário e não foram somados."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxvi:coroa-rebentacao-morta",
+      "nome": "Coroa da Rebentação Morta",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Costa Sul / transição com o Mar de Sangue",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Enseadas e plataformas rochosas sujeitas à rebentação",
+      "natureza": "elemental costeiro alterado por influência abissal",
+      "papel_encontro": "boss ambiental",
+      "aparencia": "Colosso de pedra porosa e conchas, com um anel de mandíbulas minerais ao redor de um núcleo de água rubra. A espuma que escorre de suas articulações deixa pequenos ecos luminosos na areia. O corpo ergue-se como uma falésia arrancada.",
+      "ecologia": "Hipótese de elemental local alterado por corrupção abissal, com impulso de reunir água e sedimentos em seu corpo e avançar por caminhos costeiros. Não é demônio, avatar de Daegon, causa do Mar de Sangue ou criatura confirmada em Portomonte. A alteração fantástica do terreno permanece localizada; não cria marés regionais.",
+      "sinais": "Espuma que corre contra a onda, conchas vibrando e água acumulando-se dentro do anel antes de uma descarga.",
+      "convivencia_nao_violenta": "Evacuar plataformas, afastar pessoas e deixar rotas de água abertas; proteger estruturas sem tentar conter o oceano inteiro. A derrota não purifica o mar.",
+      "encontro": "A Coroa aproxima-se de um desembarcadouro. Antes de cada arrebentação, seu núcleo se contrai. O grupo pode proteger refugiados, abrir retirada, combater ou esperar que atravesse o local. Não pressupõe ataque histórico.",
+      "despojo": "Fragmentos já soltos de pedra porosa, candidatos a análise arcana; sem valor ou eficácia ritual aprovados.",
+      "inspiracao_externa": "Rebentação costeira, rocha porosa e conchas; entidade inteiramente ficcional.",
+      "relacao_com_corrupcao": "Influência abissal candidata explicitamente sobrenatural; não equiparar a demônio nem estabelecer filiação cultual.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 24,
+        "armadura": 3,
+        "dano": "d10+5",
+        "minimo_dano": 1,
+        "alcances": [
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "enorme",
+          "impetuoso",
+          "magico",
+          "aterrador",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "enorme",
+          "defesa": "osso",
+          "destaques": [
+            "forca",
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Mandíbulas minerais",
+            "opcoes": []
+          }
+        },
+        "instinto": "Reunir água e sedimentos e impor passagem.",
+        "movimentos": [
+          "Anunciar a arrebentação com espuma invertida.",
+          "Lançar água e conchas contra uma plataforma.",
+          "Arrastar-se pelo litoral e dividir a rota de retirada.",
+          "Remodelar o substrato solto, oferecendo uma saída antes de fechar outra."
+        ],
+        "qualidades": [
+          "Corpo elemental",
+          "Influência abissal hipotética",
+          "Maré localizada anunciada"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Enorme",
+        "tipo": "elemental",
+        "alinhamento": "sem alinhamento",
+        "ca": 17,
+        "pv": 230,
+        "dados_vida": "20d12+100",
+        "deslocamento": "6 m, natação 12 m",
+        "atributos": {
+          "FOR": 22,
+          "DES": 8,
+          "CON": 20,
+          "INT": 3,
+          "SAB": 14,
+          "CAR": 8
+        },
+        "proficiencia": 4,
+        "nd_provisorio": 11,
+        "xp": 7200,
+        "pericias": "Percepção +6",
+        "sentidos": "visão no escuro 18 m, percepção sísmica 9 m em contato com o chão, Percepção passiva 16",
+        "idiomas": "—",
+        "tracos": [
+          "Natureza elemental. Não precisa respirar, comer, beber ou dormir. Imune à condição envenenado.",
+          "Corpo de rebentação. Pode atravessar o espaço de criaturas Grandes ou menores como terreno difícil, sem terminar nele. Não causa dano automático.",
+          "Espuma acumulada. O mestre anuncia visualmente a recarga da Arrebentação; esse aviso não concede turno extra. As áreas de substrato solto afetadas pela arrebentação são terreno difícil até o fim do próximo turno da Coroa; não altera estruturas inteiras automaticamente."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Mandíbula.",
+          "Mandíbula. Ataque corpo a corpo com arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 19 (2d12 + 6) contundente.",
+          "Arrebentação (recarga 5–6). Cone de 9 m. Resistência de Destreza CD 17 (8 + 4 + 5 de CON). Falha: 21 (6d6) contundente, empurrado até 3 m para longe da Coroa e caído se terminar em chão firme. Sucesso: metade do dano, sem empurrão nem queda. A área de substrato solto torna-se terreno difícil até o fim do próximo turno da Coroa. A água não cria queda ou afogamento automáticos fora da ficção e das regras de terreno."
+        ],
+        "acoes_lendarias": [
+          "Possui 2 ações lendárias por rodada, recuperadas no início do próprio turno; uma opção por vez ao fim do turno de outra criatura; não pode usá-las incapacitado.",
+          "Marcha da espuma (1 ação). Move-se até metade do deslocamento, sujeito a ataques de oportunidade.",
+          "Mandíbula (2 ações). Realiza um ataque de Mandíbula."
+        ],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 11,
+          "defensivo_ajustado": 11,
+          "ofensivo_base": 9,
+          "ofensivo_ajustado": 10,
+          "dpr": 58,
+          "bonus_ataque": 10,
+          "media": 10.5,
+          "nd_estimado": 11,
+          "limite": "DPR de referência em três rodadas: (57 + 57 + 61)/3 = 58,33, usando uma arrebentação contra dois alvos e uma mandíbula lendária na rodada de área. Alvo único: três mandíbulas rendem 57; área contra mais alvos, deslocamento e terreno podem elevar o perigo. Sem resistência lendária."
+        }
+      }
+    }
+  ],
+  "rede_hipotetica": [
+    {
+      "organismo": "Caranguejo",
+      "recurso": "Detritos e carniça",
+      "funcao": "Reciclagem e escavação"
+    },
+    {
+      "organismo": "Albatroz",
+      "recurso": "Peixes, restos e fibras",
+      "funcao": "Predação de pequenos peixes, indicador de resíduos"
+    },
+    {
+      "organismo": "Manta",
+      "recurso": "Partículas e pequenas presas",
+      "funcao": "Filtração limitada"
+    },
+    {
+      "organismo": "Polvo",
+      "recurso": "Pequenos crustáceos",
+      "funcao": "Predação de poças"
+    },
+    {
+      "organismo": "Mordente",
+      "recurso": "Peixes e fauna de plataformas",
+      "funcao": "Predação anfíbia"
+    },
+    {
+      "organismo": "Coroa",
+      "recurso": "Água e sedimentos",
+      "funcao": "Perturbação elemental localizada"
+    }
+  ],
+  "contexto": "A Costa Sul canônica abriga sobreviventes, Portomonte protegido pelo templo de Deméter, ilhas de tortles e tabaxis e ameaça de kuo-toa e Abissais. Nenhum local exato, manguezal, habitat, população, rota, episódio ou relação com facções foi confirmado aqui. A fauna fantástica não equivale a corrupção abissal. A Coroa é hipótese de corrupção localizada; não explica a origem do Mar de Sangue nem substitui a função documentada do templo.",
+  "limites": [
+    "ND nominal pelo método anterior: PV/CA e DPR/ataque, ajuste por dois pontos e média arredondada; ND 0 editorial. Controle, agarrão, voo, camuflagem e terreno não quantificados. Boss usa cenário de três rodadas e dois alvos na área; outras situações alteram dificuldade.",
+    "DW reproduz a calculadora do projeto em JavaScript/V8; script Python original não executado. Checagens estruturais não são playtest nem verificação de todas as interações.",
+    "Sem pesquisa zoológica externa; inspiração biológica geral não constitui afirmação taxonômica sobre criaturas fictícias. Não se afirma que manguezais existam na Carcaça.",
+    "Sem ilustrações, canonização, preços, itens mágicos ou integração no catálogo formal. Colisões nominais verificadas apenas nas fontes lidas."
+  ],
+  "testes": [
+    {
+      "nome": "Seis conceitos, três retomadas LIV sem ficha e três inéditas",
+      "passou": true
+    },
+    {
+      "nome": "IDs e nomes únicos, sem colisão nas fontes consultadas",
+      "passou": true
+    },
+    {
+      "nome": "Doze fichas independentes",
+      "passou": true
+    },
+    {
+      "nome": "Não combatente sem escolhas de combate DW",
+      "passou": true
+    },
+    {
+      "nome": "DW recalculado pelas decisões editoriais",
+      "passou": true
+    },
+    {
+      "nome": "Dados de vida, porte e CON coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Ataques, dano médio e proficiência coerentes",
+      "passou": true
+    },
+    {
+      "nome": "ND, XP, proficiência e perícias coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Boss único, ações lendárias e cenário de DPR de três rodadas",
+      "passou": true
+    },
+    {
+      "nome": "Distinção de natureza fantástica e corrupção, convivência e sinais",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma aprovação ou ocorrência confirmada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXXVII — O arquipélago das correntes errantes: fauna e monstros das ilhas e águas azuis, retomar Rêmora de Nácar e Coral das Marés Lentas; seis criaturas, doze fichas, distinguir animais, espíritos e criaturas cultuais sem pressupor rotas ou tradições não documentadas.",
+  "publicacao": {
+    "commit_base_editorial": "d91f7c111d654915ea728481bb3b80f7ebd24b75",
+    "commit_base_publicacao": "d91f7c111d654915ea728481bb3b80f7ebd24b75",
+    "integracao": "Somente inserção do README e dois arquivos novos; publicação fast-forward."
+  }
+}
