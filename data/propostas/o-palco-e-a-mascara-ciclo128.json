@@ -1,0 +1,552 @@
+{
+  "schema_version": "1.0",
+  "id": "worldbuilding:ciclo128:o-palco-e-a-mascara",
+  "titulo": "Ciclo CXXVIII — O palco e a máscara",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_para_revisao_autoral",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_bestiario": false,
+  "altera_campanhas": false,
+  "commit_base": "7eaa87cd90b3bfe012cc9b3b3aede6aa1be04765",
+  "fontes": [
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/povoamento-insular-submerso-cauda-ciclo47.json",
+    "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+    "data/propostas/a-beleza-do-estranho-ciclo79.json",
+    "data/propostas/inventario-pequenas-maravilhas-ciclo80.json",
+    "data/propostas/o-que-o-povo-veste-ciclo90.json",
+    "data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json"
+  ],
+  "criterio": "Duas peças breves integrais, com papéis fictícios, finais alternativos e adaptação de estética e objetos anteriores; sem companhia, edifício, representação ou técnica confirmada.",
+  "totais": {
+    "comunidades_retomadas": 2,
+    "artistas_retomados": 8,
+    "pecas": 2,
+    "quadros": 6,
+    "papeis_ficcionais": 8,
+    "finais_alternativos": 2,
+    "aderecos": 8,
+    "aderecos_retomados": 4,
+    "aderecos_novos": 4,
+    "mascaras_novas": 2,
+    "variantes_encenacao": 6,
+    "cenas": 4,
+    "escolhas": 16,
+    "novos_npcs": 0,
+    "novos_motores": 0
+  },
+  "comunidades": [
+    {
+      "ref": "povoamento:lv:10",
+      "origem": "comunidade:xlvii:cauda:08",
+      "nome": "As Salas da Discórdia Azul",
+      "setor": "cauda",
+      "continuidade": [
+        "comunidade:lxxix:discordia",
+        "comunidade:lxxx:discordia",
+        "comunidade:xc:discordia"
+      ],
+      "base_anterior": {
+        "habitantes": "Famílias de meio-demônios, humanos e desertores feéricos",
+        "habitar": "Espaços de refúgio propostos sem ligação conhecida entre Cauda e Abismo",
+        "sustento": "Serviços de abrigo e costura, sem rota de chegada documentada",
+        "governo": "Assembleia de vizinhança que discute reparação por violências antigas",
+        "conflito": "A ascendência é usada para acusar inocentes, enquanto a reparação por crimes reais continua disputada."
+      },
+      "direcao_artistica": {
+        "id": "direcao:lxxix:discordia",
+        "paleta_editorial": [
+          "#30394D",
+          "#A45B55",
+          "#D5C4A6"
+        ],
+        "silhuetas_e_motivos": "Estilos contrastantes e motivos deliberadamente pessoais; referências de tecidos em camadas.",
+        "restricao": "Não atribuir chifres, marcas, poderes ou culpa à ascendência; meio-demônios sem subcategorias demoníacas novas.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "abertura": "Riva coloca uma moldura vazia diante de Eran. Teren pergunta quem será retratado. Rena responde que, naquela peça, a moldura terá mais falas que o retratado. Eran experimenta dizer uma frase com duas entonações distintas. Riva prefere a segunda; Teren prefere a primeira. Rena propõe que ambas permaneçam no espetáculo.",
+      "eixo": "O teatro pode tornar visível a diferença entre responsabilidade por atos, parentesco e identidade. As Salas são uma comunidade de exilados proposta, não uma companhia teatral confirmada. A linguagem de tecidos sobrepostos e contornos distintos retoma LXXIX sem transformar traços físicos ou ascendência em sinal moral. A peça deve admitir responsabilidade por violência efetiva sem atribuir culpa hereditária.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxix:discordia:1",
+          "nome": "Riva Azul-de-Fenda",
+          "identidade": "Meio-demônio candidata, artista de retratos",
+          "papel": "Riva pode conceber retratos e máscaras que não imitam anatomias demoníacas."
+        },
+        {
+          "ref": "pessoa:lxxix:discordia:2",
+          "nome": "Eran Véspera-de-Pano",
+          "identidade": "Desertor feérico candidato, apreciador de composições",
+          "papel": "Eran pode trabalhar composição, pausas e interpretação sem representar necessariamente um desertor."
+        },
+        {
+          "ref": "pessoa:lxxx:discordia:1",
+          "nome": "Teren Linha-de-Véspera",
+          "identidade": "Humano candidato, colecionador de retratos",
+          "papel": "Teren pode desenhar a moldura cenográfica e ouvir preferências dos intérpretes."
+        },
+        {
+          "ref": "pessoa:xc:discordia:1",
+          "nome": "Rena Véspera-de-Bainha",
+          "identidade": "Meio-demônio, figurinista (proposta)",
+          "papel": "Rena pode propor figurinos contrastantes, inclusive opções mais exuberantes quando desejadas."
+        }
+      ],
+      "peca": {
+        "titulo": "O retrato que exigia uma confissão",
+        "genero": "tragicomédia em três quadros",
+        "duracao": "aproximadamente 6–9 minutos de leitura, variável",
+        "sinopse": "Uma moldura pretende classificar qualquer pessoa por seu rosto. Uma pintora, uma visitante e uma testemunha desmontam sua lógica sem apagar a necessidade de reparar danos concretos.",
+        "papeis": [
+          {
+            "id": "cxxviii:discordia:papel:1",
+            "nome": "PINTORA",
+            "descricao": "Artista que deseja terminar uma encomenda sem falsificar um retrato.",
+            "figura_exclusivamente_ficcional": true
+          },
+          {
+            "id": "cxxviii:discordia:papel:2",
+            "nome": "MOLDURA",
+            "descricao": "Objeto personificado, pomposo e incapaz de distinguir aparência de ação.",
+            "figura_exclusivamente_ficcional": true
+          },
+          {
+            "id": "cxxviii:discordia:papel:3",
+            "nome": "VISITANTE",
+            "descricao": "Pessoa que deseja um retrato para si, sem genealogia obrigatória.",
+            "figura_exclusivamente_ficcional": true
+          },
+          {
+            "id": "cxxviii:discordia:papel:4",
+            "nome": "TESTEMUNHA",
+            "descricao": "Pessoa que relata um dano ficcional concreto e pede reparação.",
+            "figura_exclusivamente_ficcional": true
+          }
+        ],
+        "quadros": [
+          {
+            "titulo": "I — O preço de uma face",
+            "texto": "[Uma moldura vazia. A Pintora prepara um retrato imaginário. A Visitante aproxima-se.]\n\nPINTORA — Como deseja aparecer?\n\nVISITANTE — Com um chapéu ridiculamente grande.\n\nMOLDURA — Antes, declare de quem descende.\n\nVISITANTE — De alguém que provavelmente também tinha cabeça.\n\nMOLDURA — Resposta insuficiente. Exijo uma genealogia.\n\nPINTORA — Você é uma moldura.\n\nMOLDURA — Justamente. Minha função é enquadrar.\n\nVISITANTE — A minha é existir. Podemos começar pelo chapéu?\n\n[A Pintora esboça no ar. A Moldura suspira.]\n\nMOLDURA — Esse sorriso é suspeito.\n\nVISITANTE — Foi você quem me fez rir.\n\nMOLDURA — Anotado: confissão de cumplicidade com a moldura!\n\nPINTORA — Se continuar assim, terá de pintar a si mesma.\n\n[A Moldura tenta olhar para dentro de si. Pausa.]",
+            "id": "cxxviii:discordia:quadro:1"
+          },
+          {
+            "titulo": "II — A peça quebrada",
+            "texto": "[Entra a Testemunha, trazendo a descrição de uma janela quebrada. Nenhum objeto real precisa ser usado.]\n\nTESTEMUNHA — Procuro quem quebrou minha janela. Não vim escolher a cor do retrato.\n\nMOLDURA — Excelente! Temos uma culpada. A Visitante usa um chapéu suspeito.\n\nVISITANTE — Ainda nem tenho chapéu.\n\nTESTEMUNHA — Vi alguém lançar uma pedra. Não vi o rosto. Quero recuperar minha janela e saber quem fez aquilo.\n\nMOLDURA — Então todos os parentes da pedra são culpados.\n\nPINTORA — E se a pedra não tiver parentes?\n\nMOLDURA — Culparemos a montanha.\n\nTESTEMUNHA — Minha janela continua quebrada.\n\n[Silêncio. A Pintora abandona a pose de trabalho.]\n\nPINTORA — O que podemos saber?\n\nTESTEMUNHA — O que vi. O que me contaram é outra coisa.\n\nVISITANTE — Posso ajudar a procurar informação, se você quiser. Não posso prometer encontrar a pessoa.\n\nTESTEMUNHA — E não quero que me digam que a janela nunca existiu só porque esta moldura é idiota.\n\nMOLDURA — Protesto. Sou uma moldura de grande tradição.\n\nPINTORA — Tradição de quê?\n\nMOLDURA — De ter quatro lados.\n\n[O público pode rir ou permanecer em silêncio.]",
+            "id": "cxxviii:discordia:quadro:2"
+          },
+          {
+            "titulo": "III — Duas coisas que não cabem juntas",
+            "texto": "[A Pintora oferece dois espaços de representação independentes.]\n\nPINTORA — Um retrato para a Visitante. Um relato para a Testemunha, se ela desejar.\n\nMOLDURA — E a sentença?\n\nTESTEMUNHA — Ainda não sei quem quebrou a janela.\n\nVISITANTE — E eu ainda quero meu chapéu.\n\nMOLDURA — Não posso terminar assim!\n\nPINTORA — Pode. Você não é o mundo inteiro.\n\n[A Moldura tenta ocupar os dois espaços. A Pintora afasta sua representação.]\n\nMOLDURA — Onde vou ficar?\n\nVISITANTE — Ao lado. Se quiser aprender a olhar.\n\nTESTEMUNHA — E amanhã quero discutir o conserto. Não basta rir de uma moldura.\n\nPINTORA — Amanhã, se houver meios e pessoas dispostas, falaremos disso.\n\n[A Visitante escolhe uma pose absurda. A Pintora faz um último gesto de desenho.]\n\nMOLDURA — Posso fazer uma pergunta?\n\nVISITANTE — Sobre o chapéu?\n\nMOLDURA — Sobre mim.\n\n[Todos olham para o espaço vazio da moldura.]\n\nMOLDURA — Será que eu ficaria bem de chapéu?\n\n[Fim. A janela não foi automaticamente reparada. A autoria do dano permanece desconhecida.]",
+            "id": "cxxviii:discordia:quadro:3"
+          }
+        ],
+        "variante": {
+          "nome": "Final de duas molduras",
+          "descricao": "Substituir o último quadro por um final melancólico, preservando a demanda da Testemunha.",
+          "texto": "PINTORA — Um espaço para o retrato e outro para o relato.\n\nMOLDURA — Se não posso dar uma sentença, não quero olhar.\n\n[A Moldura volta-se para o lado oposto.]\n\nTESTEMUNHA — A janela continua quebrada.\n\nVISITANTE — E meu rosto continua sendo meu.\n\nPINTORA — São duas coisas que podemos reconhecer ao mesmo tempo.\n\n[A Pintora deixa a representação da janela incompleta e oferece à Testemunha a escolha de guardá-la. A Visitante sai com o chapéu imaginado.]\n\nMOLDURA — Voltem quando tiverem certeza.\n\nTESTEMUNHA — Voltarei quando tiver algo a dizer. Não quando você tiver uma resposta pronta.\n\n[Fim.]",
+          "id": "cxxviii:discordia:variante:1"
+        },
+        "id": "cxxviii:discordia:peca:1",
+        "texto_completo": true,
+        "apresentada": false,
+        "tradicao_confirmada": false
+      },
+      "aderecos": [
+        {
+          "nome": "Máscara dos Dois Contornos",
+          "categoria": "máscara cenográfica nova",
+          "material": "Suporte inerte ou representação desenhada; ajuste e disponibilidade em aberto.",
+          "visual": "Dois contornos de larguras diferentes, azul-acinzentado e rubro, sem chifres ou anatomia atribuída.",
+          "uso": "Representar a Moldura por placa, descrição ou peça separada; não precisa cobrir o rosto.",
+          "ref": null,
+          "id": "cxxviii:discordia:adereco:1",
+          "estado": "proposta_nao_canonica",
+          "fabricado": false,
+          "asset_produzido": false,
+          "seguranca_validada": false,
+          "efeito_mecanico": null
+        },
+        {
+          "nome": "Porta-Retratos de Versões Abertas",
+          "categoria": "objeto anterior adaptado",
+          "ref": "objeto:lxxx:discordia:3",
+          "uso": "Inspirar os dois campos independentes do último quadro, sem usar retratos privados.",
+          "id": "cxxviii:discordia:adereco:2",
+          "material": "Suporte inerte identificado",
+          "visual": "Moldura com dois espaços independentes.",
+          "estado": "proposta_nao_canonica",
+          "fabricado": false,
+          "asset_produzido": false,
+          "seguranca_validada": false,
+          "efeito_mecanico": null
+        },
+        {
+          "nome": "Casaco dos Dois Contornos",
+          "categoria": "figurino anterior adaptado",
+          "ref": "traje:xc:discordia:1",
+          "uso": "Inspirar o figurino da Pintora ou Visitante, sem determinar linhagem.",
+          "id": "cxxviii:discordia:adereco:3",
+          "material": "Tecido.",
+          "visual": "Duas camadas sobrepostas de bordas distintas.",
+          "estado": "proposta_nao_canonica",
+          "fabricado": false,
+          "asset_produzido": false,
+          "seguranca_validada": false,
+          "efeito_mecanico": null
+        },
+        {
+          "nome": "Chapéu que Não Cabe na Moldura",
+          "categoria": "adereço novo",
+          "ref": null,
+          "material": "Tecido ou suporte inerte candidato; pode existir apenas por descrição.",
+          "visual": "Silhueta exagerada assimétrica, em bege e rubro.",
+          "uso": "A piada final funciona também sem objeto físico.",
+          "id": "cxxviii:discordia:adereco:4",
+          "estado": "proposta_nao_canonica",
+          "fabricado": false,
+          "asset_produzido": false,
+          "seguranca_validada": false,
+          "efeito_mecanico": null
+        }
+      ],
+      "encenacao": [
+        "Leitura dramática: quatro vozes ou um narrador alternando personagens, com moldura apenas verbal.",
+        "Teatro de objetos: representar a Moldura em suporte inerte autorizado e usar campos separados para retrato e relato.",
+        "Versão de sombras ou imagens descritas: somente se meios e condições perceptivas permitirem; sem atribuir poderes aos intérpretes."
+      ],
+      "cenas": [
+        {
+          "titulo": "A plateia quer outro chapéu",
+          "premissa": "Riva e Rena oferecem o desfecho cômico e convidam a plateia a sugerir silhuetas absurdas.",
+          "opcoes": [
+            "Descrever uma silhueta.",
+            "Interpretar uma fala da Moldura.",
+            "Preferir o final melancólico.",
+            "Assistir sem participar."
+          ],
+          "id": "cxxviii:discordia:cena:1",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "titulo": "O retrato e a janela",
+          "premissa": "Teren pergunta se o público gostaria de conversar sobre a diferença entre o retrato e o relato da Testemunha.",
+          "opcoes": [
+            "Conversar sobre a ficção.",
+            "Pedir outra interpretação de uma fala.",
+            "Escolher outra peça.",
+            "Encerrar sem debate."
+          ],
+          "id": "cxxviii:discordia:cena:2",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "condicoes": [
+        "Tempo de preparação, ensaio, repouso e trabalho artesanal, sem recursos garantidos.",
+        "Suportes, materiais e espaço autorizados, não comprovados.",
+        "Escolha de modalidade, acesso e participação conforme pessoas e ambiente; nenhuma anatomia ou segurança presumida.",
+        "Nenhuma obrigação de representar ascendência, experiência traumática, segredo ou papel social próprio."
+      ],
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": []
+    },
+    {
+      "ref": "povoamento:liii:03",
+      "origem": "povoamento:xlvi:thargrid-montanhas:04",
+      "nome": "Cidadela das Gemas Silenciosas",
+      "setor": "thargrid",
+      "continuidade": [
+        "comunidade:lxxix:gemas",
+        "comunidade:lxxx:gemas",
+        "comunidade:xc:gemas"
+      ],
+      "base_anterior": {
+        "habitantes": "Svirfneblin, morcegos cavernícolas e possíveis fungos sensíveis propostos",
+        "habitar": "Câmaras pequenas e refúgios que não se conectam automaticamente a outro enclave",
+        "sustento": "Lapidação de gemas e cultivo subterrâneo hipotético, energia e água não fixadas",
+        "governo": "Autogoverno do enclave, sem vassalagem geral ao Reino Sob a Montanha",
+        "conflito": "Aliados exigem passagens secretas para evacuar refugiados; divulgar os caminhos pode expor o enclave."
+      },
+      "direcao_artistica": {
+        "id": "direcao:lxxix:gemas",
+        "paleta_editorial": [
+          "#222C3A",
+          "#716F8E",
+          "#C0B8AC"
+        ],
+        "silhuetas_e_motivos": "Facetas foscas, contrastes entre polido e áspero; adereços pequenos e geometrias compactas.",
+        "restricao": "Não mapear galerias, presumir visão, gemas disponíveis ou fungos luminosos.",
+        "estilo_canonico": false,
+        "asset_produzido": false
+      },
+      "abertura": "Neli apresenta uma tabuleta com três traços que não conduzem a lugar nenhum. Olin declara que é um mapa da cozinha de um gigante imaginário. Durn prefere pensar que seja um retrato de uma gema mal-humorada. Sira pergunta como representar a gema sem precisar de uma gema. A resposta de Neli é uma peça inteira.",
+      "eixo": "A estética candidata da Cidadela privilegia facetas foscas e contrastes de textura. A encenação pode explorar objetos, descrição, ritmo e formas táteis opcionais sem presumir visão, ecolocalização, luminescência ou acessibilidade universal. A comédia não revela mapas ou passagens e não pressupõe que morcegos ou fungos sensíveis sejam atores com capacidades determinadas.",
+      "pessoas": [
+        {
+          "ref": "pessoa:lxxix:gemas:1",
+          "nome": "Durn Faceta-Mansa",
+          "identidade": "Svirfneblin candidato, apreciador de formas foscas",
+          "papel": "Durn pode conceber o cenário fosco, apreciando formas sem função cartográfica."
+        },
+        {
+          "ref": "pessoa:lxxix:gemas:2",
+          "nome": "Neli Pedra-sem-Brilho",
+          "identidade": "Svirfneblin candidata, desenhista de ornamentos",
+          "papel": "Neli pode desenhar os motivos impossíveis do mapa imaginário."
+        },
+        {
+          "ref": "pessoa:lxxx:gemas:1",
+          "nome": "Olin Faceta-de-Bolso",
+          "identidade": "Svirfneblin candidato, apreciador de miniaturas",
+          "papel": "Olin pode propor teatro de objetos e representação em mais de uma modalidade."
+        },
+        {
+          "ref": "pessoa:xc:gemas:1",
+          "nome": "Sira Faceta-de-Pano",
+          "identidade": "Svirfneblin, desenhista de trajes (proposta)",
+          "papel": "Sira pode desenvolver figurinos de volumes compactos sem necessidade de gemas reais."
+        }
+      ],
+      "peca": {
+        "titulo": "A gema que queria ser uma montanha",
+        "genero": "comédia de objetos em três quadros",
+        "duracao": "aproximadamente 6–9 minutos de leitura, variável",
+        "sinopse": "Uma gema imaginária exige a grandiosidade de uma montanha, e um mapa fictício se recusa a levá-la a lugar algum. Uma escultora e uma viajante inventam uma solução que não depende de tamanho ou caminhos reais.",
+        "papeis": [
+          {
+            "id": "cxxviii:gemas:papel:1",
+            "nome": "GEMA",
+            "descricao": "Pequena gema imaginária, vaidosa e curiosa.",
+            "figura_exclusivamente_ficcional": true
+          },
+          {
+            "id": "cxxviii:gemas:papel:2",
+            "nome": "MAPA",
+            "descricao": "Mapa falante de lugares que nunca existiram.",
+            "figura_exclusivamente_ficcional": true
+          },
+          {
+            "id": "cxxviii:gemas:papel:3",
+            "nome": "ESCULTORA",
+            "descricao": "Artista fictícia, interessada em formas e texturas.",
+            "figura_exclusivamente_ficcional": true
+          },
+          {
+            "id": "cxxviii:gemas:papel:4",
+            "nome": "VIAJANTE",
+            "descricao": "Pessoa que aprecia pequenas coisas e não conhece o destino da gema.",
+            "figura_exclusivamente_ficcional": true
+          }
+        ],
+        "quadros": [
+          {
+            "titulo": "I — A encomenda impossível",
+            "texto": "[A Gema é representada por uma voz, objeto inerte ou descrição. A Escultora contempla sua forma.]\n\nGEMA — Quero ser uma montanha.\n\nESCULTORA — Por quê?\n\nGEMA — Porque ninguém chama uma montanha de pedrinha.\n\nESCULTORA — Já tentou pedir que não a chamem assim?\n\nGEMA — Isso não aumentaria meu tamanho.\n\n[Entra a Viajante.]\n\nVIAJANTE — Posso admirar sua forma?\n\nGEMA — Somente se a admirar de muito longe. Para parecer grande.\n\nVIAJANTE — Mas de longe não conheço seus detalhes.\n\nGEMA — Então admire-me de perto e de longe simultaneamente.\n\nESCULTORA — Temos uma encomenda difícil.\n\n[O Mapa aparece, dobrado ou descrito.]\n\nMAPA — Eu conheço uma montanha que não existe.\n\nGEMA — Perfeito! Leve-me até lá.\n\nMAPA — Não posso. Sou um mapa muito rigoroso de lugares inventados.\n\nGEMA — Então invente uma chegada!\n\nMAPA — Inventar chegada é fácil. Inventar quem chega é outra coisa.",
+            "id": "cxxviii:gemas:quadro:1"
+          },
+          {
+            "titulo": "II — O concurso dos tamanhos",
+            "texto": "[A Escultora propõe imaginar três formas, sem fabricar objeto algum.]\n\nESCULTORA — Primeira forma: uma montanha tão alta que não tem topo.\n\nGEMA — Excelente.\n\nMAPA — Onde termina?\n\nESCULTORA — Não termina.\n\nGEMA — Então nunca poderei dizer que cheguei!\n\nVIAJANTE — Segunda forma: uma montanha do tamanho de uma migalha.\n\nGEMA — Inaceitável.\n\nVIAJANTE — Para alguém menor que uma migalha, seria imensa.\n\nMAPA — E para uma migalha?\n\nGEMA — As migalhas não têm opinião.\n\nMAPA — Nesta peça, eu sou um mapa e tenho opinião.\n\n[Breve pausa.]\n\nESCULTORA — Terceira forma: uma montanha que pode ser imaginada, mas não ocupada.\n\nGEMA — E quem viveria nela?\n\nVIAJANTE — Os personagens de uma história.\n\nGEMA — Posso ser uma personagem?\n\nMAPA — Já é.\n\nGEMA — Desde quando?\n\nESCULTORA — Desde a primeira fala.\n\n[A Gema se surpreende.]",
+            "id": "cxxviii:gemas:quadro:2"
+          },
+          {
+            "titulo": "III — A grandeza de uma migalha",
+            "texto": "GEMA — Então posso imaginar uma montanha sem virar uma?\n\nESCULTORA — Pode imaginar muitas.\n\nMAPA — Posso desenhar uma que não leva a nenhuma delas.\n\nVIAJANTE — E posso apreciar seus detalhes, se você quiser mostrá-los.\n\nGEMA — Tenho uma faceta que parece uma sobrancelha zangada.\n\nMAPA — E eu tenho uma linha que parece uma minhoca zangada.\n\nESCULTORA — Parece que a peça encontrou dois personagens novos dentro de um desenho.\n\nGEMA — Não! Desta vez quero ser a montanha de uma minhoca imaginária.\n\nMAPA — Excelente. Não precisamos sair daqui para isso.\n\n[A Escultora descreve uma forma minúscula e, em seguida, uma paisagem imensa. A mesma figura pode representar ambas.]\n\nVIAJANTE — E agora, como devo chamá-la?\n\nGEMA — Gema.\n\nVIAJANTE — Só Gema?\n\nGEMA — Só Gema. Mas diga com muita grandiosidade!\n\nTODOS — GEMA!\n\n[O último chamado pode ser falado, gesticulado ou apenas descrito. Fim.]",
+            "id": "cxxviii:gemas:quadro:3"
+          }
+        ],
+        "variante": {
+          "nome": "A montanha sem plateia",
+          "descricao": "Final alternativo de humor seco, para leitura solo.",
+          "texto": "GEMA — Quero ser tão grande que ninguém consiga me ver inteira.\n\nMAPA — Posso desenhar um quadrado sem bordas.\n\nGEMA — E como saberei que é um quadrado?\n\nMAPA — Não saberá.\n\nESCULTORA — Posso descrever uma montanha que só você conhece.\n\nGEMA — E quem irá admirá-la?\n\nVIAJANTE — Você, se quiser.\n\n[A Gema pensa.]\n\nGEMA — Isso economiza uma enorme quantidade de montanha.\n\n[Fim.]",
+          "id": "cxxviii:gemas:variante:1"
+        },
+        "id": "cxxviii:gemas:peca:1",
+        "texto_completo": true,
+        "apresentada": false,
+        "tradicao_confirmada": false
+      },
+      "aderecos": [
+        {
+          "nome": "Máscara da Faceta Impossível",
+          "categoria": "máscara cenográfica nova",
+          "ref": null,
+          "material": "Representação inerte leve ou descrição; nenhuma peça preciosa necessária.",
+          "visual": "Três planos foscos desiguais em cinza, violeta e bege; contorno compacto.",
+          "uso": "Identificar a Gema por placa ou sinal acordado, sem cobrir face ou órgão sensorial.",
+          "id": "cxxviii:gemas:adereco:1",
+          "estado": "proposta_nao_canonica",
+          "fabricado": false,
+          "asset_produzido": false,
+          "seguranca_validada": false,
+          "efeito_mecanico": null
+        },
+        {
+          "nome": "Tabuleta dos Caminhos Inventados",
+          "categoria": "objeto anterior adaptado",
+          "ref": "objeto:lxxx:gemas:2",
+          "uso": "Inspirar o Mapa com motivos desconexos, sem inserir caminhos reais.",
+          "id": "cxxviii:gemas:adereco:2",
+          "material": "Suporte inerte gravável",
+          "visual": "Placa de geometrias quebradas e pontos desconexos.",
+          "estado": "proposta_nao_canonica",
+          "fabricado": false,
+          "asset_produzido": false,
+          "seguranca_validada": false,
+          "efeito_mecanico": null
+        },
+        {
+          "nome": "Casaco das Facetas Foscas",
+          "categoria": "figurino anterior adaptado",
+          "ref": "traje:xc:gemas:1",
+          "uso": "Inspirar figurino da Escultora, com representação alternativa se o corpo exigir.",
+          "id": "cxxviii:gemas:adereco:3",
+          "material": "Tecido de aparência fosca.",
+          "visual": "Volumes compactos, painéis triangulares, gola curta.",
+          "estado": "proposta_nao_canonica",
+          "fabricado": false,
+          "asset_produzido": false,
+          "seguranca_validada": false,
+          "efeito_mecanico": null
+        },
+        {
+          "nome": "Montanha de Uma Só Faceta",
+          "categoria": "adereço novo",
+          "ref": null,
+          "material": "Argila, tecido, suporte inerte ou descrição, conforme disponibilidade.",
+          "visual": "Forma triangular irregular, uma face lisa e outra texturizada, sem escala fixa.",
+          "uso": "A mesma figura pode representar migalha, gema ou montanha por narração.",
+          "id": "cxxviii:gemas:adereco:4",
+          "estado": "proposta_nao_canonica",
+          "fabricado": false,
+          "asset_produzido": false,
+          "seguranca_validada": false,
+          "efeito_mecanico": null
+        }
+      ],
+      "encenacao": [
+        "Teatro de objetos inertes: alternar funções imaginárias de uma figura, sem usar corpos, fungos ou habitat.",
+        "Leitura com descrição de formas: narrar texturas, posições e trocas de personagem em canal acessível acordado.",
+        "Encenação por motivos táteis ou rítmicos opcionais: somente se suporte e modalidades forem compatíveis; sem declarar alcance acústico ou percepção comum."
+      ],
+      "cenas": [
+        {
+          "titulo": "A gema que virou sobremesa",
+          "premissa": "Olin convida ouvintes a inventar outro uso impossível para a figura da montanha.",
+          "opcoes": [
+            "Descrever um uso absurdo.",
+            "Criar uma voz para a Gema.",
+            "Escolher a versão solo.",
+            "Observar sem participar."
+          ],
+          "id": "cxxviii:gemas:cena:1",
+          "ocorreu": false,
+          "desfecho": null
+        },
+        {
+          "titulo": "O mapa da coisa nenhuma",
+          "premissa": "Neli oferece o desenho ficcional do Mapa para uma improvisação curta, sem coordenadas.",
+          "opcoes": [
+            "Inventar um lugar impossível.",
+            "Propor uma textura ou descrição.",
+            "Pedir a Sira outro figurino imaginado.",
+            "Encerrar a brincadeira."
+          ],
+          "id": "cxxviii:gemas:cena:2",
+          "ocorreu": false,
+          "desfecho": null
+        }
+      ],
+      "condicoes": [
+        "Tempo de preparação, ensaio, repouso e trabalho artesanal, sem recursos garantidos.",
+        "Suportes, materiais e espaço autorizados, não comprovados.",
+        "Escolha de modalidade, acesso e participação conforme pessoas e ambiente; nenhuma anatomia ou segurança presumida.",
+        "Nenhuma obrigação de representar ascendência, experiência traumática, segredo ou papel social próprio."
+      ],
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "localizacao": null,
+      "populacao": null,
+      "rotas_confirmadas": []
+    }
+  ],
+  "guardas": [
+    "As peças são ficções internas; não confirmam crime, confissão, janela destruída, testemunha, personagem, jurisprudência ou acontecimento.",
+    "Meio-demônios pertencem à natureza demoníaca misturada conforme lore; não criar subcategorias, anatomias ou culpa por ascendência.",
+    "Não estabelecer galeria, rota, mapa, jazida, propriedade de gemas, comportamento de fungos ou capacidades sensoriais.",
+    "Nenhuma máscara exige cobrir face, restringir respiração ou sentidos; nenhuma fabricação ou segurança é validada.",
+    "Os papéis não correspondem obrigatoriamente aos artistas; não presumir elenco, companhia, ingresso, calendário ou patrocínio.",
+    "Nenhum asset, monstro, regra ou alteração de campanha; sem playtest, ensaio, avaliação literária externa ou auditoria integral de nomes."
+  ],
+  "testes": [
+    {
+      "nome": "Origens XLVII/XLVI e LV/LIII verificadas",
+      "passou": true
+    },
+    {
+      "nome": "Continuidade LXXIX/LXXX/XC",
+      "passou": true
+    },
+    {
+      "nome": "Fontes anteriores não homologadas",
+      "passou": true
+    },
+    {
+      "nome": "Comunidades distintas de CXXVII",
+      "passou": true
+    },
+    {
+      "nome": "Oito artistas retomados com IDs e nomes originais",
+      "passou": true
+    },
+    {
+      "nome": "Direções artísticas preservadas",
+      "passou": true
+    },
+    {
+      "nome": "Duas peças completas, seis quadros e oito papéis fictícios",
+      "passou": true
+    },
+    {
+      "nome": "Todas as falas pertencem a papéis declarados",
+      "passou": true
+    },
+    {
+      "nome": "Dois finais alternativos escritos",
+      "passou": true
+    },
+    {
+      "nome": "Quatro adereços retomados com referência exata",
+      "passou": true
+    },
+    {
+      "nome": "Oito adereços, quatro novos incluindo duas máscaras",
+      "passou": true
+    },
+    {
+      "nome": "Seis variantes de encenação e oito condições",
+      "passou": true
+    },
+    {
+      "nome": "Quatro cenas não ocorridas e dezesseis escolhas",
+      "passou": true
+    },
+    {
+      "nome": "30 identificadores locais únicos",
+      "passou": true
+    },
+    {
+      "nome": "Sem apresentação, fabricação, asset, efeito, localização ou rota confirmados",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXIX — As canções que atravessam o trabalho: desenvolver repertórios musicais originais em duas comunidades anteriores, privilegiando regiões ainda pouco retomadas, com letras completas, estrutura de ritmo e modos de execução opcionais. Recuperar músicos e instrumentos existentes; separar versos ficcionais de relatos, não canonizar melodias, capacidades acústicas ou performances."
+}

@@ -324,6 +324,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Antologia de horror intradiegético](docs/AS_HISTORIAS_QUE_CONTAMOS_QUANDO_ESCURECE_CICLO127.md) · [Dados estruturados](data/propostas/as-historias-que-contamos-quando-escurece-ciclo127.json). Retoma Salas do Favor Não Pago e Ninho dos Relâmpagos Mudos: **4 contos completos, 2 variantes integrais, 2 refrães, 8 narradores retomados, 8 figuras exclusivamente literárias, 4 cenas e 16 opções**. 14 verificações estruturais em V8. Sem novos NPCs, monstros, fatos, motores ou revelações cosmológicas.
 
+## Ciclo CXXVIII — O palco e a máscara
+
+[Dossiê de teatro intradiegético](docs/O_PALCO_E_A_MASCARA_CICLO128.md) · [Dados estruturados](data/propostas/o-palco-e-a-mascara-ciclo128.json). Retoma Salas da Discórdia Azul e Cidadela das Gemas Silenciosas: **2 peças integrais, 6 quadros, 2 finais alternativos, 8 artistas retomados, 8 papéis fictícios, 8 adereços (4 retomados), 6 variantes de encenação e 4 cenas opcionais**. 15 verificações estruturais em V8. Nenhuma apresentação, asset, novo NPC, motor ou fato canônico.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
