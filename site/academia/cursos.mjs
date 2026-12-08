@@ -76,6 +76,90 @@ export const courses = [
             "why": "É uma figura da ficção de CXXVII."
           }
         ]
+      },
+      {
+        "id": "camadas-documentais",
+        "title": "Como investigar a Carcaça",
+        "body": [
+          "Uma afirmação autoral, uma síntese documental e uma proposta editorial têm funções diferentes. A primeira registra uma decisão ou descrição do autor; a síntese reorganiza referências em setores, redes e marcos; a proposta desenvolve hipóteses que ainda aguardam revisão. Uma cena imaginada não é acontecimento de campanha, e uma fábula não é depoimento histórico.",
+          "O ciclo CXV auditou 49 comunidades nos dossiês LII–LV, 16 comunidades no laboratório e 11 setores. Não são números de habitantes, cidades canônicas ou maturidade cultural. Uma comunidade retomada em vários ciclos deve ser reconhecida pelo identificador e sua origem, não somada novamente a cada menção.",
+          "Para estudar um conceito, localize a fonte, seu estatuto e suas lacunas. Grama-Cortada, por exemplo, possui descrição cultural, mas posição continental em aberto. Saber que uma posição não foi decidida faz parte do conhecimento do mundo.",
+          "Uma proposta pode ser escolhida pelo mestre para uma sessão. Registre a escolha separadamente e não a transforme em fato passado ou em regra universal. Compare registros de diferentes ciclos para perceber o que foi retomado, desenvolvido ou deixado em aberto."
+        ],
+        "src": [
+          "data/atlas/atlas-base-superficie-v0.1.json",
+          "data/propostas/a-carcaca-validada-ciclo115.json",
+          "data/propostas/as-vozes-da-carcaca-ciclo130.json"
+        ],
+        "questions": [
+          {
+            "q": "Quantas comunidades os dossiês LII–LV registram na auditoria CXV?",
+            "opts": [
+              "49",
+              "16",
+              "11",
+              "96"
+            ],
+            "a": 0,
+            "why": "São registros de propostas, não um censo."
+          },
+          {
+            "q": "Quantas comunidades estão no laboratório CXV?",
+            "opts": [
+              "49",
+              "16",
+              "11",
+              "42"
+            ],
+            "a": 1,
+            "why": "O laboratório é um subconjunto de 16 registros."
+          },
+          {
+            "q": "Como evitar contar a mesma comunidade várias vezes?",
+            "opts": [
+              "Somar menções",
+              "Excluir todos os registros",
+              "Verificar identidade e origem",
+              "Converter em espécie"
+            ],
+            "a": 2,
+            "why": "O identificador e a origem estabelecem continuidade."
+          },
+          {
+            "q": "Qual camada reorganiza referências regionais?",
+            "opts": [
+              "Cantiga",
+              "Dano DW",
+              "Cena ocorrida",
+              "Síntese documental"
+            ],
+            "a": 3,
+            "why": "O atlas sintetiza fontes."
+          },
+          {
+            "q": "Qual lacuna de Grama-Cortada permanece?",
+            "opts": [
+              "Posição continental",
+              "Nome do condado",
+              "Existência do índice",
+              "Descrição de hospitalidade"
+            ],
+            "a": 0,
+            "why": "O mapa não fixa sua posição."
+          },
+          {
+            "q": "Uma cena candidata pode ser usada como?",
+            "opts": [
+              "Fato passado automático",
+              "Possibilidade escolhida pelo mestre",
+              "Regra universal",
+              "Depoimento comprovado"
+            ],
+            "a": 1,
+            "why": "A escolha é independente da publicação."
+          }
+        ],
+        "exercise": "Escolha um verbete e escreva três frases: fato sustentado, proposta e lacuna. Confira cada uma na fonte."
       }
     ]
   },
@@ -155,6 +239,237 @@ export const courses = [
             "why": "O limite marítimo é uma lacuna."
           }
         ]
+      },
+      {
+        "id": "setores-onze",
+        "title": "Atlas comparativo: os onze setores",
+        "body": [
+          "Os setores do atlas organizam a leitura, não são países nem fronteiras. Estude orientação, poder e cultura separadamente: Thargrid e Ironwood aparecem juntos na síntese, mas não são a mesma autoridade.",
+          "O Crânio e a Garganta — Crânio de Golzdov, no extremo leste. Poder de referência: Ocupação shadow fey comandada por Varys Duskveil. Cultura: Humanos das escavações e da fortaleza; escrita e memória dos antigos Yokai; ocupação Shadow Fey sob Varys. Em aberto: Assentamentos menores, minas e distribuição de vestígios Yokai.",
+          "O Eixo do Rio Ancestral — Veia fluvial do continente. Poder de referência: Cidades sob domínio da Corte; Drakport associada a Lady Morwen Nightshade. Cultura: Comunidades ribeirinhas não individualizadas; comércio, tributos e escravidão em Drakport; Corte Shadow Fey. Em aberto: Vilas do rio, passagens e posição longitudinal da ilha do Templo da Lua.",
+          "Costa Sul e Mar de Sangue — Costa e arquipélagos do Além Sul. Poder de referência: Fora da ocupação feérica direta; conflitos terrestres e ataques sacrificiais marítimos. Cultura: Humanos costeiros e agrícolas; monasticismo insular tortle/tabaxi; comunidades Kuo-Toa; Abissais marinhos distintos de demônios. Em aberto: Individualizar ilhas, comunidades litorâneas e cidades submersas.",
+          "Caatinga do Além Sul — Terras áridas do Além Sul. Poder de referência: Sem colonização feérica direta documentada; conflitos próprios entre comunidades. Cultura: Comunidades dispersas de orcs; exilados humanos; história de aliança orc-humana anti-Kuo-Toa. Em aberto: Localidade habitada nomeada, fontes d'água e limites com Costa Sul.",
+          "Eldroth e Vandar — Asa direita de Golzdov. Poder de referência: Lady Sylara Nightwhisper vigia Eldroth; Lord Damaris Blackthorn ocupa Vandar. Cultura: Elfos da Floresta e círculos druídicos; estratégias de sobrevivência sob Sylara; ruínas de Vandar sob Damaris. Em aberto: Vilas, refúgios, covis e distinção entre cidade viva e ruína ocupada.",
+          "Montanhas de Thargrid e Ironwood — Montanhas do norte e fortaleza florestal ao sul delas. Poder de referência: Reino Sob a Montanha independente; Ironwood é principal força irregular sob Elara Stormoak. Cultura: Clãs anões mineradores e ferreiros; gigantes com Ordenamento; draconatos de juramentos; rangers e refugiados de Ironwood. Em aberto: Núcleos subterrâneos, aldeias de gigantes, refúgios e fronteiras de Ironwood.",
+          "A Foz e o Abismo — Extremo oeste; queda colossal do Rio Ancestral. Poder de referência: Ulorian Uln-Shayr ocupa a Boca do Abismo; antiga sede da Rainha destruída/abandonada. Cultura: Memória Yokai ligada ao Arquivo; antiga Gualápolis; ocupação Shadow Fey de Ulorian. Em aberto: Relação territorial exata entre Gualápolis, Boca do Abismo e Shadar-Riverie.",
+          "Shadar-Riverie e a aristocracia — Geografia precisa sob revisão, com vínculos à foz. Poder de referência: Casa Shayr e aristocracia shadow fey. Cultura: Aristocracia Shadow Fey, diplomacia e casas nobres; não equiparar todos os feéricos à Corte. Em aberto: Topologia histórica com Gualápolis, bairros e comunidades civis.",
+          "Condado de Grama-Cortada — Localização continental ainda não fixada em mapa. Poder de referência: Autonomia comunitária descrita, sem governo territorial único confirmado. Cultura: Hobbits de agricultura, despensas, memórias orais, hospitalidade e redes comunitárias. Em aberto: Localização continental e povoados nomeados do condado.",
+          "Cauda e Templo do Crepúsculo — Cauda de Golzdov, além do Abismo. Poder de referência: Sarastra Aestruum, Rainha da Noite. Cultura: Corte da Rainha da Noite e seus séquitos; palácio no Templo do Crepúsculo. Em aberto: Acesso ao outro lado do Abismo e outros espaços habitados.",
+          "Águas azuis e fronteira marítima — Mar aberto além das águas corrompidas. Poder de referência: Autonomias dos povos do mar; distribuição de governos desconhecida. Cultura: Tritões de patrulha marítima; Sereias de memória, genealogia e canto; sociedades submarinas autônomas. Em aberto: Individualizar cidades submersas e a fronteira variável com o Mar de Sangue.",
+          "Compare Costa Sul e Águas Azuis: ambas se relacionam ao mar, mas a primeira reúne costas, ilhas e conflitos; a segunda descreve a fronteira além das águas corrompidas. Não se pode inferir uma linha fixa."
+        ],
+        "src": [
+          "data/atlas/atlas-base-superficie-v0.1.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual setor corresponde à orientação: Crânio de Golzdov, no extremo leste?",
+            "opts": [
+              "O Eixo do Rio Ancestral",
+              "Eldroth e Vandar",
+              "O Crânio e a Garganta",
+              "Shadar-Riverie e a aristocracia"
+            ],
+            "a": 2,
+            "why": "A orientação está registrada para O Crânio e a Garganta."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Veia fluvial do continente?",
+            "opts": [
+              "Costa Sul e Mar de Sangue",
+              "Montanhas de Thargrid e Ironwood",
+              "Condado de Grama-Cortada",
+              "O Eixo do Rio Ancestral"
+            ],
+            "a": 3,
+            "why": "A orientação está registrada para O Eixo do Rio Ancestral."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Costa e arquipélagos do Além Sul?",
+            "opts": [
+              "Costa Sul e Mar de Sangue",
+              "Caatinga do Além Sul",
+              "A Foz e o Abismo",
+              "Cauda e Templo do Crepúsculo"
+            ],
+            "a": 0,
+            "why": "A orientação está registrada para Costa Sul e Mar de Sangue."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Terras áridas do Além Sul?",
+            "opts": [
+              "Eldroth e Vandar",
+              "Caatinga do Além Sul",
+              "Shadar-Riverie e a aristocracia",
+              "Águas azuis e fronteira marítima"
+            ],
+            "a": 1,
+            "why": "A orientação está registrada para Caatinga do Além Sul."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Asa direita de Golzdov?",
+            "opts": [
+              "Montanhas de Thargrid e Ironwood",
+              "Condado de Grama-Cortada",
+              "Eldroth e Vandar",
+              "O Crânio e a Garganta"
+            ],
+            "a": 2,
+            "why": "A orientação está registrada para Eldroth e Vandar."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Montanhas do norte e fortaleza florestal ao sul delas?",
+            "opts": [
+              "A Foz e o Abismo",
+              "Cauda e Templo do Crepúsculo",
+              "O Eixo do Rio Ancestral",
+              "Montanhas de Thargrid e Ironwood"
+            ],
+            "a": 3,
+            "why": "A orientação está registrada para Montanhas de Thargrid e Ironwood."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Extremo oeste; queda colossal do Rio Ancestral?",
+            "opts": [
+              "A Foz e o Abismo",
+              "Shadar-Riverie e a aristocracia",
+              "Águas azuis e fronteira marítima",
+              "Costa Sul e Mar de Sangue"
+            ],
+            "a": 0,
+            "why": "A orientação está registrada para A Foz e o Abismo."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Geografia precisa sob revisão, com vínculos à foz?",
+            "opts": [
+              "Condado de Grama-Cortada",
+              "Shadar-Riverie e a aristocracia",
+              "O Crânio e a Garganta",
+              "Caatinga do Além Sul"
+            ],
+            "a": 1,
+            "why": "A orientação está registrada para Shadar-Riverie e a aristocracia."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Localização continental ainda não fixada em mapa?",
+            "opts": [
+              "Cauda e Templo do Crepúsculo",
+              "O Eixo do Rio Ancestral",
+              "Condado de Grama-Cortada",
+              "Eldroth e Vandar"
+            ],
+            "a": 2,
+            "why": "A orientação está registrada para Condado de Grama-Cortada."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Cauda de Golzdov, além do Abismo?",
+            "opts": [
+              "Águas azuis e fronteira marítima",
+              "Costa Sul e Mar de Sangue",
+              "Montanhas de Thargrid e Ironwood",
+              "Cauda e Templo do Crepúsculo"
+            ],
+            "a": 3,
+            "why": "A orientação está registrada para Cauda e Templo do Crepúsculo."
+          },
+          {
+            "q": "Qual setor corresponde à orientação: Mar aberto além das águas corrompidas?",
+            "opts": [
+              "Águas azuis e fronteira marítima",
+              "O Crânio e a Garganta",
+              "Caatinga do Além Sul",
+              "A Foz e o Abismo"
+            ],
+            "a": 0,
+            "why": "A orientação está registrada para Águas azuis e fronteira marítima."
+          }
+        ],
+        "exercise": "Construa fichas de três setores com orientação, poder, cultura e lacuna. Não desenhe fronteiras inexistentes."
+      },
+      {
+        "id": "cartografia-critica",
+        "title": "Cartografia: o que podemos desenhar",
+        "body": [
+          "A Carta XXXVIII distingue oito classes qualitativas: leste, oeste, norte, sul, relativo, transversal, indeterminado e contestado. Ela não oferece projeção, coordenadas ou escala. Uma oposição cardinal não é um caminho.",
+          "Crânio / Garganta: Colocar a referência de Garganta no extremo leste; não determinar largura ou altitude.",
+          "Asa direita / Eldroth: Assinalar Eldroth na asa direita de Golzdov, sem converter direita anatômica em leste.",
+          "Cauda / Templo do Crepúsculo: Mostrar apenas que a cauda fica além do Abismo; travessia não documentada.",
+          "Thargrid: Orientação setentrional conhecida, sem delimitar a cadeia montanhosa.",
+          "Ironwood: Situar somente ao sul das montanhas de Thargrid; sem borda compartilhada com Eldroth.",
+          "A fronteira marítima é transição móvel; a fonte admite faixa variável, não uma linha fixa. Decisões pendentes devem permanecer visíveis."
+        ],
+        "src": [
+          "data/atlas/carta-cartografica-ciclo38.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual o sistema da carta XXXVIII?",
+            "opts": [
+              "Coordenadas métricas",
+              "Orientação qualitativa sem projeção",
+              "Latitude e longitude",
+              "Escala de viagem"
+            ],
+            "a": 1,
+            "why": "A carta é uma bússola qualitativa."
+          },
+          {
+            "q": "A asa direita de Golzdov significa o quê?",
+            "opts": [
+              "Longitude exata",
+              "Estrada oriental",
+              "Referência anatômica, sem leste automático",
+              "Fronteira fixa"
+            ],
+            "a": 2,
+            "why": "A carta distingue anatomia e direção cardinal."
+          },
+          {
+            "q": "Como representar a interface marítima?",
+            "opts": [
+              "Linha fixa",
+              "Muralha",
+              "Polígono soberano",
+              "Faixa variável"
+            ],
+            "a": 3,
+            "why": "A transição é móvel."
+          },
+          {
+            "q": "O que sabemos da Cauda?",
+            "opts": [
+              "Além do Abismo, sem travessia documentada",
+              "Ponte segura",
+              "Estrada de caravanas",
+              "Travessia medida"
+            ],
+            "a": 0,
+            "why": "Não inferir rota."
+          },
+          {
+            "q": "Como situar Ironwood?",
+            "opts": [
+              "Dentro de Vandar",
+              "Ao sul das montanhas de Thargrid",
+              "Na Foz",
+              "Na costa azul"
+            ],
+            "a": 1,
+            "why": "Relação qualitativa documentada."
+          },
+          {
+            "q": "O que uma oposição cardinal prova?",
+            "opts": [
+              "Tempo de viagem",
+              "Custo de transporte",
+              "Orientação relativa, não caminho",
+              "Conexão rodoviária"
+            ],
+            "a": 2,
+            "why": "A geometria permanece em aberto."
+          }
+        ],
+        "exercise": "Desenhe uma bússola qualitativa e explique quais informações não pode extrair dela."
       }
     ]
   },
@@ -232,6 +547,180 @@ export const courses = [
             "why": "O Templo do Crepúsculo é posterior, de 999 EC."
           }
         ]
+      },
+      {
+        "id": "cronologia-integral",
+        "title": "Seminário de cronologia: 17 marcos",
+        "body": [
+          "O índice XXXIII organiza 17 marcos históricos. A sequência distingue formação política, invasões, chegada feérica, ocupação, resistência e deslocamento da sede da Corte. Ordem cronológica não comprova todas as relações causais.",
+          "0 EC — Morte de Golzdov e Era da Carcaça.",
+          "211 EC — Garganta como cidade-estado livre.",
+          "342 EC — Invasão Kuo-Toa pela Costa Sul.",
+          "351 EC — Coalizão de orcs e humanos contra os Kuo-Toa. O manuscrito menciona expulsão do Extremo Oeste em 351 EC, embora o confronto se estenda de Garganta; manter redação sem criar caminho.",
+          "358 EC — Formação da Confederação dos Ossos.",
+          "501 EC — Fuga de feéricos para Eldroth e Ironwood.",
+          "666 EC — Mudança oficial dos Lordes para a Carcaça.",
+          "711 EC — Instalação da Rainha na margem norte do Abismo.",
+          "875 EC — Guerras de conquista e destruição da Confederação.",
+          "886 EC — Traição de Voragar e fortaleza na coluna dorsal. A fortaleza de Voragar na coluna dorsal não tem região formalizada no atlas; não a posicionar por aproximação.",
+          "888 EC — Rayquaza se refugia no Reino Sob a Montanha.",
+          "910 EC — Consolidação da ocupação e Drakport como centro de escravidão.",
+          "912 EC — Reino Sob a Montanha como bastião da resistência.",
+          "921 EC — Morte de Voragar e dos Dragões Ancestrais.",
+          "983 EC — Invasão demoníaca destrói Templo das Sombras.",
+          "984 EC — Tomada de Gualápolis pelo Senhor do Rio. Gualápolis é atribuída ao setor da foz neste índice, mas o vínculo com Shadar-Riverie permanece incerto no próprio manuscrito.",
+          "999 EC — Construção do Templo do Crepúsculo.",
+          "Intervalos calculados entre marcos: 358–875 EC, 517 anos; 501–666 EC, 165 anos; 983–999 EC, 16 anos. Estes são intervalos aritméticos, não duração comprovada de guerras ou obras."
+        ],
+        "src": [
+          "data/atlas/redes-historicas-ciclo33.json"
+        ],
+        "questions": [
+          {
+            "q": "Em que ano ocorreu: Morte de Golzdov e Era da Carcaça?",
+            "opts": [
+              "342 EC",
+              "501 EC",
+              "886 EC",
+              "0 EC"
+            ],
+            "a": 3,
+            "why": "O índice registra 0 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Garganta como cidade-estado livre?",
+            "opts": [
+              "211 EC",
+              "351 EC",
+              "666 EC",
+              "888 EC"
+            ],
+            "a": 0,
+            "why": "O índice registra 211 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Invasão Kuo-Toa pela Costa Sul?",
+            "opts": [
+              "358 EC",
+              "342 EC",
+              "711 EC",
+              "910 EC"
+            ],
+            "a": 1,
+            "why": "O índice registra 342 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Coalizão de orcs e humanos contra os Kuo-Toa?",
+            "opts": [
+              "501 EC",
+              "875 EC",
+              "351 EC",
+              "912 EC"
+            ],
+            "a": 2,
+            "why": "O índice registra 351 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Instalação da Rainha na margem norte do Abismo?",
+            "opts": [
+              "886 EC",
+              "912 EC",
+              "999 EC",
+              "711 EC"
+            ],
+            "a": 3,
+            "why": "O índice registra 711 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Guerras de conquista e destruição da Confederação?",
+            "opts": [
+              "875 EC",
+              "888 EC",
+              "921 EC",
+              "0 EC"
+            ],
+            "a": 0,
+            "why": "O índice registra 875 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Traição de Voragar e fortaleza na coluna dorsal?",
+            "opts": [
+              "910 EC",
+              "886 EC",
+              "983 EC",
+              "211 EC"
+            ],
+            "a": 1,
+            "why": "O índice registra 886 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Rayquaza se refugia no Reino Sob a Montanha?",
+            "opts": [
+              "912 EC",
+              "984 EC",
+              "888 EC",
+              "342 EC"
+            ],
+            "a": 2,
+            "why": "O índice registra 888 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Reino Sob a Montanha como bastião da resistência?",
+            "opts": [
+              "983 EC",
+              "0 EC",
+              "358 EC",
+              "912 EC"
+            ],
+            "a": 3,
+            "why": "O índice registra 912 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Tomada de Gualápolis pelo Senhor do Rio?",
+            "opts": [
+              "984 EC",
+              "0 EC",
+              "351 EC",
+              "711 EC"
+            ],
+            "a": 0,
+            "why": "O índice registra 984 EC."
+          },
+          {
+            "q": "Em que ano ocorreu: Construção do Templo do Crepúsculo?",
+            "opts": [
+              "211 EC",
+              "999 EC",
+              "358 EC",
+              "875 EC"
+            ],
+            "a": 1,
+            "why": "O índice registra 999 EC."
+          },
+          {
+            "q": "Qual intervalo separa 501 e 666 EC?",
+            "opts": [
+              "517 anos",
+              "16 anos",
+              "165 anos",
+              "165 dias"
+            ],
+            "a": 2,
+            "why": "666 − 501 = 165."
+          },
+          {
+            "q": "O intervalo entre dois marcos mede automaticamente uma guerra?",
+            "opts": [
+              "Sim, sempre",
+              "Sim, se envolve a Corte",
+              "Sim, se há um mapa",
+              "Não, exige datas específicas"
+            ],
+            "a": 3,
+            "why": "Intervalo não é duração comprovada."
+          }
+        ],
+        "exercise": "Reconstitua os 17 marcos sem consultar a lista e confira suas respostas."
       }
     ]
   },
@@ -314,6 +803,175 @@ export const courses = [
             "why": "Contato exige evidência própria."
           }
         ]
+      },
+      {
+        "id": "redes-poder",
+        "title": "Redes de poder e autonomia",
+        "body": [
+          "Os sete conjuntos de redes XXXIII organizam relações de circulação, ocupação, resistência, subsistência, disputa marítima, deslocamento da Corte e refúgio. São relações documentais, não estradas ou jurisdições delimitadas.",
+          "O Rio Ancestral — circulação e controle: Uma via continental de comércio, dominação e guerra; ilhas e margens locais ainda não cartografadas. Limite: Não transformar o eixo de circulação em mapa de rotas secundárias.",
+          "Corte Feérica — centros de poder: A aristocracia domina centros e rotas com intensidade desigual. O mapa de influência não é uma fronteira estadual. Limite: Não supor governo homogêneo entre os domínios dos Lordes.",
+          "Resistência — polos sem comando único: Reino Sob a Montanha, Ironwood e núcleos clandestinos cooperam sem um comando central. Limite: Não incluir Drakport como cidade libertada nem decidir o resultado futuro da revolta.",
+          "Além Sul — disputa por subsistência: Áreas áridas e pradarias costeiras se influenciam por migração, guerra e disputa de recursos. Limite: Não atribuir pilhagens a todos os orcs ou colonização feérica direta à Caatinga.",
+          "Mar de Sangue — águas e fronteiras: As culturas costeiras e submersas convivem numa fronteira de águas corrompidas e mares azuis. Limite: Não inventar um limite estático nem confundir Abissais marinhos com demônios.",
+          "O Abismo — guerra e deslocamento da Corte: A incursão demoníaca forçou a mudança da sede palaciana do Abismo para a cauda. Limite: Deslocamento histórico não implica existência de ponte, trilha ou rota segura.",
+          "Deslocamento forçado e refúgio: Há refugiados de Eldroth em maiores assentamentos costeiros e acolhimento de refugiados nas montanhas; não pressupõe rotas comuns. Limite: Não definir cidade receptora, número de deslocados ou trajeto físico a partir da afirmação geral.",
+          "Compare Reino Sob a Montanha, Ironwood e Boca do Abismo. Os primeiros integram a resistência; Ulorian conserva vínculo com a Corte mesmo diante da aliança tensa contra incursões demoníacas. Ameaça comum não estabelece aliança política permanente."
+        ],
+        "src": [
+          "data/atlas/redes-historicas-ciclo33.json"
+        ],
+        "questions": [
+          {
+            "q": "Como se organiza a resistência no índice?",
+            "opts": [
+              "Polos sem comando central único",
+              "Exército único",
+              "Drakport libertada",
+              "Dinastia de Ironwood"
+            ],
+            "a": 0,
+            "why": "A fonte recusa centralização automática."
+          },
+          {
+            "q": "Quem conserva vínculo com a Corte na Boca do Abismo?",
+            "opts": [
+              "Elara Stormoak",
+              "Ulorian Uln-Shayr",
+              "Rayquaza",
+              "Damaris como líder da resistência"
+            ],
+            "a": 1,
+            "why": "A esfera registra aliança tensa e vínculo com a Corte."
+          },
+          {
+            "q": "Ausência de ocupação direta na Caatinga significa…",
+            "opts": [
+              "Paz definitiva",
+              "Governo comum",
+              "Não implica paz ou unidade",
+              "Colonização direta"
+            ],
+            "a": 2,
+            "why": "A fonte descreve conflitos locais."
+          },
+          {
+            "q": "A rede de refúgio não estabelece…",
+            "opts": [
+              "Refugiados de Eldroth",
+              "Acolhimento nas montanhas",
+              "Deslocamento forçado",
+              "Trajetos físicos comuns"
+            ],
+            "a": 3,
+            "why": "Não individualiza trajetos."
+          },
+          {
+            "q": "Qual distinção a rede marítima preserva?",
+            "opts": [
+              "Abissais marinhos não são demônios",
+              "Todo Kuo-Toa é demônio",
+              "Todo povo marinho integra a Corte",
+              "O mar azul tem limite fixo"
+            ],
+            "a": 0,
+            "why": "São categorias distintas."
+          },
+          {
+            "q": "Esfera de influência significa…",
+            "opts": [
+              "Fronteira exata",
+              "Relação de poder, não fronteira",
+              "Mapa de rotas",
+              "Censo"
+            ],
+            "a": 1,
+            "why": "Escala de domínio é analítica."
+          }
+        ],
+        "exercise": "Compare dois polos de resistência e um centro da Corte, distinguindo agente, forma de poder e lacuna."
+      },
+      {
+        "id": "economia-material",
+        "title": "Circulação, tributos e dependências",
+        "body": [
+          "O ciclo XLI organiza 24 nodos e 15 vínculos materiais. Nodos são referências de funções; vínculos podem representar relações institucionais sem determinar itinerário, preço, quantidade ou frequência.",
+          "Nos centros comerciais do Rio Ancestral, há comércio, cidades e circulação, mas o circuito de portos não foi individualizado. O vínculo tributário liga centros fluviais ao aparelho tributário; a origem de cada arrecadação não está estabelecida.",
+          "O XLI lista 12 lacunas. A questão de quais bens e quantias são tributados e onde ficam os pontos de arrecadação permanece aberta. É possível identificar cobrança sem estimar seu volume ou impacto numérico.",
+          "Uma exigência de tributo não é prova de uma mercadoria entregue. O diagrama permite estudar dependência material sem inventar rota física. Um campo nulo não significa zero."
+        ],
+        "src": [
+          "data/atlas/circulacao-material-ciclo41.json"
+        ],
+        "questions": [
+          {
+            "q": "Quantos nodos o XLI registra?",
+            "opts": [
+              "15",
+              "12",
+              "24",
+              "49"
+            ],
+            "a": 2,
+            "why": "São 24 referências funcionais."
+          },
+          {
+            "q": "Quantos vínculos materiais?",
+            "opts": [
+              "24",
+              "12",
+              "17",
+              "15"
+            ],
+            "a": 3,
+            "why": "Contagem distinta de nodos."
+          },
+          {
+            "q": "Qual relação o Rio sustenta?",
+            "opts": [
+              "Circulação e cobrança tributária",
+              "Frete tabelado",
+              "Rede ferroviária",
+              "Alíquota universal"
+            ],
+            "a": 0,
+            "why": "Cobrança documentada, quantias em aberto."
+          },
+          {
+            "q": "Um vínculo tributário comprova uma carga transportada?",
+            "opts": [
+              "Sim, com rio",
+              "Não",
+              "Sim, com mercado",
+              "Sim, com desenho"
+            ],
+            "a": 1,
+            "why": "É relação institucional."
+          },
+          {
+            "q": "Qual dado falta sobre tributos?",
+            "opts": [
+              "Nome do rio",
+              "Existência do índice",
+              "Bens, quantias e pontos de cobrança",
+              "Quantidade de nodos"
+            ],
+            "a": 2,
+            "why": "A lacuna é explícita."
+          },
+          {
+            "q": "Volume nulo significa…",
+            "opts": [
+              "Comércio zero",
+              "Tributo abolido",
+              "Transporte gratuito",
+              "Não informado"
+            ],
+            "a": 3,
+            "why": "Nulo não é zero."
+          }
+        ],
+        "exercise": "Desenhe uma relação de cobrança e liste dados necessários para estimar uma carga real."
       }
     ]
   },
@@ -393,6 +1051,89 @@ export const courses = [
             "why": "O dossiê não estabelece a relação."
           }
         ]
+      },
+      {
+        "id": "objetos-trabalho",
+        "title": "Quem produz a hospitalidade?",
+        "body": [
+          "O Pouso da Panela Retornada (CXXII) é comunidade candidata de hobbits anfitriões, cozinheiros e viajantes ocasionais. Sua contradição é quem controla comida e camas e quem trabalha para acolher. A panela depende de água, combustível, ingredientes, cultivo, transporte, preparo, limpeza e reparo.",
+          "A cultura material acompanha produção, uso, reparo, circulação, memória e transformação. Uma colher pode transmitir gestos sem impor uma receita. Uma peça de tecido pode indicar repouso, sem pressupor festa anual. Hospitalidade não é atributo biológico de todos os hobbits.",
+          "Na Vila da Pedra que Respira (CXXIII), elementais de pedra e escultores gigantes são uma proposta de convivência. Uma parede pode integrar uma identidade consciente; o metabolismo permanece em aberto. Não se deve presumir matéria inerte pela aparência.",
+          "Tempo de experimentação e acesso material ao conhecimento são princípios do CXXIII. A aprendizagem pode ser recíproca. Os casos permitem comparar trabalho, acesso a materiais e autonomia, sem presumir origem cultural comum."
+        ],
+        "src": [
+          "data/propostas/o-que-o-povo-leva-consigo-ciclo122.json",
+          "data/propostas/o-que-se-aprende-quando-ninguem-manda-ciclo123.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual tensão estrutura o Pouso?",
+            "opts": [
+              "Quem acolhe e quem controla recursos",
+              "Localização norte",
+              "Domínio marítimo",
+              "Origem divina da panela"
+            ],
+            "a": 0,
+            "why": "Comida, camas e trabalho são centrais."
+          },
+          {
+            "q": "Hospitalidade depende materialmente de…",
+            "opts": [
+              "Apenas ancestralidade",
+              "Água, combustível, ingredientes e trabalho",
+              "Apenas magia",
+              "Somente prestígio"
+            ],
+            "a": 1,
+            "why": "A fonte explicita dependências."
+          },
+          {
+            "q": "O que uma colher pode transmitir?",
+            "opts": [
+              "Rota",
+              "Genealogia comprovada",
+              "Gestos sem impor receita",
+              "Lei continental"
+            ],
+            "a": 2,
+            "why": "Objetos podem transmitir saber."
+          },
+          {
+            "q": "Qual aspecto dos elementais está em aberto?",
+            "opts": [
+              "Nome da proposta",
+              "Nome da vila",
+              "Existência do dossiê",
+              "Metabolismo"
+            ],
+            "a": 3,
+            "why": "Não inferir biologia."
+          },
+          {
+            "q": "Qual cuidado orienta escultura?",
+            "opts": [
+              "Não presumir matéria inerte",
+              "Toda parede é matéria livre",
+              "Todo elemental deve esculpir",
+              "Todo gigante governa"
+            ],
+            "a": 0,
+            "why": "A parede pode ter identidade."
+          },
+          {
+            "q": "Tempo de experimentar é…",
+            "opts": [
+              "Pagamento obrigatório",
+              "Condição da criação",
+              "Punição",
+              "Prova militar"
+            ],
+            "a": 1,
+            "why": "Criar não exige encomenda."
+          }
+        ],
+        "exercise": "Escreva a biografia de um objeto cotidiano indicando quem trabalha em cada etapa."
       }
     ]
   },
@@ -470,6 +1211,463 @@ export const courses = [
             "why": "Não descreve cosmologia real."
           }
         ]
+      },
+      {
+        "id": "antologia-vozes",
+        "title": "Seminário: As Vozes da Carcaça",
+        "body": [
+          "O ciclo CXXX reúne 56 entradas: 50 obras principais e seis variantes, 36 canções, quatro versões anteriores vinculadas, 23 comunidades, 13 rótulos regionais, 45 pessoas referenciadas, 16 cenas, 64 opções e oito roteiros. É consolidação, não criação de novas obras.",
+          "Uma entrada identifica título, tipo, tom, comunidade, contexto, dependência de outra obra e fonte. Linha e cabeçalho permitem localizar o texto original. Uma variante não é necessariamente obra independente, nem versão definitiva.",
+          "No Mosteiro dos Registros de Vento, A tartaruga que levou o vento no bolso recebe a variante Pipo e o bolso do avesso. O quarto que batia à porta e Dorme, pequeno intervalo também integram o repertório. A concha que queria um chapéu é uma fábula do Tribunal das Pupilas Viradas.",
+          "Escolha uma obra, consulte o original e use uma cena ou roteiro, se desejar. A duração é estimativa editorial; o mestre não precisa converter ficção em ameaça real."
+        ],
+        "src": [
+          "data/propostas/as-vozes-da-carcaca-ciclo130.json"
+        ],
+        "questions": [
+          {
+            "q": "Quantas entradas há na antologia?",
+            "opts": [
+              "50",
+              "36",
+              "56",
+              "23"
+            ],
+            "a": 2,
+            "why": "Inclui seis variantes."
+          },
+          {
+            "q": "Quantas obras principais?",
+            "opts": [
+              "56",
+              "45",
+              "16",
+              "50"
+            ],
+            "a": 3,
+            "why": "50 principais e seis variantes."
+          },
+          {
+            "q": "Quantas canções?",
+            "opts": [
+              "36",
+              "23",
+              "64",
+              "8"
+            ],
+            "a": 0,
+            "why": "36 canções indexadas."
+          },
+          {
+            "q": "Quantas comunidades?",
+            "opts": [
+              "13",
+              "23",
+              "45",
+              "50"
+            ],
+            "a": 1,
+            "why": "Rótulos regionais são outra contagem."
+          },
+          {
+            "q": "Qual é uma variante de Pipo?",
+            "opts": [
+              "O quarto que batia à porta",
+              "Dorme, pequeno intervalo",
+              "Pipo e o bolso do avesso",
+              "A concha que queria um chapéu"
+            ],
+            "a": 2,
+            "why": "Está vinculada ao conto da tartaruga."
+          },
+          {
+            "q": "Para que serve a referência de linha?",
+            "opts": [
+              "Canonizar evento",
+              "Criar melodia",
+              "Fixar autoria",
+              "Localizar o texto original"
+            ],
+            "a": 3,
+            "why": "É rastreabilidade."
+          },
+          {
+            "q": "Quantos roteiros de mesa?",
+            "opts": [
+              "8",
+              "16",
+              "64",
+              "36"
+            ],
+            "a": 0,
+            "why": "CXXX inclui oito roteiros."
+          }
+        ],
+        "exercise": "Abra a antologia, escolha uma obra e uma variante e prepare uma breve cena de leitura."
+      }
+    ]
+  },
+  {
+    "id": "bestiario",
+    "title": "Bestiário e ecologia",
+    "desc": "As seis criaturas propostas do CXXXI, sinais, ecologia e fichas de RPG.",
+    "lessons": [
+      {
+        "id": "ecologia-1",
+        "title": "Predadores e grandes formas marinhas",
+        "body": [
+          "O CXXXI apresenta seis criaturas não canônicas, com descrição ecológica, sinais e encontros opcionais. Não se presume que sejam ameaças inevitáveis ou encontros ocorridos.",
+          "Medusa das Âncoras Mudadas — região candidata: Mar de Sangue; tipo proposto: fera sobrenatural. Campânula translúcida da cor de vinho diluído, com franjas que lembram cabos de navio; dentro dela, pequenas placas de ferrugem orbitam uma luz pálida.",
+          "Predadora oportunista de pequenos animais junto a ferragens submersas. Filamentos se prendem a superfícies e recolhem partículas metálicas; a criatura pode abandonar um ponto de caça quando a corrente muda. Sinais possíveis: Cabos que oscilam contra a corrente, ferrugem suspensa, silhueta arredondada imóvel acima de um destroço.",
+          "Um equipamento recuperável está preso entre filamentos. A medusa se contrai quando alguém se aproxima; é possível esperar a dispersão, oferecer outra fonte de vibração ou confrontá-la. Ficha DW candidata: 10 PV; armadura 0; dano d6+1.",
+          "Manta das Costuras Rubras — região candidata: Mar de Sangue; tipo proposto: fera sobrenatural. Manta colossal com bordas recortadas, linhas rubras que parecem costuras e boca ventral cercada por placas flexíveis.",
+          "Filtradora que captura presas oportunistas. Percorre massas de água abertas; a força de seu corpo é perigosa principalmente quando acuada ou quando protege a própria passagem. Sinais possíveis: Sedimento levantado em duas faixas, pequenos peixes dispersando e sombra larga demais para uma embarcação comum.",
+          "Uma manta passa entre o grupo e uma estrutura submersa. Seus movimentos anunciam uma mudança de direção; insistir na aproximação pode tornar o encontro violento. Ficha DW candidata: 20 PV; armadura 1; dano d10+5.",
+          "Observação, recuo ou interação podem preceder conflito. DW e D&D são fichas separadas; consulte a fonte para movimentos e traços completos."
+        ],
+        "src": [
+          "data/propostas/bestiario-predadores-e-assombros-ciclo131.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual região candidata de Medusa das Âncoras Mudadas?",
+            "opts": [
+              "Shadar",
+              "Mar de Sangue",
+              "Caatinga",
+              "Ironwood"
+            ],
+            "a": 1,
+            "why": "CXXXI propõe Mar de Sangue, sem confirmar ocorrência."
+          },
+          {
+            "q": "Qual sinal corresponde a Medusa das Âncoras Mudadas?",
+            "opts": [
+              "Sedimento levantado em duas faixas, pequenos peixes dispersando e sombra larga demais para uma embarcação comum.",
+              "Restos de argamassa em cima de apoios, ornamentos em posições diferentes, ruído de pedra raspando.",
+              "Cabos que oscilam contra a corrente, ferrugem suspensa, silhueta arredondada imóvel acima de um destroço.",
+              "Dois focos luminosos sobre a mesma paisagem, sombra aparentemente duplicada, aves que circulam sem se aproximar."
+            ],
+            "a": 2,
+            "why": "Sinal candidato na descrição."
+          },
+          {
+            "q": "Qual ecologia é proposta para Medusa das Âncoras Mudadas?",
+            "opts": [
+              "Filtradora que captura presas oportunistas. Percorre massas de água abertas; a força de seu corpo é perigosa principalmente quando acuada ou quando protege a própria passagem.",
+              "Animada por magia residual candidata, procura superfícies estáveis para repousar e incorpora caliça solta. Não é servidora automática da Corte.",
+              "Alimenta-se de carcaças e pequenos animais debilitados; seus halos ilusórios confundem distâncias e tornam difícil encontrar a origem de uma sombra.",
+              "Predadora oportunista de pequenos animais junto a ferragens submersas. Filamentos se prendem a superfícies e recolhem partículas metálicas; a criatura pode abandonar um ponto de caça quando a corrente muda."
+            ],
+            "a": 3,
+            "why": "Descrição candidata de CXXXI."
+          },
+          {
+            "q": "Quais PV e armadura DW para Medusa das Âncoras Mudadas?",
+            "opts": [
+              "10 PV / 0",
+              "20 PV / 1",
+              "16 PV / 3",
+              "6 PV / 0"
+            ],
+            "a": 0,
+            "why": "Estatística proposta no CXXXI."
+          },
+          {
+            "q": "Qual região candidata de Manta das Costuras Rubras?",
+            "opts": [
+              "Shadar",
+              "Mar de Sangue",
+              "Caatinga",
+              "Ironwood"
+            ],
+            "a": 1,
+            "why": "CXXXI propõe Mar de Sangue, sem confirmar ocorrência."
+          },
+          {
+            "q": "Qual sinal corresponde a Manta das Costuras Rubras?",
+            "opts": [
+              "Cabos que oscilam contra a corrente, ferrugem suspensa, silhueta arredondada imóvel acima de um destroço.",
+              "Restos de argamassa em cima de apoios, ornamentos em posições diferentes, ruído de pedra raspando.",
+              "Sedimento levantado em duas faixas, pequenos peixes dispersando e sombra larga demais para uma embarcação comum.",
+              "Dois focos luminosos sobre a mesma paisagem, sombra aparentemente duplicada, aves que circulam sem se aproximar."
+            ],
+            "a": 2,
+            "why": "Sinal candidato na descrição."
+          },
+          {
+            "q": "Qual ecologia é proposta para Manta das Costuras Rubras?",
+            "opts": [
+              "Predadora oportunista de pequenos animais junto a ferragens submersas. Filamentos se prendem a superfícies e recolhem partículas metálicas; a criatura pode abandonar um ponto de caça quando a corrente muda.",
+              "Animada por magia residual candidata, procura superfícies estáveis para repousar e incorpora caliça solta. Não é servidora automática da Corte.",
+              "Alimenta-se de carcaças e pequenos animais debilitados; seus halos ilusórios confundem distâncias e tornam difícil encontrar a origem de uma sombra.",
+              "Filtradora que captura presas oportunistas. Percorre massas de água abertas; a força de seu corpo é perigosa principalmente quando acuada ou quando protege a própria passagem."
+            ],
+            "a": 3,
+            "why": "Descrição candidata de CXXXI."
+          },
+          {
+            "q": "Quais PV e armadura DW para Manta das Costuras Rubras?",
+            "opts": [
+              "20 PV / 1",
+              "10 PV / 0",
+              "16 PV / 3",
+              "6 PV / 0"
+            ],
+            "a": 0,
+            "why": "Estatística proposta no CXXXI."
+          }
+        ],
+        "exercise": "Escolha uma criatura e diferencie aparência, ecologia, sinal e encontro. Proponha uma interpretação alternativa do sinal."
+      },
+      {
+        "id": "ecologia-2",
+        "title": "Pedra, ossos e percepção",
+        "body": [
+          "O CXXXI apresenta seis criaturas não canônicas, com descrição ecológica, sinais e encontros opcionais. Não se presume que sejam ameaças inevitáveis ou encontros ocorridos.",
+          "Gárgula de Caliça Solta — região candidata: Shadar; tipo proposto: constructo animado. Escultura inacabada, feita de rostos erodidos, fragmentos de capitel e argamassa. Uma asa parece recém-esculpida; a outra é apenas um arco de pedra.",
+          "Animada por magia residual candidata, procura superfícies estáveis para repousar e incorpora caliça solta. Não é servidora automática da Corte. Sinais possíveis: Restos de argamassa em cima de apoios, ornamentos em posições diferentes, ruído de pedra raspando.",
+          "Durante um reparo, uma estátua muda de posição e se agarra à estrutura. A prioridade é retirar pessoas ameaçadas e separar o monstro do apoio instável. Ficha DW candidata: 16 PV; armadura 3; dano d10.",
+          "Urubu do Segundo Sol — região candidata: Caatinga; tipo proposto: fera sobrenatural. Ave necrófaga de plumagem negra e cabeça alaranjada. As penas do pescoço formam um disco que parece um segundo sol quando visto de longe.",
+          "Alimenta-se de carcaças e pequenos animais debilitados; seus halos ilusórios confundem distâncias e tornam difícil encontrar a origem de uma sombra. Sinais possíveis: Dois focos luminosos sobre a mesma paisagem, sombra aparentemente duplicada, aves que circulam sem se aproximar.",
+          "O grupo avista uma claridade que parece indicar outro acampamento. Ao se aproximar, encontra aves disputando uma carcaça; pode desviar, observar ou investigar. Ficha DW candidata: 6 PV; armadura 0; dano d6.",
+          "Carrilhão de Vértebras — região candidata: Ironwood; tipo proposto: constructo sobrenatural. Um conjunto de aros de ossos animais, madeira seca e fibras vegetais que se move como um artrópode suspenso. Cada aro produz uma nota diferente quando se dobra.",
+          "Constructo candidato de origem desconhecida. Procura restos minerais e madeira morta para substituir partes desgastadas; não se alimenta de pessoas e não requer um criador identificado. Sinais possíveis: Notas graves sem vento, fibras esticadas entre ramos e restos ósseos sem marcas de predação recentes.",
+          "Uma passagem é atravessada por aros vibrantes. O monstro reage a tentativas de remover seus fragmentos; uma alternativa é recuar e procurar uma passagem autorizada pelo mestre. Ficha DW candidata: 20 PV; armadura 3; dano d10+3.",
+          "Observação, recuo ou interação podem preceder conflito. DW e D&D são fichas separadas; consulte a fonte para movimentos e traços completos."
+        ],
+        "src": [
+          "data/propostas/bestiario-predadores-e-assombros-ciclo131.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual região candidata de Gárgula de Caliça Solta?",
+            "opts": [
+              "Mar de Sangue",
+              "Shadar",
+              "Caatinga",
+              "Ironwood"
+            ],
+            "a": 1,
+            "why": "CXXXI propõe Shadar, sem confirmar ocorrência."
+          },
+          {
+            "q": "Qual sinal corresponde a Gárgula de Caliça Solta?",
+            "opts": [
+              "Cabos que oscilam contra a corrente, ferrugem suspensa, silhueta arredondada imóvel acima de um destroço.",
+              "Sedimento levantado em duas faixas, pequenos peixes dispersando e sombra larga demais para uma embarcação comum.",
+              "Restos de argamassa em cima de apoios, ornamentos em posições diferentes, ruído de pedra raspando.",
+              "Dois focos luminosos sobre a mesma paisagem, sombra aparentemente duplicada, aves que circulam sem se aproximar."
+            ],
+            "a": 2,
+            "why": "Sinal candidato na descrição."
+          },
+          {
+            "q": "Qual ecologia é proposta para Gárgula de Caliça Solta?",
+            "opts": [
+              "Predadora oportunista de pequenos animais junto a ferragens submersas. Filamentos se prendem a superfícies e recolhem partículas metálicas; a criatura pode abandonar um ponto de caça quando a corrente muda.",
+              "Filtradora que captura presas oportunistas. Percorre massas de água abertas; a força de seu corpo é perigosa principalmente quando acuada ou quando protege a própria passagem.",
+              "Alimenta-se de carcaças e pequenos animais debilitados; seus halos ilusórios confundem distâncias e tornam difícil encontrar a origem de uma sombra.",
+              "Animada por magia residual candidata, procura superfícies estáveis para repousar e incorpora caliça solta. Não é servidora automática da Corte."
+            ],
+            "a": 3,
+            "why": "Descrição candidata de CXXXI."
+          },
+          {
+            "q": "Quais PV e armadura DW para Gárgula de Caliça Solta?",
+            "opts": [
+              "16 PV / 3",
+              "10 PV / 0",
+              "20 PV / 1",
+              "6 PV / 0"
+            ],
+            "a": 0,
+            "why": "Estatística proposta no CXXXI."
+          },
+          {
+            "q": "Qual região candidata de Urubu do Segundo Sol?",
+            "opts": [
+              "Mar de Sangue",
+              "Caatinga",
+              "Shadar",
+              "Ironwood"
+            ],
+            "a": 1,
+            "why": "CXXXI propõe Caatinga, sem confirmar ocorrência."
+          },
+          {
+            "q": "Qual sinal corresponde a Urubu do Segundo Sol?",
+            "opts": [
+              "Cabos que oscilam contra a corrente, ferrugem suspensa, silhueta arredondada imóvel acima de um destroço.",
+              "Sedimento levantado em duas faixas, pequenos peixes dispersando e sombra larga demais para uma embarcação comum.",
+              "Dois focos luminosos sobre a mesma paisagem, sombra aparentemente duplicada, aves que circulam sem se aproximar.",
+              "Restos de argamassa em cima de apoios, ornamentos em posições diferentes, ruído de pedra raspando."
+            ],
+            "a": 2,
+            "why": "Sinal candidato na descrição."
+          },
+          {
+            "q": "Qual ecologia é proposta para Urubu do Segundo Sol?",
+            "opts": [
+              "Predadora oportunista de pequenos animais junto a ferragens submersas. Filamentos se prendem a superfícies e recolhem partículas metálicas; a criatura pode abandonar um ponto de caça quando a corrente muda.",
+              "Filtradora que captura presas oportunistas. Percorre massas de água abertas; a força de seu corpo é perigosa principalmente quando acuada ou quando protege a própria passagem.",
+              "Animada por magia residual candidata, procura superfícies estáveis para repousar e incorpora caliça solta. Não é servidora automática da Corte.",
+              "Alimenta-se de carcaças e pequenos animais debilitados; seus halos ilusórios confundem distâncias e tornam difícil encontrar a origem de uma sombra."
+            ],
+            "a": 3,
+            "why": "Descrição candidata de CXXXI."
+          },
+          {
+            "q": "Quais PV e armadura DW para Urubu do Segundo Sol?",
+            "opts": [
+              "6 PV / 0",
+              "10 PV / 0",
+              "20 PV / 1",
+              "16 PV / 3"
+            ],
+            "a": 0,
+            "why": "Estatística proposta no CXXXI."
+          },
+          {
+            "q": "Qual região candidata de Carrilhão de Vértebras?",
+            "opts": [
+              "Mar de Sangue",
+              "Ironwood",
+              "Shadar",
+              "Caatinga"
+            ],
+            "a": 1,
+            "why": "CXXXI propõe Ironwood, sem confirmar ocorrência."
+          },
+          {
+            "q": "Qual sinal corresponde a Carrilhão de Vértebras?",
+            "opts": [
+              "Cabos que oscilam contra a corrente, ferrugem suspensa, silhueta arredondada imóvel acima de um destroço.",
+              "Sedimento levantado em duas faixas, pequenos peixes dispersando e sombra larga demais para uma embarcação comum.",
+              "Notas graves sem vento, fibras esticadas entre ramos e restos ósseos sem marcas de predação recentes.",
+              "Restos de argamassa em cima de apoios, ornamentos em posições diferentes, ruído de pedra raspando."
+            ],
+            "a": 2,
+            "why": "Sinal candidato na descrição."
+          },
+          {
+            "q": "Qual ecologia é proposta para Carrilhão de Vértebras?",
+            "opts": [
+              "Predadora oportunista de pequenos animais junto a ferragens submersas. Filamentos se prendem a superfícies e recolhem partículas metálicas; a criatura pode abandonar um ponto de caça quando a corrente muda.",
+              "Filtradora que captura presas oportunistas. Percorre massas de água abertas; a força de seu corpo é perigosa principalmente quando acuada ou quando protege a própria passagem.",
+              "Animada por magia residual candidata, procura superfícies estáveis para repousar e incorpora caliça solta. Não é servidora automática da Corte.",
+              "Constructo candidato de origem desconhecida. Procura restos minerais e madeira morta para substituir partes desgastadas; não se alimenta de pessoas e não requer um criador identificado."
+            ],
+            "a": 3,
+            "why": "Descrição candidata de CXXXI."
+          },
+          {
+            "q": "Quais PV e armadura DW para Carrilhão de Vértebras?",
+            "opts": [
+              "20 PV / 3",
+              "10 PV / 0",
+              "20 PV / 1",
+              "16 PV / 3"
+            ],
+            "a": 0,
+            "why": "Estatística proposta no CXXXI."
+          }
+        ],
+        "exercise": "Escolha uma criatura e diferencie aparência, ecologia, sinal e encontro. Proponha uma interpretação alternativa do sinal."
+      },
+      {
+        "id": "ecologia-3",
+        "title": "A Foz e a leitura de fichas",
+        "body": [
+          "O CXXXI apresenta seis criaturas não canônicas, com descrição ecológica, sinais e encontros opcionais. Não se presume que sejam ameaças inevitáveis ou encontros ocorridos.",
+          "Lampreia do Sino Vazio — região candidata: Foz do Rio Ancestral; tipo proposto: fera sobrenatural. Peixe alongado de pele cinzenta com boca anelar e bolsas laterais que vibram como sinos cobertos de pano.",
+          "Predadora de pequenos animais e consumidora oportunista de restos orgânicos; usa vibrações para reconhecer obstáculos em água turva. Sinais possíveis: Toques abafados em água parada, ondulações circulares e pequenas marcas arredondadas em objetos submersos.",
+          "O grupo ouve um toque sob a água, confundindo-o com um sino perdido. Ao investigar, percebe pequenos animais circulando uma fonte de alimento. Ficha DW candidata: 6 PV; armadura 1; dano d6.",
+          "Observação, recuo ou interação podem preceder conflito. DW e D&D são fichas separadas; consulte a fonte para movimentos e traços completos."
+        ],
+        "src": [
+          "data/propostas/bestiario-predadores-e-assombros-ciclo131.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual região candidata de Lampreia do Sino Vazio?",
+            "opts": [
+              "Mar de Sangue",
+              "Foz do Rio Ancestral",
+              "Shadar",
+              "Caatinga"
+            ],
+            "a": 1,
+            "why": "CXXXI propõe Foz do Rio Ancestral, sem confirmar ocorrência."
+          },
+          {
+            "q": "Qual sinal corresponde a Lampreia do Sino Vazio?",
+            "opts": [
+              "Cabos que oscilam contra a corrente, ferrugem suspensa, silhueta arredondada imóvel acima de um destroço.",
+              "Sedimento levantado em duas faixas, pequenos peixes dispersando e sombra larga demais para uma embarcação comum.",
+              "Toques abafados em água parada, ondulações circulares e pequenas marcas arredondadas em objetos submersos.",
+              "Restos de argamassa em cima de apoios, ornamentos em posições diferentes, ruído de pedra raspando."
+            ],
+            "a": 2,
+            "why": "Sinal candidato na descrição."
+          },
+          {
+            "q": "Qual ecologia é proposta para Lampreia do Sino Vazio?",
+            "opts": [
+              "Predadora oportunista de pequenos animais junto a ferragens submersas. Filamentos se prendem a superfícies e recolhem partículas metálicas; a criatura pode abandonar um ponto de caça quando a corrente muda.",
+              "Filtradora que captura presas oportunistas. Percorre massas de água abertas; a força de seu corpo é perigosa principalmente quando acuada ou quando protege a própria passagem.",
+              "Animada por magia residual candidata, procura superfícies estáveis para repousar e incorpora caliça solta. Não é servidora automática da Corte.",
+              "Predadora de pequenos animais e consumidora oportunista de restos orgânicos; usa vibrações para reconhecer obstáculos em água turva."
+            ],
+            "a": 3,
+            "why": "Descrição candidata de CXXXI."
+          },
+          {
+            "q": "Quais PV e armadura DW para Lampreia do Sino Vazio?",
+            "opts": [
+              "6 PV / 1",
+              "10 PV / 0",
+              "20 PV / 1",
+              "16 PV / 3"
+            ],
+            "a": 0,
+            "why": "Estatística proposta no CXXXI."
+          },
+          {
+            "q": "Como relacionar fichas DW e D&D?",
+            "opts": [
+              "ND igual a PV DW",
+              "Sistemas distintos; não converter ND automaticamente",
+              "CA igual à armadura DW",
+              "Dano idêntico"
+            ],
+            "a": 1,
+            "why": "São duas fichas separadas."
+          },
+          {
+            "q": "Qual estado das seis criaturas?",
+            "opts": [
+              "Ocorrências confirmadas",
+              "Espécies homologadas",
+              "Propostas não canônicas",
+              "Eventos de campanha"
+            ],
+            "a": 2,
+            "why": "Nenhuma ocorrência confirmada."
+          },
+          {
+            "q": "Recompensa candidata estabelece…",
+            "opts": [
+              "Preço fixo",
+              "Item mágico garantido",
+              "Tesouro obrigatório",
+              "Possibilidade sem preço ou efeito homologado"
+            ],
+            "a": 3,
+            "why": "Não é recompensa confirmada."
+          }
+        ],
+        "exercise": "Escolha uma criatura e diferencie aparência, ecologia, sinal e encontro. Proponha uma interpretação alternativa do sinal."
       }
     ]
   }
