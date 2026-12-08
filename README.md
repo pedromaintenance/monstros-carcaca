@@ -1,5 +1,9 @@
 # Monstros da Carcaça
 
+## Academia da Carcaça — portal v0.1
+
+[Portal e Academia](https://pedromaintenance.github.io/monstros-carcaca/) · [Documentação](docs/ACADEMIA_CARCACA_V0_1.md). Seis trilhas, doze aulas, 24 questões comentadas, 77 ciclos LII–CXXVIII indexados e sete leituras integrais geradas pelo build. O Atlas existente permanece em `/atlas/`. Progresso local no navegador; nenhuma canonização.
+
 Banco de criaturas compartilhado pelos jogos ambientados na **Carcaça**.
 
 **O projeto tem duas camadas independentes:** um acervo importado de fichas licenciadas de D&D e similares (`dist/`) e uma **curadoria autoral** (`curadoria/`) que dá às criaturas identidade, ecologia, regiões e movimentos inspirados em Dungeon World.

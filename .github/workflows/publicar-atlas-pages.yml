@@ -1,9 +1,14 @@
-name: Publicar Atlas Hierárquico no GitHub Pages
+name: Publicar Portal e Atlas da Carcaça no GitHub Pages
 on:
   push:
     branches: [main]
     paths:
       - 'site/**'
+      - 'README.md'
+      - 'scripts/build-academia-pages.mjs'
+      - 'tests/academia-pages.test.mjs'
+      - 'data/propostas/**'
+      - 'docs/**'
       - 'data/lore/hack-carcaca-dw-indice-tematico.json'
       - 'data/regioes_carcaca.json'
       - 'data/lugares_carcaca.json'
@@ -45,12 +50,15 @@ jobs:
           node-version: '22'
       - name: Testar hierarquia contra os dados reais
         run: node --test tests/atlas-hierarquia.test.mjs tests/atlas-macro.test.mjs tests/atlas-interfaces.test.mjs tests/atlas-topology.test.mjs tests/atlas-charter.test.mjs tests/atlas-hydrology.test.mjs tests/atlas-chronocartography.test.mjs tests/atlas-material.test.mjs tests/atlas-vulnerabilities.test.mjs tests/atlas-readiness.test.mjs tests/atlas-settlement-inventory.test.mjs tests/atlas-settlement-expansion.test.mjs tests/atlas-settlement-four-fronts.test.mjs tests/atlas-settlement-marine-tail.test.mjs tests/atlas-settlement-density.test.mjs tests/atlas-settlement-coast-mainland.test.mjs tests/atlas-coast-material-viability.test.mjs tests/atlas-portomonte-demeter-decisions.test.mjs
+      - name: Testar Academia
+        run: node --test tests/academia-pages.test.mjs
       - name: Montar publicação estática
         shell: bash
         run: |
           set -eu
           mkdir -p .public-pages/atlas/dados
           cp -r site/. .public-pages/
+          node scripts/build-academia-pages.mjs .public-pages
           touch .public-pages/.nojekyll
           for file in \
             data/lore/hack-carcaca-dw-indice-tematico.json \
