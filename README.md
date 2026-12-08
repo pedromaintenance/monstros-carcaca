@@ -342,6 +342,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Antologia de referência](docs/AS_VOZES_DA_CARCACA_CICLO130.md) · [Dados estruturados](data/propostas/as-vozes-da-carcaca-ciclo130.json) · [Índice da Biblioteca](site/biblioteca/vozes/index.html). **56 entradas (50 obras e 6 variantes), 36 canções sem dupla contagem, 23 comunidades, 16 cenas e 8 roteiros de mesa.** Biblioteca ampliada a 79 ciclos e 10 leitores com âncoras de linha; integração à trilha de literatura sem mudar currículo. 14 verificações estruturais em V8; sem novas obras, NPCs, motores ou canonização.
 
+## Ciclo CXXXI — Predadores e assombros da Carcaça
+
+[Dossiê de bestiário com fichas duplas](docs/BESTIARIO_PREDADORES_E_ASSOMBROS_CICLO131.md) · [Dados estruturados](data/propostas/bestiario-predadores-e-assombros-ciclo131.json). **6 criaturas (3 inéditas, 3 retomadas), 6 fichas Dungeon World, 6 fichas D&D 5e (2014), 18 movimentos DW.** Diretriz autoral: sempre entregar ambos os sistemas. ND provisório, sem playtest ou canonização automática. 8 verificações estruturais.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

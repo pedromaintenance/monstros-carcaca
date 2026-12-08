@@ -1,0 +1,655 @@
+{
+  "schema_version": "1.0",
+  "id": "bestiario:ciclo131:predadores-e-assombros",
+  "titulo": "Ciclo CXXXI — Predadores e assombros da Carcaça",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_mecanicas_para_revisao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_campanhas": false,
+  "altera_bestiario_formal": false,
+  "commit_base": "cc0c7c96cc5f809e4633c27d65d5de822c79e1df",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-alem-sul-ciclo54.json",
+    "data/propostas/povoamento-shadar-grama-cauda-ciclo55.json",
+    "data/propostas/eldroth-fichas-dw-ciclo13.json",
+    "data/propostas/redes-de-vida-ecossistemas-ciclo58.json",
+    "dist/carcaca/creatures.json",
+    "scripts/calcular_monstros_dw.py",
+    "docs/FICHAS_DW_ELDROTH_CICLO13.md",
+    "Guia do Mestre D&D 5e (2014), criação de monstros, pp. 274–276"
+  ],
+  "politica_editorial": "Toda criatura nova do bestiário deve incluir versão Dungeon World e versão D&D 5e; calcular separadamente; ND provisório até playtest. Para fenômenos não combatentes, explicar como cada sistema resolve a ameaça.",
+  "totais": {
+    "criaturas": 6,
+    "inéditas": 3,
+    "retomadas": 3,
+    "fichas_dw": 6,
+    "fichas_dnd5e": 6,
+    "movimentos_dw": 18
+  },
+  "criaturas": [
+    {
+      "id": "bestiario:cxxxi:medusa-ancoras-mudadas",
+      "nome": "Medusa das Âncoras Mudadas",
+      "referencia_anterior": "ecologia:liv:05",
+      "regiao_candidata": "Mar de Sangue",
+      "tipo_proposto": "fera sobrenatural",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Campânula translúcida da cor de vinho diluído, com franjas que lembram cabos de navio; dentro dela, pequenas placas de ferrugem orbitam uma luz pálida.",
+      "ecologia": "Predadora oportunista de pequenos animais junto a ferragens submersas. Filamentos se prendem a superfícies e recolhem partículas metálicas; a criatura pode abandonar um ponto de caça quando a corrente muda.",
+      "sinais": "Cabos que oscilam contra a corrente, ferrugem suspensa, silhueta arredondada imóvel acima de um destroço.",
+      "encontro": "Um equipamento recuperável está preso entre filamentos. A medusa se contrai quando alguém se aproxima; é possível esperar a dispersão, oferecer outra fonte de vibração ou confrontá-la.",
+      "recompensa_candidata": "Fragmentos de filamento desprendido são candidatos a estudo arcano, sem preço ou propriedades de item mágico definidos.",
+      "dungeon_world": {
+        "instinto": "Imobilizar presas e defender seu ponto de alimentação.",
+        "movimentos": [
+          "Envolver um membro e arrastar a presa para longe do grupo.",
+          "Soltar os filamentos e deixar uma passagem emaranhada.",
+          "Confundir o mergulhador com uma ondulação de tentáculos vindos de outra direção."
+        ],
+        "qualidades": [
+          "Corpo gelatinoso",
+          "Filamentos aderentes",
+          "Percepção de vibrações"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "grande",
+          "defesa": "carne",
+          "destaques": [
+            "adaptacao",
+            "magia"
+          ],
+          "tracos": [
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Tentáculos de arrasto",
+            "opcoes": []
+          }
+        },
+        "pv": 10,
+        "armadura": 0,
+        "dano": "d6+1",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "grupo",
+          "grande",
+          "magico",
+          "ardiloso",
+          "corpo_a_corpo",
+          "alcance"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 85,
+        "dados_vida": "10d10+30",
+        "deslocamento": "0 m, natação 9 m",
+        "atributos": {
+          "FOR": 16,
+          "DES": 14,
+          "CON": 16,
+          "INT": 3,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "nd_provisorio": 2,
+        "xp": 450,
+        "proficiencia": 2,
+        "pericias": "Percepção +3",
+        "sentidos": "percepção às cegas 9 m, Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. A medusa só respira debaixo d’água.",
+          "Filamentos sensoriais. Enquanto estiver submersa, percebe a posição de criaturas em contato com seus tentáculos dentro do alcance de sua percepção às cegas."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Realiza dois ataques de Tentáculo.",
+          "Tentáculo. Ataque corpo a corpo com arma: +5 para atingir, alcance 3 m, uma criatura. Acerto: 10 (2d6 + 3) de dano elétrico. Uma vez por turno, a medusa pode agarrar um alvo Grande ou menor atingido (CD 13 para escapar). Enquanto o agarrão durar, ela não pode agarrar outro alvo; o alvo pode ser solto sem ação."
+        ],
+        "estimativa_nd": {
+          "dano_por_rodada": 20,
+          "defensivo": "1",
+          "ofensivo": "2 → 3 (+5 contra +3)",
+          "limite": "Agarrão sem restrição adicional; controlar alvo pode elevar dificuldade."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxi:manta-costuras-rubras",
+      "nome": "Manta das Costuras Rubras",
+      "referencia_anterior": "ecologia:liv:06",
+      "regiao_candidata": "Mar de Sangue",
+      "tipo_proposto": "fera sobrenatural",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Manta colossal com bordas recortadas, linhas rubras que parecem costuras e boca ventral cercada por placas flexíveis.",
+      "ecologia": "Filtradora que captura presas oportunistas. Percorre massas de água abertas; a força de seu corpo é perigosa principalmente quando acuada ou quando protege a própria passagem.",
+      "sinais": "Sedimento levantado em duas faixas, pequenos peixes dispersando e sombra larga demais para uma embarcação comum.",
+      "encontro": "Uma manta passa entre o grupo e uma estrutura submersa. Seus movimentos anunciam uma mudança de direção; insistir na aproximação pode tornar o encontro violento.",
+      "recompensa_candidata": "Placas desprendidas podem interessar a artesãos; não há garantia de coleta ou uso.",
+      "dungeon_world": {
+        "instinto": "Manter livre seu espaço de natação.",
+        "movimentos": [
+          "Bater as nadadeiras e separar o grupo pela turbulência.",
+          "Virar de lado e atravessar um espaço aparentemente estreito.",
+          "Investir contra quem a cerca e deixar uma abertura para fuga."
+        ],
+        "qualidades": [
+          "Corpo cartilaginoso enorme",
+          "Movimento subaquático",
+          "Deslocamento de água"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "enorme",
+          "defesa": "couro",
+          "destaques": [
+            "forca",
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Asas de cartilagem",
+            "opcoes": []
+          }
+        },
+        "pv": 20,
+        "armadura": 1,
+        "dano": "d10+5",
+        "minimo_dano": 1,
+        "alcances": [
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "enorme",
+          "impetuoso",
+          "alcance"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Enorme",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 14,
+        "pv": 114,
+        "dados_vida": "12d12+36",
+        "deslocamento": "0 m, natação 15 m",
+        "atributos": {
+          "FOR": 19,
+          "DES": 14,
+          "CON": 16,
+          "INT": 3,
+          "SAB": 14,
+          "CAR": 6
+        },
+        "nd_provisorio": 4,
+        "xp": 1100,
+        "proficiencia": 2,
+        "pericias": "Percepção +4",
+        "sentidos": "visão no escuro 18 m, Percepção passiva 14",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. A manta só respira debaixo d’água.",
+          "Nadadora de mar aberto. A manta pode mover-se através do espaço de criaturas de tamanho Grande ou menor como terreno difícil, sem terminar seu movimento ali."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Realiza dois ataques de Nadadeira.",
+          "Nadadeira. Ataque corpo a corpo com arma: +6 para atingir, alcance 3 m, um alvo. Acerto: 15 (2d10 + 4) de dano contundente.",
+          "Onda de afastamento (recarga 5–6). Em vez dos ataques múltiplos, cada criatura à escolha da manta em um raio de 3 m deve passar em teste de resistência de Força CD 14 ou ser empurrada até 3 m para longe dela; nenhum dano."
+        ],
+        "estimativa_nd": {
+          "dano_por_rodada": 30,
+          "defensivo": "3",
+          "ofensivo": "4",
+          "limite": "Deslocamento em área sem dano; ND não contempla integralmente perigo do ambiente submerso."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxi:gargula-calica-solta",
+      "nome": "Gárgula de Caliça Solta",
+      "referencia_anterior": "ecologia:lv:02",
+      "regiao_candidata": "Shadar",
+      "tipo_proposto": "constructo animado",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Escultura inacabada, feita de rostos erodidos, fragmentos de capitel e argamassa. Uma asa parece recém-esculpida; a outra é apenas um arco de pedra.",
+      "ecologia": "Animada por magia residual candidata, procura superfícies estáveis para repousar e incorpora caliça solta. Não é servidora automática da Corte.",
+      "sinais": "Restos de argamassa em cima de apoios, ornamentos em posições diferentes, ruído de pedra raspando.",
+      "encontro": "Durante um reparo, uma estátua muda de posição e se agarra à estrutura. A prioridade é retirar pessoas ameaçadas e separar o monstro do apoio instável.",
+      "recompensa_candidata": "A caliça desprendida pode conter marcas de escultores, não pistas garantidas de arquivos secretos.",
+      "dungeon_world": {
+        "instinto": "Encontrar um apoio que não desmorone sob seu peso.",
+        "movimentos": [
+          "Confundir-se com uma escultura e despertar quando o apoio é removido.",
+          "Arrancar-se da parede e bloquear uma passagem com o próprio corpo.",
+          "Lançar fragmentos de revestimento e procurar outro pouso."
+        ],
+        "qualidades": [
+          "Corpo mineral",
+          "Imobilidade escultórica",
+          "Asas incompletas"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "osso",
+          "destaques": [
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico"
+          ],
+          "ataque": {
+            "nome": "Garras de cantaria",
+            "opcoes": []
+          }
+        },
+        "pv": 16,
+        "armadura": 3,
+        "dano": "d10",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "magico",
+          "corpo_a_corpo"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "constructo",
+        "alinhamento": "sem alinhamento",
+        "ca": 15,
+        "pv": 90,
+        "dados_vida": "12d8+36",
+        "deslocamento": "9 m, escalada 6 m",
+        "atributos": {
+          "FOR": 15,
+          "DES": 10,
+          "CON": 16,
+          "INT": 5,
+          "SAB": 12,
+          "CAR": 6
+        },
+        "nd_provisorio": 3,
+        "xp": 700,
+        "proficiencia": 2,
+        "pericias": "Furtividade +2",
+        "sentidos": "visão no escuro 18 m, Percepção passiva 11",
+        "idiomas": "—",
+        "tracos": [
+          "Aparência falsa. Enquanto imóvel, é indistinguível de uma escultura comum de pedra incompleta.",
+          "Natureza de constructo. Não precisa respirar, comer, beber ou dormir.",
+          "Imunidades a condições: envenenado."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Realiza dois ataques de Garra.",
+          "Garra. Ataque corpo a corpo com arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d8 + 2) de dano cortante."
+        ],
+        "estimativa_nd": {
+          "dano_por_rodada": 22,
+          "defensivo": "2 → 3 (CA 15 contra 13)",
+          "ofensivo": "3",
+          "limite": "Aparência falsa e imunidade a uma condição não receberam ajuste numérico adicional."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxi:urubu-segundo-sol",
+      "nome": "Urubu do Segundo Sol",
+      "referencia_anterior": null,
+      "regiao_candidata": "Caatinga",
+      "tipo_proposto": "fera sobrenatural",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Ave necrófaga de plumagem negra e cabeça alaranjada. As penas do pescoço formam um disco que parece um segundo sol quando visto de longe.",
+      "ecologia": "Alimenta-se de carcaças e pequenos animais debilitados; seus halos ilusórios confundem distâncias e tornam difícil encontrar a origem de uma sombra.",
+      "sinais": "Dois focos luminosos sobre a mesma paisagem, sombra aparentemente duplicada, aves que circulam sem se aproximar.",
+      "encontro": "O grupo avista uma claridade que parece indicar outro acampamento. Ao se aproximar, encontra aves disputando uma carcaça; pode desviar, observar ou investigar.",
+      "recompensa_candidata": "Uma pena caída pode ser estudada por ilusionistas; não produz luz garantida.",
+      "dungeon_world": {
+        "instinto": "Defender uma fonte de alimento sem arriscar a própria vida.",
+        "movimentos": [
+          "Projetar uma miragem de claridade e ocultar a verdadeira direção do voo.",
+          "Picar uma presa distraída e ganhar distância.",
+          "Reunir outras aves diante de uma carcaça disputada."
+        ],
+        "qualidades": [
+          "Halo ilusório",
+          "Voo em círculos",
+          "Necrofagia"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "carne",
+          "destaques": [
+            "magia",
+            "trapaça"
+          ],
+          "tracos": [
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Bico abrasador",
+            "opcoes": []
+          }
+        },
+        "pv": 6,
+        "armadura": 0,
+        "dano": "d6",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "magico",
+          "furtivo",
+          "ardiloso",
+          "corpo_a_corpo"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 45,
+        "dados_vida": "10d6+10",
+        "deslocamento": "3 m, voo 15 m",
+        "atributos": {
+          "FOR": 8,
+          "DES": 16,
+          "CON": 12,
+          "INT": 4,
+          "SAB": 14,
+          "CAR": 6
+        },
+        "nd_provisorio": 1,
+        "xp": 200,
+        "proficiencia": 2,
+        "pericias": "Percepção +4",
+        "sentidos": "Percepção passiva 14",
+        "idiomas": "—",
+        "tracos": [
+          "Halo enganoso. Enquanto em voo, a ave pode emitir um brilho ilusório em um espaço desocupado a até 9 m dela. Trata-se apenas de imagem; uma criatura que use sua ação para examiná-la e passe em Inteligência (Investigação) CD 12 identifica a ilusão. O brilho termina quando a ave pousa ou fica incapacitada.",
+          "Visão aguçada. Tem vantagem em testes de Sabedoria (Percepção) baseados na visão."
+        ],
+        "acoes": [
+          "Bico abrasador. Ataque corpo a corpo com arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) de dano, sendo 6 (1d6 + 3) perfurante e 3 (1d6) de fogo (média total 10 antes de arredondamentos separados; role ambos os dados)."
+        ],
+        "estimativa_nd": {
+          "dano_por_rodada": 10,
+          "defensivo": "1/4",
+          "ofensivo": "1 → 2 (+5 contra +3)",
+          "limite": "Ilusão não impõe cegueira nem vantagem automática."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxi:carrilhao-vertebras",
+      "nome": "Carrilhão de Vértebras",
+      "referencia_anterior": null,
+      "regiao_candidata": "Ironwood",
+      "tipo_proposto": "constructo sobrenatural",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Um conjunto de aros de ossos animais, madeira seca e fibras vegetais que se move como um artrópode suspenso. Cada aro produz uma nota diferente quando se dobra.",
+      "ecologia": "Constructo candidato de origem desconhecida. Procura restos minerais e madeira morta para substituir partes desgastadas; não se alimenta de pessoas e não requer um criador identificado.",
+      "sinais": "Notas graves sem vento, fibras esticadas entre ramos e restos ósseos sem marcas de predação recentes.",
+      "encontro": "Uma passagem é atravessada por aros vibrantes. O monstro reage a tentativas de remover seus fragmentos; uma alternativa é recuar e procurar uma passagem autorizada pelo mestre.",
+      "recompensa_candidata": "Um aro abandonado pode servir de componente cenográfico ou objeto de pesquisa, sem poderes presumidos.",
+      "dungeon_world": {
+        "instinto": "Proteger os aros que sustentam sua forma.",
+        "movimentos": [
+          "Dobrar os anéis e golpear em arco, abrindo uma lacuna em sua defesa.",
+          "Pendurar-se acima de uma passagem e tocar uma nota que denuncia a aproximação.",
+          "Desmontar parte do corpo para escapar por entre os ramos."
+        ],
+        "qualidades": [
+          "Corpo articulado não biológico",
+          "Ressonância perturbadora",
+          "Aros suspensos"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "osso",
+          "destaques": [
+            "magia",
+            "forca"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Arco de ossos",
+            "opcoes": []
+          }
+        },
+        "pv": 20,
+        "armadura": 3,
+        "dano": "d10+3",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "magico",
+          "impetuoso",
+          "aterrador",
+          "corpo_a_corpo",
+          "alcance"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "constructo",
+        "alinhamento": "sem alinhamento",
+        "ca": 15,
+        "pv": 136,
+        "dados_vida": "16d10+48",
+        "deslocamento": "9 m, escalada 9 m",
+        "atributos": {
+          "FOR": 18,
+          "DES": 12,
+          "CON": 16,
+          "INT": 6,
+          "SAB": 13,
+          "CAR": 7
+        },
+        "nd_provisorio": 5,
+        "xp": 1800,
+        "proficiencia": 3,
+        "pericias": "Percepção +4",
+        "sentidos": "percepção às cegas 9 m, Percepção passiva 14",
+        "idiomas": "—",
+        "tracos": [
+          "Natureza de constructo. Não precisa respirar, comer, beber ou dormir.",
+          "Aros ressonantes. Uma criatura pode reconhecer a aproximação do Carrilhão pelo som, se tiver capacidade de ouvi-lo; nenhum efeito automático de medo.",
+          "Imunidades a condições: envenenado."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Realiza dois ataques de Arco de ossos.",
+          "Arco de ossos. Ataque corpo a corpo com arma: +7 para atingir, alcance 3 m, um alvo. Acerto: 17 (2d12 + 4) de dano contundente.",
+          "Dissonância (recarga 5–6). Em vez dos ataques múltiplos, criaturas à escolha do Carrilhão em um raio de 3 m que possam ouvi-lo devem passar em teste de resistência de Sabedoria CD 12 ou ficar amedrontadas até o fim do próximo turno do Carrilhão."
+        ],
+        "estimativa_nd": {
+          "dano_por_rodada": 34,
+          "defensivo": "5",
+          "ofensivo": "5",
+          "limite": "Medo substitui dano; a ação pode ser mais forte em certos terrenos."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxi:lampreia-sino-vazio",
+      "nome": "Lampreia do Sino Vazio",
+      "referencia_anterior": null,
+      "regiao_candidata": "Foz do Rio Ancestral",
+      "tipo_proposto": "fera sobrenatural",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Peixe alongado de pele cinzenta com boca anelar e bolsas laterais que vibram como sinos cobertos de pano.",
+      "ecologia": "Predadora de pequenos animais e consumidora oportunista de restos orgânicos; usa vibrações para reconhecer obstáculos em água turva.",
+      "sinais": "Toques abafados em água parada, ondulações circulares e pequenas marcas arredondadas em objetos submersos.",
+      "encontro": "O grupo ouve um toque sob a água, confundindo-o com um sino perdido. Ao investigar, percebe pequenos animais circulando uma fonte de alimento.",
+      "recompensa_candidata": "Uma bolsa vibratória de exemplar já morto pode ser estudada; não concede poder sônico.",
+      "dungeon_world": {
+        "instinto": "Fixar-se ao alimento e escapar quando perturbada.",
+        "movimentos": [
+          "Aderir a uma presa e puxá-la para junto do fundo.",
+          "Emitir um toque abafado que confunde a percepção de distância.",
+          "Soltar-se e desaparecer entre sedimentos."
+        ],
+        "qualidades": [
+          "Boca circular",
+          "Natação em água turva",
+          "Vibração abafada"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "couro",
+          "destaques": [
+            "adaptacao",
+            "magia"
+          ],
+          "tracos": [
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Mordida circular",
+            "opcoes": []
+          }
+        },
+        "pv": 6,
+        "armadura": 1,
+        "dano": "d6",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "magico",
+          "ardiloso",
+          "corpo_a_corpo"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 33,
+        "dados_vida": "6d6+12",
+        "deslocamento": "0 m, natação 9 m",
+        "atributos": {
+          "FOR": 10,
+          "DES": 14,
+          "CON": 14,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 4
+        },
+        "nd_provisorio": 0.5,
+        "xp": 100,
+        "proficiencia": 2,
+        "pericias": "Percepção +3",
+        "sentidos": "percepção às cegas 6 m, Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Só respira debaixo d’água.",
+          "Percepção vibratória. Não usa sua percepção às cegas fora d’água."
+        ],
+        "acoes": [
+          "Mordida circular. Ataque corpo a corpo com arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 9 (2d6 + 2) de dano perfurante. O alvo Médio ou menor fica agarrado (CD 12 para escapar). A lampreia só pode agarrar uma criatura e não pode morder outro alvo enquanto o agarrão durar."
+        ],
+        "estimativa_nd": {
+          "dano_por_rodada": 9,
+          "defensivo": "1/8",
+          "ofensivo": "1",
+          "limite": "Agarrão é controle leve; em água profunda pode aumentar o perigo."
+        }
+      }
+    }
+  ],
+  "testes": [
+    {
+      "nome": "Seis criaturas, três novas e três retomadas",
+      "passou": true
+    },
+    {
+      "nome": "Referências anteriores sem ficha e sem aprovação",
+      "passou": true
+    },
+    {
+      "nome": "Identificadores e nomes únicos no lote",
+      "passou": true
+    },
+    {
+      "nome": "Novos nomes distintos dos registros formais e fontes consultadas",
+      "passou": true
+    },
+    {
+      "nome": "Todas as fichas duplas completas",
+      "passou": true
+    },
+    {
+      "nome": "Dados de vida coerentes com CON e porte",
+      "passou": true
+    },
+    {
+      "nome": "Proficiência e XP coerentes com ND",
+      "passou": true
+    },
+    {
+      "nome": "Sem canonização ou ocorrência",
+      "passou": true
+    }
+  ],
+  "limites": [
+    "DW reproduz o subconjunto de cálculo já usado no XIII; não foi executado o script Python original nesta sessão.",
+    "ND estimado pelo método de PV, CA, dano e bônus de ataque do Guia do Mestre; efeitos de controle, mobilidade, terreno e economia de ações podem alterar a dificuldade. Não houve playtest.",
+    "Sem revisão exaustiva de nomes de todos os dossiês, sem imagens, sem integração ao catálogo formal ou alteração canônica."
+  ],
+  "proximo": "CXXXII — Bestiário de horrores do Abismo e do Mar de Sangue: novas criaturas e fichas completas nos dois sistemas, distinguindo demônios de abissais marinhos."
+}
