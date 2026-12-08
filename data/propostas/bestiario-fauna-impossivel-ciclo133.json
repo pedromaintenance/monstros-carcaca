@@ -1,0 +1,755 @@
+{
+  "schema_version": "1.0",
+  "id": "bestiario:ciclo133:fauna-impossivel",
+  "titulo": "Ciclo CXXXIII — A fauna impossível de Eldroth e Ironwood",
+  "data_registro": "2026-12-07",
+  "estado": "propostas_mecanicas_para_revisao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_campanhas": false,
+  "altera_bestiario_formal": false,
+  "commit_base": "bb3947a019b64851e626ab237cb1d0e57119403a",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-thargrid-ironwood-eldroth-ciclo53.json",
+    "data/propostas/eldroth-fichas-dw-ciclo13.json",
+    "data/propostas/redes-de-vida-ecossistemas-ciclo58.json",
+    "data/propostas/bestiario-predadores-e-assombros-ciclo131.json",
+    "data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json",
+    "dist/carcaca/creatures.json",
+    "scripts/calcular_monstros_dw.py",
+    "D&D 5e Guia do Mestre (2014), tabela de estatísticas por ND, pp. 274–276"
+  ],
+  "politica_editorial": "Toda criatura nova do bestiário deve incluir versão Dungeon World e versão D&D 5e; calcular separadamente; ND provisório até playtest. Para fenômenos não combatentes, explicar como cada sistema resolve a ameaça.",
+  "totais": {
+    "criaturas": 6,
+    "ineditas": 3,
+    "retomadas": 3,
+    "fichas_dw": 6,
+    "fichas_dnd5e": 6,
+    "movimentos_dw": 19,
+    "bosses": 1
+  },
+  "criaturas": [
+    {
+      "id": "bestiario:cxxxiii:lagarta-verniz-vivo",
+      "nome": "Lagarta do Verniz Vivo",
+      "referencia_anterior": "criatura:liii:04",
+      "base_anterior": {
+        "nicho": "Herbívora que deixa película protetora após tecer casulo.",
+        "sinais_e_riscos": "Galhos de brilho fosco; a colheita prematura mata a cria.",
+        "convivencia_nao_violenta": "Recolher película abandonada, preservar plantas hospedeiras."
+      },
+      "regiao_candidata": "Ironwood",
+      "natureza": "fauna",
+      "papel_encontro": "fauna não hostil",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Lagarta cor de cobre velho, coberta de cerdas translúcidas e gotas opalescentes. O casulo parece uma gota de resina fosca pendurada na casca.",
+      "ecologia": "Herbívora. A película deixada depois da saída do adulto pode proteger superfícies vegetais; a extensão desse benefício é hipótese. Seu consumo de folhas e a disponibilidade de hospedeiras limitam o tamanho das colônias.",
+      "sinais": "Galhos de brilho fosco e casulos opalescentes; remover a película antes da saída pode matar a cria.",
+      "convivencia_nao_violenta": "Recolher somente película abandonada, se houver; preservar hospedeiras. A lagarta não procura conflito.",
+      "encontro": "Um artesão deseja uma película intacta e os aventureiros observam que o casulo está ocupado. Podem esperar a emergência, procurar material desprendido ou desistir da coleta.",
+      "despojo": "Película abandonada é candidata a acabamento de artesanato, sem imunidade, CA adicional ou valor definidos.",
+      "dungeon_world": {
+        "pv": 3,
+        "armadura": 0,
+        "dano": "d4-2",
+        "minimo_dano": 1,
+        "alcances": [
+          "mao"
+        ],
+        "tags": [
+          "horda",
+          "miudo",
+          "mao"
+        ],
+        "instinto": "Alimentar-se e proteger a metamorfose.",
+        "movimentos": [
+          "Esconder-se sob a folha hospedeira.",
+          "Fixar-se à casca e cobrir o corpo com secreção fosca.",
+          "Abandonar a superfície se perturbada antes de tecer o casulo."
+        ],
+        "qualidades": [
+          "Metamorfose",
+          "Película protetora candidata",
+          "Animal não hostil"
+        ],
+        "decisoes": {
+          "organizacao": "horda",
+          "porte": "miudo",
+          "defesa": "carne",
+          "destaques": [
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mandíbulas diminutas",
+            "opcoes": [
+              "armas_fracas"
+            ]
+          }
+        }
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Miúdo",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 10,
+        "pv": 5,
+        "dados_vida": "2d4",
+        "deslocamento": "1,5 m, escalada 3 m",
+        "atributos": {
+          "FOR": 2,
+          "DES": 10,
+          "CON": 10,
+          "INT": 1,
+          "SAB": 8,
+          "CAR": 2
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "—",
+        "sentidos": "Percepção passiva 9",
+        "idiomas": "—",
+        "tracos": [
+          "Aderência. Pode escalar superfícies vegetais compatíveis, inclusive a face inferior de folhas, sem teste de habilidade.",
+          "Não agressiva. A lagarta não inicia combate por conta própria; a ação abaixo representa defesa quando contida."
+        ],
+        "acoes": [
+          "Mordida. Ataque corpo a corpo com arma: +0 para atingir, alcance 1,5 m, um alvo. Acerto: 1 de dano perfurante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "defensivo_base": 0,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 1,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "Sem bônus de dificuldade pela aderência. A mordida fixa representa uma defesa mínima; ajuste de ataque usa piso ND 0."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxiii:furao-folhas-ocas",
+      "nome": "Furão das Folhas Ocas",
+      "referencia_anterior": "criatura:liii:05",
+      "base_anterior": {
+        "nicho": "Predador de pequenos roedores, com abrigo possível em troncos caídos.",
+        "sinais_e_riscos": "Estalos sob folhas e rastros; pode visitar despensas por alimento.",
+        "convivencia_nao_violenta": "Proteger alimentos sem capturar filhotes ou exterminar predadores."
+      },
+      "regiao_candidata": "Ironwood",
+      "natureza": "fauna",
+      "papel_encontro": "predador pequeno",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Mustelídeo esguio, com pelos achatados que lembram folhas secas e uma cauda cuja ponta parece oco de galho. Quando corre, seu dorso muda de tom com o substrato.",
+      "ecologia": "Predador de pequenos roedores. Troncos caídos podem abrigar crias; procura alimento em depósitos desprotegidos quando a caça escasseia. O furão não é sentinela treinada de Ironwood.",
+      "sinais": "Estalos sob folhas, pegadas junto a troncos e vestígios de alimento removido.",
+      "convivencia_nao_violenta": "Guardar alimento, permitir fuga e conservar abrigos desocupados de interesse humano; não confundir visita à despensa com agressão deliberada.",
+      "encontro": "Um saco de mantimentos desaparece parcialmente e o rastreador percebe marcas de pequenos dentes. O furão está escondido perto da abertura; persegui-lo pode aproximar o grupo de sua toca.",
+      "despojo": "Pelagem desprendida e marcas podem interessar a naturalistas; sem item mágico garantido.",
+      "dungeon_world": {
+        "pv": 6,
+        "armadura": 1,
+        "dano": "d6",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "furtivo",
+          "ardiloso",
+          "corpo_a_corpo"
+        ],
+        "instinto": "Caçar sem expor o próprio abrigo.",
+        "movimentos": [
+          "Desaparecer sob folhas acumuladas.",
+          "Arrebatar alimento e correr para uma passagem estreita.",
+          "Desviar a atenção de quem se aproxima da toca."
+        ],
+        "qualidades": [
+          "Camuflagem de folhiço",
+          "Corpo flexível",
+          "Caça de pequenas presas"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "couro",
+          "destaques": [
+            "trapaça",
+            "adaptacao"
+          ],
+          "tracos": [
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Mordida rápida",
+            "opcoes": []
+          }
+        }
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 13,
+        "dados_vida": "3d6+3",
+        "deslocamento": "12 m, escalada 6 m",
+        "atributos": {
+          "FOR": 6,
+          "DES": 15,
+          "CON": 12,
+          "INT": 3,
+          "SAB": 14,
+          "CAR": 6
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.25,
+        "xp": 50,
+        "pericias": "Furtividade +4, Percepção +4",
+        "sentidos": "Percepção passiva 14",
+        "idiomas": "—",
+        "tracos": [
+          "Camuflagem de folhiço. Tem vantagem em testes de Destreza (Furtividade) para esconder-se entre folhas mortas quando houver cobertura ou obscurecimento suficiente.",
+          "Olfato aguçado. Tem vantagem em testes de Sabedoria (Percepção) baseados no olfato."
+        ],
+        "acoes": [
+          "Mordida. Ataque corpo a corpo com arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 0.25,
+          "ofensivo_ajustado": 0.25,
+          "dpr": 5,
+          "bonus_ataque": 4,
+          "media": 0.1875,
+          "nd_estimado": 0.25,
+          "limite": "Camuflagem não permite esconder-se automaticamente nem impõe vantagem de ataque permanente."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxiii:caramujo-chuva-tardia",
+      "nome": "Caramujo da Chuva Tardia",
+      "referencia_anterior": "criatura:liii:06",
+      "base_anterior": {
+        "nicho": "Decompositor de líquens e folhas em espaços úmidos.",
+        "sinais_e_riscos": "Trilhas refrativas podem ser confundidas com inscrições; madeira frágil exige cuidado.",
+        "convivencia_nao_violenta": "Observar sem tratar marcas como mensagem ou sinal de espionagem."
+      },
+      "regiao_candidata": "Eldroth",
+      "natureza": "fauna",
+      "papel_encontro": "decompositor não hostil",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Caramujo de concha espiral translúcida, com manchas verdes e cinzentas. Seu rastro refrata luz em pequenos arcos que parecem caracteres quando vistos de longe.",
+      "ecologia": "Consome líquens e folhas em decomposição em áreas úmidas. A fragmentação da matéria pode favorecer outros decompositores; não se presume efeito sobre toda a floresta.",
+      "sinais": "Trilhas refrativas que lembram inscrições e madeira úmida ou fragilizada.",
+      "convivencia_nao_violenta": "Observar marcas naturais, evitar pisoteio e não confundi-las com escrita Yokai ou espionagem.",
+      "encontro": "Uma trilha luminosa termina em madeira degradada, não num portal. Um observador pode distinguir os rastros naturais do caramujo antes de decidir atravessar a superfície.",
+      "despojo": "Concha já abandonada pode ser pesquisada como material óptico, sem poderes fixados.",
+      "dungeon_world": {
+        "pv": 6,
+        "armadura": 2,
+        "dano": "d6",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "corpo_a_corpo"
+        ],
+        "instinto": "Encontrar matéria úmida e preservar a concha.",
+        "movimentos": [
+          "Recolher-se na concha quando ameaçado.",
+          "Deixar um rastro refrativo que parece uma inscrição.",
+          "Deslizar para uma fenda úmida e abandonar a passagem."
+        ],
+        "qualidades": [
+          "Concha rígida",
+          "Rastro refrativo",
+          "Decomposição de folhas e líquens"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "escamas",
+          "destaques": [
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Raspagem defensiva",
+            "opcoes": [
+              "armas_fracas"
+            ]
+          }
+        }
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 12,
+        "pv": 9,
+        "dados_vida": "2d6+2",
+        "deslocamento": "1,5 m, escalada 1,5 m",
+        "atributos": {
+          "FOR": 4,
+          "DES": 6,
+          "CON": 12,
+          "INT": 1,
+          "SAB": 10,
+          "CAR": 3
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.125,
+        "xp": 25,
+        "pericias": "—",
+        "sentidos": "Percepção passiva 10",
+        "idiomas": "—",
+        "tracos": [
+          "Rastro refrativo. Sob iluminação suficiente, deixa um padrão brilhante. Uma ação de exame e teste de Inteligência (Natureza) CD 10 identifica o rastro como atividade animal; não é magia nem mensagem."
+        ],
+        "acoes": [
+          "Raspagem defensiva. Ataque corpo a corpo com arma: +2 para atingir, alcance 1,5 m, um alvo adjacente. Acerto: 2 (1d4) de dano contundente.",
+          "Recolher-se. Até o início do próximo turno, recebe +2 de CA e tem deslocamento 0. Não pode realizar reações nesse intervalo."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 0.125,
+          "ofensivo_ajustado": 0.125,
+          "dpr": 2,
+          "bonus_ataque": 2,
+          "media": 0.125,
+          "nd_estimado": 0.125,
+          "limite": "Recolher-se substitui o ataque; não se aplica CA aumentada permanente ao DPR máximo."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxiii:fungo-segundo-folego",
+      "nome": "Fungo do Segundo Fôlego",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Eldroth",
+      "natureza": "fungo parasita sobrenatural",
+      "papel_encontro": "elite de emboscada",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Colônia de filamentos cor de marfim que reveste um animal já morto, sustentando-o por feixes externos de hifas. Os frutos do fungo parecem pequenos pulmões que se expandem e se fecham.",
+      "ecologia": "Decompositor de cadáveres, com fase parasitária candidata em pequenos animais vivos. A ficha descreve um corpo colonial sustentado por substrato morto, não uma vítima viva nem um miconídeo. Quando os recursos diminuem, a colônia abandona a mobilidade e frutifica.",
+      "sinais": "Movimentos sem respiração do hospedeiro morto, tufos de frutos pálidos e odor de madeira úmida.",
+      "convivencia_nao_violenta": "Evitar a zona colonizada, distinguir a colônia de seres sapientes e recuar quando os frutos começam a contrair-se. Destruir um exemplar não elimina toda a população.",
+      "encontro": "Um animal imóvel parece respirar perto de um tronco em decomposição. Ao ser tocado, a colônia ergue o corpo que sustentava. Pode-se recuar, deslocar a atenção do fungo ou enfrentar o corpo colonial.",
+      "despojo": "Amostra inerte pode ser examinada por estudiosos; não concede antídoto, ressurreição ou controle de mortos.",
+      "dungeon_world": {
+        "pv": 12,
+        "armadura": 1,
+        "dano": "d10",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "furtivo",
+          "aterrador",
+          "corpo_a_corpo"
+        ],
+        "instinto": "Alcançar matéria orgânica e defender o corpo colonial.",
+        "movimentos": [
+          "Fazer um corpo morto parecer vivo até que alguém se aproxime.",
+          "Erguer o substrato colonizado e lançar hifas contra intrusos.",
+          "Soltar esporos irritantes e abandonar o corpo que perdeu sustentação."
+        ],
+        "qualidades": [
+          "Colônia fúngica móvel",
+          "Substrato morto",
+          "Esporos defensivos"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "couro",
+          "destaques": [
+            "adaptacao",
+            "trapaça"
+          ],
+          "tracos": [
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Chicote de hifas",
+            "opcoes": []
+          }
+        }
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "planta (fungo)",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 82,
+        "dados_vida": "15d8+15",
+        "deslocamento": "6 m, escalada 3 m",
+        "atributos": {
+          "FOR": 12,
+          "DES": 14,
+          "CON": 12,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 4
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 1,
+        "xp": 200,
+        "pericias": "Furtividade +4",
+        "sentidos": "percepção às cegas 9 m, Percepção passiva 11",
+        "idiomas": "—",
+        "tracos": [
+          "Aparência enganosa. Enquanto imóvel, pode parecer um animal morto recoberto de fungos. Uma ação de exame com Inteligência (Natureza) CD 12 reconhece a colônia móvel; não é indistinguível de um animal vivo.",
+          "Corpo colonial. A ficha representa apenas a colônia móvel. Ao cair a 0 PV, deixa de funcionar como ameaça de combate; não pressupõe erradicação de todos os esporos."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Realiza dois ataques de Hifa.",
+          "Hifa. Ataque corpo a corpo com arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (1d10 + 2) de dano contundente. Uma vez por turno, pode exigir do alvo resistência de Constituição CD 11; em falha, fica envenenado até o início do próximo turno do fungo.",
+          "Frutificação defensiva (recarga 5–6). Em vez dos ataques múltiplos, uma esfera de raio 3 m ao redor do fungo fica levemente obscurecida por esporos até o início de seu próximo turno. Não causa dano nem infecção persistente."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "defensivo_base": 1,
+          "defensivo_ajustado": 1,
+          "ofensivo_base": 1,
+          "ofensivo_ajustado": 1,
+          "dpr": 14,
+          "bonus_ataque": 4,
+          "media": 1,
+          "nd_estimado": 1,
+          "limite": "Envenenamento e obscurecimento podem elevar a dificuldade real; ND básico não inclui redução de eficácia adversária."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxiii:onca-musgo-sombra",
+      "nome": "Onça do Musgo de Sombra",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Ironwood",
+      "natureza": "predador simbiótico sobrenatural",
+      "papel_encontro": "predador solitário",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Felino grande de pelagem escura, com placas de musgo violeta na nuca e nos flancos. Quando repousa, o musgo ondula como pequenas folhas sob água; o animal parece parte de um tronco caído.",
+      "ecologia": "Hipótese de simbiose: o felino transporta fragmentos do musgo e fornece matéria orgânica residual, enquanto o musgo melhora sua camuflagem em substratos compatíveis. A onça caça animais de médio porte e evita ferimentos desnecessários.",
+      "sinais": "Pegadas felinas com pequenos fragmentos vegetais, manchas de musgo em superfícies de descanso e silêncio repentino de pequenas presas.",
+      "convivencia_nao_violenta": "Oferecer espaço de retirada, manter distância de presas abatidas e não perseguir a onça até seu abrigo. Não presumir que fragmentos de musgo funcionem fora do hospedeiro.",
+      "encontro": "O grupo atravessa uma área de caça e encontra uma presa parcialmente consumida. O felino observa sem atacar de imediato; proteger a retirada pode ser suficiente.",
+      "despojo": "Musgo desprendido pode ser observado, sem conceder bônus de Furtividade ou propriedade arcana automática.",
+      "dungeon_world": {
+        "pv": 16,
+        "armadura": 1,
+        "dano": "d10+3",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "furtivo",
+          "impetuoso",
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "instinto": "Capturar presas preservando a própria vida.",
+        "movimentos": [
+          "Fundir a silhueta ao folhiço e surpreender uma presa isolada.",
+          "Saltar de uma superfície elevada e derrubar um obstáculo.",
+          "Soltar fragmentos de musgo e abandonar a caça quando ferida."
+        ],
+        "qualidades": [
+          "Simbiose fúngico-vegetal candidata",
+          "Felino furtivo",
+          "Camuflagem sobrenatural"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "couro",
+          "destaques": [
+            "trapaça",
+            "adaptacao",
+            "forca"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Garras e mordida",
+            "opcoes": []
+          }
+        }
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 14,
+        "pv": 95,
+        "dados_vida": "10d10+40",
+        "deslocamento": "12 m, escalada 9 m",
+        "atributos": {
+          "FOR": 18,
+          "DES": 16,
+          "CON": 18,
+          "INT": 3,
+          "SAB": 14,
+          "CAR": 6
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 3,
+        "xp": 700,
+        "pericias": "Furtividade +5, Percepção +4",
+        "sentidos": "visão no escuro 18 m, Percepção passiva 14",
+        "idiomas": "—",
+        "tracos": [
+          "Manto de musgo. Tem vantagem em testes de Destreza (Furtividade) para se esconder em vegetação densa ou madeira recoberta de musgo. Não pode esconder-se à vista sem obscurecimento.",
+          "Olfato aguçado. Tem vantagem em testes de Sabedoria (Percepção) baseados no olfato."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Realiza dois ataques de Garra.",
+          "Garra. Ataque corpo a corpo com arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) de dano cortante.",
+          "Mordida. Ataque corpo a corpo com arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 15 (2d10 + 4) de dano perfurante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "defensivo_base": 2,
+          "defensivo_ajustado": 2,
+          "ofensivo_base": 3,
+          "ofensivo_ajustado": 4,
+          "dpr": 26,
+          "bonus_ataque": 6,
+          "media": 3,
+          "nd_estimado": 3,
+          "limite": "Ataques múltiplos só permitem garras, não mordidas. Camuflagem pode favorecer uma emboscada sem vantagem permanente."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxiii:catedral-raizes-andantes",
+      "nome": "Catedral de Raízes Andantes",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Eldroth",
+      "natureza": "organismo vegetal colossal",
+      "papel_encontro": "boss ambiental",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "aparencia": "Um emaranhado de árvores aparentemente unidas por raízes em arcos de catedral. Entre os troncos, flores pálidas se abrem quando a massa se move. Galhos mortos caem de sua copa durante o deslocamento.",
+      "ecologia": "Organismo vegetal móvel candidato que busca umidade e matéria em decomposição. Seu movimento desloca substratos e pode abrir clareiras ou destruir abrigos; não precisa ser maligno ou sapiente. A escala, periodicidade e distribuição permanecem indefinidas.",
+      "sinais": "Raízes erguidas como arcos, estalos espaçados, pequenas criaturas deixando o chão e alteração gradual da inclinação dos troncos.",
+      "convivencia_nao_violenta": "Dar passagem, retirar pessoas e objetos essenciais se possível e observar onde a massa se dirige. Não pressupor que seja necessário abatê-la; não há rota mapeada ou controle pela Corte.",
+      "encontro": "Uma estrutura vegetal começa a se deslocar enquanto o grupo procura abrigo ou passagem. O mestre anuncia três sinais possíveis: vibração, deslocamento de raízes e mudança de direção. Os personagens podem retirar-se, proteger terceiros, criar distração ficcional apropriada ou lutar. Cada sinal depende da situação; não é cronômetro obrigatório.",
+      "despojo": "Madeira morta já desprendida pode interessar a artesãos. O organismo não contém tesouro automático; sua morte não garante passagem segura.",
+      "dungeon_world": {
+        "pv": 20,
+        "armadura": 3,
+        "dano": "d10+5",
+        "minimo_dano": 1,
+        "alcances": [
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "enorme",
+          "impetuoso",
+          "magico",
+          "aterrador",
+          "alcance"
+        ],
+        "instinto": "Mover-se para um substrato que sustente a colônia.",
+        "movimentos": [
+          "Anunciar o movimento com vibrações e raízes que se erguem.",
+          "Arrastar uma formação vegetal e modificar a passagem.",
+          "Varrer um espaço ameaçado com raízes que se desenrolam.",
+          "Derrubar galhos mortos e abrir uma clareira instável."
+        ],
+        "qualidades": [
+          "Corpo vegetal colossal",
+          "Raízes móveis",
+          "Copa instável"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "enorme",
+          "defesa": "osso",
+          "destaques": [
+            "forca",
+            "adaptacao",
+            "magia"
+          ],
+          "tracos": [
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Braçada de raízes",
+            "opcoes": []
+          }
+        }
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Enorme",
+        "tipo": "planta",
+        "alinhamento": "sem alinhamento",
+        "ca": 17,
+        "pv": 207,
+        "dados_vida": "18d12+90",
+        "deslocamento": "6 m",
+        "atributos": {
+          "FOR": 20,
+          "DES": 6,
+          "CON": 20,
+          "INT": 2,
+          "SAB": 14,
+          "CAR": 4
+        },
+        "proficiencia": 4,
+        "nd_provisorio": 10,
+        "xp": 5900,
+        "pericias": "Percepção +6",
+        "sentidos": "percepção às cegas 18 m, Percepção passiva 16",
+        "idiomas": "—",
+        "tracos": [
+          "Massa vegetal. Pode atravessar espaços de criaturas Grandes ou menores como terreno difícil, sem terminar seu movimento neles. Não causa dano automático.",
+          "Movimento anunciado. O mestre descreve raízes e copa em deslocamento antes da ação de controle, sempre que os personagens puderem percebê-las. Não concede surpresa automática.",
+          "Corpo colonial. Ao cair a 0 PV, perde a mobilidade de combate; a matéria remanescente pode continuar a constituir obstáculo físico."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Realiza dois ataques de Braçada.",
+          "Braçada. Ataque corpo a corpo com arma: +9 para atingir, alcance 4,5 m, um alvo. Acerto: 18 (2d12 + 5) de dano contundente.",
+          "Solo em movimento (recarga 5–6). Em vez dos ataques múltiplos, escolhe uma área de raio 3 m a até 4,5 m. Criaturas que estejam no chão nessa área fazem resistência de Força CD 17; em falha, caem prostradas e são empurradas até 3 m para um espaço desocupado compatível. Sem dano automático. A área fica terreno difícil até o início do próximo turno da Catedral."
+        ],
+        "acoes_lendarias": [
+          "Possui 2 ações lendárias, recuperadas no início do próprio turno; uma opção por vez no fim do turno de outra criatura, não enquanto incapacitada.",
+          "Deslocamento de raízes (1 ação). Move-se até metade do deslocamento, sujeito a ataques de oportunidade.",
+          "Braçada (2 ações). Realiza um ataque de Braçada."
+        ],
+        "estimativa_nd": {
+          "defensivo_base": 10,
+          "defensivo_ajustado": 10,
+          "ofensivo_base": 8,
+          "ofensivo_ajustado": 9,
+          "dpr": 54,
+          "bonus_ataque": 9,
+          "media": 9.5,
+          "nd_estimado": 10,
+          "limite": "DPR inclui uma braçada lendária por rodada. Controle de terreno, restrição de espaço e número de personagens ameaçados não estão quantificados. Sem resistência lendária; a vitória pode ser retirada, não morte."
+        }
+      }
+    }
+  ],
+  "rede_hipotetica": [
+    {
+      "relacao": "Lagarta e plantas hospedeiras",
+      "funcao": "Herbivoria e película protetora candidata"
+    },
+    {
+      "relacao": "Caramujo e detritos vegetais",
+      "funcao": "Fragmentação e decomposição"
+    },
+    {
+      "relacao": "Furão e pequenos roedores",
+      "funcao": "Predação de pequena fauna"
+    },
+    {
+      "relacao": "Fungo e substratos animais mortos",
+      "funcao": "Decomposição; parasitismo candidato na fase não estatizada"
+    },
+    {
+      "relacao": "Onça e musgo",
+      "funcao": "Simbiose de transporte e camuflagem"
+    },
+    {
+      "relacao": "Catedral e substrato úmido",
+      "funcao": "Perturbação e transformação local da cobertura vegetal"
+    }
+  ],
+  "limites": [
+    "Rede conceitual, sem coocorrência, densidade populacional, distribuição ou interações observadas. Miconídeos e aranhas sapientes não são recursos ecológicos.",
+    "ND nominal computado pela tabela de PV e DPR, ajustes de CA e bônus de ataque a cada dois pontos de diferença, média dos ND ajustados e arredondamento para ND disponível mais próximo, empate para cima. DPR usa médias exibidas arredondadas para baixo por ataque. Não quantifica controle, terreno, camuflagem, ações que substituem ataques ou sinergias.",
+    "DW reproduz em JavaScript o subconjunto determinístico do script do projeto, incluindo porte miúdo, armas fracas e ardiloso; o Python original não foi executado.",
+    "Sem playtest, ensaio de equilíbrio, ilustrações, revisão nominal de todo o repositório ou integração ao catálogo formal. Nenhum vínculo automático com a Corte, rangers ou magia Yokai."
+  ],
+  "testes": [
+    {
+      "nome": "Seis criaturas, três por região",
+      "passou": true
+    },
+    {
+      "nome": "Três referências LIII anteriores sem ficha",
+      "passou": true
+    },
+    {
+      "nome": "Três novas, sem colisão nominal nas fontes consultadas",
+      "passou": true
+    },
+    {
+      "nome": "IDs únicos e duas fichas por criatura",
+      "passou": true
+    },
+    {
+      "nome": "Dados de vida e constituição",
+      "passou": true
+    },
+    {
+      "nome": "ND nominal calculado coincide com ficha",
+      "passou": true
+    },
+    {
+      "nome": "Proficiência e XP",
+      "passou": true
+    },
+    {
+      "nome": "Cada encontro admite convivência ou retirada",
+      "passou": true
+    },
+    {
+      "nome": "Boss com duas ações lendárias e quatro movimentos",
+      "passou": true
+    },
+    {
+      "nome": "Ecologia anterior sem homologação",
+      "passou": true
+    }
+  ],
+  "proximo": "CXXXIV — Os monstros sob Thargrid: seis criaturas de cavernas, minas e veios minerais, com fichas DW e D&D 5e, incluindo habitantes não hostis, predadores subterrâneos e um boss ligado ao ambiente mineral; recuperar espécies sem ficha antes de propor novas."
+}

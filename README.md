@@ -352,6 +352,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê de bestiário com fichas duplas](docs/BESTIARIO_HORRORES_ABISMO_MAR_SANGUE_CICLO132.md) · [Dados estruturados](data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json). **6 conceitos inéditos, 6 fichas Dungeon World, 6 fichas D&D 5e (2014), 2 minions, 2 elites, 2 bosses.** Demônios separados dos Abissais marinhos. 10 verificações estruturais, ND provisório, sem canonização automática.
 
+## Ciclo CXXXIII — A fauna impossível de Eldroth e Ironwood
+
+[Dossiê com fichas duplas](docs/BESTIARIO_FAUNA_IMPOSSIVEL_CICLO133.md) · [Dados estruturados](data/propostas/bestiario-fauna-impossivel-ciclo133.json). **6 criaturas (3 retomadas do LIII e 3 inéditas), 6 fichas DW, 6 fichas D&D 5e, 19 movimentos, 1 boss ambiental.** Convivência não violenta e ND nominal calculado. 10 verificações estruturais, sem playtest ou canonização.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.
