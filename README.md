@@ -1,8 +1,10 @@
 # Monstros da Carcaça
 
-## Academia da Carcaça — portal v0.1
+## Academia da Carcaça — portal avançado
 
 [Portal e Academia](https://pedromaintenance.github.io/monstros-carcaca/) · [Documentação](docs/ACADEMIA_CARCACA_V0_1.md). Seis trilhas, doze aulas, 24 questões comentadas, 77 ciclos LII–CXXVIII indexados e sete leituras integrais geradas pelo build. O Atlas existente permanece em `/atlas/`. Progresso local no navegador; nenhuma canonização.
+
+[Portal avançado — documentação](docs/ACADEMIA_CARCACA_PORTAL_AVANCADO.md) · [Busca](https://pedromaintenance.github.io/monstros-carcaca/busca/) · [Enciclopédia](https://pedromaintenance.github.io/monstros-carcaca/enciclopedia/inicio/) · [Exploração](https://pedromaintenance.github.io/monstros-carcaca/explorar/) · [Estudos](https://pedromaintenance.github.io/monstros-carcaca/estudos/).
 
 Banco de criaturas compartilhado pelos jogos ambientados na **Carcaça**.
 

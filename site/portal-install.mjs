@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator)navigator.serviceWorker.register(new URL('./sw.js',import.meta.url)).catch(e=>console.warn('Offline não disponível',e));
