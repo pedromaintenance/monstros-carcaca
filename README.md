@@ -10,6 +10,8 @@
 
 [Currículo v0.4 — As grandes disciplinas](docs/ACADEMIA_CARCACA_CURRICULO_V0_4.md) · 12 disciplinas, 42 aulas, 224 questões, 82 ciclos no catálogo. [Academia](https://pedromaintenance.github.io/monstros-carcaca/academia/).
 
+[Universidade de Golzdov v0.5](docs/ACADEMIA_CARCACA_UNIVERSIDADE_V0_5.md) · 12 disciplinas, 51 aulas, 254 questões, 85 ciclos. [Painel de aprendizagem](https://pedromaintenance.github.io/monstros-carcaca/academia/painel/).
+
 Banco de criaturas compartilhado pelos jogos ambientados na **Carcaça**.
 
 **O projeto tem duas camadas independentes:** um acervo importado de fichas licenciadas de D&D e similares (`dist/`) e uma **curadoria autoral** (`curadoria/`) que dá às criaturas identidade, ecologia, regiões e movimentos inspirados em Dungeon World.
