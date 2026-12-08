@@ -1,0 +1,827 @@
+{
+  "schema_version": "1.0",
+  "id": "bestiario:ciclo139:costelas-golzdov",
+  "titulo": "Ciclo CXXXIX — O que vive nas costelas de Golzdov",
+  "data_registro": "2026-12-08",
+  "estado": "propostas_mecanicas_para_revisao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_campanhas": false,
+  "altera_bestiario_formal": false,
+  "commit_base": "d791735a3061cb44747a7c82bf9a21dd0d6cfb4a",
+  "fontes": [
+    "data/propostas/bestiario-habitantes-linha-vermelha-ciclo138.json",
+    "data/propostas/povoamento-quatro-frentes-ciclo46.json",
+    "data/propostas/microterritorios-oficios-ecologia-ciclo56.json",
+    "data/worldbuilding/cosmologia-primordial-kindau-ubiaca-v0.3.1.json",
+    "scripts/calcular_monstros_dw.py",
+    "dist/carcaca/creatures.json",
+    "data/propostas/bestiario-predadores-e-assombros-ciclo131.json",
+    "data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json",
+    "data/propostas/bestiario-fauna-impossivel-ciclo133.json",
+    "data/propostas/bestiario-monstros-sob-thargrid-ciclo134.json",
+    "data/propostas/bestiario-fome-da-caatinga-ciclo135.json",
+    "data/propostas/bestiario-dentes-costa-sul-ciclo136.json",
+    "data/propostas/bestiario-arquipelago-correntes-errantes-ciclo137.json",
+    "D&D 5e (2014), Guia do Mestre, pp. 274–276"
+  ],
+  "politica_editorial": "Toda criatura nova do bestiário deve incluir versão Dungeon World e versão D&D 5e; calcular separadamente; ND provisório até playtest. Para fenômenos não combatentes, explicar como cada sistema resolve a ameaça.",
+  "totais": {
+    "criaturas": 6,
+    "retomadas": 1,
+    "derivacoes_habitat": 1,
+    "ineditas": 5,
+    "fichas_dw": 6,
+    "fichas_dnd5e": 6,
+    "dw_sem_estatisticas": 1,
+    "movimentos_dw": 20,
+    "bosses": 1
+  },
+  "criaturas": [
+    {
+      "id": "bestiario:cxxxix:cascudo-do-marfim-morto",
+      "nome": "Cascudo do Marfim Morto",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Cavidades e superfícies ósseas da Carcaça (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Cavidades com fragmentos ósseos soltos, restos orgânicos e umidade",
+      "natureza": "fauna fantástica detritívora",
+      "papel_encontro": "decompositor defensivo",
+      "aparencia": "Inseto do tamanho de um coelho, seis pernas cobertas de cerdas negras e élitros brancos que parecem marfim envelhecido. As mandíbulas deixam no substrato minúsculas meias-luas.",
+      "ecologia": "Consome detritos orgânicos e restos de organismos aderidos a fragmentos ósseos. Raspa a camada superficial de material friável e ingere minerais para o revestimento; não obtém energia necessariamente do osso mineralizado. Não escava osso ancestral íntegro nem prova decomposição acelerada do cadáver primordial.",
+      "sinais": "Pó claro, meias-luas em fragmentos soltos, restos de quitina e larvas entre detritos.",
+      "convivencia_nao_violenta": "Separar material solto de áreas habitadas, conservar nichos detritívoros e deixar a criatura fugir quando perturbada.",
+      "encontro": "Um depósito parece estar perdendo peças de osso. A investigação encontra detritos e cascudos, mas é preciso distinguir deterioração anterior, raspagem superficial e furto.",
+      "despojo": "Élitros abandonados para estudo, sem armadura ou valor fixado.",
+      "inspiracao_externa": "Insetos detritívoros e reciclagem de nutrientes; anatomia e dieta específica ficcionais.",
+      "relacao_com_golzdov": "Decomposição superficial candidata, sem inferir consumo do Tempo, do sangue eterno ou de matéria primordial íntegra.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 6,
+        "armadura": 2,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "escamas",
+          "destaques": [
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mandíbulas raspadoras",
+            "opcoes": []
+          }
+        },
+        "instinto": "Reciclar detritos e proteger o abrigo.",
+        "movimentos": [
+          "Raspar restos orgânicos de fragmentos soltos.",
+          "Enterrar-se no refugo quando percebe vibração.",
+          "Morder quem o prende e escapar entre detritos."
+        ],
+        "qualidades": [
+          "Carapaça mineralizada",
+          "Detritívoro",
+          "Defensivo"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 14,
+        "pv": 22,
+        "dados_vida": "4d6+8",
+        "deslocamento": "6 m, escalada 3 m",
+        "atributos": {
+          "FOR": 12,
+          "DES": 10,
+          "CON": 14,
+          "INT": 2,
+          "SAB": 10,
+          "CAR": 4
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.25,
+        "xp": 50,
+        "pericias": "—",
+        "sentidos": "visão no escuro 9 m; Percepção passiva 10",
+        "idiomas": "—",
+        "tracos": [
+          "Raspador. Pode remover detritos e raspar matéria friável; não escava osso íntegro nem estruturas sustentadas.",
+          "Fuga pelo refugo. Tem vantagem em Furtividade para esconder-se entre fragmentos soltos de osso ou pedra."
+        ],
+        "acoes": [
+          "Mandíbulas. Ataque corpo a corpo com arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 4 (1d6 + 1) cortante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 0.25,
+          "ofensivo_ajustado": 0.25,
+          "dpr": 4,
+          "bonus_ataque": 3,
+          "media": 0.1875,
+          "nd_estimado": 0.25,
+          "limite": "DPR de uma mordida; camuflagem situacional não quantificada."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxix:lagartixa-lajes-ouvintes",
+      "nome": "Lagartixa das Lajes Ouvintes",
+      "referencia_anterior": "ecologia:lvi:02",
+      "base_anterior": {
+        "nicho": "Reptilívoro de pequenos insetos que percebe vibração por escamas sensíveis; escamas não transmitem pensamentos.",
+        "sinais_e_riscos": "Rastros baixos em lajes frias e imobilidade quando passos pesados se aproximam. Sua fuga pode alertar sobre movimento de pedra, mas não substitui inspeção estrutural.",
+        "convivencia_nao_violenta": "Manter fissuras naturais fora da área de circulação sem criar armadilhas."
+      },
+      "regiao_candidata": "Cavidades e superfícies ósseas da Carcaça (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Lajes frias e frestas secas de Garganta como antecedente; interfaces ósseas apenas candidatas",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "simbionte ambiental candidato / insetívoro defensivo",
+      "aparencia": "Réptil de pele cinzenta com pequenas placas translúcidas nas patas e na mandíbula. Repousa encostado nas lajes, imóvel como uma inscrição erodida; as placas vibram quando alguém se aproxima.",
+      "ecologia": "Caça pequenos insetos e usa fissuras como abrigo. Pode participar de uma associação ecológica com a fauna das superfícies ósseas, reduzindo insetos que ocupam as frestas, mas o benefício para o próprio osso não está demonstrado. Não lê pensamentos nem atesta estabilidade estrutural.",
+      "sinais": "Rastros baixos em lajes frias e imobilidade quando passos pesados se aproximam.",
+      "convivencia_nao_violenta": "Preservar fissuras naturais fora da circulação e permitir fuga. Não usar animais como instrumentos de certificação de estruturas.",
+      "encontro": "O grupo vê lagartixas fugindo de uma laje. A vibração pode ser uma pessoa, ferramenta ou movimento de pedra; investigar o apoio antes de prosseguir.",
+      "despojo": "Peles trocadas naturalmente, sem capacidade de transmitir pensamentos ou detectar desabamentos.",
+      "inspiracao_externa": "Répteis insetívoros e sentidos vibratórios; placas sensoriais são fantásticas.",
+      "relacao_com_golzdov": "Associação com cavidades ósseas é hipótese adicional; simbiose não significa que o cadáver esteja biologicamente vivo.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 6,
+        "armadura": 1,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "couro",
+          "destaques": [
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mordida defensiva",
+            "opcoes": []
+          }
+        },
+        "instinto": "Caçar insetos e buscar frestas seguras.",
+        "movimentos": [
+          "Permanecer imóvel para captar vibrações.",
+          "Capturar insetos junto a fissuras.",
+          "Fugir por uma fresta e morder se encurralada."
+        ],
+        "qualidades": [
+          "Percepção de vibrações",
+          "Aderência",
+          "Defensiva"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 16,
+        "dados_vida": "3d6+6",
+        "deslocamento": "9 m, escalada 6 m",
+        "atributos": {
+          "FOR": 8,
+          "DES": 14,
+          "CON": 14,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.25,
+        "xp": 50,
+        "pericias": "Percepção +3",
+        "sentidos": "percepção sísmica 3 m em contato com superfície sólida; Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Escalada aderente. Pode escalar superfícies difíceis, inclusive tetos, sem teste.",
+          "Escamas sensíveis. A percepção sísmica exige contato com a mesma superfície sólida; não lê pensamentos nem detecta automaticamente falhas estruturais."
+        ],
+        "acoes": [
+          "Mordida. Ataque corpo a corpo com arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) perfurante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 0.25,
+          "ofensivo_ajustado": 0.25,
+          "dpr": 5,
+          "bonus_ataque": 4,
+          "media": 0.1875,
+          "nd_estimado": 0.25,
+          "limite": "DPR de uma mordida; sentidos e fuga não quantificados."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxix:lombardo-do-canal-estreito",
+      "nome": "Lombardo do Canal Estreito",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Cavidades e superfícies ósseas da Carcaça (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Galerias ósseas e corredores porosos com espaço suficiente",
+      "natureza": "monstruosidade subterrânea",
+      "papel_encontro": "predador especializado",
+      "aparencia": "Corpo comprido de seis patas, dorso curvado como uma vértebra e cabeça achatada com olhos laterais. Possui ombros que se dobram junto ao corpo e garras curvas que riscam paredes durante a caça.",
+      "ecologia": "Preda pequenos animais em galerias, usando curvas e passagens estreitas para reduzir a fuga. Não escava rocha maciça nem osso ancestral íntegro. A forma lembra a anatomia dracônica por convergência fantástica, não por descendência demonstrada.",
+      "sinais": "Riscos em pares, pegadas estreitas, presas escondidas em reentrâncias e ruído curto de garras.",
+      "convivencia_nao_violenta": "Não bloquear a saída do covil; deslocar-se por áreas largas e evitar perseguir o animal entre canais.",
+      "encontro": "Uma expedição encontra marcas de ferramentas que na verdade são riscos de garras. O Lombardo espera numa curva; proteger a retirada ou usar um corredor largo reduz sua vantagem.",
+      "despojo": "Garras e placas já desprendidas; nenhuma arma mágica ou material raro aprovado.",
+      "inspiracao_externa": "Predadores cavernícolas e corpos flexíveis; anatomia ficcional.",
+      "relacao_com_golzdov": "A semelhança com vértebras não prova origem dracônica ou vida no cadáver primordial.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 2,
+        "dano": "d10+3",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "impetuoso",
+          "furtivo",
+          "corpo_a_corpo",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "escamas",
+          "destaques": [
+            "forca",
+            "trapaça",
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mandíbula e garra",
+            "opcoes": []
+          }
+        },
+        "instinto": "Isolar e capturar presas nas curvas.",
+        "movimentos": [
+          "Aguardar atrás de uma curva fora da linha de visão.",
+          "Encolher os ombros e atravessar passagem estreita.",
+          "Morder quem se separa e recuar para sua galeria."
+        ],
+        "qualidades": [
+          "Corpo compressível",
+          "Camuflagem óssea",
+          "Caçador de galerias"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 15,
+        "pv": 102,
+        "dados_vida": "12d10+36",
+        "deslocamento": "9 m, escalada 6 m",
+        "atributos": {
+          "FOR": 18,
+          "DES": 14,
+          "CON": 16,
+          "INT": 3,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 4,
+        "xp": 1100,
+        "pericias": "Percepção +3, Furtividade +4",
+        "sentidos": "visão no escuro 18 m; Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Corpo dobrável. Pode atravessar abertura de pelo menos 1,5 m de largura e 1 m de altura sem se espremer; não atravessa matéria sólida.",
+          "Emboscador de curvas. Vantagem em Destreza (Furtividade) para esconder-se em galerias de osso ou pedra com cobertura."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Um ataque de Mandíbula e um de Garra.",
+          "Mandíbula. Ataque corpo a corpo com arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) perfurante.",
+          "Garra. Ataque corpo a corpo com arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) cortante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 3,
+          "defensivo_ajustado": 4,
+          "ofensivo_base": 3,
+          "ofensivo_ajustado": 4,
+          "dpr": 26,
+          "bonus_ataque": 6,
+          "media": 4,
+          "nd_estimado": 4,
+          "limite": "DPR de dois ataques; emboscada e compressão situacionais não quantificadas."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxix:liquen-osso-adormecido",
+      "nome": "Líquen do Osso Adormecido",
+      "referencia_anterior": null,
+      "base_anterior": {
+        "habitat_origem": "habitat:xlvi:06",
+        "nome_habitat": "Líquens do Osso Adormecido",
+        "organismos": "Líquens e fungos sobre ossatura proposta",
+        "nicho": "Crescimento e decomposição orgânica sob condições desconhecidas",
+        "limite": "Não demonstra que os ossos ainda estejam vivos."
+      },
+      "regiao_candidata": "Cavidades e superfícies ósseas da Carcaça (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Superfícies ósseas expostas com umidade suficiente; antecedente no crânio, expansão não confirmada",
+      "natureza": "colônia liquênica fantástica",
+      "papel_encontro": "organismo colonial não combatente / bioalterador superficial",
+      "aparencia": "Película de placas esverdeadas e cinza-pérola, formando desenhos de anéis incompletos sobre osso. Quando úmida, apresenta pequenas pontuações luminosas; ao secar, encolhe sem desaparecer.",
+      "ecologia": "Colônia de associação entre organismos fotossintéticos e fungos, candidata a crescimento superficial sobre osso exposto. Precisa de luz ou outra fonte de energia explicitada pelo mestre; nenhuma seiva de Golzdov é presumida. Retém umidade e pode contribuir para alteração superficial lenta, sem decomposição instantânea do substrato nem benefício obrigatório ao cadáver.",
+      "sinais": "Manchas anelares, película úmida e marcas superficiais sem padrão de ferramenta.",
+      "convivencia_nao_violenta": "Examinar sem arrancar colônias e distinguir depósitos superficiais de fissuras reais; manter circulação fora de superfícies escorregadias.",
+      "encontro": "Um pesquisador acredita que a luminescência revela pulsação de Golzdov. Comparar luz, umidade e amostras de superfície permite testar hipóteses sem comprovar atividade vital primordial.",
+      "despojo": "Fragmentos já desprendidos para pesquisa; nenhum reagente de ressurreição ou medicamento aprovado.",
+      "inspiracao_externa": "Líquens e colonização de superfícies; luminosidade e associação específica inventadas.",
+      "relacao_com_golzdov": "Derivação explícita do habitat XLVI, não recuperação de espécie previamente individualizada. O crescimento não implica vida biológica de Golzdov.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "horda",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "horda",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Persistir na superfície enquanto houver condições favoráveis.",
+        "movimentos": [
+          "Contrair a película quando perde umidade.",
+          "Reter água junto à superfície.",
+          "Brilhar em pontos irregulares sem produzir mensagem."
+        ],
+        "qualidades": [
+          "Colônia imóvel",
+          "Luminosidade fraca",
+          "Sem ataque próprio"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno (mancha de até 1,5 m)",
+        "tipo": "planta",
+        "alinhamento": "sem alinhamento",
+        "ca": 5,
+        "pv": 7,
+        "dados_vida": "2d6",
+        "deslocamento": "0 m",
+        "atributos": {
+          "FOR": 1,
+          "DES": 1,
+          "CON": 10,
+          "INT": 1,
+          "SAB": 3,
+          "CAR": 1
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "—",
+        "sentidos": "sem visão; Percepção passiva 6",
+        "idiomas": "—",
+        "tracos": [
+          "Colônia imóvel. Não pode mover-se, atacar ou realizar reações; imune à condição caído.",
+          "Luminosidade. Quando úmida e luminosa, emite luz fraca num raio de 1,5 m; não revela magia ou atividade vital do cadáver.",
+          "Película úmida. A superfície coberta pode ser terreno difícil se estiver molhada; condição definida pelo mestre, não armadilha automática."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "ND 0 editorial; PV representam uma mancha. Tipo planta é aproximação mecânica de D&D, não classificação taxonômica."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxix:ouvinte-do-osso-sem-eco",
+      "nome": "Ouvinte do Osso sem Eco",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Cavidades e superfícies ósseas da Carcaça (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Câmaras de osso poroso, depósitos minerais e pontos de ressonância",
+      "natureza": "espírito elemental sapiente",
+      "papel_encontro": "entidade sobrenatural independente / encontro social",
+      "aparencia": "Figura estreita e alongada, formada por poeira suspensa em torno de uma máscara de osso sem mandíbula. O rosto muda de forma quando fala. Seus braços terminam em filamentos que tocam paredes como dedos de músico.",
+      "ecologia": "Busca padrões acústicos nas cavidades e troca observações sobre espaços que visitou. Sua manifestação não é a mente de Kindau, memória infalível ou consciência de Golzdov. Pode preferir silêncio a obras ruidosas, mas negocia interesses em vez de representar a vontade do continente.",
+      "sinais": "Eco que termina antes do esperado, poeira formando círculos e voz curta junto a uma superfície.",
+      "convivencia_nao_violenta": "Negociar pausas ou horários e oferecer observações verificáveis; não pressupor servidão, autoridade sagrada ou acesso a segredos cosmológicos.",
+      "encontro": "Uma equipe precisa continuar uma escavação ruidosa enquanto o espírito tenta escutar uma câmara. O grupo pode combinar uma pausa, deslocar o trabalho ou discutir limites; nenhuma parte precisa ser inimiga.",
+      "despojo": "Poeira já desprendida que perde a forma; sem oráculo, memória ou artefato aprovado.",
+      "inspiracao_externa": "Ressonância em cavidades e espíritos elementais; entidade inteiramente ficcional.",
+      "relacao_com_golzdov": "Não é fragmento da mente de Kindau, Yokai por definição, deus ou prova de ressurreição.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 4,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "magico",
+          "inteligente",
+          "ardiloso",
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "magica",
+          "destaques": [
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "inteligente",
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Pulso de ressonância",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Escutar padrões e preservar autonomia.",
+        "movimentos": [
+          "Pedir silêncio e oferecer uma informação observada.",
+          "Reproduzir um som que realmente ouviu na câmara.",
+          "Amortecer a fala ou os passos para abrir retirada.",
+          "Expulsar uma intrusão com pulso de ressonância."
+        ],
+        "qualidades": [
+          "Sapiente",
+          "Corpo mineral não biológico",
+          "Ressonância localizada"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "elemental",
+        "alinhamento": "neutro",
+        "ca": 15,
+        "pv": 78,
+        "dados_vida": "12d8+24",
+        "deslocamento": "6 m, voo 6 m (pairar)",
+        "atributos": {
+          "FOR": 10,
+          "DES": 16,
+          "CON": 14,
+          "INT": 14,
+          "SAB": 14,
+          "CAR": 12
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 3,
+        "xp": 700,
+        "pericias": "Percepção +4, Intuição +4",
+        "sentidos": "percepção às cegas 6 m; Percepção passiva 14",
+        "idiomas": "Terran (opção mecânica provisória)",
+        "tracos": [
+          "Natureza elemental. Não precisa respirar, comer, beber ou dormir; imune à condição envenenado.",
+          "Escuta local. Não pode usar sua percepção às cegas enquanto surdo. Pode reproduzir sons previamente ouvidos, mas não extrai memórias do osso.",
+          "Forma suspensa. Pode pairar; não atravessa superfícies sólidas."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Pulso.",
+          "Pulso. Ataque à distância com magia: +4 para atingir, alcance 9 m, um alvo. Acerto: 11 (2d8 + 2) trovejante. Usa Sabedoria para o ataque.",
+          "Amortecer (recarga 5–6). Escolhe ponto visível a até 9 m. Em raio de 3 m, sons não são audíveis fora da área até o início do próximo turno do Ouvinte. Sons internos continuam audíveis dentro da área; não impede componentes verbais, dano trovejante ou comunicação telepática. Substitui o multiataque."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 1,
+          "defensivo_ajustado": 2,
+          "ofensivo_base": 3,
+          "ofensivo_ajustado": 3,
+          "dpr": 22,
+          "bonus_ataque": 4,
+          "media": 2.5,
+          "nd_estimado": 3,
+          "limite": "DPR de dois pulsos; efeito acústico não quantificado. Ataque de magia baseado em Sabedoria."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxxxix:falso-esterno",
+      "nome": "Falso Esterno",
+      "referencia_anterior": null,
+      "base_anterior": null,
+      "regiao_candidata": "Cavidades e superfícies ósseas da Carcaça (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Grandes câmaras com fragmentos e arcos de osso solto, sem mapa confirmado",
+      "natureza": "constructo sobrenatural anatômico",
+      "papel_encontro": "boss ambiental / controlador de cobertura",
+      "aparencia": "Uma massa achatada de placas pálidas e seis arcos articulados, semelhantes a costelas de uma criatura impossível. Quando imóvel, parece parte de uma parede óssea; quando se ergue, duas placas se desdobram como portões ao redor de um núcleo escuro.",
+      "ecologia": "Constructo de origem desconhecida que incorpora fragmentos soltos e se desloca entre câmaras. Seus arcos pertencem ao seu próprio corpo; não retira costelas estruturais de Golzdov nem anima a ossatura continental. Busca espaço compatível e reage quando impedido de atravessar. Nenhuma criatura sapiente é matéria-prima presumida.",
+      "sinais": "Arcos com junções que não coincidem com a parede, raspagem regular e placas suspensas antes de uma mudança de posição.",
+      "convivencia_nao_violenta": "Recuar da trajetória, preservar saídas e observar quais placas são móveis antes de intervir. Pode deixar a câmara sem combate.",
+      "encontro": "Uma parede abre pernas e dois arcos se erguem entre o grupo e a saída. O desafio é distinguir paredes reais de peças do constructo, proteger quem ficou separado e atravessar quando as placas se retraem.",
+      "despojo": "Fragmentos próprios já desprendidos para estudo; nenhum osso de Kindau, item mágico ou valor garantido.",
+      "inspiracao_externa": "Estruturas articuladas, esternos e arcos ósseos; constructo inteiramente fictício.",
+      "relacao_com_golzdov": "Sem ressurreição, vontade de Golzdov, extração de matéria primordial íntegra ou transformação permanente do mapa.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 24,
+        "armadura": 3,
+        "dano": "d10+5",
+        "minimo_dano": 1,
+        "alcances": [
+          "alcance"
+        ],
+        "tags": [
+          "solitario",
+          "enorme",
+          "impetuoso",
+          "magico",
+          "aterrador",
+          "alcance"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "enorme",
+          "defesa": "osso",
+          "destaques": [
+            "forca",
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Arcos articulados",
+            "opcoes": []
+          }
+        },
+        "instinto": "Abrir passagem e recompor sua forma sem ser desmontado.",
+        "movimentos": [
+          "Anunciar onde as placas vão se erguer com sombras e estalos.",
+          "Desdobrar arcos entre aliados, criando abrigo ou bloqueio.",
+          "Golpear quem impede sua passagem.",
+          "Recolher placas, expondo um caminho antes oculto."
+        ],
+        "qualidades": [
+          "Corpo não biológico",
+          "Arcos e placas próprios",
+          "Controle de cobertura local"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Enorme",
+        "tipo": "constructo",
+        "alinhamento": "sem alinhamento",
+        "ca": 18,
+        "pv": 230,
+        "dados_vida": "20d12+100",
+        "deslocamento": "6 m",
+        "atributos": {
+          "FOR": 22,
+          "DES": 8,
+          "CON": 20,
+          "INT": 5,
+          "SAB": 14,
+          "CAR": 6
+        },
+        "proficiencia": 4,
+        "nd_provisorio": 11,
+        "xp": 7200,
+        "pericias": "Percepção +6",
+        "sentidos": "percepção sísmica 9 m em contato com o chão; Percepção passiva 16",
+        "idiomas": "—",
+        "tracos": [
+          "Natureza de constructo. Não precisa respirar, comer, beber ou dormir; imune à condição envenenado.",
+          "Placas anunciadas. Ao fim de seu turno, pode marcar até dois quadrados distintos de 1,5 m, apoiados no chão, desocupados e visíveis a até 3 m. No início de seu turno seguinte, ergue uma placa própria em cada quadrado que continuar desocupado e ao alcance. Cada placa ocupa o quadrado, tem 3 m de altura, CA 15, 15 PV, imunidade a veneno e psíquico e bloqueia movimento; concede cobertura conforme a linha de efeito real. Não é parte dos PV do constructo; sua destruição não causa dano adicional. As placas desaparecem mecanicamente ao início do turno seguinte do constructo (retração ou fragmentação) ou quando ele fica incapacitado, antes de novas placas surgirem. Máximo de duas simultâneas. Não sustentam estruturas nem surgem sobre criaturas.",
+          "Aparência anatômica. Enquanto imóvel, pode ser confundido com um conjunto de fragmentos ósseos; juntas e placas anunciadas podem denunciá-lo."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Arco.",
+          "Arco. Ataque corpo a corpo com arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 19 (2d12 + 6) contundente.",
+          "Fechamento de arcos (recarga 5–6). Cone de 4,5 m. Criaturas fazem resistência de Destreza CD 17 (CON). Falha: 21 (6d6) contundente e caído; sucesso: metade e não cai. As placas próprias e demais coberturas aplicam-se normalmente. Não produz desabamento automático."
+        ],
+        "acoes_lendarias": [
+          "Possui 2 ações lendárias por rodada, recuperadas no início do próprio turno; uma opção por vez ao fim do turno de outra criatura; não pode usá-las incapacitado.",
+          "Recolher placa (1 ação). Retrai uma placa própria ativa; o quadrado fica livre.",
+          "Passo articulado (1 ação). Move-se até 3 m, sujeito a ataques de oportunidade.",
+          "Arco (2 ações). Realiza um ataque de Arco."
+        ],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 11,
+          "defensivo_ajustado": 11,
+          "ofensivo_base": 9,
+          "ofensivo_ajustado": 10,
+          "dpr": 58,
+          "bonus_ataque": 10,
+          "media": 10.5,
+          "nd_estimado": 11,
+          "limite": "DPR nominal: (57 + 61 + 57)/3 = 58,33 arredondado para 58; uma área contra dois alvos (2 × 21) e um Arco lendário (19). Alvo único: três arcos = 57. CD 17 = 8 + 4 + 5. Cobertura, bloqueios e mobilidade não quantificados; sem resistência lendária."
+        }
+      }
+    }
+  ],
+  "rede_hipotetica": [
+    {
+      "organismo": "Cascudo",
+      "recurso": "Detritos orgânicos e minerais superficiais",
+      "funcao": "Reciclagem"
+    },
+    {
+      "organismo": "Lagartixa",
+      "recurso": "Insetos e frestas",
+      "funcao": "Predação e associação ambiental candidata"
+    },
+    {
+      "organismo": "Lombardo",
+      "recurso": "Pequenas presas",
+      "funcao": "Predação de galerias"
+    },
+    {
+      "organismo": "Líquen",
+      "recurso": "Superfície, umidade e energia compatível",
+      "funcao": "Colonização superficial"
+    },
+    {
+      "organismo": "Ouvinte",
+      "recurso": "Ressonâncias observadas (não alimento)",
+      "funcao": "Negociação e conhecimento local"
+    },
+    {
+      "organismo": "Falso Esterno",
+      "recurso": "Fragmentos soltos e espaço",
+      "funcao": "Perturbação localizada e cobertura móvel"
+    }
+  ],
+  "contexto": "Golzdov (Pedra-Dragão) é o cadáver de Kindau, não outro ser. A fonte autoral afirma que Kindau é cadáver eterno que sangra e morre sem fim. Não se generaliza fossilização convencional, metabolismo, atividade nervosa ou decomposição do corpo primordial. Os processos descritos são locais, candidatos e associados a substrato superficial ou material solto. As declarações cosmológicas são contexto editorial, não conhecimento automaticamente disponível a personagens. O habitat XLVI:06 está associado ao crânio; a extensão a outras cavidades não está confirmada. A Lagartixa do LVI é retomada com ecologia preservada; simbiose com o substrato é hipótese, não mutualismo comprovado.",
+  "auditoria_anterior": {
+    "observacao": "CXXXI já possui fichas da Medusa e da Manta, também retomadas em CXXXVIII e CXXXVI. A cobertura 8/8 do LIV permanece correta no recorte CXXXV–CXXXVIII; não é unicidade em todo o repositório. As variantes não foram mescladas, sobrescritas ou canonizadas.",
+    "referencias": [
+      {
+        "id": "bestiario:cxxxviii:medusa-ancoras-mudadas",
+        "referencia": "ecologia:liv:05"
+      },
+      {
+        "id": "bestiario:cxxxi:medusa-ancoras-mudadas",
+        "referencia": "ecologia:liv:05"
+      },
+      {
+        "id": "bestiario:cxxxi:manta-costuras-rubras",
+        "referencia": "ecologia:liv:06"
+      },
+      {
+        "id": "bestiario:cxxxvi:manta-costuras-rubras",
+        "referencia": "ecologia:liv:06"
+      }
+    ]
+  },
+  "limites": [
+    "ND nominal pelo método anterior: PV/CA e DPR/ataque, ajuste por dois pontos e média arredondada. ND 0 editorial. Cobertura, ocultação, controle e mobilidade não quantificados; placas do boss podem aumentar dificuldade situacional. Nenhum bônus de defesa efetivo foi aplicado pelas placas.",
+    "DW reproduz o procedimento do script Python em JavaScript/V8; script original não executado. Verificações estruturais não equivalem a playtest.",
+    "Sem pesquisa zoológica externa, ilustrações, canonização, preços, itens mágicos ou integração ao catálogo formal. Colisões verificadas contra catálogo e ciclos CXXXI–CXXXVIII, não contra toda a história do projeto.",
+    "Líquen deriva de habitat anterior, mas é uma espécie nova; planta é tipo mecânico aproximado em D&D. Terran é opção mecânica provisória. Nada prova metabolismo, ressurreição ou ação mental de Kindau na paisagem."
+  ],
+  "testes": [
+    {
+      "nome": "Seis conceitos, uma retomada LVI e cinco espécies novas (uma derivação de habitat XLVI)",
+      "passou": true
+    },
+    {
+      "nome": "IDs e nomes únicos nas fichas anteriores CXXXI–CXXXVIII e catálogo formal",
+      "passou": true
+    },
+    {
+      "nome": "Doze fichas independentes",
+      "passou": true
+    },
+    {
+      "nome": "Líquen não combatente sem decisões de combate",
+      "passou": true
+    },
+    {
+      "nome": "DW coincide com resultados derivados do procedimento",
+      "passou": true
+    },
+    {
+      "nome": "Dados de vida, porte e CON coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Ataques e dano médio coerentes, incluindo ataque mágico",
+      "passou": true
+    },
+    {
+      "nome": "ND nominal recalculado, XP, proficiência, perícias e Percepção passiva",
+      "passou": true
+    },
+    {
+      "nome": "Boss único, DPR e CD, duas placas no máximo e aviso anterior",
+      "passou": true
+    },
+    {
+      "nome": "Identidade autoral de Golzdov preservada",
+      "passou": true
+    },
+    {
+      "nome": "Ecologia, sinais, convivência, encontro e despojos presentes",
+      "passou": true
+    },
+    {
+      "nome": "Sem aprovação ou ocorrência confirmada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXL — Os monstros que trabalham nas ruínas: seis criaturas associadas a obras, escavações e infraestrutura abandonada ou ocupada, incluindo Vespa de Caliche (LII/LVI) e outras propostas verificáveis sem ficha. Diferenciar fauna oportunista, constructos e agentes sapientes com autonomia; incluir boss de exploração que altera circulação sem presumir desabamento automático. Seis criaturas, doze fichas; nenhuma canonização.",
+  "publicacao": {
+    "commit_base_editorial": "d791735a3061cb44747a7c82bf9a21dd0d6cfb4a",
+    "commit_base_publicacao": "d791735a3061cb44747a7c82bf9a21dd0d6cfb4a",
+    "integracao": "Somente inserção no README e dois arquivos novos; publicação fast-forward."
+  }
+}
