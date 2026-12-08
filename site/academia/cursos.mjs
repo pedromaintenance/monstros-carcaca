@@ -2315,12 +2315,12 @@ export const courses = [
             "difficulty": "analise"
           },
           {
-            "q": "Uma Coroa da Rebentação Morta é derrotada. Qual resultado NÃO é garantido?",
+            "q": "Qual conclusão contraria explicitamente o limite ecológico da Coroa da Rebentação Morta?",
             "opts": [
-              "Purificação do Mar de Sangue",
-              "Encerramento da confrontação com aquela criatura",
-              "Possibilidade de afastar pessoas",
-              "Necessidade de avaliar a alteração local"
+              "A derrota da criatura purifica o Mar de Sangue",
+              "A alteração descrita é local",
+              "Pode-se proteger pessoas e estruturas",
+              "O encontro não comprova presença em Portomonte"
             ],
             "a": 0,
             "why": "A criatura é candidata local, não causa do mar.",

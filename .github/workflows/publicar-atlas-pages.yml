@@ -129,6 +129,9 @@ jobs:
           test -f .public-pages/enciclopedia/inicio/index.html
           test -f .public-pages/assets/explore.js
           test -f .public-pages/assets/study.js
+          test -f .public-pages/assets/painel.js
+          test -f .public-pages/academia/glossario/index.html
+          test -f .public-pages/versao.json
           test -f .public-pages/pagefind/pagefind-ui.js
           test -f .public-pages/atlas/index.html
       - name: Enviar artefato do Pages

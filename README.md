@@ -12,7 +12,7 @@
 
 [Universidade de Golzdov v0.5](docs/ACADEMIA_CARCACA_UNIVERSIDADE_V0_5.md) · 12 disciplinas, 51 aulas, 254 questões, 85 ciclos. [Painel de aprendizagem](https://pedromaintenance.github.io/monstros-carcaca/academia/painel/).
 
-[Roadmap da Academia](docs/ROADMAP_ACADEMIA_CARCACA.md) · [Oráculo v0.6](https://pedromaintenance.github.io/monstros-carcaca/academia/avaliacao/?modo=adaptativo) · 12 disciplinas, 53 aulas, 272 questões, 86 ciclos. Backup por mesclagem.
+[Roadmap da Academia](docs/ROADMAP_ACADEMIA_CARCACA.md) · [Oráculo v0.6](https://pedromaintenance.github.io/monstros-carcaca/academia/avaliacao/?modo=adaptativo) · 12 disciplinas, 53 aulas, 272 questões, 86 ciclos. Backup por mesclagem e [glossário com 14 termos](https://pedromaintenance.github.io/monstros-carcaca/academia/glossario/).
 
 Banco de criaturas compartilhado pelos jogos ambientados na **Carcaça**.
 
