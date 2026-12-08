@@ -24,7 +24,14 @@ export const courses = [
               "Daegon"
             ],
             "a": 1,
-            "why": "Golzdov é o ancestral morto."
+            "why": "Golzdov é o ancestral morto.",
+            "feedback": [
+              "Voragar pertence à história posterior de traição; não é o corpo fundador.",
+              "Golzdov é o Dragão Ancestral cujos restos formam o continente.",
+              "Rayquaza é príncipe refugiado em Thargrid, não o dragão fundador.",
+              "Daegon é referência religiosa marinha, não o suporte anatômico do continente."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "O que são os onze setores?",
@@ -32,10 +39,17 @@ export const courses = [
               "Países",
               "Rotas",
               "Divisões de leitura",
-              "Espécies"
+              "Macrorregiões administrativas fixadas"
             ],
             "a": 2,
-            "why": "Setores não são automaticamente fronteiras."
+            "why": "Setores não são automaticamente fronteiras.",
+            "feedback": [
+              "Países exigem fronteiras e governos definidos; os setores não os estabelecem.",
+              "Relações de leitura não fornecem trajetos navegáveis.",
+              "O atlas organiza onze recortes de estudo, sem exigir unidade política.",
+              "A divisão do atlas não constitui uma administração territorial comum."
+            ],
+            "difficulty": "interpretacao"
           }
         ]
       },
@@ -58,11 +72,18 @@ export const courses = [
             "opts": [
               "Sim",
               "Só com ID",
-              "Só com imagem",
+              "Só com representação cartográfica",
               "Não"
             ],
             "a": 3,
-            "why": "A aprovação é uma decisão autoral independente."
+            "why": "A aprovação é uma decisão autoral independente.",
+            "feedback": [
+              "Publicação disponibiliza o texto, mas não equivale a aprovação.",
+              "Identificadores permitem rastrear registros, não homologá-los.",
+              "Uma ilustração representa uma hipótese; não decide seu estatuto.",
+              "A aprovação é uma decisão autoral separada."
+            ],
+            "difficulty": "interpretacao"
           },
           {
             "q": "A Cadeira Agradecida é uma…",
@@ -73,7 +94,14 @@ export const courses = [
               "Relíquia confirmada"
             ],
             "a": 0,
-            "why": "É uma figura da ficção de CXXVII."
+            "why": "É uma figura da ficção de CXXVII.",
+            "feedback": [
+              "É uma figura da ficção intradiegética CXXVII.",
+              "O conto não estabelece uma potência divina.",
+              "A narrativa não homologa espécie.",
+              "A presença na história não confirma um objeto material."
+            ],
+            "difficulty": "interpretacao"
           }
         ]
       },
@@ -101,7 +129,14 @@ export const courses = [
               "96"
             ],
             "a": 0,
-            "why": "São registros de propostas, não um censo."
+            "why": "São registros de propostas, não um censo.",
+            "feedback": [
+              "49 é a contagem dos dossiês LII–LV.",
+              "16 é o subconjunto do laboratório.",
+              "11 é o número de setores de leitura.",
+              "96 pertence a outro inventário, não ao recorte LII–LV."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Quantas comunidades estão no laboratório CXV?",
@@ -112,7 +147,14 @@ export const courses = [
               "42"
             ],
             "a": 1,
-            "why": "O laboratório é um subconjunto de 16 registros."
+            "why": "O laboratório é um subconjunto de 16 registros.",
+            "feedback": [
+              "49 conta o conjunto dos dossiês LII–LV.",
+              "16 corresponde ao laboratório.",
+              "11 são os setores.",
+              "42 é outra contagem do inventário editorial, não o laboratório."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Como evitar contar a mesma comunidade várias vezes?",
@@ -120,21 +162,35 @@ export const courses = [
               "Somar menções",
               "Excluir todos os registros",
               "Verificar identidade e origem",
-              "Converter em espécie"
+              "Agrupar apenas por região"
             ],
             "a": 2,
-            "why": "O identificador e a origem estabelecem continuidade."
+            "why": "O identificador e a origem estabelecem continuidade.",
+            "feedback": [
+              "Menções repetidas multiplicam o mesmo registro.",
+              "Eliminar todas as versões perde a história editorial.",
+              "Identidade e origem permitem reconhecer retomadas.",
+              "Agrupar apenas por região não identifica uma comunidade."
+            ],
+            "difficulty": "aplicacao"
           },
           {
             "q": "Qual camada reorganiza referências regionais?",
             "opts": [
               "Cantiga",
-              "Dano DW",
+              "Ficha de combate",
               "Cena ocorrida",
               "Síntese documental"
             ],
             "a": 3,
-            "why": "O atlas sintetiza fontes."
+            "why": "O atlas sintetiza fontes.",
+            "feedback": [
+              "A literatura pode registrar valores, mas não é a síntese territorial.",
+              "Fichas de jogo descrevem mecânicas, não organizam regiões.",
+              "Uma cena ocorrida pode informar uma campanha, não substitui o atlas.",
+              "A síntese documental reúne referências de diferentes fontes."
+            ],
+            "difficulty": "interpretacao"
           },
           {
             "q": "Qual lacuna de Grama-Cortada permanece?",
@@ -145,7 +201,14 @@ export const courses = [
               "Descrição de hospitalidade"
             ],
             "a": 0,
-            "why": "O mapa não fixa sua posição."
+            "why": "O mapa não fixa sua posição.",
+            "feedback": [
+              "A localização continental não está fixada.",
+              "O condado é nomeado.",
+              "O índice existe.",
+              "A hospitalidade é descrita, ainda que práticas particulares sejam propostas."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Uma cena candidata pode ser usada como?",
@@ -156,7 +219,14 @@ export const courses = [
               "Depoimento comprovado"
             ],
             "a": 1,
-            "why": "A escolha é independente da publicação."
+            "why": "A escolha é independente da publicação.",
+            "feedback": [
+              "A cena não ocorreu por estar escrita.",
+              "O mestre pode escolher a possibilidade e registrar seu uso.",
+              "Uma proposta de cena não cria regra universal.",
+              "A cena não é testemunho de um evento passado."
+            ],
+            "difficulty": "aplicacao"
           }
         ],
         "exercise": "Escolha um verbete e escreva três frases: fato sustentado, proposta e lacuna. Confira cada uma na fonte."
@@ -187,7 +257,13 @@ export const courses = [
             ],
             "a": 0,
             "why": "Ficção não prova ocorrência.",
-            "difficulty": "analise"
+            "difficulty": "analise",
+            "feedback": [
+              "O conto demonstra apenas presença no repertório narrativo.",
+              "A homologação precisa de decisão separada.",
+              "Ficção não comprova encontro ocorrido.",
+              "O texto não transforma a figura em divindade."
+            ]
           },
           {
             "q": "Uma ficha candidata é usada numa sessão. O que registrar?",
@@ -199,7 +275,13 @@ export const courses = [
             ],
             "a": 1,
             "why": "Uso local não homologa o cenário.",
-            "difficulty": "aplicacao"
+            "difficulty": "aplicacao",
+            "feedback": [
+              "Usar uma ficha não aprova todo o dossiê.",
+              "O registro de mesa permanece distinto da decisão autoral.",
+              "Uma aplicação local não altera regras gerais.",
+              "O registro original continua útil para rastreabilidade."
+            ]
           },
           {
             "q": "Dois documentos parecem contraditórios. Qual procedimento preserva evidências?",
@@ -211,7 +293,13 @@ export const courses = [
             ],
             "a": 2,
             "why": "Preserve origem e estatuto.",
-            "difficulty": "analise"
+            "difficulty": "analise",
+            "feedback": [
+              "Data posterior não garante substituição autoral.",
+              "Nomes parecidos podem designar registros diferentes.",
+              "Conservar versões permite identificar a decisão que resolve a divergência.",
+              "Apagar a versão anterior elimina evidência."
+            ]
           }
         ],
         "exercise": "Faça uma ficha de três colunas para um conto, uma criatura e um lugar.",
@@ -248,7 +336,14 @@ export const courses = [
               "Portomonte"
             ],
             "a": 1,
-            "why": "Garganta está no crânio."
+            "why": "Garganta está no crânio.",
+            "feedback": [
+              "Ironwood fica ao sul das montanhas de Thargrid.",
+              "Garganta ocupa o crânio no extremo leste.",
+              "Drakport está associada ao eixo fluvial.",
+              "Portomonte é referência costeira."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual eixo chega ao Abismo?",
@@ -259,7 +354,14 @@ export const courses = [
               "Uma rota secreta"
             ],
             "a": 2,
-            "why": "O rio termina na Foz e no Abismo."
+            "why": "O rio termina na Foz e no Abismo.",
+            "feedback": [
+              "Não há estrada integral confirmada.",
+              "A fonte não define o eixo como fronteira.",
+              "O Rio Ancestral termina na Foz e no Abismo.",
+              "Uma rota secreta não está estabelecida pelo mapa."
+            ],
+            "difficulty": "recordacao"
           }
         ]
       },
@@ -284,7 +386,14 @@ export const courses = [
               "Varys"
             ],
             "a": 1,
-            "why": "Elara é a referência da resistência florestal."
+            "why": "Elara é a referência da resistência florestal.",
+            "feedback": [
+              "Sylara está associada à ocupação de Eldroth.",
+              "Elara Stormoak é a liderança ranger de Ironwood.",
+              "Morwen administra Drakport.",
+              "Varys ocupa a Garganta."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual afirmação não está estabelecida?",
@@ -295,7 +404,14 @@ export const courses = [
               "Todos os limites marítimos estão fixados"
             ],
             "a": 3,
-            "why": "O limite marítimo é uma lacuna."
+            "why": "O limite marítimo é uma lacuna.",
+            "feedback": [
+              "O texto documenta o conjunto insular monástico.",
+              "Portomonte é um centro costeiro documentado.",
+              "Há conflitos locais no sul.",
+              "A interface marítima é variável e não possui delimitação fixa."
+            ],
+            "difficulty": "analise"
           }
         ]
       },
@@ -330,7 +446,14 @@ export const courses = [
               "Shadar-Riverie e a aristocracia"
             ],
             "a": 2,
-            "why": "A orientação está registrada para O Crânio e a Garganta."
+            "why": "A orientação está registrada para O Crânio e a Garganta.",
+            "feedback": [
+              "Este recorte se refere a: Veia fluvial do continente. Não é a orientação solicitada.",
+              "Este recorte se refere a: Asa direita de Golzdov. Não é a orientação solicitada.",
+              "Corresponde ao recorte: Crânio de Golzdov, no extremo leste. É a orientação solicitada.",
+              "Este recorte se refere a: Geografia precisa sob revisão, com vínculos à foz. Não é a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Veia fluvial do continente?",
@@ -341,7 +464,14 @@ export const courses = [
               "O Eixo do Rio Ancestral"
             ],
             "a": 3,
-            "why": "A orientação está registrada para O Eixo do Rio Ancestral."
+            "why": "A orientação está registrada para O Eixo do Rio Ancestral.",
+            "feedback": [
+              "Este recorte se refere a: Costa e arquipélagos do Além Sul. Não é a orientação solicitada.",
+              "Este recorte se refere a: Montanhas do norte e fortaleza florestal ao sul delas. Não é a orientação solicitada.",
+              "Este recorte se refere a: Localização continental ainda não fixada em mapa. Não é a orientação solicitada.",
+              "Corresponde ao recorte: Veia fluvial do continente. É a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Costa e arquipélagos do Além Sul?",
@@ -352,7 +482,14 @@ export const courses = [
               "Cauda e Templo do Crepúsculo"
             ],
             "a": 0,
-            "why": "A orientação está registrada para Costa Sul e Mar de Sangue."
+            "why": "A orientação está registrada para Costa Sul e Mar de Sangue.",
+            "feedback": [
+              "Corresponde ao recorte: Costa e arquipélagos do Além Sul. É a orientação solicitada.",
+              "Este recorte se refere a: Terras áridas do Além Sul. Não é a orientação solicitada.",
+              "Este recorte se refere a: Extremo oeste; queda colossal do Rio Ancestral. Não é a orientação solicitada.",
+              "Este recorte se refere a: Cauda de Golzdov, além do Abismo. Não é a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Terras áridas do Além Sul?",
@@ -363,7 +500,14 @@ export const courses = [
               "Águas azuis e fronteira marítima"
             ],
             "a": 1,
-            "why": "A orientação está registrada para Caatinga do Além Sul."
+            "why": "A orientação está registrada para Caatinga do Além Sul.",
+            "feedback": [
+              "Este recorte se refere a: Asa direita de Golzdov. Não é a orientação solicitada.",
+              "Corresponde ao recorte: Terras áridas do Além Sul. É a orientação solicitada.",
+              "Este recorte se refere a: Geografia precisa sob revisão, com vínculos à foz. Não é a orientação solicitada.",
+              "Este recorte se refere a: Mar aberto além das águas corrompidas. Não é a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Asa direita de Golzdov?",
@@ -374,7 +518,14 @@ export const courses = [
               "O Crânio e a Garganta"
             ],
             "a": 2,
-            "why": "A orientação está registrada para Eldroth e Vandar."
+            "why": "A orientação está registrada para Eldroth e Vandar.",
+            "feedback": [
+              "Este recorte se refere a: Montanhas do norte e fortaleza florestal ao sul delas. Não é a orientação solicitada.",
+              "Este recorte se refere a: Localização continental ainda não fixada em mapa. Não é a orientação solicitada.",
+              "Corresponde ao recorte: Asa direita de Golzdov. É a orientação solicitada.",
+              "Este recorte se refere a: Crânio de Golzdov, no extremo leste. Não é a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Montanhas do norte e fortaleza florestal ao sul delas?",
@@ -385,7 +536,14 @@ export const courses = [
               "Montanhas de Thargrid e Ironwood"
             ],
             "a": 3,
-            "why": "A orientação está registrada para Montanhas de Thargrid e Ironwood."
+            "why": "A orientação está registrada para Montanhas de Thargrid e Ironwood.",
+            "feedback": [
+              "Este recorte se refere a: Extremo oeste; queda colossal do Rio Ancestral. Não é a orientação solicitada.",
+              "Este recorte se refere a: Cauda de Golzdov, além do Abismo. Não é a orientação solicitada.",
+              "Este recorte se refere a: Veia fluvial do continente. Não é a orientação solicitada.",
+              "Corresponde ao recorte: Montanhas do norte e fortaleza florestal ao sul delas. É a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Extremo oeste; queda colossal do Rio Ancestral?",
@@ -396,7 +554,14 @@ export const courses = [
               "Costa Sul e Mar de Sangue"
             ],
             "a": 0,
-            "why": "A orientação está registrada para A Foz e o Abismo."
+            "why": "A orientação está registrada para A Foz e o Abismo.",
+            "feedback": [
+              "Corresponde ao recorte: Extremo oeste; queda colossal do Rio Ancestral. É a orientação solicitada.",
+              "Este recorte se refere a: Geografia precisa sob revisão, com vínculos à foz. Não é a orientação solicitada.",
+              "Este recorte se refere a: Mar aberto além das águas corrompidas. Não é a orientação solicitada.",
+              "Este recorte se refere a: Costa e arquipélagos do Além Sul. Não é a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Geografia precisa sob revisão, com vínculos à foz?",
@@ -407,7 +572,14 @@ export const courses = [
               "Caatinga do Além Sul"
             ],
             "a": 1,
-            "why": "A orientação está registrada para Shadar-Riverie e a aristocracia."
+            "why": "A orientação está registrada para Shadar-Riverie e a aristocracia.",
+            "feedback": [
+              "Este recorte se refere a: Localização continental ainda não fixada em mapa. Não é a orientação solicitada.",
+              "Corresponde ao recorte: Geografia precisa sob revisão, com vínculos à foz. É a orientação solicitada.",
+              "Este recorte se refere a: Crânio de Golzdov, no extremo leste. Não é a orientação solicitada.",
+              "Este recorte se refere a: Terras áridas do Além Sul. Não é a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Localização continental ainda não fixada em mapa?",
@@ -418,7 +590,14 @@ export const courses = [
               "Eldroth e Vandar"
             ],
             "a": 2,
-            "why": "A orientação está registrada para Condado de Grama-Cortada."
+            "why": "A orientação está registrada para Condado de Grama-Cortada.",
+            "feedback": [
+              "Este recorte se refere a: Cauda de Golzdov, além do Abismo. Não é a orientação solicitada.",
+              "Este recorte se refere a: Veia fluvial do continente. Não é a orientação solicitada.",
+              "Corresponde ao recorte: Localização continental ainda não fixada em mapa. É a orientação solicitada.",
+              "Este recorte se refere a: Asa direita de Golzdov. Não é a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Cauda de Golzdov, além do Abismo?",
@@ -429,7 +608,14 @@ export const courses = [
               "Cauda e Templo do Crepúsculo"
             ],
             "a": 3,
-            "why": "A orientação está registrada para Cauda e Templo do Crepúsculo."
+            "why": "A orientação está registrada para Cauda e Templo do Crepúsculo.",
+            "feedback": [
+              "Este recorte se refere a: Mar aberto além das águas corrompidas. Não é a orientação solicitada.",
+              "Este recorte se refere a: Costa e arquipélagos do Além Sul. Não é a orientação solicitada.",
+              "Este recorte se refere a: Montanhas do norte e fortaleza florestal ao sul delas. Não é a orientação solicitada.",
+              "Corresponde ao recorte: Cauda de Golzdov, além do Abismo. É a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "Qual setor corresponde à orientação: Mar aberto além das águas corrompidas?",
@@ -440,7 +626,14 @@ export const courses = [
               "A Foz e o Abismo"
             ],
             "a": 0,
-            "why": "A orientação está registrada para Águas azuis e fronteira marítima."
+            "why": "A orientação está registrada para Águas azuis e fronteira marítima.",
+            "feedback": [
+              "Corresponde ao recorte: Mar aberto além das águas corrompidas. É a orientação solicitada.",
+              "Este recorte se refere a: Crânio de Golzdov, no extremo leste. Não é a orientação solicitada.",
+              "Este recorte se refere a: Terras áridas do Além Sul. Não é a orientação solicitada.",
+              "Este recorte se refere a: Extremo oeste; queda colossal do Rio Ancestral. Não é a orientação solicitada."
+            ],
+            "difficulty": "recordacao"
           }
         ],
         "exercise": "Construa fichas de três setores com orientação, poder, cultura e lacuna. Não desenhe fronteiras inexistentes."
@@ -470,7 +663,14 @@ export const courses = [
               "Escala de viagem"
             ],
             "a": 1,
-            "why": "A carta é uma bússola qualitativa."
+            "why": "A carta é uma bússola qualitativa.",
+            "feedback": [
+              "Não existem coordenadas métricas estabelecidas.",
+              "A carta define relações qualitativas de orientação.",
+              "Não fornece latitude ou longitude.",
+              "Não fornece escala para calcular viagens."
+            ],
+            "difficulty": "interpretacao"
           },
           {
             "q": "A asa direita de Golzdov significa o quê?",
@@ -481,7 +681,14 @@ export const courses = [
               "Fronteira fixa"
             ],
             "a": 2,
-            "why": "A carta distingue anatomia e direção cardinal."
+            "why": "A carta distingue anatomia e direção cardinal.",
+            "feedback": [
+              "A asa não determina longitude.",
+              "O recorte não comprova estrada.",
+              "Direita anatômica não equivale a leste cartográfico.",
+              "A referência não fixa fronteira."
+            ],
+            "difficulty": "interpretacao"
           },
           {
             "q": "Como representar a interface marítima?",
@@ -492,7 +699,14 @@ export const courses = [
               "Faixa variável"
             ],
             "a": 3,
-            "why": "A transição é móvel."
+            "why": "A transição é móvel.",
+            "feedback": [
+              "Uma linha fixa contradiz a variabilidade descrita.",
+              "Uma muralha não está documentada como limite.",
+              "Um polígono soberano implicaria jurisdição não fixada.",
+              "Faixa variável expressa a transição sem inventar fronteira."
+            ],
+            "difficulty": "aplicacao"
           },
           {
             "q": "O que sabemos da Cauda?",
@@ -503,7 +717,14 @@ export const courses = [
               "Travessia medida"
             ],
             "a": 0,
-            "why": "Não inferir rota."
+            "why": "Não inferir rota.",
+            "feedback": [
+              "A Cauda está além do Abismo; a travessia não foi estabelecida.",
+              "Ponte segura não está documentada.",
+              "Estrada de caravanas seria hipótese adicional.",
+              "Não há medida de travessia."
+            ],
+            "difficulty": "interpretacao"
           },
           {
             "q": "Como situar Ironwood?",
@@ -514,7 +735,14 @@ export const courses = [
               "Na costa azul"
             ],
             "a": 1,
-            "why": "Relação qualitativa documentada."
+            "why": "Relação qualitativa documentada.",
+            "feedback": [
+              "Vandar pertence ao recorte Eldroth, não contém Ironwood.",
+              "A relação sul das montanhas é registrada.",
+              "A Foz constitui outro recorte.",
+              "As águas azuis não são a posição documentada."
+            ],
+            "difficulty": "recordacao"
           },
           {
             "q": "O que uma oposição cardinal prova?",
@@ -525,7 +753,14 @@ export const courses = [
               "Conexão rodoviária"
             ],
             "a": 2,
-            "why": "A geometria permanece em aberto."
+            "why": "A geometria permanece em aberto.",
+            "feedback": [
+              "Tempo depende de percurso e condições.",
+              "Custo requer dados materiais.",
+              "A oposição estabelece orientação, sem demonstrar caminho.",
+              "Não permite inferir ligação rodoviária."
+            ],
+            "difficulty": "analise"
           }
         ],
         "exercise": "Desenhe uma bússola qualitativa e explique quais informações não pode extrair dela."
@@ -557,7 +792,13 @@ export const courses = [
             ],
             "a": 3,
             "why": "Contato não determina geometria.",
-            "difficulty": "aplicacao"
+            "difficulty": "aplicacao",
+            "feedback": [
+              "Contato social não comprova estrada segura.",
+              "Distância necessita escala e geometria.",
+              "Contato não fixa fronteira política.",
+              "É permitido representar o vínculo sem definir seu percurso."
+            ]
           },
           {
             "q": "Para calcular duração da viagem, o que falta?",
@@ -569,7 +810,13 @@ export const courses = [
             ],
             "a": 0,
             "why": "Orientação não fornece distância ou velocidade.",
-            "difficulty": "aplicacao"
+            "difficulty": "aplicacao",
+            "feedback": [
+              "Percurso e condições são necessários para estimar duração.",
+              "Ano não informa velocidade ou distância.",
+              "Identidade de um povo não define percurso.",
+              "Facção não define tempo de deslocamento."
+            ]
           },
           {
             "q": "Uma passagem inventada para a sessão é…",
@@ -581,7 +828,13 @@ export const courses = [
             ],
             "a": 1,
             "why": "A hipótese pode ser usada sem alterar atlas.",
-            "difficulty": "analise"
+            "difficulty": "analise",
+            "feedback": [
+              "Inventar uma passagem não prova passado.",
+              "É decisão da sessão, não alteração do atlas.",
+              "Uso em mesa não homologa mapa geral.",
+              "A passagem não cria fronteira."
+            ]
           }
         ],
         "exercise": "Desenhe setores e uma lista de dados ausentes, sem rota confirmada.",
@@ -2470,6 +2723,198 @@ export const courses = [
         "related": [
           "economia/eco-costa",
           "geografia/cartografia-critica"
+        ]
+      },
+      {
+        "id": "ecologia-cxxxviii",
+        "title": "A linha vermelha: sinais, amostras e transições",
+        "body": [
+          "CXXXVIII reúne seis perfis candidatos da transição entre águas azuis e Mar de Sangue, sem localização fixada. A Medusa das Âncoras Mudadas retoma um nome anterior com estatísticas próprias; não unifique perfis automaticamente.",
+          "Medusa das Âncoras Mudadas — fera sobrenatural cnidária. Campânula leitosa do tamanho de um barril, com veios rubros e filamentos azulados. Tentáculos quase transparentes terminam em ganchos gelatinosos e arrastam-se como cordames de um navio invisível.",
+          "Caça pequenas presas junto a superfícies submersas; fixa-se em ferragens ou pedras para resistir à corrente. Filamentos podem arrastar objetos leves, mas não âncoras pesadas por automatismo. A tolerância a águas contrastantes é hipótese. Sinais: Fios presos a ferragens, presas imóveis e campânula pulsando junto ao substrato. Convivência: Examinar passagens, evitar contato e redirecionar circulação.. DW candidato: 16 PV, armadura 0.",
+          "Ostra dos Três Tons — fauna fantástica sensível ao ambiente. Molusco de concha escura com bordo interno azul-vítreo, cinza-pérola ou vermelho-escuro. A tonalidade muda lentamente, como tinta em tecido molhado.",
+          "Filtra partículas e responde à qualidade da água e à carga mágica local. Temperatura, sedimentos e estresse também podem alterar a cor; não identifica a origem da corrupção nem purifica água. Sinais: Conchas com bordas de cores diferentes, valvas cerradas e mudanças em ritmos distintos. Convivência: Observar vários indivíduos ao longo do tempo, preservar colônias e comparar outras evidências.. Sem estatísticas de combate DW.",
+          "Bagre do Sino Mudo — monstruosidade pisciforme. Peixe negro de cabeça achatada, oito barbilhões brancos e um saco gular em forma de sino que vibra durante a caça, inaudível acima da superfície.",
+          "Localiza presas pelas vibrações de curta distância. Usa sedimento como cobertura; caça peixes e animais pequenos e evita perseguir presas longe de águas turvas. Sinais: Barbilhões na espuma, batidas abafadas dentro d’água e cardumes dispersando-se. Convivência: Reduzir agitação, não bloquear sua fuga e sair da zona turva por caminho livre.. DW candidato: 16 PV, armadura 1.",
+          "Tainha das Duas Peles — fauna fantástica migratória. Peixe prateado fusiforme com segunda camada de escamas opacas cor de cobre. Em cardumes, o brilho oscila como uma fita que vira do avesso.",
+          "Atravessa águas contrastantes quando encontra condições toleráveis. Troca gradual da camada externa reduz exposição a certos agentes ambientais fictícios, sem imunidade universal. Não estabelece calendário ou rota fixa. Sinais: Escamas opacas flutuando, cardumes bicolores e mudanças de direção. Convivência: Não fechar canais com redes; observar à distância, sem presumir navegação segura.. DW candidato: 6 PV, armadura 2.",
+          "Cartógrafo de Sal — aberração sapiente independente. Torso estreito, seis membros translúcidos, rosto de círculos concêntricos e cristais flutuantes ao redor da cabeça. Os dedos traçam mapas efêmeros com partículas de sal.",
+          "Interpreta variações locais e registra padrões em cristais que se dissolvem. Busca mudanças por curiosidade e para escolher abrigo. Seus mapas representam amostras e não revelam a verdade cosmológica; negocia observações sem pertencer a culto estabelecido. Sinais: Geometrias que desaparecem na corrente, resíduos cristalinos e perguntas transmitidas como imagens mentais. Convivência: Oferecer observações e negociar acesso, sem entregar comunidades ou impor servidão.. DW candidato: 12 PV, armadura 4.",
+          "Baleia do Avesso Rubro — monstruosidade oceânica sobrenatural. Cetáceo colossal de dorso azul-negro e ventre vermelho translúcido. Cavidades laterais expelem plumas de partículas; as nadadeiras parecem lâminas de água. Ao rolar, a superfície parece trocar de cor, sem deslocar o horizonte.",
+          "Captura pequenas presas e defende espaço quando acuada. Concentra magicamente partículas presentes em plumas rubras e faixas de água clara; altera visibilidade local, não natureza cosmológica da água. Respira ar e precisa emergir. Não define a fronteira nem purifica o mar. Sinais: Faixa de água escura, bolhas em círculos e intervalo claro antes de nova pluma. Convivência: Evitar bloquear subida, retirar pessoas da área marcada e aproveitar clareiras para manter contato visual.. DW candidato: 20 PV, armadura 2.",
+          "Compare três tipos de observação: mudança de cor, amostra local e clareira de visibilidade. Nenhum identifica automaticamente a origem da corrupção. Uma cena com um agente sapiente pode ser negociada; a ficção não estabelece contato prévio nem rota."
+        ],
+        "src": [
+          "data/propostas/bestiario-habitantes-linha-vermelha-ciclo138.json"
+        ],
+        "questions": [
+          {
+            "q": "Qual perfil corresponde a esta ecologia? Caça pequenas presas junto a superfícies submersas; fixa-se em ferragens ou pedras para resistir à corrente. Filamentos podem arrastar objetos leves, mas não âncoras pesadas por automatismo. A tolerância a águas contrastantes é hipótese.",
+            "opts": [
+              "Bagre do Sino Mudo",
+              "Medusa das Âncoras Mudadas",
+              "Ostra dos Três Tons",
+              "Tainha das Duas Peles"
+            ],
+            "a": 1,
+            "why": "Descrição candidata CXXXVIII; não comprova ocorrência.",
+            "difficulty": "recordacao",
+            "feedback": [
+              "Localiza presas pelas vibrações de curta distância. Usa sedimento como cobertura; caça peixes e animais pequenos e evita perseguir presas longe de águas turvas.",
+              "Caça pequenas presas junto a superfícies submersas; fixa-se em ferragens ou pedras para resistir à corrente. Filamentos podem arrastar objetos leves, mas não âncoras pesadas por automatismo. A tolerância a águas contrastantes é hipótese.",
+              "Filtra partículas e responde à qualidade da água e à carga mágica local. Temperatura, sedimentos e estresse também podem alterar a cor; não identifica a origem da corrupção nem purifica água.",
+              "Atravessa águas contrastantes quando encontra condições toleráveis. Troca gradual da camada externa reduz exposição a certos agentes ambientais fictícios, sem imunidade universal. Não estabelece calendário ou rota fixa."
+            ]
+          },
+          {
+            "q": "Qual perfil corresponde a esta ecologia? Filtra partículas e responde à qualidade da água e à carga mágica local. Temperatura, sedimentos e estresse também podem alterar a cor; não identifica a origem da corrupção nem purifica água.",
+            "opts": [
+              "Bagre do Sino Mudo",
+              "Medusa das Âncoras Mudadas",
+              "Ostra dos Três Tons",
+              "Tainha das Duas Peles"
+            ],
+            "a": 2,
+            "why": "Descrição candidata CXXXVIII; não comprova ocorrência.",
+            "difficulty": "recordacao",
+            "feedback": [
+              "Localiza presas pelas vibrações de curta distância. Usa sedimento como cobertura; caça peixes e animais pequenos e evita perseguir presas longe de águas turvas.",
+              "Caça pequenas presas junto a superfícies submersas; fixa-se em ferragens ou pedras para resistir à corrente. Filamentos podem arrastar objetos leves, mas não âncoras pesadas por automatismo. A tolerância a águas contrastantes é hipótese.",
+              "Filtra partículas e responde à qualidade da água e à carga mágica local. Temperatura, sedimentos e estresse também podem alterar a cor; não identifica a origem da corrupção nem purifica água.",
+              "Atravessa águas contrastantes quando encontra condições toleráveis. Troca gradual da camada externa reduz exposição a certos agentes ambientais fictícios, sem imunidade universal. Não estabelece calendário ou rota fixa."
+            ]
+          },
+          {
+            "q": "Qual perfil corresponde a esta ecologia? Localiza presas pelas vibrações de curta distância. Usa sedimento como cobertura; caça peixes e animais pequenos e evita perseguir presas longe de águas turvas.",
+            "opts": [
+              "Bagre do Sino Mudo",
+              "Medusa das Âncoras Mudadas",
+              "Ostra dos Três Tons",
+              "Tainha das Duas Peles"
+            ],
+            "a": 0,
+            "why": "Descrição candidata CXXXVIII; não comprova ocorrência.",
+            "difficulty": "recordacao",
+            "feedback": [
+              "Localiza presas pelas vibrações de curta distância. Usa sedimento como cobertura; caça peixes e animais pequenos e evita perseguir presas longe de águas turvas.",
+              "Caça pequenas presas junto a superfícies submersas; fixa-se em ferragens ou pedras para resistir à corrente. Filamentos podem arrastar objetos leves, mas não âncoras pesadas por automatismo. A tolerância a águas contrastantes é hipótese.",
+              "Filtra partículas e responde à qualidade da água e à carga mágica local. Temperatura, sedimentos e estresse também podem alterar a cor; não identifica a origem da corrupção nem purifica água.",
+              "Atravessa águas contrastantes quando encontra condições toleráveis. Troca gradual da camada externa reduz exposição a certos agentes ambientais fictícios, sem imunidade universal. Não estabelece calendário ou rota fixa."
+            ]
+          },
+          {
+            "q": "Qual perfil corresponde a esta ecologia? Atravessa águas contrastantes quando encontra condições toleráveis. Troca gradual da camada externa reduz exposição a certos agentes ambientais fictícios, sem imunidade universal. Não estabelece calendário ou rota fixa.",
+            "opts": [
+              "Bagre do Sino Mudo",
+              "Medusa das Âncoras Mudadas",
+              "Ostra dos Três Tons",
+              "Tainha das Duas Peles"
+            ],
+            "a": 3,
+            "why": "Descrição candidata CXXXVIII; não comprova ocorrência.",
+            "difficulty": "recordacao",
+            "feedback": [
+              "Localiza presas pelas vibrações de curta distância. Usa sedimento como cobertura; caça peixes e animais pequenos e evita perseguir presas longe de águas turvas.",
+              "Caça pequenas presas junto a superfícies submersas; fixa-se em ferragens ou pedras para resistir à corrente. Filamentos podem arrastar objetos leves, mas não âncoras pesadas por automatismo. A tolerância a águas contrastantes é hipótese.",
+              "Filtra partículas e responde à qualidade da água e à carga mágica local. Temperatura, sedimentos e estresse também podem alterar a cor; não identifica a origem da corrupção nem purifica água.",
+              "Atravessa águas contrastantes quando encontra condições toleráveis. Troca gradual da camada externa reduz exposição a certos agentes ambientais fictícios, sem imunidade universal. Não estabelece calendário ou rota fixa."
+            ]
+          },
+          {
+            "q": "Qual perfil corresponde a esta ecologia? Interpreta variações locais e registra padrões em cristais que se dissolvem. Busca mudanças por curiosidade e para escolher abrigo. Seus mapas representam amostras e não revelam a verdade cosmológica; negocia observações sem pertencer a culto estabelecido.",
+            "opts": [
+              "Bagre do Sino Mudo",
+              "Cartógrafo de Sal",
+              "Medusa das Âncoras Mudadas",
+              "Ostra dos Três Tons"
+            ],
+            "a": 1,
+            "why": "Descrição candidata CXXXVIII; não comprova ocorrência.",
+            "difficulty": "recordacao",
+            "feedback": [
+              "Localiza presas pelas vibrações de curta distância. Usa sedimento como cobertura; caça peixes e animais pequenos e evita perseguir presas longe de águas turvas.",
+              "Interpreta variações locais e registra padrões em cristais que se dissolvem. Busca mudanças por curiosidade e para escolher abrigo. Seus mapas representam amostras e não revelam a verdade cosmológica; negocia observações sem pertencer a culto estabelecido.",
+              "Caça pequenas presas junto a superfícies submersas; fixa-se em ferragens ou pedras para resistir à corrente. Filamentos podem arrastar objetos leves, mas não âncoras pesadas por automatismo. A tolerância a águas contrastantes é hipótese.",
+              "Filtra partículas e responde à qualidade da água e à carga mágica local. Temperatura, sedimentos e estresse também podem alterar a cor; não identifica a origem da corrupção nem purifica água."
+            ]
+          },
+          {
+            "q": "Qual perfil corresponde a esta ecologia? Captura pequenas presas e defende espaço quando acuada. Concentra magicamente partículas presentes em plumas rubras e faixas de água clara; altera visibilidade local, não natureza cosmológica da água. Respira ar e precisa emergir. Não define a fronteira nem purifica o mar.",
+            "opts": [
+              "Bagre do Sino Mudo",
+              "Baleia do Avesso Rubro",
+              "Medusa das Âncoras Mudadas",
+              "Ostra dos Três Tons"
+            ],
+            "a": 1,
+            "why": "Descrição candidata CXXXVIII; não comprova ocorrência.",
+            "difficulty": "recordacao",
+            "feedback": [
+              "Localiza presas pelas vibrações de curta distância. Usa sedimento como cobertura; caça peixes e animais pequenos e evita perseguir presas longe de águas turvas.",
+              "Captura pequenas presas e defende espaço quando acuada. Concentra magicamente partículas presentes em plumas rubras e faixas de água clara; altera visibilidade local, não natureza cosmológica da água. Respira ar e precisa emergir. Não define a fronteira nem purifica o mar.",
+              "Caça pequenas presas junto a superfícies submersas; fixa-se em ferragens ou pedras para resistir à corrente. Filamentos podem arrastar objetos leves, mas não âncoras pesadas por automatismo. A tolerância a águas contrastantes é hipótese.",
+              "Filtra partículas e responde à qualidade da água e à carga mágica local. Temperatura, sedimentos e estresse também podem alterar a cor; não identifica a origem da corrupção nem purifica água."
+            ]
+          },
+          {
+            "q": "A Ostra dos Três Tons muda de cor. Qual investigação é sustentada?",
+            "opts": [
+              "Identificar automaticamente a origem da corrupção",
+              "Comparar indivíduos, temperatura, sedimentos e outras evidências",
+              "Declarar a água purificada",
+              "Fixar a fronteira marítima"
+            ],
+            "a": 1,
+            "why": "Cor pode responder a vários fatores; não diagnostica origem.",
+            "difficulty": "analise",
+            "feedback": [
+              "A cor não identifica a origem da corrupção.",
+              "O dossiê indica múltiplas condições e comparação de evidências.",
+              "Filtragem não equivale à purificação.",
+              "A transição continua móvel e sem localização fixada."
+            ]
+          },
+          {
+            "q": "O Cartógrafo de Sal oferece um mapa. Qual uso respeita a proposta?",
+            "opts": [
+              "Tratar as amostras como registros locais e negociar observações",
+              "Fixar todas as correntes oceânicas",
+              "Adotar uma cosmologia comprovada",
+              "Presumir filiação cultual"
+            ],
+            "a": 0,
+            "why": "O mapa descreve amostras; não resolve cosmologia nem rotas.",
+            "difficulty": "aplicacao",
+            "feedback": [
+              "A proposta permite intercâmbio de observações locais.",
+              "Não há cartografia oceânica completa.",
+              "A entidade não revela verdade cosmológica.",
+              "Não pertence por definição a culto."
+            ]
+          },
+          {
+            "q": "A Baleia do Avesso Rubro cria faixa clara na água. O que permanece aberto?",
+            "opts": [
+              "Se a visibilidade local pode mudar",
+              "Se a água clara é purificada ou se indica fronteira fixa",
+              "Se precisa emergir",
+              "Se pode reagir quando acuada"
+            ],
+            "a": 1,
+            "why": "Clareza visual não significa purificação ou delimitação.",
+            "difficulty": "analise",
+            "feedback": [
+              "A descrição estabelece alteração local de visibilidade como hipótese do perfil.",
+              "Não se pode deduzir purificação nem limite fixo.",
+              "A descrição candidata indica respiração aérea.",
+              "A defesa de espaço consta do perfil."
+            ]
+          }
+        ],
+        "exercise": "Prepare uma cena de investigação com dois sinais ambíguos, uma hipótese alternativa e três escolhas dos personagens. Não confirme fronteiras ou purificação.",
+        "related": [
+          "geografia/cartografia-critica",
+          "cosmologia/cos-planos"
         ]
       }
     ]
