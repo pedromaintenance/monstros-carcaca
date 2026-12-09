@@ -5,7 +5,8 @@
     "portal:build": "node scripts/build-portal-avancado.mjs .public-pages",
     "portal:test": "node --test tests/portal-avancado.test.mjs",
     "portal:wiki": "astro build --root portal-wiki",
-    "portal:index": "pagefind --site .public-pages --root-selector '[data-pagefind-body]'"
+    "portal:index": "pagefind --site .public-pages --root-selector '[data-pagefind-body]'",
+    "portal:smoke": "node scripts/test-portal-browser.mjs"
   },
   "dependencies": {
     "astro": "5.16.0",
@@ -27,5 +28,8 @@
     "@iconify-json/game-icons": "^1.2.0",
     "ajv": "8.17.1",
     "esbuild": "0.25.0"
+  },
+  "devDependencies": {
+    "playwright": "1.55.0"
   }
 }

@@ -16,6 +16,8 @@
 
 [Oficina de Conhecimento v0.7](https://pedromaintenance.github.io/monstros-carcaca/academia/oficina/) · 54 aulas, 281 questões, 72 termos, 11 fichas regionais, 54 perfis candidatos no catálogo; [roadmap](docs/ROADMAP_ACADEMIA_CARCACA.md).
 
+[Archivum v0.8 — Portal](https://pedromaintenance.github.io/monstros-carcaca/) · interface unificada, navegação, favoritos e modo leitura. 54 aulas e 281 questões preservadas, 89 ciclos indexados. [Roadmap](docs/ROADMAP_ACADEMIA_CARCACA.md).
+
 Banco de criaturas compartilhado pelos jogos ambientados na **Carcaça**.
 
 **O projeto tem duas camadas independentes:** um acervo importado de fichas licenciadas de D&D e similares (`dist/`) e uma **curadoria autoral** (`curadoria/`) que dá às criaturas identidade, ecologia, regiões e movimentos inspirados em Dungeon World.

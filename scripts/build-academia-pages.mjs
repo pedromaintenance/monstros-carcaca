@@ -392,7 +392,8 @@ const sources=[
 {"cycle":136,"doc":"docs/BESTIARIO_DENTES_COSTA_SUL_CICLO136.md","data":"data/propostas/bestiario-dentes-costa-sul-ciclo136.json"},
 {"cycle":137,"doc":"docs/BESTIARIO_ARQUIPELAGO_CORRENTES_ERRANTES_CICLO137.md","data":"data/propostas/bestiario-arquipelago-correntes-errantes-ciclo137.json"},
 {"cycle":138,"doc":"docs/BESTIARIO_HABITANTES_LINHA_VERMELHA_CICLO138.md","data":"data/propostas/bestiario-habitantes-linha-vermelha-ciclo138.json"},
-{"cycle":139,"doc":"docs/BESTIARIO_COSTELAS_GOLZDOV_CICLO139.md","data":"data/propostas/bestiario-costelas-golzdov-ciclo139.json"}
+{"cycle":139,"doc":"docs/BESTIARIO_COSTELAS_GOLZDOV_CICLO139.md","data":"data/propostas/bestiario-costelas-golzdov-ciclo139.json"},
+{"cycle":140,"doc":"docs/BESTIARIO_MONSTROS_TRABALHAM_RUINAS_CICLO140.md","data":"data/propostas/bestiario-monstros-trabalham-ruinas-ciclo140.json"}
 ];
 const file=path.join(out,'biblioteca','catalogo.json'),catalog=JSON.parse(await fs.readFile(file,'utf8'));
 const escape=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));

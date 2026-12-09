@@ -7,6 +7,8 @@ on:
       - 'portal-src/**'
       - 'portal-wiki/**'
       - 'scripts/build-portal-avancado.mjs'
+      - 'scripts/build-portal-shell.mjs'
+      - 'scripts/test-portal-browser.mjs'
       - 'scripts/portal-licencas.mjs'
       - 'tests/portal-avancado.test.mjs'
       - 'package.json'
@@ -132,12 +134,27 @@ jobs:
           test -f .public-pages/assets/painel.js
           test -f .public-pages/academia/glossario/index.html
           test -f .public-pages/versao.json
+          test -f .public-pages/portal-shell.css
+          test -f .public-pages/portal-shell.mjs
+          test -f .public-pages/assets/portal-icons.svg
+          grep -q 'data-archivum-shell="0.8"' .public-pages/index.html
           test -f .public-pages/academia/oficina/index.html
           test -f .public-pages/academia/regioes/index.html
           test -f .public-pages/academia/catalogo-criaturas/index.html
           test -f .public-pages/academia/perfis-candidatos.json
           test -f .public-pages/pagefind/pagefind-ui.js
           test -f .public-pages/atlas/index.html
+      - name: Instalar Chromium para teste de interface
+        run: npx playwright install --with-deps chromium
+      - name: Validar interface desktop e mobile
+        run: npm run portal:smoke
+      - name: Guardar capturas de teste
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: archivum-smoke
+          path: artifacts/portal-smoke/
+          if-no-files-found: ignore
       - name: Enviar artefato do Pages
         uses: actions/upload-pages-artifact@v3
         with:

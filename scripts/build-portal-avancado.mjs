@@ -1,4 +1,4 @@
-import fs from 'node:fs/promises';import {writeProfiles} from './build-perfis-candidatos.mjs';
+import fs from 'node:fs/promises';import {buildPortalShell} from './build-portal-shell.mjs';import {writeProfiles} from './build-perfis-candidatos.mjs';
 import path from 'node:path';
 import MarkdownIt from 'markdown-it';
 import Ajv from 'ajv';
@@ -69,4 +69,5 @@ await build({entryPoints:{explore:'portal-src/explore.mjs',study:'portal-src/stu
 await writeProfiles(out);
 // Search explicitly selected public portal pages only; do not index pre-existing Atlas or arbitrary files.
 for(const p of ['index.html','academia/index.html','academia/fundamentos/index.html','academia/geografia/index.html','academia/historia/index.html','academia/politica/index.html','academia/sociedades/index.html','academia/literatura/index.html','academia/bestiario/index.html','academia/cosmologia/index.html','academia/magia/index.html','academia/etnologia/index.html','academia/economia/index.html','academia/prosopografia/index.html','academia/avaliacao/index.html','academia/glossario/index.html','academia/oficina/index.html','academia/regioes/index.html','academia/catalogo-criaturas/index.html','biblioteca/index.html','biblioteca/vozes/index.html','regioes/index.html','cronologia/index.html','busca/index.html','explorar/index.html','estudos/index.html']){const dest=path.join(out,p);let s=await fs.readFile(dest,'utf8');s=s.replace(/<main(?=[ >])/,'<main data-pagefind-body').replace(/<main data-pagefind-body data-pagefind-body/,'<main data-pagefind-body');await write(dest,s)}
+await buildPortalShell(out,catalog);
 console.log('Portal:',catalog.entries.length,'ciclos,',entities.length,'verbetes,',edges.length,'relações documentais,',creatures.length,'fichas de curadoria');
