@@ -1,6 +1,6 @@
 # Roadmap da Academia da Carcaça
 
-Atualização: 2026-12-08. Publicação confirmada pelo Actions, não inferida do commit.
+Atualização: 2026-12-09. Publicação confirmada pelo Actions, não inferida do commit.
 
 | Versão | Entrega | Estado |
 |---|---|---|
@@ -24,11 +24,21 @@ Atualização: 2026-12-08. Publicação confirmada pelo Actions, não inferida d
 - Auditoria estrutural das 272 questões anteriores; revisão editorial individual de 37 (Fundamentos e Geografia), 148 comentários por alternativa e quatro perguntas com distratores alterados. Nove questões novas têm comentários próprios. Preservados os enunciados, IDs e gabaritos anteriores. Restam 235 questões antigas para revisão editorial.
 - Sessões guiadas de 10/20 questões, foco cognitivo, busca por termos dentro das aulas e correção por alternativa quando disponível. Prévia é amostra, não lista congelada; erros têm prioridade mesmo fora do foco.
 - 72 termos selecionados, onze fichas regionais comparáveis e catálogo de perfis por ciclo, com repetição nominal e fichas DW/D&D distintas. Não inferir identidade biológica ou topologia.
-- Publicação v0.6 confirmada; v0.7 depende do workflow final. Teste humano mobile, restauração no navegador e avaliação pedagógica ainda pendentes. Nenhuma canonização.
+- Publicação v0.7 confirmada (run 47980791294). Teste humano mobile, restauração no navegador e avaliação pedagógica ainda pendentes. Nenhuma canonização.
 
-## v0.8 — A Biblioteca Viva (próximo ciclo)
-P0: confirmar deploy v0.7 e regressão de navegação, sessões, correção, backup e flashcards. Corrigir falhas antes de ampliar.
-P1: revisar individualmente as 235 questões antigas pendentes, em lotes por disciplina; começar Bestiário (65 anteriores), História e Política. Preservar ID e gabarito, registrar mudanças e comentários por alternativa e usar fontes originais.
-P1: comparação lado a lado das retomadas, fichas completas DW/D&D e referências cruzadas para perfis; preservar versões e estados; não fundir nomes. Incorporar CXXXIX e ciclos posteriores após verificar status.
-P2: salvar sessão guiada antes de iniciar, retomar sessão interrompida, revisar após intervalo com histórico e feedback por tema. Separar progresso FSRS e acertos.
-P2: ampliar leituras regionais, exercícios de mesa e glossário por seleção explícita de fontes. Aceite: testes de IDs, retomada de sessão, links, backup e deploy verificável. Sem autenticação, novos motores de RPG ou homologação automática.
+## v0.8 — Archivum: interface e experiência de uso
+Repriorização a pedido do autor: foco em aparência e funcionalidade, sem ampliar currículo. Manter 12 disciplinas, 54 aulas, 281 questões, 88 ciclos, 72 verbetes e 54 perfis de criaturas. Nenhum ID, enunciado, gabarito, fonte ou chave de progresso acadêmico alterado.
+- Design system escuro de grimório digital, navegação lateral com grupos, cabeçalho compacto e menu móvel, atalhos de páginas/disciplinas, favoritos e histórico recente locais.
+- Nova home orientada ao uso: próxima leitura, progresso, favoritos, ferramentas de estudo e exploração.
+- Academia com cartões de disciplina, busca, filtro por progresso, sumário de aula com estado de conclusão, modo leitura, três tamanhos de texto e duas atmosferas escuras.
+- Shell gerado em build somente nas páginas nativas permitidas e leitores autorizados; Atlas original e Starlight mantêm estrutura própria (Starlight recebe ajuste visual). Pagefind continua busca de conteúdo; Ctrl+K abre atalhos locais.
+- Preservar dados locais existentes e manter preferências/favoritos em chaves independentes. Sem sincronização.
+- Aceite: testes de rotas e armazenamento, preservação de âncoras/scripts, artefatos, deploy GitHub Pages; teste humano visual ainda necessário. Backlog anterior (235 questões, fichas completas, comparação de variantes, sessão persistente) adiado explicitamente, não descartado.
+
+## v0.9 — A Mesa de Estudos (próximo ciclo)
+P0: validar v0.8 no desktop e celular, especialmente contraste, navegação por teclado, busca, foco de diálogos, aulas longas e widgets de visualização. Corrigir regressões antes de ampliar.
+P1: persistir sessão de 10/20 questões com IDs estáveis, respostas parciais e retomada; tornar a prévia exatamente a seleção efetiva, sem novo sorteio; confirmar compatibilidade com histórico e backups.
+P1: comparação lado a lado das variantes e leitura de fichas DW/D&D completas, filtros por região/natureza/ciclo, links para estudos e dossiês.
+P1: alinhar visual e navegação da Enciclopédia Starlight e do Atlas original sem ampliar a publicação de informações reservadas; oferecer acesso rápido à biblioteca e retornar ao local de leitura.
+P2: retomar revisão pedagógica em lotes (235 antigas pendentes, Bestiário primeiro), incorporar CXXXIX ao currículo e demais ciclos apenas após verificar fontes e status.
+Critérios: testes de preservação de IDs, retomada com recarregamento, filtros, links, navegação móvel e deploy verificável; sem autenticação, telemetria ou novos motores de RPG.
