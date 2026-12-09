@@ -388,6 +388,10 @@ Primeiro laboratório narrativo autônomo: [HTML local](exemplos/laboratorio-nar
 
 [Dossiê com fichas duplas](docs/BESTIARIO_COSTELAS_GOLZDOV_CICLO139.md) · [Dados estruturados](data/propostas/bestiario-costelas-golzdov-ciclo139.json). **6 criaturas (1 retomada do LVI, 5 inéditas, incluindo 1 derivada de habitat XLVI), 6 fichas DW, 6 fichas D&D 5e, 20 movimentos, 1 boss anatômico.** 12 verificações estruturais; identidade de Golzdov preservada; sem playtest ou canonização. Nota de auditoria sobre versões anteriores da Medusa e da Manta.
 
+## Ciclo CXL — Os monstros que trabalham nas ruínas
+
+[Dossiê com fichas duplas](docs/BESTIARIO_MONSTROS_TRABALHAM_RUINAS_CICLO140.md) · [Dados estruturados](data/propostas/bestiario-monstros-trabalham-ruinas-ciclo140.json). **6 criaturas (3 retomadas LII/LVI, 3 inéditas), 6 fichas DW, 6 fichas D&D 5e, 20 movimentos, 1 boss de circulação.** 13 verificações estruturais; sem playtest ou canonização.
+
 ## Direção editorial atual — Worldbuilding primeiro
 
 A expansão do projeto foi **repriorizada**: antes de acrescentar mais monstros, números ou encontros mecânicos, desenvolveremos **história, geografia, costumes, religião, política, trabalho, migrações e relações entre povos**. O bestiário continua disponível, mas não deve dirigir sozinho a construção da Carcaça.

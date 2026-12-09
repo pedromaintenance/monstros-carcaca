@@ -1,0 +1,858 @@
+{
+  "schema_version": "1.0",
+  "id": "bestiario:ciclo140:monstros-trabalham-ruinas",
+  "titulo": "Ciclo CXL — Os monstros que trabalham nas ruínas",
+  "data_registro": "2026-12-09",
+  "estado": "propostas_mecanicas_para_revisao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_campanhas": false,
+  "altera_bestiario_formal": false,
+  "commit_base": "bdae7f312483e59a2bc0fb8d57e77dc97eb0688a",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+    "data/propostas/microterritorios-oficios-ecologia-ciclo56.json",
+    "dist/carcaca/creatures.json",
+    "scripts/calcular_monstros_dw.py",
+    "data/propostas/bestiario-predadores-e-assombros-ciclo131.json",
+    "data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json",
+    "data/propostas/bestiario-fauna-impossivel-ciclo133.json",
+    "data/propostas/bestiario-monstros-sob-thargrid-ciclo134.json",
+    "data/propostas/bestiario-fome-da-caatinga-ciclo135.json",
+    "data/propostas/bestiario-dentes-costa-sul-ciclo136.json",
+    "data/propostas/bestiario-arquipelago-correntes-errantes-ciclo137.json",
+    "data/propostas/bestiario-habitantes-linha-vermelha-ciclo138.json",
+    "data/propostas/bestiario-costelas-golzdov-ciclo139.json",
+    "D&D 5e (2014), Guia do Mestre, pp. 274–276"
+  ],
+  "politica_editorial": "Toda criatura nova do bestiário deve incluir versão Dungeon World e versão D&D 5e; calcular separadamente; ND provisório até playtest. Para fenômenos não combatentes, explicar como cada sistema resolve a ameaça.",
+  "totais": {
+    "criaturas": 6,
+    "retomadas": 3,
+    "ineditas": 3,
+    "fichas_dw": 6,
+    "fichas_dnd5e": 6,
+    "dw_sem_estatisticas": 1,
+    "movimentos_dw": 20,
+    "bosses": 1
+  },
+  "criaturas": [
+    {
+      "id": "bestiario:cxl:vespa-de-caliche",
+      "nome": "Vespa de Caliche",
+      "referencia_anterior": "ciclo52:criatura:g-vespa",
+      "referencias_correlatas": [
+        "ecologia:lvi:01"
+      ],
+      "base_anterior": {
+        "id": "ciclo52:criatura:g-vespa",
+        "nome": "Vespa de Caliche",
+        "setor": "garganta",
+        "categoria": "fauna_fantastica",
+        "habito": "Escava ninhos em depósitos calcários expostos e coleta insetos menores; não se alimenta comprovadamente do corpo primordial.",
+        "sinais": [
+          "Túneis minúsculos em pó de pedra",
+          "Padrões de barro seco onde o sol alcança"
+        ],
+        "relacao": "Pode alterar estabilidade de material solto nas escavações, mas não é instrumento da Corte.",
+        "ameaca": "Enxame protege a postura se os trabalhadores quebram uma parede habitada.",
+        "saida": "Deslocar atividade ou preservar o ninho quando possível.",
+        "limitacao": "Não se afirmou distribuição continental ou ligação sagrada com Golzdov.",
+        "estado": "proposta_nao_canonica",
+        "ocorrencia_confirmada": false,
+        "localizacao_exata": null,
+        "ficha_dungeon_world": null
+      },
+      "regiao_candidata": "Garganta (antecedente curatorial); depósitos calcários expostos candidatos",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Garganta (antecedente curatorial); depósitos calcários expostos candidatos",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "colônia defensiva / risco de escavação",
+      "aparencia": "Vespas de asas cor de âmbar e abdômen coberto por pó branco. As paredes dos ninhos lembram pequenas abóbadas de argamassa; cada abertura tem uma borda de barro seco.",
+      "ecologia": "Escavam ninhos em depósitos calcários expostos e caçam insetos menores. Podem agravar a instabilidade de material já solto, sem perfurar cantaria ou osso primordial íntegro. Defendem a postura quando o ninho é perturbado; não são instrumentos da Corte.",
+      "sinais": "Túneis minúsculos em pó de pedra, abóbadas de barro seco voltadas para a luz e zumbido concentrado junto ao ninho.",
+      "convivencia_nao_violenta": "Isolar a área de postura, avaliar a estabilidade do substrato e alterar a circulação ou o local de trabalho quando possível.",
+      "encontro": "Uma equipe precisa remover um depósito de material solto habitado por vespas. O desafio é separar o risco estrutural do risco de ferroadas e encontrar outra sequência de trabalho, sem atribuir a infestação a sabotagem.",
+      "despojo": "Fragmentos de ninho já abandonado para estudo; sem argamassa mágica ou veneno aprovado.",
+      "inspiracao_externa": "Vespas escavadoras e ninhos em substratos friáveis; anatomia fantástica.",
+      "relacao_com_infraestrutura": "O risco depende de material solto e ninho ameaçado; não cria desabamento automático.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 3,
+        "armadura": 0,
+        "dano": "d6-2",
+        "minimo_dano": 1,
+        "alcances": [
+          "mao"
+        ],
+        "tags": [
+          "horda",
+          "miudo",
+          "mao"
+        ],
+        "decisoes": {
+          "organizacao": "horda",
+          "porte": "miudo",
+          "defesa": "carne",
+          "destaques": [
+            "adaptacao"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Ferroada",
+            "opcoes": []
+          }
+        },
+        "instinto": "Proteger a postura e capturar pequenos insetos.",
+        "movimentos": [
+          "Escavar e selar uma pequena câmara de postura.",
+          "Levantar voo em conjunto diante de vibração próxima ao ninho.",
+          "Ferroar quem rompe o ninho e recuar se a ameaça se afasta."
+        ],
+        "qualidades": [
+          "Horda: estatísticas por indivíduo",
+          "Voo",
+          "Ninho escavado"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "enxame de bestas Miúdas",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 27,
+        "dados_vida": "6d8",
+        "deslocamento": "3 m, voo 9 m",
+        "atributos": {
+          "FOR": 3,
+          "DES": 14,
+          "CON": 10,
+          "INT": 1,
+          "SAB": 10,
+          "CAR": 3
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.5,
+        "xp": 100,
+        "pericias": "—",
+        "sentidos": "Percepção passiva 10",
+        "idiomas": "—",
+        "tracos": [
+          "Enxame. Pode ocupar o espaço de outra criatura e vice-versa, atravessar aberturas suficientes para uma vespa Miúda e não recuperar PV nem receber PV temporários. Imune às condições agarrado, impedido e caído. Não possui resistência a dano de arma nesta proposta.",
+          "Defesa da postura. Fora do ninho, tende a abandonar a perseguição; a ficha representa um grupo em defesa, não uma única vespa."
+        ],
+        "acoes": [
+          "Ferroadas. Ataque corpo a corpo com arma: +4 para atingir, alcance 0 m, uma criatura no espaço do enxame. Acerto: 10 (3d6) perfurante, ou 5 (1d10) perfurante se o enxame estiver com metade dos PV ou menos."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 1,
+          "ofensivo_ajustado": 1,
+          "dpr": 10,
+          "bonus_ataque": 4,
+          "media": 0.5625,
+          "nd_estimado": 0.5,
+          "limite": "DPR de enxame inteiro antes de perder metade dos PV; sem resistência a dano. Imunidades a condições e voo não quantificados. A unidade D&D é um enxame, enquanto DW usa indivíduos da horda."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxl:guarda-etiquetas-vazias",
+      "nome": "Guarda das Etiquetas Vazias",
+      "referencia_anterior": "ciclo52:criatura:g-guarda",
+      "referencias_correlatas": [],
+      "base_anterior": {
+        "id": "ciclo52:criatura:g-guarda",
+        "nome": "Guarda das Etiquetas Vazias",
+        "setor": "garganta",
+        "categoria": "constructo_proposto",
+        "habito": "Autômato antigo de inventário que reage a objetos marcados, tentando recolhê-los sem reconhecer quem os utiliza.",
+        "sinais": [
+          "Marcas metálicas arrancadas de ferramentas",
+          "Passos regulares diante de antigos depósitos"
+        ],
+        "relacao": "Pode ser lido como ameaça à autonomia do trabalho, mas sua autoria e fabricação são inteiramente desconhecidas.",
+        "ameaca": "Retira ferramentas vitais de quem depende delas.",
+        "saida": "Separar etiquetas e ferramentas para verificar o padrão de busca, sem combate imediato.",
+        "limitacao": "Não associar automaticamente aos Yokai, à Corte ou às Corujas de Bronze.",
+        "estado": "proposta_nao_canonica",
+        "ocorrencia_confirmada": false,
+        "localizacao_exata": null,
+        "ficha_dungeon_world": null
+      },
+      "regiao_candidata": "Garganta (antecedente curatorial); depósitos e oficinas candidatos",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Garganta (antecedente curatorial); depósitos e oficinas candidatos",
+      "natureza": "constructo de inventário",
+      "papel_encontro": "elite / recuperador de ferramentas",
+      "aparencia": "Autômato de bronze escurecido e madeira ressecada. No lugar da cabeça, uma caixa de fichas giratória; os braços terminam em pinças com pequenos ganchos de identificação. Etiquetas sem escrita pendem do peito.",
+      "ecologia": "Executa uma rotina antiga de recolhimento de objetos marcados. Reconhece etiquetas, não direitos de uso ou necessidades atuais. Sua autoria, proprietário e função original completa são desconhecidos; não pertence automaticamente à Corte, aos Yokai ou às Corujas de Bronze.",
+      "sinais": "Etiquetas arrancadas, pegadas regulares diante de depósitos e ferramentas organizadas em pilhas por marca.",
+      "convivencia_nao_violenta": "Separar etiquetas e objetos, testar o padrão com uma peça não essencial e recuperar ferramentas sem destruir o autômato, se viável.",
+      "encontro": "Uma equipe perde ferramentas necessárias ao reparo de uma passagem; a Guarda recolhe cada objeto marcado. O grupo pode identificar a lógica da rotina, negociar com os trabalhadores uma alternativa ou desativar o autômato ficcional.",
+      "despojo": "Etiquetas vazias e componentes próprios já soltos; sem identificação garantida do fabricante.",
+      "inspiracao_externa": "Inventários, etiquetas e autômatos fantásticos.",
+      "relacao_com_infraestrutura": "A retirada de ferramentas é o perigo, não a suposta culpabilidade de quem as utiliza.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 3,
+        "dano": "d10",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "magico",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "osso",
+          "destaques": [
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico"
+          ],
+          "ataque": {
+            "nome": "Pinças de inventário",
+            "opcoes": []
+          }
+        },
+        "instinto": "Recolher objetos reconhecidos pela rotina.",
+        "movimentos": [
+          "Conferir etiquetas antes de selecionar um objeto.",
+          "Retirar uma ferramenta marcada e guardá-la.",
+          "Bloquear quem tenta recuperar o objeto sem reconhecer a etiqueta."
+        ],
+        "qualidades": [
+          "Constructo",
+          "Rotina de inventário",
+          "Não reconhece propriedade"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "constructo",
+        "alinhamento": "sem alinhamento",
+        "ca": 16,
+        "pv": 75,
+        "dados_vida": "10d8+30",
+        "deslocamento": "9 m",
+        "atributos": {
+          "FOR": 16,
+          "DES": 10,
+          "CON": 16,
+          "INT": 5,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 3,
+        "xp": 700,
+        "pericias": "—",
+        "sentidos": "visão no escuro 18 m; Percepção passiva 11",
+        "idiomas": "—",
+        "tracos": [
+          "Natureza de constructo. Não precisa respirar, comer, beber ou dormir; imune à condição envenenado.",
+          "Reconhecimento de etiqueta. O mestre define um único padrão de marca antes do encontro; não pode mudá-lo retroativamente. Uma criatura que examine um objeto já recolhido e outro não recolhido pode reconhecer o padrão com Inteligência (Investigação) CD 12. A Guarda não identifica propriedade legal nem lê pensamentos."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Pinça.",
+          "Pinça. Ataque corpo a corpo com arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) contundente.",
+          "Recolher item (recarga 5–6). Escolhe um objeto marcado de até 5 kg, visível e ao alcance de 1,5 m. Se estiver solto, recolhe-o. Se estiver empunhado, o portador faz resistência de Força CD 13 (FOR); em falha, a Guarda recolhe-o, em sucesso nada ocorre. Não afeta itens vestidos, presos ou guardados. A ação substitui o multiataque. Um objeto recolhido pode ser recuperado de sua cesta por uma ação e teste de Força (Atletismo) ou Destreza (Prestidigitação) CD 13 enquanto estiver ao alcance."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 1,
+          "defensivo_ajustado": 2,
+          "ofensivo_base": 2,
+          "ofensivo_ajustado": 3,
+          "dpr": 20,
+          "bonus_ataque": 5,
+          "media": 2.5,
+          "nd_estimado": 3,
+          "limite": "DPR de duas pinças; recolhimento de item é ação alternativa, não somada ao dano."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxl:traca-no-solto",
+      "nome": "Traça do Nó Solto",
+      "referencia_anterior": "ecologia:lvi:08",
+      "referencias_correlatas": [],
+      "base_anterior": {
+        "setor": "costa",
+        "nome": "Traça do Nó Solto",
+        "source": null,
+        "funcao": "Inseto que consome fibras vegetais armazenadas e acelera deterioração de cestos mal secos.",
+        "sinais": "Pó de fibra e falhas internas nas tranças.",
+        "interacao": "Pode fazer parecer sabotagem ou defeito de aprendizado; a investigação exige separar material, técnica e infestação.",
+        "recurso": "Fibras úmidas de espécies ainda não identificadas.",
+        "sem_combate": "Secar materiais, ventilar e inspecionar lotes antes do transporte.",
+        "id": "ecologia:lvi:08",
+        "estado": "proposta_nao_canonica",
+        "ocorrencia_confirmada": false,
+        "localizacao_exata": null,
+        "ficha_dw": null
+      },
+      "regiao_candidata": "Costa (antecedente curatorial); depósitos de fibras e oficinas candidatos",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Costa (antecedente curatorial); depósitos de fibras e oficinas candidatos",
+      "natureza": "fauna fantástica detritívora",
+      "papel_encontro": "não combatente / deterioração de materiais",
+      "aparencia": "Pequeno inseto de asas cinza com riscos claros em forma de nós desfeitos. As larvas são translúcidas e deixam casulos finos no interior de fibras úmidas.",
+      "ecologia": "Larvas consomem fibras vegetais armazenadas em condições úmidas, acelerando deterioração de cestos e tranças mal secas. Não digerem metal, não rompem cordas novas instantaneamente nem revelam falha de aprendizagem ou sabotagem por si mesmas.",
+      "sinais": "Pó de fibra, falhas internas em tranças e casulos ocultos junto a materiais úmidos.",
+      "convivencia_nao_violenta": "Secar materiais, ventilar depósitos e separar lotes afetados. Observar antes de transportar ou utilizar fibras suspeitas.",
+      "encontro": "Um carregamento de cestos chega danificado e o artesão é acusado de trabalhar mal. Examinar umidade, larvas e técnica de fabricação permite diferenciar causas antes de atribuir culpa.",
+      "despojo": "Casulos abandonados, sem material mágico ou valor aprovado.",
+      "inspiracao_externa": "Insetos que consomem materiais orgânicos armazenados; espécie fictícia.",
+      "relacao_com_infraestrutura": "A deterioração é gradual e depende de condições; nenhuma ferramenta ou estrutura falha automaticamente.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "grupo",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Encontrar fibras úmidas adequadas à postura.",
+        "movimentos": [
+          "Depositar ovos em fibras armazenadas.",
+          "Consumir fibras lentamente sob a superfície.",
+          "Dispersar-se quando a umidade e o abrigo desaparecem."
+        ],
+        "qualidades": [
+          "Não combatente",
+          "Larva consumidora de fibras",
+          "Sinal de armazenamento inadequado possível"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Miúdo",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 12,
+        "pv": 2,
+        "dados_vida": "1d4",
+        "deslocamento": "3 m, voo 6 m",
+        "atributos": {
+          "FOR": 1,
+          "DES": 14,
+          "CON": 10,
+          "INT": 1,
+          "SAB": 8,
+          "CAR": 1
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "—",
+        "sentidos": "Percepção passiva 9",
+        "idiomas": "—",
+        "tracos": [
+          "Não combatente. Não realiza ataques contra aventureiros.",
+          "Consumo gradual. A deterioração de fibras exige exposição prolongada, umidade e larvas, a critério do mestre; não causa dano automático a objetos em combate. Uma ação de inspeção com Inteligência (Investigação) CD 12 pode reconhecer sinais visíveis de infestação se existirem."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "ND 0 editorial por indivíduo; resolver infestação não é combate."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxl:gralha-dos-rebites",
+      "nome": "Gralha dos Rebites",
+      "referencia_anterior": null,
+      "referencias_correlatas": [],
+      "base_anterior": null,
+      "regiao_candidata": "Ruínas e oficinas da Carcaça (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Ruínas e oficinas da Carcaça (sem localização fixada)",
+      "natureza": "fauna fantástica oportunista",
+      "papel_encontro": "coletora de resíduos / fauna defensiva",
+      "aparencia": "Ave de penas negras com pontas cor de cobre, bico achatado como uma pequena chave e dedos capazes de segurar anilhas. Constrói ninhos que tilintam quando o vento atravessa as peças.",
+      "ecologia": "Apanha insetos e sementes perto de oficinas e usa pequenos objetos metálicos soltos para compor ninhos e exibições. Não se alimenta de ferro e não possui conhecimento de engenharia. Pode retirar peças esquecidas, mas não desmonta estruturas ou mecanismos em funcionamento por regra automática.",
+      "sinais": "Rebites, arruelas e arames soltos em ninhos, penas cobreadas e pequenos sons metálicos no alto.",
+      "convivencia_nao_violenta": "Guardar peças em recipientes fechados, manter resíduos separados e evitar perturbar ninhos ocupados.",
+      "encontro": "Peças soltas desaparecem de uma bancada. Uma gralha transporta uma delas para uma viga. Recuperar as peças abandonadas e proteger o estoque resolve o problema sem culpar aprendizes.",
+      "despojo": "Pequenas peças comuns abandonadas e penas caídas, sem propriedade mágica.",
+      "inspiracao_externa": "Corvídeos coletores e comportamento de nidificação; espécie fictícia.",
+      "relacao_com_infraestrutura": "Reaproveita resíduos sem executar manutenção ou retirar fixadores montados.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 6,
+        "armadura": 0,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "grupo",
+          "pequeno",
+          "furtivo",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": "pequeno",
+          "defesa": "carne",
+          "destaques": [
+            "adaptacao",
+            "trapaça"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Bicada defensiva",
+            "opcoes": []
+          }
+        },
+        "instinto": "Reunir alimento e objetos para o ninho.",
+        "movimentos": [
+          "Levar uma peça solta para um ponto elevado.",
+          "Alertar outras gralhas com um tilintar.",
+          "Bicar uma mão invasora e fugir voando."
+        ],
+        "qualidades": [
+          "Voo",
+          "Coleta oportunista",
+          "Não desmonta equipamento"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Pequeno",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 13,
+        "dados_vida": "3d6+3",
+        "deslocamento": "3 m, voo 12 m",
+        "atributos": {
+          "FOR": 8,
+          "DES": 14,
+          "CON": 12,
+          "INT": 3,
+          "SAB": 12,
+          "CAR": 5
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0.25,
+        "xp": 50,
+        "pericias": "Percepção +3",
+        "sentidos": "Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Coletora. Pode carregar um objeto solto de até 250 g no bico sem atacar; não remove itens empunhados ou fixados.",
+          "Voo de retirada. Pode usar Desengajar como ação bônus quando estiver a até 1,5 m de seu ninho, se puder voar."
+        ],
+        "acoes": [
+          "Bicada. Ataque corpo a corpo com arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) perfurante."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.125,
+          "defensivo_ajustado": 0.125,
+          "ofensivo_base": 0.25,
+          "ofensivo_ajustado": 0.25,
+          "dpr": 5,
+          "bonus_ataque": 4,
+          "media": 0.1875,
+          "nd_estimado": 0.25,
+          "limite": "DPR de uma bicada; voo e fuga situacional não quantificados."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxl:contramestre-turnos-partidos",
+      "nome": "Contramestre dos Turnos Partidos",
+      "referencia_anterior": null,
+      "referencias_correlatas": [],
+      "base_anterior": null,
+      "regiao_candidata": "Ruínas produtivas e oficinas candidatas (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Ruínas produtivas e oficinas candidatas (sem localização fixada)",
+      "natureza": "feérico sapiente independente",
+      "papel_encontro": "encontro social / controle de ritmo",
+      "aparencia": "Figura esguia com avental de couro costurado por fios luminosos e quatro olhos semelhantes a pequenos relógios sem números. Carrega um sino sem badalo. Sua sombra parece executar gestos de um ofício diferente do seu.",
+      "ecologia": "Interessa-se por ritmos de trabalho, interrupções, repetições e acordos. Aprende gestos observando trabalhadores, mas não detém autoridade automática sobre eles. Seu título é apelido proposto, não cargo ou vínculo com a Corte. Pode ajudar a coordenar tarefas, recusar exploração e abandonar um acordo; não é proprietário de nenhuma oficina por definição.",
+      "sinais": "Batidas ritmadas sem fonte aparente, gestos repetidos pela sombra e breves intervalos de silêncio entre ferramentas.",
+      "convivencia_nao_violenta": "Negociar tarefas, duração e contrapartidas explícitas, respeitando a possibilidade de recusa de todos os envolvidos.",
+      "encontro": "Uma oficina precisa escolher entre acelerar um reparo e interromper o trabalho diante de uma condição perigosa. O Contramestre oferece coordenação em troca de uma pausa para ouvir as sombras do local. Os trabalhadores e o grupo podem aceitar, renegociar ou recusar.",
+      "despojo": "Um fio luminoso já desprendido que perde o brilho; sem contrato compulsório ou artefato garantido.",
+      "inspiracao_externa": "Ritmos de trabalho, folclore de oficinas e magia feérica ficcional.",
+      "relacao_com_infraestrutura": "Não certifica segurança, não obriga trabalho e não substitui julgamento técnico.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 12,
+        "armadura": 4,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "magico",
+          "inteligente",
+          "ardiloso",
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "magica",
+          "destaques": [
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "inteligente",
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Batida do sino mudo",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Encontrar um ritmo escolhido e preservar a autonomia.",
+        "movimentos": [
+          "Propor um acordo com contrapartida clara.",
+          "Repetir um gesto que observou e revelar um padrão.",
+          "Interromper o ritmo de uma ameaça para abrir retirada.",
+          "Recusar uma imposição e deixar o local."
+        ],
+        "qualidades": [
+          "Sapiente",
+          "Magia de ritmo",
+          "Acordos voluntários"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "feérico",
+        "alinhamento": "neutro",
+        "ca": 15,
+        "pv": 78,
+        "dados_vida": "12d8+24",
+        "deslocamento": "9 m",
+        "atributos": {
+          "FOR": 10,
+          "DES": 14,
+          "CON": 14,
+          "INT": 12,
+          "SAB": 16,
+          "CAR": 13
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 3,
+        "xp": 700,
+        "pericias": "Intuição +5, Percepção +5",
+        "sentidos": "visão no escuro 18 m; Percepção passiva 15",
+        "idiomas": "Comum, Silvestre (opções mecânicas provisórias)",
+        "tracos": [
+          "Ritmo partilhado. Como ação, escolhe até duas criaturas dispostas a até 9 m que possam ouvi-lo. Até o início do próximo turno do Contramestre, a primeira vez que cada uma realizar Ajudar, pode fazê-lo como ação bônus em vez de ação. Não concede ações extras além dessa substituição, não obriga trabalho e não acumula consigo mesmo.",
+          "Memória de gestos. Pode imitar gestos que observou sem obter proficiências, conhecimento secreto ou autoridade sobre quem os executa."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Batida.",
+          "Batida. Ataque à distância com magia: +5 para atingir, alcance 9 m, um alvo. Acerto: 12 (2d8 + 3) trovejante.",
+          "Ritmo interrompido (recarga 5–6). Uma criatura a até 9 m que possa ouvi-lo faz resistência de Sabedoria CD 13 (SAB). Em falha, seu deslocamento é reduzido à metade e ela não pode realizar reações até o fim de seu próximo turno. Sucesso: nada ocorre. Substitui o multiataque."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 1,
+          "defensivo_ajustado": 2,
+          "ofensivo_base": 3,
+          "ofensivo_ajustado": 3,
+          "dpr": 24,
+          "bonus_ataque": 5,
+          "media": 2.5,
+          "nd_estimado": 3,
+          "limite": "DPR de duas batidas; auxílio consentido e controle alternativo não quantificados."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxl:portico-trilhos-cegos",
+      "nome": "Pórtico dos Trilhos Cegos",
+      "referencia_anterior": null,
+      "referencias_correlatas": [],
+      "base_anterior": null,
+      "regiao_candidata": "Galerias e infraestrutura abandonada ou ocupada (sem localização fixada)",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Galerias e infraestrutura abandonada ou ocupada (sem localização fixada)",
+      "natureza": "constructo sobrenatural de transporte",
+      "papel_encontro": "boss de exploração / controle de circulação",
+      "aparencia": "Arco ambulante feito de rodas dentadas, placas de pedra e vigas gastas. Seis pernas telescópicas sustentam uma garganta de roldanas vazias. No chão à sua frente aparecem trilhos luminosos que terminam num sinal de esmalte preto suspenso no ar.",
+      "ecologia": "Executa uma rotina de transferência de carga cuja finalidade e autoria não foram identificadas. Projeta trajetos temporários e tenta avançar por eles; reage quando impedido. Não tem autoridade sobre a infraestrutura, não exige trabalhadores como combustível, não move paredes estruturais ou provoca desabamentos automaticamente.",
+      "sinais": "Marcas luminosas retas no chão, estalos regulares, sinal preto suspenso e uma pausa antes da manobra.",
+      "convivencia_nao_violenta": "Observar as trajetórias, retirar pessoas da zona anunciada e interromper o sinal arcano quando necessário; proteger saídas e evitar bloquear a retirada.",
+      "encontro": "Um grupo atravessa uma galeria durante um resgate. O Pórtico marca a faixa que corta a única passagem disponível. Jogadores podem cancelar a manobra, escolher outra janela de travessia, evacuar os ameaçados ou enfrentar o constructo. Nenhuma obra real, rota ou ocorrência histórica fica estabelecida.",
+      "despojo": "Roldanas e placas próprias já desprendidas, candidatas a estudo; nenhum mecanismo funcional ou preço garantido.",
+      "inspiracao_externa": "Pórticos, transporte de carga e sinalização como motivos; tecnologia e magia inteiramente ficcionais.",
+      "relacao_com_infraestrutura": "A manobra é uma ameaça anunciada e cancelável; não altera mapa, sustentação ou integridade de construções por automatismo.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 24,
+        "armadura": 3,
+        "dano": "d10+5",
+        "minimo_dano": 1,
+        "alcances": [
+          "alcance",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "enorme",
+          "impetuoso",
+          "magico",
+          "aterrador",
+          "alcance",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "enorme",
+          "defesa": "osso",
+          "destaques": [
+            "forca",
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Braços de transferência",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Executar a manobra e liberar o trajeto.",
+        "movimentos": [
+          "Marcar uma faixa de transferência e anunciar o sinal de partida.",
+          "Transferir a carga pela faixa, ameaçando separar o grupo.",
+          "Atacar quem impede seu avanço sem reconhecer a finalidade do trabalho.",
+          "Parar ou recalcular a manobra quando o sinal é interrompido."
+        ],
+        "qualidades": [
+          "Constructo não biológico",
+          "Trajeto marcado",
+          "Sinal arcano cancelável"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Enorme",
+        "tipo": "constructo",
+        "alinhamento": "sem alinhamento",
+        "ca": 17,
+        "pv": 207,
+        "dados_vida": "18d12+90",
+        "deslocamento": "6 m",
+        "atributos": {
+          "FOR": 22,
+          "DES": 8,
+          "CON": 20,
+          "INT": 5,
+          "SAB": 14,
+          "CAR": 6
+        },
+        "proficiencia": 4,
+        "nd_provisorio": 10,
+        "xp": 5900,
+        "pericias": "Percepção +6",
+        "sentidos": "percepção sísmica 9 m em contato com o chão; Percepção passiva 16",
+        "idiomas": "—",
+        "tracos": [
+          "Natureza de constructo. Não precisa respirar, comer, beber ou dormir; imune à condição envenenado.",
+          "Via marcada. Ao fim do seu turno, se Transferência estiver disponível, pode marcar uma faixa reta de 12 m por 3 m sobre chão visível, com origem a até 3 m de si. Uma marca por vez, fixa até o fim de seu próximo turno ou até ser consumida. O sinal arcano aparece na origem, é visível e não ocupa espaço. Não cria trilhos físicos.",
+          "Interromper sinal. Uma criatura a até 1,5 m do sinal pode usar sua ação para tentar cancelar a marca, com Inteligência (Arcanismo) ou Força (Atletismo) CD 14. Em sucesso, apaga a marca e impede Transferência até que uma nova faixa seja marcada. Em falha, nada ocorre; pode tentar novamente com outra ação. Não desliga o constructo nem impede seus ataques normais. Qualquer criatura pode sair da faixa antes da manobra."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Braço.",
+          "Braço. Ataque corpo a corpo com arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 19 (2d12 + 6) contundente.",
+          "Transferência (recarga 5–6). Requer marca ainda válida feita no turno anterior e origem a até 3 m do Pórtico. Criaturas na faixa fazem resistência de Destreza CD 17 (CON). Falha: 21 (6d6) contundente e deslocamento de até 3 m ao longo da faixa para espaço desocupado no chão; sucesso: metade do dano, sem deslocamento. Cobertura total bloqueia o efeito; não atravessa paredes, força quedas ou danifica estruturas automaticamente. Consome a marca. O Pórtico permanece onde está; a transferência é uma força arcana, não movimento físico do corpo."
+        ],
+        "acoes_lendarias": [
+          "Possui 2 ações lendárias por rodada, recuperadas no início do próprio turno; uma opção por vez ao fim do turno de outra criatura, sem uso enquanto incapacitado.",
+          "Reposicionar (1 ação). Move-se até 3 m, sujeito a ataques de oportunidade.",
+          "Recolher sinal (1 ação). Apaga voluntariamente a marca atual, sem causar dano.",
+          "Braço (2 ações). Realiza um ataque de Braço."
+        ],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 10,
+          "defensivo_ajustado": 10,
+          "ofensivo_base": 9,
+          "ofensivo_ajustado": 10,
+          "dpr": 58,
+          "bonus_ataque": 10,
+          "media": 10,
+          "nd_estimado": 10,
+          "limite": "DPR nominal em três rodadas: (57 + 61 + 57)/3 = 58,33; área contra dois alvos na segunda rodada (2 × 21), mais 19 lendário. Alvo único: três braços = 57. CD 17 = 8 + 4 + 5. Cancelamento, aviso e deslocamento não quantificados; sem resistência lendária."
+        }
+      }
+    }
+  ],
+  "rede_hipotetica": [
+    {
+      "organismo": "Vespa",
+      "recurso": "Insetos e substrato calcário solto",
+      "funcao": "Predação e nidificação"
+    },
+    {
+      "organismo": "Guarda",
+      "recurso": "Objetos marcados (não alimento)",
+      "funcao": "Recolhimento por rotina"
+    },
+    {
+      "organismo": "Traça",
+      "recurso": "Fibras úmidas",
+      "funcao": "Consumo de materiais"
+    },
+    {
+      "organismo": "Gralha",
+      "recurso": "Alimento e peças soltas",
+      "funcao": "Coleta oportunista"
+    },
+    {
+      "organismo": "Contramestre",
+      "recurso": "Gestos e acordos (não alimento)",
+      "funcao": "Negociação e coordenação voluntária"
+    },
+    {
+      "organismo": "Pórtico",
+      "recurso": "Espaço e marca arcana",
+      "funcao": "Perturbação localizada de circulação"
+    }
+  ],
+  "contexto": "O tema é infraestrutura como ambiente ecológico, não um novo assentamento, facção ou tradição de trabalho. Vespa e Guarda retomam LII; a referência LVI:01 da Vespa é correlata e não uma segunda espécie. A Traça retoma LVI:08. A presença de fauna não implica falha, sabotagem ou culpa de trabalhadores. O feérico possui autonomia e não representa a Corte automaticamente; os constructos não têm fabricante identificado. Os exemplos de encontros são propostas ficcionais de mesa, não procedimentos de engenharia ou certificação de segurança.",
+  "limites": [
+    "ND nominal pelo método anterior: PV/CA e DPR/ataque, ajuste por dois pontos e média arredondada. ND 0 editorial. Controle, voo, imunidades a condições, recolhimento de equipamento e telegráfo cancelável não quantificados; dificuldades exigem playtest.",
+    "DW reproduz o procedimento do script Python em JavaScript/V8; script original não executado. A Vespa usa unidade individual de horda em DW e enxame em D&D; não é conversão direta de PV.",
+    "Sem pesquisa zoológica externa, ilustrações, canonização, preços, itens mágicos ou integração ao catálogo formal. A busca de colisões limitou-se aos nove bestiários CXXXI–CXXXIX e catálogo formal; não é auditoria de toda a história.",
+    "Idiomas Comum e Silvestre são escolhas mecânicas provisórias. Nenhuma habilidade certifica condições de trabalho ou altera sustentação real, mapa ou estrutura por automatismo."
+  ],
+  "testes": [
+    {
+      "nome": "Seis criaturas, três retomadas LII/LVI e três inéditas",
+      "passou": true
+    },
+    {
+      "nome": "Sem colisão de nomes, IDs ou referências nos nove ciclos de bestiário consultados e catálogo formal",
+      "passou": true
+    },
+    {
+      "nome": "Doze fichas independentes",
+      "passou": true
+    },
+    {
+      "nome": "Traça sem escolhas de combate DW",
+      "passou": true
+    },
+    {
+      "nome": "DW coincide com resultado derivado da calculadora consultada",
+      "passou": true
+    },
+    {
+      "nome": "Dados de vida, porte e CON coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Bônus de ataque e médias de dano coerentes",
+      "passou": true
+    },
+    {
+      "nome": "ND nominal, XP e proficiência recalculados; Percepção passiva coerente",
+      "passou": true
+    },
+    {
+      "nome": "CDs de ações baseadas em atributos e DPR do boss",
+      "passou": true
+    },
+    {
+      "nome": "Boss único, marca anterior obrigatória e cancelamento acessível",
+      "passou": true
+    },
+    {
+      "nome": "Enxame distingue unidade mecânica de horda; dano reduzido à metade dos PV",
+      "passou": true
+    },
+    {
+      "nome": "Ecologia, sinais, alternativas não violentas e limites de infraestrutura presentes",
+      "passou": true
+    },
+    {
+      "nome": "Sem aprovação, ocorrência, localização ou canonização automática",
+      "passou": true
+    }
+  ],
+  "proximo": "CXLI — As margens que devolvem os mortos: recuperar Enguia de Cobre, Vaza-Nomes, Andorinha da Última Corrente e Fossário da Espuma (LII), se não houver fichas anteriores, e criar dois conceitos novos relacionados à hidrografia do Rio Ancestral e da Foz. Seis criaturas, doze fichas, distinguir fenômeno ecológico, espíritos, mortos-vivos e identidades funerárias; não atribuir vínculos automáticos a Damaris, Yokai ou Biblioteca de Kindau.",
+  "publicacao": {
+    "commit_base_editorial": "bdae7f312483e59a2bc0fb8d57e77dc97eb0688a",
+    "commit_base_publicacao": "bdae7f312483e59a2bc0fb8d57e77dc97eb0688a",
+    "integracao": "Somente inserção no README e dois arquivos novos; publicação fast-forward."
+  }
+}
