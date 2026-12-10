@@ -1089,3 +1089,7 @@ A [visão macro no Pages](https://pedromaintenance.github.io/monstros-carcaca/at
 ### Atlas Continental — Macropaisagens e habitats (Ciclo XXXV)
 
 O [Atlas no GitHub Pages](https://pedromaintenance.github.io/monstros-carcaca/atlas/) inclui agora um **inventário macroambiental**: oito famílias de paisagens, 28 grandes ambientes, 15 relações e 12 lacunas rastreáveis ao manuscrito. A [documentação](docs/ATLAS_MACROAMBIENTES_CICLO35.md) e os [dados estruturados](data/atlas/macroambientes-ciclo35.json) não aprovam novas cidades, rotas ou criaturas e não atribuem um bioma especulativo a Shadar-Riverie.
+
+
+### Archivum v0.9
+Refinamento da interface e correção do bloqueio de diálogos no smoke test. [Portal](https://pedromaintenance.github.io/monstros-carcaca/) · [Roadmap](docs/ROADMAP_ACADEMIA_CARCACA.md).

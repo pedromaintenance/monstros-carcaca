@@ -1,5 +1,5 @@
 export const ROOT='/monstros-carcaca/';
-export const VERSION='0.8';
+export const VERSION='0.9';
 export const groups=[
  {title:'Começar',links:[['','Portal','Início e atalhos','home'],['academia/','Academia','Doze disciplinas e simulados','book'],['academia/painel/','Meu aprendizado','Progresso, histórico e backup','chart'],['academia/oficina/','Oficina','Sessões guiadas e busca nas aulas','compass']]},
  {title:'Estudar',links:[['academia/avaliacao/','Oráculo','Avaliação cumulativa e adaptativa','spark'],['estudos/','Flashcards','Repetição espaçada FSRS','cards'],['academia/glossario/','Glossário','Termos e referências','scroll']]},

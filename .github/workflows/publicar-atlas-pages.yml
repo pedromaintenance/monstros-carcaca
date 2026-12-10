@@ -137,7 +137,7 @@ jobs:
           test -f .public-pages/portal-shell.css
           test -f .public-pages/portal-shell.mjs
           test -f .public-pages/assets/portal-icons.svg
-          grep -q 'data-archivum-shell="0.8"' .public-pages/index.html
+          grep -q 'data-archivum-shell="0.9"' .public-pages/index.html
           test -f .public-pages/academia/oficina/index.html
           test -f .public-pages/academia/regioes/index.html
           test -f .public-pages/academia/catalogo-criaturas/index.html

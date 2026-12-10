@@ -1,6 +1,6 @@
 # Roadmap da Academia da Carcaça
 
-Atualização: 2026-12-09. Publicação confirmada pelo Actions, não inferida do commit.
+Atualização: 2026-12-10. Publicação confirmada pelo Actions, não inferida do commit.
 
 | Versão | Entrega | Estado |
 |---|---|---|
@@ -35,10 +35,12 @@ Repriorização a pedido do autor: foco em aparência e funcionalidade, sem ampl
 - Preservar dados locais existentes e manter preferências/favoritos em chaves independentes. Sem sincronização.
 - Aceite: testes de rotas e armazenamento, preservação de âncoras/scripts, artefatos, smoke test Chromium (desktop e mobile) e deploy GitHub Pages; teste humano visual ainda necessário. CXL indexado na biblioteca, sem aula ou perfil adicional no catálogo específico. Backlog anterior (235 questões, fichas completas, comparação de variantes, sessão persistente) adiado explicitamente, não descartado.
 
-## v0.9 — A Mesa de Estudos (próximo ciclo)
-P0: validar v0.8 no desktop e celular, especialmente contraste, navegação por teclado, busca, foco de diálogos, aulas longas e widgets de visualização. Corrigir regressões antes de ampliar.
-P1: persistir sessão de 10/20 questões com IDs estáveis, respostas parciais e retomada; tornar a prévia exatamente a seleção efetiva, sem novo sorteio; confirmar compatibilidade com histórico e backups.
-P1: comparação lado a lado das variantes e leitura de fichas DW/D&D completas, filtros por região/natureza/ciclo, links para estudos e dossiês.
-P1: alinhar visual e navegação da Enciclopédia Starlight e do Atlas original sem ampliar a publicação de informações reservadas; oferecer acesso rápido à biblioteca e retornar ao local de leitura.
-P2: retomar revisão pedagógica em lotes (235 antigas pendentes, Bestiário primeiro), incorporar CXXXIX e CXL ao currículo e demais ciclos apenas após verificar fontes e status.
-Critérios: testes de preservação de IDs, retomada com recarregamento, filtros, links, navegação móvel e deploy verificável; sem autenticação, telemetria ou novos motores de RPG.
+## v0.9 — Archivum refinado
+Prioridade expressa do autor: aparência e funcionalidade. Corrigir bloqueio de publicação v0.8 (Escape não fechou diálogo no teste Chromium, run 48344245223). Gerenciamento explícito de fechamento, foco e exclusividade de diálogos; navegação compacta opcional persistente, dicas de ícones, feedback de favoritos, retorno ao topo e refinamento responsivo de cartões e leitura. Preservar currículo e dados locais. Smoke test continua obrigatório, com verificações adicionais; publicação somente após sucesso. Sem alegação de teste humano.
+
+## v0.10 — A Mesa de Estudos
+P0: confirmar publicação e testar visualmente desktop e celular, contraste, teclado e temas; corrigir problemas antes de ampliar.
+P1: sessão persistente com seleção congelada e respostas parciais; retomada, integração com backup e histórico.
+P1: catálogo com comparação de variantes lado a lado, fichas completas DW/D&D, filtros e navegação entre fontes.
+P1: alinhar Starlight e Atlas ao design system sem expor conteúdo reservado.
+P2: revisar 235 questões pendentes e incorporar ciclos novos após validação de fontes. Critérios: testes de navegação, preservação de IDs, retomada de sessão, links, regressão Chromium e deploy verificável.
