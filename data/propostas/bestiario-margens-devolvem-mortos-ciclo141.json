@@ -1,0 +1,937 @@
+{
+  "schema_version": "1.0",
+  "id": "bestiario:ciclo141:margens-devolvem-mortos",
+  "titulo": "Ciclo CXLI — As margens que devolvem os mortos",
+  "data_registro": "2026-12-10",
+  "estado": "propostas_mecanicas_para_revisao",
+  "aprovacao_autoral": false,
+  "altera_canon": false,
+  "altera_mapa": false,
+  "altera_campanhas": false,
+  "altera_bestiario_formal": false,
+  "commit_base": "2af056b4b3f871c4360314398204f8b5366e44e9",
+  "fontes": [
+    "data/propostas/povoamento-ecologia-eixo-garganta-rio-foz-ciclo52.json",
+    "data/propostas/microterritorios-oficios-ecologia-ciclo56.json",
+    "data/atlas/hidrografia-continental-ciclo39.json",
+    "dist/carcaca/creatures.json",
+    "scripts/calcular_monstros_dw.py",
+    "data/propostas/bestiario-predadores-e-assombros-ciclo131.json",
+    "data/propostas/bestiario-horrores-abismo-mar-sangue-ciclo132.json",
+    "data/propostas/bestiario-fauna-impossivel-ciclo133.json",
+    "data/propostas/bestiario-monstros-sob-thargrid-ciclo134.json",
+    "data/propostas/bestiario-fome-da-caatinga-ciclo135.json",
+    "data/propostas/bestiario-dentes-costa-sul-ciclo136.json",
+    "data/propostas/bestiario-arquipelago-correntes-errantes-ciclo137.json",
+    "data/propostas/bestiario-habitantes-linha-vermelha-ciclo138.json",
+    "data/propostas/bestiario-costelas-golzdov-ciclo139.json",
+    "data/propostas/bestiario-monstros-trabalham-ruinas-ciclo140.json",
+    "D&D 5e (2014), Guia do Mestre, pp. 274–276"
+  ],
+  "politica_editorial": "Toda criatura nova do bestiário deve incluir versão Dungeon World e versão D&D 5e; calcular separadamente; ND provisório até playtest. Para fenômenos não combatentes, explicar como cada sistema resolve a ameaça.",
+  "totais": {
+    "criaturas": 6,
+    "retomadas": 4,
+    "ineditas": 2,
+    "fichas_dw": 6,
+    "fichas_dnd5e": 6,
+    "dw_sem_estatisticas": 2,
+    "movimentos_dw": 21,
+    "bosses": 1
+  },
+  "criaturas": [
+    {
+      "id": "bestiario:cxli:enguia-cobre",
+      "nome": "Enguia de Cobre",
+      "referencia_anterior": "ciclo52:criatura:r-enguia",
+      "referencias_correlatas": [
+        "ecologia:lvi:03"
+      ],
+      "base_anterior": {
+        "id": "ciclo52:criatura:r-enguia",
+        "nome": "Enguia de Cobre",
+        "setor": "rio",
+        "categoria": "fauna_sobrenatural_proposta",
+        "habito": "Predadora elétrica de águas fluviais, atraída por movimentos bruscos na água e por campos eletrossensoriais de origem natural.",
+        "sinais": [
+          "Peixes pequenos boiando perto de raízes",
+          "Estalos leves ao tocar equipamento molhado"
+        ],
+        "relacao": "Barqueiros podem tratá-la como perigo de manutenção e usar seu comportamento como indicador ecológico.",
+        "ameaca": "Descarga defensiva durante trabalho em água, sem potência numérica definida.",
+        "saida": "Evitar manuseio e observar de fora da água; não propor captura como solução universal.",
+        "limitacao": "Não estabelecer ocorrência no Mar de Sangue nem equivalência com a enguia do jogo sem decisão autoral.",
+        "estado": "proposta_nao_canonica",
+        "ocorrencia_confirmada": false,
+        "localizacao_exata": null,
+        "ficha_dungeon_world": null
+      },
+      "regiao_candidata": "Rio Ancestral",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Trechos fluviais compatíveis com abrigo e presas, sem coordenadas",
+      "natureza": "fauna sobrenatural fluvial",
+      "papel_encontro": "predador elétrico / risco de travessia",
+      "aparencia": "Enguia de quase três metros, com pele escura e fileiras de placas acobreadas nas laterais. Quando se agita, breves pontos azuis percorrem o corpo como luz sob uma superfície metálica.",
+      "ecologia": "Caça pequenos peixes perto de raízes e reage a movimentos bruscos e campos eletrossensoriais naturais. Descargas defendem seu espaço; não há potência física definida, previsão de cheias ou identidade estabelecida com a enguia do jogo Mar de Sangue.",
+      "sinais": "Peixes pequenos boiando, estalos junto a equipamento molhado e lampejos sob raízes. Nenhum sinal isolado comprova presença.",
+      "convivencia_nao_violenta": "Observar de fora da água, evitar manuseio e procurar passagem alternativa sem perseguir o animal.",
+      "encontro": "Um barco precisa recuperar um objeto preso sob raízes. A enguia reage a cada tentativa de aproximação; os personagens podem recuperar o objeto por outra via ou aguardar que ela se afaste.",
+      "despojo": "Fragmentos de placas já desprendidos para estudo, sem condutividade especial ou preço aprovado.",
+      "inspiracao_externa": "Peixes eletrogênicos e eletrossensoriais como motivos; espécie, tamanho e efeitos são fictícios.",
+      "limite_de_inferencia": "Não estabelecer presença no Mar de Sangue ou relação com entidade cultual.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 1,
+        "dano": "d10+1",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "alcance",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "grande",
+          "magico",
+          "corpo_a_corpo",
+          "alcance",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "grande",
+          "defesa": "couro",
+          "destaques": [
+            "adaptacao",
+            "magia"
+          ],
+          "tracos": [],
+          "ataque": {
+            "nome": "Mordida e descarga",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Capturar presas e afastar ameaças.",
+        "movimentos": [
+          "Perceber movimentos próximos na água.",
+          "Morder uma presa e enrolar o corpo entre raízes.",
+          "Anunciar uma descarga com lampejos e afastar intrusos."
+        ],
+        "qualidades": [
+          "Respiração aquática",
+          "Eletricidade sobrenatural",
+          "Sentido eletrossensorial local"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Grande",
+        "tipo": "monstruosidade",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 75,
+        "dados_vida": "10d10+20",
+        "deslocamento": "0 m, natação 12 m",
+        "atributos": {
+          "FOR": 16,
+          "DES": 14,
+          "CON": 14,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 4
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 2,
+        "xp": 450,
+        "pericias": "Percepção +3",
+        "sentidos": "percepção às cegas 6 m na água; Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Respiração aquática. Respira apenas debaixo d’água.",
+          "Percepção eletrossensorial. Percepção às cegas 6 m enquanto submersa; cobertura total sólida bloqueia esse sentido. Não detecta pensamentos, magia em geral ou cheias."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Mordida.",
+          "Mordida. Ataque corpo a corpo com arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) perfurante.",
+          "Descarga defensiva (recarga 5–6). Escolhe uma criatura na água a até 3 m. O alvo faz resistência de Constituição CD 12 (CON); falha: 14 (4d6) elétrico e não pode realizar reações até o início do próximo turno da enguia; sucesso: metade do dano e mantém reações. Não se propaga para outros alvos ou equipamentos automaticamente. Substitui o multiataque."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 1,
+          "defensivo_ajustado": 1,
+          "ofensivo_base": 2,
+          "ofensivo_ajustado": 3,
+          "dpr": 20,
+          "bonus_ataque": 5,
+          "media": 2,
+          "nd_estimado": 2,
+          "limite": "DPR de duas mordidas; descarga de alvo único e controle alternativo não somados. Efeitos subaquáticos são regras ficcionais, não instrução elétrica real."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxli:vaza-nomes",
+      "nome": "Vaza-Nomes",
+      "referencia_anterior": "ciclo52:criatura:r-vazanome",
+      "referencias_correlatas": [],
+      "base_anterior": {
+        "id": "ciclo52:criatura:r-vazanome",
+        "nome": "Vaza-Nomes",
+        "setor": "rio",
+        "categoria": "espirito_fluvial_proposto",
+        "habito": "Reproduz nomes ouvidos na margem em momentos diferentes, confundindo a autoria de chamados na neblina.",
+        "sinais": [
+          "Chamadas repetidas sem fonte visível",
+          "Silêncios curtos depois de um nome pronunciado"
+        ],
+        "relacao": "Autoridades podem usar o fenômeno como pretexto para acusar fugitivos ou forjar denúncias; isso não prova colaboração da criatura.",
+        "ameaca": "Atrai ou desorienta pessoas quando precisam distinguir aviso de engano.",
+        "saida": "Confirmar identidade com sinais combinados e testemunhas, sem depender só da voz.",
+        "limitacao": "Não presumir que sejam Yokai ou demônios; a classificação é proposta.",
+        "estado": "proposta_nao_canonica",
+        "ocorrencia_confirmada": false,
+        "localizacao_exata": null,
+        "ficha_dungeon_world": null
+      },
+      "regiao_candidata": "Margens do Rio Ancestral",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Neblina e margens com circulação de pessoas",
+      "natureza": "espírito fluvial sobrenatural",
+      "papel_encontro": "desorientador / encontro social",
+      "aparencia": "Vulto de água cinzenta com uma abertura oval no rosto; finas membranas vibram dentro dela, produzindo nomes em vozes diferentes. Sua silhueta se desfaz em névoa quando recua.",
+      "ecologia": "Reproduz nomes realmente ouvidos na margem, em momentos diferentes. A motivação permanece aberta: imitação, curiosidade ou tentativa de comunicação. Não lê memórias, não rouba nomes verdadeiros e não comprova denúncias ou colaboração com autoridades.",
+      "sinais": "Chamados repetidos sem fonte visível, silêncios breves após alguém pronunciar um nome.",
+      "convivencia_nao_violenta": "Confirmar identidade por sinais combinados e testemunhas; observar e tentar comunicar-se sem presumir hostilidade.",
+      "encontro": "Na neblina, alguém escuta o nome de um fugitivo numa voz conhecida. A entidade repete o chamado, mas não revela de onde veio; o grupo precisa confirmar a informação antes de agir.",
+      "despojo": "Condensação que perde forma quando recolhida, sem memória ou identidade armazenada.",
+      "inspiracao_externa": "Ecos, imitação vocal e folclore de espíritos fluviais; entidade fictícia.",
+      "limite_de_inferencia": "Não classificar automaticamente como Yokai, demônio, agente de Damaris ou conhecedor da Biblioteca.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 4,
+        "dano": "d8",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "magico",
+          "furtivo",
+          "inteligente",
+          "ardiloso",
+          "corpo_a_corpo",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "magica",
+          "destaques": [
+            "magia",
+            "trapaça"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "inteligente",
+            "ardiloso"
+          ],
+          "ataque": {
+            "nome": "Eco dissonante",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Repetir chamados e procurar respostas.",
+        "movimentos": [
+          "Reproduzir um nome ouvido anteriormente em uma voz conhecida.",
+          "Imitar um chamado em momento inoportuno.",
+          "Confundir a origem de um som e recuar na névoa.",
+          "Responder a sinais combinados sem revelar uma identidade não observada."
+        ],
+        "qualidades": [
+          "Corpo sobrenatural",
+          "Imitação vocal limitada",
+          "Motivação em aberto"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "elemental",
+        "alinhamento": "neutro",
+        "ca": 13,
+        "pv": 58,
+        "dados_vida": "9d8+18",
+        "deslocamento": "6 m, natação 9 m",
+        "atributos": {
+          "FOR": 8,
+          "DES": 16,
+          "CON": 14,
+          "INT": 10,
+          "SAB": 12,
+          "CAR": 13
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 1,
+        "xp": 200,
+        "pericias": "Percepção +3",
+        "sentidos": "visão no escuro 18 m; Percepção passiva 13",
+        "idiomas": "compreende Comum; fala apenas por imitação (opção provisória)",
+        "tracos": [
+          "Natureza elemental. Não precisa respirar, comer, beber ou dormir; imune à condição envenenado. Tipo elemental é aproximação mecânica, não identidade cosmológica homologada.",
+          "Imitação. Reproduz nomes e vozes já ouvidos. Uma criatura que ouça pode reconhecer a imitação com Sabedoria (Intuição) CD 12; reconhecer imitação não identifica a pessoa original. A voz não é prova de presença, culpa ou localização."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois Ecos.",
+          "Eco. Ataque à distância com magia: +5 para atingir, alcance 9 m, um alvo. Acerto: 7 (1d8 + 3) trovejante. O ataque usa Destreza como atributo sobrenatural próprio.",
+          "Chamado deslocado (recarga 5–6). Uma criatura que possa ouvir a até 9 m faz resistência de Sabedoria CD 11 (CAR). Falha: não pode realizar reações e tem desvantagem no próximo teste de Sabedoria (Percepção) baseado em audição até o fim do próximo turno dela. Sucesso: nada ocorre. Não força movimento, não controla identidade e substitui o multiataque."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 0.5,
+          "defensivo_ajustado": 0.5,
+          "ofensivo_base": 1,
+          "ofensivo_ajustado": 2,
+          "dpr": 14,
+          "bonus_ataque": 5,
+          "media": 1.25,
+          "nd_estimado": 1,
+          "limite": "DPR de dois ecos; imitação e desorientação não quantificadas."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxli:andorinha-ultima-corrente",
+      "nome": "Andorinha da Última Corrente",
+      "referencia_anterior": "ciclo52:criatura:f-andorinha",
+      "referencias_correlatas": [],
+      "base_anterior": {
+        "id": "ciclo52:criatura:f-andorinha",
+        "nome": "Andorinha da Última Corrente",
+        "setor": "foz",
+        "categoria": "fauna_fantastica",
+        "habito": "Ave de asas curtas que usa mudanças bruscas de vento na região da queda para perseguir insetos, com ninhos em pontos protegidos imaginados.",
+        "sinais": [
+          "Bandos mudam de direção juntos",
+          "Ninhos próximos de rochas protegidas do spray"
+        ],
+        "relacao": "Vigias poderiam aprender a observá-las para alertar mudanças de vento, sem prova de previsão perfeita.",
+        "ameaca": "Aves defendem ninhos, mas não são monstros hostis por natureza.",
+        "saida": "Respeitar área reprodutiva e observar à distância.",
+        "limitacao": "Não fixa posição do pouso de vigia nem prova rotas seguras até a beira do Abismo.",
+        "estado": "proposta_nao_canonica",
+        "ocorrencia_confirmada": false,
+        "localizacao_exata": null,
+        "ficha_dungeon_world": null
+      },
+      "regiao_candidata": "Foz, região da queda do Rio Ancestral",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Rochas abrigadas e zonas de vento compatíveis; sem pousos ou rotas fixados",
+      "natureza": "fauna fantástica",
+      "papel_encontro": "insetívora não combatente / observação ambiental",
+      "aparencia": "Ave pequena de peito branco, asas curtas e cauda bifurcada com pontas cor de ferrugem. Em bando, parece uma sequência de traços de tinta que mudam de direção juntos.",
+      "ecologia": "Caça insetos aproveitando mudanças bruscas de vento. Nidifica em abrigos candidatos protegidos do spray. Mudanças de voo refletem condições imediatas, não previsão meteorológica infalível. Defende a postura com alarde e retirada, não com combate relevante a aventureiros.",
+      "sinais": "Bandos mudando de rumo juntos e ninhos em reentrâncias abrigadas.",
+      "convivencia_nao_violenta": "Respeitar a reprodução e observar de local seguro; não seguir aves como garantia de caminho.",
+      "encontro": "Um vigia interpreta o voo das andorinhas como aviso de travessia segura. O grupo precisa separar observação útil de certeza infundada e decidir sem se aproximar da queda desnecessariamente.",
+      "despojo": "Penas naturalmente caídas, sem propriedade profética.",
+      "inspiracao_externa": "Aves insetívoras e voo em correntes de ar; comportamento específico fictício.",
+      "limite_de_inferencia": "Não fixa pousos, itinerários, ventos ou rotas até o Abismo.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "grupo",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Capturar insetos e preservar a postura.",
+        "movimentos": [
+          "Mudar a direção do bando ao perceber mudança de vento.",
+          "Recolher-se em abrigo quando o spray aumenta.",
+          "Alarmar o bando e fugir quando o ninho é perturbado."
+        ],
+        "qualidades": [
+          "Voo ágil",
+          "Fauna não combatente",
+          "Indicador ambiental falível"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Miúdo",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 13,
+        "pv": 2,
+        "dados_vida": "1d4",
+        "deslocamento": "3 m, voo 15 m",
+        "atributos": {
+          "FOR": 2,
+          "DES": 16,
+          "CON": 10,
+          "INT": 2,
+          "SAB": 12,
+          "CAR": 4
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "Percepção +3",
+        "sentidos": "Percepção passiva 13",
+        "idiomas": "—",
+        "tracos": [
+          "Não combatente. Não realiza ataques contra aventureiros.",
+          "Voo evasivo. Pode usar Desengajar como ação bônus enquanto puder voar.",
+          "Observação ambiental. A mudança de direção pode fornecer pista narrativa de alteração local, mas não determina previsão de vento ou rota segura."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "ND 0 editorial por indivíduo; um bando não é enxame de combate."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxli:fossario-espuma",
+      "nome": "Fossário da Espuma",
+      "referencia_anterior": "ciclo52:criatura:f-espuma",
+      "referencias_correlatas": [],
+      "base_anterior": {
+        "id": "ciclo52:criatura:f-espuma",
+        "nome": "Fossário da Espuma",
+        "setor": "foz",
+        "categoria": "morto_vivo_proposto",
+        "habito": "Figura solitária que recolhe fragmentos de ossos e objetos trazidos pela água, construindo amontoados cuja finalidade é incerta.",
+        "sinais": [
+          "Objetos dispostos por tamanho após uma cheia",
+          "Rastros úmidos que não levam a um assentamento conhecido"
+        ],
+        "relacao": "Pode ser interpretado como saqueador de mortos ou guardião de memória funerária; não decidir sua intenção antes de jogo ou aprovação.",
+        "ameaca": "Defende os objetos que reúne quando alguém tenta levá-los.",
+        "saida": "Oferecer objetos não humanos e observar sua reação antes de quebrar os montes.",
+        "limitacao": "Não identificar com Damaris, a Biblioteca de Kindau ou o Arquivo dos Mortos Afogados.",
+        "estado": "proposta_nao_canonica",
+        "ocorrencia_confirmada": false,
+        "localizacao_exata": null,
+        "ficha_dungeon_world": null
+      },
+      "regiao_candidata": "Foz",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Margens e depósitos de objetos trazidos pela água; locais não confirmados",
+      "natureza": "morto-vivo proposto",
+      "papel_encontro": "guardião ambíguo / encontro funerário",
+      "aparencia": "Figura alta envolta em tiras de tecido úmido. Uma cesta vazada pende entre suas costelas; pequenos ossos, pedras e objetos fluviais estão presos a fios. Em vez de boca, apresenta uma fenda de espuma que desaparece quando fica imóvel.",
+      "ecologia": "Recolhe fragmentos ósseos e objetos que a água deposita, formando amontoados por tamanho e textura. A finalidade permanece incerta: memória funerária, coleta ou outra motivação. Defende o acervo quando alguém tenta removê-lo, mas não possui autoridade automática sobre restos mortais.",
+      "sinais": "Objetos classificados após uma cheia e rastros úmidos sem origem conhecida.",
+      "convivencia_nao_violenta": "Oferecer objetos não humanos e observar a reação; negociar devolução e respeitar os desejos de pessoas ligadas aos restos. Não destruir montes por presunção de culpa.",
+      "encontro": "Uma família procura um pertence de alguém desaparecido. O Fossário protege a pilha onde o objeto repousa. É possível oferecer troca, demonstrar o vínculo com o objeto ou recuar; nenhuma intenção de profanar ou preservar é decidida previamente.",
+      "despojo": "Objetos abandonados podem ser identificados por investigação; restos e pertences não são recompensa automática.",
+      "inspiracao_externa": "Depósitos fluviais, ritos de memória e mortos-vivos ficcionais.",
+      "limite_de_inferencia": "Não identificar com Damaris, Arquivo dos Mortos Afogados ou Biblioteca de Kindau.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 16,
+        "armadura": 3,
+        "dano": "d10",
+        "minimo_dano": 1,
+        "alcances": [
+          "corpo_a_corpo"
+        ],
+        "tags": [
+          "solitario",
+          "medio",
+          "magico",
+          "inteligente",
+          "corpo_a_corpo"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "medio",
+          "defesa": "osso",
+          "destaques": [
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "inteligente"
+          ],
+          "ataque": {
+            "nome": "Braços de coleta",
+            "opcoes": []
+          }
+        },
+        "instinto": "Reunir objetos e defender os montes.",
+        "movimentos": [
+          "Classificar fragmentos e proteger um pertence.",
+          "Oferecer ou rejeitar uma troca segundo critério revelado em jogo.",
+          "Barrar a retirada de um objeto reunido.",
+          "Recolher-se com parte do acervo quando ameaçado."
+        ],
+        "qualidades": [
+          "Morto-vivo",
+          "Motivação funerária não definida",
+          "Coletor"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Médio",
+        "tipo": "morto-vivo",
+        "alinhamento": "neutro",
+        "ca": 14,
+        "pv": 90,
+        "dados_vida": "12d8+36",
+        "deslocamento": "6 m, natação 6 m",
+        "atributos": {
+          "FOR": 16,
+          "DES": 10,
+          "CON": 16,
+          "INT": 10,
+          "SAB": 14,
+          "CAR": 8
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 3,
+        "xp": 700,
+        "pericias": "Percepção +4",
+        "sentidos": "visão no escuro 18 m; Percepção passiva 14",
+        "idiomas": "compreende Comum, não fala (opção provisória)",
+        "tracos": [
+          "Natureza de morto-vivo. Não precisa respirar, comer, beber ou dormir; imune à condição envenenado.",
+          "Coletor. Pode reconhecer objetos que reuniu pessoalmente, mas não conhece seus antigos donos ou histórias automaticamente.",
+          "Interação ambígua. Pode compreender propostas simples, por palavras ou gestos; a razão pela qual reúne objetos é determinada na mesa, não por esta ficha."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Braço.",
+          "Braço. Ataque corpo a corpo com arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) contundente.",
+          "Proteger acervo (recarga 5–6). Escolhe uma criatura a até 1,5 m de si. Resistência de Força CD 13 (FOR). Falha: é empurrada até 1,5 m para um espaço desocupado que possa ocupar, sem dano; sucesso: nada ocorre. Não força queda, não desarma e substitui o multiataque."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 2,
+          "defensivo_ajustado": 2,
+          "ofensivo_base": 2,
+          "ofensivo_ajustado": 3,
+          "dpr": 20,
+          "bonus_ataque": 5,
+          "media": 2.5,
+          "nd_estimado": 3,
+          "limite": "DPR de dois braços; defesa do acervo é alternativa sem dano. Não possui resistência a dano nem regeneração."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxli:verme-aneis-silte",
+      "nome": "Verme dos Anéis de Silte",
+      "referencia_anterior": null,
+      "referencias_correlatas": [],
+      "base_anterior": null,
+      "regiao_candidata": "Rio Ancestral",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Sedimentos finos e úmidos em margens compatíveis",
+      "natureza": "fauna fantástica detritívora",
+      "papel_encontro": "não combatente / revolvimento de sedimentos",
+      "aparencia": "Verme segmentado do comprimento de um dedo, cor de argila escura. Deixa pequenos anéis concêntricos de grãos finos sobre o lodo, como uma escrita sem alfabeto.",
+      "ecologia": "Consome matéria orgânica em sedimento fino, revolvendo pequenas camadas. Os anéis refletem sua movimentação, não inscrições, profecias ou vestígios infalíveis de cadáveres. Pode modificar a textura superficial de depósitos, sem criar solo fértil ou comprometer fundações por automatismo.",
+      "sinais": "Anéis concêntricos em lodo, grãos separados e pequenos túneis superficiais.",
+      "convivencia_nao_violenta": "Observar amostras sem remover populações inteiras; não interpretar marcas como mensagens antes de investigar.",
+      "encontro": "Um pesquisador encontra anéis em uma margem e acredita ter identificado uma escrita funerária. O grupo pode acompanhar a formação dos círculos e distinguir atividade animal de sinais deixados por pessoas.",
+      "despojo": "Sedimento já deslocado para estudo; nenhuma propriedade arcana garantida.",
+      "inspiracao_externa": "Organismos que revolvem sedimentos; padrões específicos ficcionais.",
+      "limite_de_inferencia": "Não prova conexão hídrica com o Mar de Sangue, origem do rio ou destino das águas após a queda.",
+      "dungeon_world": {
+        "modo": "sem_estatisticas",
+        "pv": null,
+        "armadura": null,
+        "dano": null,
+        "minimo_dano": null,
+        "alcances": [],
+        "tags": [
+          "grupo",
+          "sem_estatisticas"
+        ],
+        "decisoes": {
+          "organizacao": "grupo",
+          "porte": null,
+          "defesa": null,
+          "destaques": [],
+          "tracos": [],
+          "ataque": null
+        },
+        "instinto": "Procurar detritos e manter abrigo úmido.",
+        "movimentos": [
+          "Revolver sedimento ao procurar alimento.",
+          "Deixar pequenos círculos de grãos na superfície.",
+          "Enterrar-se quando a camada superficial é perturbada."
+        ],
+        "qualidades": [
+          "Detritívoro",
+          "Bioturbação superficial",
+          "Não combatente"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Miúdo",
+        "tipo": "besta",
+        "alinhamento": "sem alinhamento",
+        "ca": 10,
+        "pv": 5,
+        "dados_vida": "2d4",
+        "deslocamento": "1,5 m, escavação 1,5 m em sedimento solto",
+        "atributos": {
+          "FOR": 1,
+          "DES": 10,
+          "CON": 10,
+          "INT": 1,
+          "SAB": 6,
+          "CAR": 1
+        },
+        "proficiencia": 2,
+        "nd_provisorio": 0,
+        "xp": 10,
+        "pericias": "—",
+        "sentidos": "percepção às cegas 1,5 m; cego além desse raio; Percepção passiva 8",
+        "idiomas": "—",
+        "tracos": [
+          "Escavação limitada. Só escava sedimento fino e solto; não abre túneis transitáveis para outras criaturas nem atravessa rocha.",
+          "Respiração anfíbia. Respira em água ou sedimento úmido e oxigenado, conforme a ficção; não é imune a asfixia.",
+          "Anéis de silte. Observação de padrões em formação e Inteligência (Natureza) CD 12 permite reconhecer sua origem animal quando presentes. Não decifra escrita nem detecta restos mortais."
+        ],
+        "acoes": [
+          "Nenhuma ação ofensiva."
+        ],
+        "acoes_lendarias": [],
+        "estimativa_nd": {
+          "metodo": "ND 0 não combatente, escolha editorial",
+          "defensivo_base": 0,
+          "defensivo_ajustado": 0,
+          "ofensivo_base": 0,
+          "ofensivo_ajustado": 0,
+          "dpr": 0,
+          "bonus_ataque": 0,
+          "media": 0,
+          "nd_estimado": 0,
+          "limite": "ND 0 editorial por indivíduo; investigação e alteração superficial são narrativas."
+        }
+      }
+    },
+    {
+      "id": "bestiario:cxli:ceifador-das-boias-perdidas",
+      "nome": "Ceifador das Boias Perdidas",
+      "referencia_anterior": null,
+      "referencias_correlatas": [],
+      "base_anterior": null,
+      "regiao_candidata": "Foz do Rio Ancestral",
+      "estado": "proposta_nao_canonica",
+      "aprovacao_autoral": false,
+      "ocorrencia_confirmada": false,
+      "ambiente_candidato": "Águas e margens sujeitas a correntes e detritos; encontro em área acessível antes da queda",
+      "natureza": "elemental fluvial sobrenatural",
+      "papel_encontro": "boss de resgate / controle de amarras",
+      "aparencia": "Colosso de água escura e espuma, com ombros de madeira à deriva, fibras e pedras soltas. Três braços longos terminam em ganchos líquidos; objetos flutuantes descrevem círculos ao redor de uma cavidade luminosa no peito.",
+      "ecologia": "Reúne material flutuante e concentra correntes em torno de seu corpo. O nome vem de sua aparência e do efeito sobre boias; não é um ceifador de almas. Origem e propósito permanecem abertos. Sua influência é local, não explica a queda, não cria ligação com outros mares nem determina o destino dos mortos.",
+      "sinais": "Detritos circulando, cordas se esticando na água e um anel de espuma antes de uma tração.",
+      "convivencia_nao_violenta": "Não bloquear o fluxo; organizar retirada por áreas seguras e libertar pessoas das amarras mágicas. Não é necessário entregar corpos ou sacrifícios.",
+      "encontro": "Uma embarcação ficcional à deriva fica perto da área do elemental, e dois personagens são enlaçados. O grupo pode libertá-los, ganhar distância ou combater; a ameaça não determina automaticamente queda no Abismo, afogamento ou destruição da embarcação.",
+      "despojo": "Fragmentos soltos de madeira e pedras comuns; sem alma aprisionada, artefato ou preço garantido.",
+      "inspiracao_externa": "Acumulação de detritos e correntes circulares; entidade e magia fictícias.",
+      "limite_de_inferencia": "Não confundir Abismo geográfico com Abismo demoníaco; não atribuir culto, consciência de Kindau ou domínio funerário.",
+      "dungeon_world": {
+        "modo": "estatizado",
+        "pv": 24,
+        "armadura": 3,
+        "dano": "d10+5",
+        "minimo_dano": 1,
+        "alcances": [
+          "alcance",
+          "perto"
+        ],
+        "tags": [
+          "solitario",
+          "enorme",
+          "impetuoso",
+          "magico",
+          "aterrador",
+          "alcance",
+          "perto"
+        ],
+        "decisoes": {
+          "organizacao": "solitario",
+          "porte": "enorme",
+          "defesa": "osso",
+          "destaques": [
+            "forca",
+            "magia",
+            "adaptacao"
+          ],
+          "tracos": [
+            "nao_biologico",
+            "terrivel"
+          ],
+          "ataque": {
+            "nome": "Ganchos de espuma",
+            "opcoes": [
+              "distancia"
+            ]
+          }
+        },
+        "instinto": "Reunir material flutuante e abrir espaço para o fluxo.",
+        "movimentos": [
+          "Anunciar a tração com um anel de espuma.",
+          "Enlaçar uma criatura com uma amarra líquida que pode ser desfeita.",
+          "Tensionar amarras ainda presentes e ameaçar quem ficou separado.",
+          "Afrouxar a corrente ou dispersar detritos ao perder o controle."
+        ],
+        "qualidades": [
+          "Corpo elemental",
+          "Amarras mágicas rompíveis",
+          "Influência local e anunciada"
+        ]
+      },
+      "dnd5e": {
+        "edicao": "2014",
+        "tamanho": "Enorme",
+        "tipo": "elemental",
+        "alinhamento": "sem alinhamento",
+        "ca": 17,
+        "pv": 207,
+        "dados_vida": "18d12+90",
+        "deslocamento": "6 m, natação 12 m",
+        "atributos": {
+          "FOR": 20,
+          "DES": 10,
+          "CON": 20,
+          "INT": 4,
+          "SAB": 14,
+          "CAR": 8
+        },
+        "proficiencia": 4,
+        "nd_provisorio": 10,
+        "xp": 5900,
+        "pericias": "Percepção +6",
+        "sentidos": "percepção às cegas 9 m na água; Percepção passiva 16",
+        "idiomas": "—",
+        "tracos": [
+          "Natureza elemental. Não precisa respirar, comer, beber ou dormir; imune à condição envenenado.",
+          "Amarras de espuma. Ao fim de seu turno, se Tração estiver disponível, escolhe até duas criaturas visíveis Grandes ou menores na água a até 9 m, ligando cada uma por um filamento visível. As amarras não restringem movimento ou ações. Cada amarra tem CA 12 e 8 PV, imunidade a veneno e psíquico; pode ser atacada por quem a alcance. Uma criatura ligada ou adjacente a ela pode usar ação para desfazer uma amarra com Força (Atletismo) ou Inteligência (Arcanismo) CD 14. Uma amarra se desfaz se o alvo sair da água, ultrapassar 9 m do elemental, se cobertura total separar os dois, ou ao fim do próximo turno do elemental. Novas amarras substituem as anteriores. Nenhuma amarra se fixa em objetos, navios ou estruturas."
+        ],
+        "acoes": [
+          "Ataques múltiplos. Dois ataques de Gancho.",
+          "Gancho. Ataque corpo a corpo com arma: +9 para atingir, alcance 3 m, um alvo. Acerto: 18 (2d12 + 5) contundente.",
+          "Tração (recarga 5–6). Requer pelo menos uma amarra ainda existente feita no turno anterior. Cada criatura ainda ligada faz resistência de Força CD 17 (CON). Falha: 27 (6d8) contundente e deslocamento de até 3 m horizontalmente em direção ao elemental, terminando em espaço desocupado na água; sucesso: metade do dano, sem deslocamento. Consome todas as amarras. Não atravessa cobertura total, força queda, submersão ou afogamento automaticamente. Substitui o multiataque."
+        ],
+        "acoes_lendarias": [
+          "Possui 2 ações lendárias por rodada, recuperadas no início do próprio turno; uma opção por vez ao fim do turno de outra criatura, sem uso enquanto incapacitado.",
+          "Derivar (1 ação). Move-se até 3 m, sujeito a ataques de oportunidade.",
+          "Soltar amarra (1 ação). Desfaz uma amarra ativa, sem dano.",
+          "Gancho (2 ações). Realiza um ataque de Gancho."
+        ],
+        "estimativa_nd": {
+          "metodo": "PV/CA e DPR/ataque",
+          "defensivo_base": 10,
+          "defensivo_ajustado": 10,
+          "ofensivo_base": 9,
+          "ofensivo_ajustado": 10,
+          "dpr": 60,
+          "bonus_ataque": 9,
+          "media": 10,
+          "nd_estimado": 10,
+          "limite": "DPR nominal em três rodadas: (54 + 72 + 54)/3 = 60. Tração na segunda rodada contra dois alvos ainda ligados (2 × 27) mais 18 lendário. Alvo único: três ganchos = 54. CD 17 = 8 + 4 + 5. Destruição, fuga e cancelamento de amarras reduzem perigo; mobilidade e controle não quantificados. Sem resistência lendária."
+        }
+      }
+    }
+  ],
+  "rede_hipotetica": [
+    {
+      "organismo": "Enguia",
+      "recurso": "Peixes pequenos e abrigo",
+      "funcao": "Predação"
+    },
+    {
+      "organismo": "Vaza-Nomes",
+      "recurso": "Chamados ouvidos (não alimento)",
+      "funcao": "Imitação e desorientação"
+    },
+    {
+      "organismo": "Andorinha",
+      "recurso": "Insetos e abrigos",
+      "funcao": "Predação aérea"
+    },
+    {
+      "organismo": "Fossário",
+      "recurso": "Objetos trazidos pela água (não alimento)",
+      "funcao": "Coleta de motivação incerta"
+    },
+    {
+      "organismo": "Verme",
+      "recurso": "Detritos em sedimento",
+      "funcao": "Bioturbação superficial"
+    },
+    {
+      "organismo": "Ceifador",
+      "recurso": "Fluxo e detritos (não alimento)",
+      "funcao": "Perturbação local e amarras"
+    }
+  ],
+  "contexto": "O Rio Ancestral atravessa o continente e termina na queda do Abismo a oeste. O destino posterior da água permanece desconhecido; não deduzimos conexão com o Mar de Sangue ou Abismo demoníaco. A Foz é recorte editorial de ambientes candidatos, não coordenada. Morte, memória e objetos transportados são dimensões distintas: mortos-vivos não possuem identidade funerária automática; vozes e padrões não comprovam culpa ou mensagens. Nenhuma ocorrência, rota ou comunidade nova é afirmada.",
+  "cobertura_lii": [
+    {
+      "id": "ciclo52:criatura:g-vespa",
+      "nome": "Vespa de Caliche",
+      "fichas": [
+        "bestiario:cxl:vespa-de-caliche"
+      ]
+    },
+    {
+      "id": "ciclo52:criatura:g-guarda",
+      "nome": "Guarda das Etiquetas Vazias",
+      "fichas": [
+        "bestiario:cxl:guarda-etiquetas-vazias"
+      ]
+    },
+    {
+      "id": "ciclo52:criatura:r-enguia",
+      "nome": "Enguia de Cobre",
+      "fichas": [
+        "bestiario:cxli:enguia-cobre"
+      ]
+    },
+    {
+      "id": "ciclo52:criatura:r-vazanome",
+      "nome": "Vaza-Nomes",
+      "fichas": [
+        "bestiario:cxli:vaza-nomes"
+      ]
+    },
+    {
+      "id": "ciclo52:criatura:f-andorinha",
+      "nome": "Andorinha da Última Corrente",
+      "fichas": [
+        "bestiario:cxli:andorinha-ultima-corrente"
+      ]
+    },
+    {
+      "id": "ciclo52:criatura:f-espuma",
+      "nome": "Fossário da Espuma",
+      "fichas": [
+        "bestiario:cxli:fossario-espuma"
+      ]
+    }
+  ],
+  "limites": [
+    "ND nominal pelo método anterior de PV/CA e DPR/ataque; ND 0 editorial. Controle, fuga, voo, imunidades a condições e amarras não quantificados. Ataques de área ou múltiplos alvos são estimativas condicionais. Sem playtest.",
+    "DW reproduz o procedimento Python em JavaScript/V8; script original não executado. Verificações estruturais não são validação completa de regras.",
+    "Tipo elemental e idiomas do Vaza-Nomes são opções mecânicas provisórias; a motivação do Fossário permanece aberta. Não há identificação com a enguia do jogo.",
+    "Sem pesquisa zoológica externa, ilustrações, canonização, preços ou integração ao catálogo formal. Duplicidades verificadas nos dez bestiários CXXXI–CXL referenciados no README e catálogo formal, não no repositório inteiro."
+  ],
+  "testes": [
+    {
+      "nome": "Seis criaturas, quatro retomadas LII e duas inéditas",
+      "passou": true
+    },
+    {
+      "nome": "Referência correlata da Enguia LVI preservada",
+      "passou": true
+    },
+    {
+      "nome": "Seis propostas LII com ficha derivada no recorte consultado",
+      "passou": true
+    },
+    {
+      "nome": "Sem colisão de nomes, IDs ou referências nas fichas consultadas",
+      "passou": true
+    },
+    {
+      "nome": "Doze fichas e dois não combatentes",
+      "passou": true
+    },
+    {
+      "nome": "DW coincide com valores esperados do script consultado",
+      "passou": true
+    },
+    {
+      "nome": "Dados de vida, porte e CON coerentes",
+      "passou": true
+    },
+    {
+      "nome": "Bônus e médias dos ataques coerentes",
+      "passou": true
+    },
+    {
+      "nome": "ND, XP, proficiência e percepção passiva coerentes",
+      "passou": true
+    },
+    {
+      "nome": "CDs derivadas e DPR de três rodadas do boss",
+      "passou": true
+    },
+    {
+      "nome": "Boss único com amarras canceláveis e aviso obrigatório",
+      "passou": true
+    },
+    {
+      "nome": "Invariante hidrográfica e não identificação funerária",
+      "passou": true
+    },
+    {
+      "nome": "Ecologia, sinais, convivência e limites explícitos",
+      "passou": true
+    },
+    {
+      "nome": "Nenhuma aprovação, localização ou ocorrência confirmada",
+      "passou": true
+    }
+  ],
+  "proximo": "CXLII — O vento que caça nas alturas: recuperar Falcão da Bruma Estriada (LVI), Harpia de Gelo e Mariposa da Névoa (LVII) se ainda não possuírem fichas, e criar três criaturas de altitude: um organismo de rocha exposta, um predador de ventos e um boss de encosta. Seis criaturas, doze fichas; distinguir adaptação, fenômenos meteorológicos e magia, sem estabelecer novas rotas ou climas canônicos.",
+  "publicacao": {
+    "commit_base_editorial": "2af056b4b3f871c4360314398204f8b5366e44e9",
+    "commit_base_publicacao": "2af056b4b3f871c4360314398204f8b5366e44e9",
+    "integracao": "Somente inserção no README e dois arquivos novos; publicação fast-forward."
+  }
+}
